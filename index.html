@@ -4,39 +4,191 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-    <meta name="description" content="SGOU Programme Browser — Self Learning Material PDFs">
+    <meta name="description"
+        content="SGOU Academic Database — Comprehensive digital repository for Sree Narayana Guru Open University (SNGOU), Kollam. Access 1,200+ SLM textbooks, 950+ previous year question papers (PYQs), and 75+ assignment booklets for FYUG, UG, and PG courses. Fast, offline-capable, and completely free.">
+    <meta name="keywords"
+        content="SGOU, SNGOU, Sree Narayana Guru Open University, Sreenarayanaguru Open University, SGOU SLM, SGOU textbooks, SGOU study material, SGOU previous question papers, SGOU PYQ, SGOU assignments, SGOU question bank, SGOU syllabus, Kollam Open University, Kerala distance education, SGOU FYUG, SGOU UG, SGOU PG, BA English, BCom, BBA, BCA, MA English, MCom, MSW, Ahayas">
+    <meta name="author" content="Ahayas">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="theme-color" content="#1a1714">
     <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <title>SGOU SLM Browser - By Researcher Tizar</title>
-    <link rel="manifest" href="manifest.json">
-    <link rel="icon" type="image/svg+xml" href="icon.svg">
-    <link rel="apple-touch-icon" href="icon.svg">
+    <meta name="apple-mobile-web-app-title" content="SGOU Database">
+    <meta name="application-name" content="SGOU Database">
+    <link rel="canonical" href="https://sgou-slm-database.vercel.app/">
+    <title>SGOU Academic Database | By Ahayas</title>
+    <script>
+        (function(){try{var p=new URLSearchParams(location.search);var ut=p.get('theme');if(ut==='dark'||ut==='light'){document.documentElement.setAttribute('data-theme',ut);try{localStorage.setItem('sgou-theme-v2',ut);}catch(_){}}else{var t=localStorage.getItem('sgou-theme-v2');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}else{document.documentElement.setAttribute('data-theme','light');}}}catch(_){}})();
+        if (location.search.indexOf('og=1') !== -1) { document.documentElement.classList.add('og-mode'); }
+    </script>
+    <style>
+        html.og-mode, html.og-mode body { overflow: hidden !important; scrollbar-width: none !important; }
+        html.og-mode ::-webkit-scrollbar { display: none !important; width: 0 !important; }
+        html.og-mode #installBanner, html.og-mode .install-banner { display: none !important; }
+    </style>
+
+    <!-- Open Graph & Social Sharing (WhatsApp, LinkedIn, Facebook, Telegram) -->
+    <meta property="og:site_name" content="SGOU Academic Database">
+    <meta property="og:title" content="SGOU Academic Database | SLM Textbooks, PYQs & Assignments">
+    <meta property="og:description"
+        content="Free academic repository for Sree Narayana Guru Open University (SNGOU). Search, preview, and download 1,200+ SLM books, 950+ question papers, and 75+ assignments offline.">
+    <meta property="og:url" content="https://sgou-slm-database.vercel.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:image" content="https://sgou-slm-database.vercel.app/og-image.png?v=20260909">
+    <meta property="og:image:secure_url" content="https://sgou-slm-database.vercel.app/og-image.png?v=20260909">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SGOU Academic Database — Light Theme Preview">
+    <meta property="og:image" content="https://sgou-slm-database.vercel.app/og-image-dark.png?v=20260909">
+    <meta property="og:image:secure_url" content="https://sgou-slm-database.vercel.app/og-image-dark.png?v=20260909">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SGOU Academic Database — Dark Theme Preview">
+
+    <!-- Twitter / X Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SGOU Academic Database — By Ahayas">
+    <meta name="twitter:description"
+        content="Free academic portal for Sree Narayana Guru Open University (SNGOU): 1,200+ SLM books, 950+ PYQs, and 75+ assignments with offline PWA support.">
+    <meta name="twitter:image" content="https://sgou-slm-database.vercel.app/og-image.png?v=20260909">
+    <meta name="twitter:image:alt" content="SGOU Academic Database Preview Banner">
+    <meta name="twitter:creator" content="@researchertizar">
+
+    <!-- Touch & Favicon Formats -->
+    <link rel="manifest" href="manifest.json?v=20260904_10">
+    <link rel="icon" type="image/svg+xml" href="icon.svg?v=20260904_10">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=20260904_10">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=20260904_10">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=20260904_10">
+    <link rel="search" type="application/opensearchdescription+xml" title="SGOU Database" href="opensearch.xml">
+
+    <!-- Typography & CSS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@400;500&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=DM+Mono:wght@400;500&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20260904_10">
 
-    <!-- Google Analytics 4 -->
+    <!-- Schema.org Knowledge Graph (JSON-LD) for Search Engines & AI Crawlers -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://sgou-slm-database.vercel.app/#website",
+          "url": "https://sgou-slm-database.vercel.app/",
+          "name": "SGOU Academic Database",
+          "alternateName": [
+            "SGOU Database",
+            "SNGOU Academic Portal",
+            "SGOU SLM Browser",
+            "SGOU Study Material Repository",
+            "Sree Narayana Guru Open University Database"
+          ],
+          "description": "Free digital repository for Sree Narayana Guru Open University (SNGOU), Kollam, offering free access to SLM textbooks, previous year question papers (PYQs), and assignment booklets.",
+          "inLanguage": "en-IN",
+          "publisher": {
+            "@type": "Person",
+            "name": "Ahayas",
+            "jobTitle": "LEAD Engineer & Curator"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://sgou-slm-database.vercel.app/?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://sgou.ac.in/#organization",
+          "name": "Sree Narayana Guru Open University",
+          "alternateName": ["SGOU", "SNGOU", "Sreenarayanaguru Open University"],
+          "url": "https://sgou.ac.in",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kollam",
+            "addressRegion": "Kerala",
+            "addressCountry": "IN"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sgou-slm-database.vercel.app/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How can I download SGOU SLM textbooks online?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Browse and download official SGOU Self-Learning Material (SLM) textbooks for UG, PG, and FYUG programmes for free directly on https://sgou-slm-database.vercel.app/."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where can I find SGOU previous year question papers (PYQ)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The SGOU Academic Database indexes 950+ previous year exam question papers categorized by course code, degree level, and semester examination date."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are SGOU assignment booklets available for all semesters?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, official assignment booklets for continuous internal assessment across undergraduate and postgraduate programmes are indexed under the Assignments section."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the SGOU Academic Database work offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the SGOU Academic Database is an offline-first Progressive Web Application (PWA). Opened study materials and syllabus records are cached locally for offline study."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who developed the SGOU Academic Database?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The SGOU Academic Database was curated and engineered by Ahayas as an open-access educational utility for distance learning students."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Analytics 4 (GA4) with Modern Telemetry Configuration -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-E2N7NJNRQB"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
         gtag('config', 'G-E2N7NJNRQB', {
-            'anonymize_ip': true,
-            'cookie_flags': 'SameSite=None;Secure'
+            send_page_view: true,
+            cookie_flags: 'SameSite=None;Secure',
+            link_attribution: true
         });
     </script>
 </head>
 
 <body>
-    <!-- Offline bar -->
-    <div class="offline-bar" id="offlineBar" role="alert">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-            stroke-linecap="round" stroke-linejoin="round">
+    <!-- Offline status bar -->
+    <div class="offline-bar" id="offlineBar" role="status" aria-live="polite">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="1" y1="1" x2="23" y2="23" />
             <path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55" />
             <path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39" />
@@ -54,7 +206,7 @@
             <div class="header-top">
                 <div class="header-text">
                     <h1>
-                        <svg class="logo" width="36" height="36" viewBox="0 0 512 512" aria-hidden="true">
+                        <svg class="logo" width="38" height="38" viewBox="0 0 512 512" aria-hidden="true">
                             <rect width="512" height="512" rx="108" fill="var(--accent)" />
                             <rect x="72" y="365" width="368" height="10" rx="5" fill="var(--header-text)"
                                 opacity=".4" />
@@ -62,32 +214,58 @@
                                 fill="var(--header-text)" text-anchor="middle" dominant-baseline="central">SG</text>
                         </svg>
                         <span class="title-group">
-                            SGOU SLM Browser
-                            <span class="credit">by Researcher Tizar</span>
+                            SGOU Academic Database
+                            <span class="credit">by Ahayas</span>
                         </span>
-                    </h1>
-                    <p>Sree Narayanaguru Open University &mdash; Self Learning Material</p>
                 </div>
                 <div class="header-actions">
-                    <kbd class="kbd-hint" aria-hidden="true">/</kbd>
-                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-                        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="5" />
-                            <line x1="12" y1="1" x2="12" y2="3" />
-                            <line x1="12" y1="21" x2="12" y2="23" />
-                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-                            <line x1="1" y1="12" x2="3" y2="12" />
-                            <line x1="21" y1="12" x2="23" y2="12" />
-                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-                        </svg>
-                        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-                        </svg>
-                    </button>
+                    <div class="action-island">
+                        <button class="header-action-btn" id="myDownloadsBtn" aria-label="My Downloads"
+                            title="My Saved Downloads">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                <polyline points="7 10 12 15 17 10" />
+                                <line x1="12" y1="15" x2="12" y2="3" />
+                            </svg>
+                            <span class="downloads-badge" id="downloadsBadge" style="display:none">0</span>
+                        </button>
+                        <button class="header-action-btn" id="storageHelpBtn" aria-label="Where do files go?"
+                            title="Where do downloads go?">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                                <line x1="12" y1="17" x2="12.01" y2="17" />
+                            </svg>
+                        </button>
+                        <button class="header-action-btn" id="appUpdateBtn" aria-label="App Updates & Maintenance"
+                            title="Check for Updates">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.2"/>
+                            </svg>
+                            <span class="update-badge-dot" id="updateBadgeDot" style="display:none"></span>
+                        </button>
+                        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="5" />
+                                <line x1="12" y1="1" x2="12" y2="3" />
+                                <line x1="12" y1="21" x2="12" y2="23" />
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                                <line x1="1" y1="12" x2="3" y2="12" />
+                                <line x1="21" y1="12" x2="23" y2="12" />
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                            </svg>
+                            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                            </svg>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -95,43 +273,88 @@
 
     <!-- Sticky controls -->
     <div class="sticky-controls" id="stickyControls">
-        <div class="search-wrapper">
-            <div class="search-bar">
-                <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8" />
-                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
-                </svg>
-                <input type="text" id="searchInput" placeholder="Search programmes or courses..." autocomplete="off"
-                    aria-label="Search">
-                <button class="search-clear" id="searchClear" aria-label="Clear">&times;</button>
-            </div>
-            <div class="recent-searches" id="recentSearches" aria-label="Recent searches"></div>
-        </div>
-        <div class="controls-row">
-            <div class="filters" id="filters" role="group" aria-label="Level filter"></div>
-            <div class="view-controls" id="viewControls">
-                <button class="view-btn" id="expandAll" aria-label="Expand all">
-                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="6 9 12 15 18 9" />
+        <div class="controls-deck">
+            <!-- Tier 1: Material Type Switcher (3 Core Sections) -->
+            <div class="material-type-switcher" id="materialTypeSwitcher" role="tablist" aria-label="Material Type">
+                <button class="type-btn active" data-type="SLM" role="tab" aria-selected="true">
+                    <svg class="type-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
                     </svg>
-                    Expand
+                    <span class="type-label">SLM Books</span>
+                    <span class="type-count" id="countSlm">1,205</span>
                 </button>
-                <button class="view-btn" id="collapseAll" aria-label="Collapse all">
-                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="18 15 12 9 6 15" />
+                <button class="type-btn" data-type="PYQ" role="tab" aria-selected="false">
+                    <svg class="type-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                        <polyline points="14 2 14 8 20 8" />
+                        <line x1="16" y1="13" x2="8" y2="13" />
+                        <line x1="16" y1="17" x2="8" y2="17" />
                     </svg>
-                    Collapse
+                    <span class="type-label">PYQs</span>
+                    <span class="type-count" id="countPyq">959</span>
+                </button>
+                <button class="type-btn" data-type="ASSIGNMENT" role="tab" aria-selected="false">
+                    <svg class="type-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                        <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+                    </svg>
+                    <span class="type-label">Assignments</span>
+                    <span class="type-count" id="countAsgn">77</span>
                 </button>
             </div>
+
+            <!-- Tier 2: Search Bar -->
+            <div class="search-wrapper">
+                <div class="search-bar">
+                    <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                    <input type="text" id="searchInput"
+                        placeholder="Search courses, codes (e.g. B21CA01), question papers, topics..."
+                        autocomplete="off" aria-label="Search">
+                    <kbd class="search-kbd-hint" id="searchKbdHint" aria-hidden="true" title="Press / to search">/</kbd>
+                    <button class="search-clear" id="searchClear" aria-label="Clear">&times;</button>
+                </div>
+                <div class="recent-searches" id="recentSearches" aria-label="Recent searches"></div>
+            </div>
+
+            <!-- Tier 2: Unified Contextual Toolbar -->
+            <div class="controls-toolbar">
+                <div class="toolbar-left">
+                    <div class="filters" id="filters" role="group" aria-label="Level filter"></div>
+                </div>
+                <div class="toolbar-center">
+                    <div class="stats" id="stats" aria-live="polite"></div>
+                </div>
+                <div class="toolbar-right">
+                    <div class="view-controls" id="viewControls">
+                        <button class="view-btn minimal-toggle" id="toggleAll" aria-label="Toggle all programmes"
+                            title="Expand or collapse all programmes" data-state="collapsed">
+                            <svg class="toggle-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="7 13 12 18 17 13" />
+                                <polyline points="7 6 12 11 17 6" />
+                            </svg>
+                            <span class="toggle-text">Expand</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="stats" id="stats" aria-live="polite"></div>
     </div>
 
     <!-- Main -->
     <main>
+        <section class="sr-only" aria-label="University Repository Overview">
+            <h2>Sree Narayana Guru Open University (SGOU / SNGOU) Academic Database</h2>
+            <p>Independent, open-access academic portal curated and developed by Ahayas for students and scholars of Sree Narayana Guru Open University, Kollam, Kerala. This repository offers free access to 1,200+ Self-Learning Material (SLM) course textbooks, 950+ previous year question papers (PYQs), and continuous evaluation assignment question booklets across all 37 Four Year Undergraduate (FYUG), Undergraduate (UG), and Postgraduate (PG) degree programmes.</p>
+        </section>
         <div class="search-results" id="searchResults" role="region" aria-label="Search results"></div>
         <div class="programme-grid" id="grid" role="list" aria-label="Programmes"></div>
     </main>
@@ -144,37 +367,12 @@
         </svg>
     </button>
 
-    <!-- Install banner -->
-    <div class="install-banner" id="installBanner" role="complementary">
-        <div class="install-inner">
-            <div class="install-info">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                    <polyline points="7 10 12 15 17 10" />
-                    <line x1="12" y1="15" x2="12" y2="3" />
-                </svg>
-                <span>Install SLM Browser for offline access</span>
-            </div>
-            <div class="install-actions">
-                <button class="install-btn" id="installBtn">Install</button>
-                <button class="install-dismiss" id="installDismiss" aria-label="Dismiss">&times;</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Toast -->
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
     <footer>
-        <span>Course PDFs hosted on SGOU's CDN</span>
-        <span class="footer-sep">&middot;</span>
-        <span class="footer-count" id="downloadCount"></span>
-        <br>
-        <span class="footer-credit">
-            Built by <strong>Researcher Tizar</strong> &mdash;
-            <a href="https://sgou-slm-database.vercel.app/" target="_blank" rel="noopener">SLM Browser</a>
-        </span>
+        <div class="footer-minimal">
+            <span>Built by <strong>Ahayas</strong></span>
+            <span class="footer-sep">&middot;</span>
+            <a href="https://sgou-slm-database.vercel.app/" target="_blank" rel="noopener">SGOU Academic Database</a>
+        </div>
     </footer>
 
     <!-- Viewer Panel (in-app PDF viewer) -->
@@ -190,6 +388,15 @@
                 </button>
                 <span class="vp-title" id="viewerPanelTitle">PDF</span>
                 <div class="vp-actions">
+                    <button class="vp-btn" id="viewerPanelExternal" aria-label="Open in browser"
+                        title="Open directly in browser" type="button">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                            <polyline points="15 3 21 3 21 9" />
+                            <line x1="10" y1="14" x2="21" y2="3" />
+                        </svg>
+                    </button>
                     <button class="vp-btn vp-dl" id="viewerPanelDownload" aria-label="Download PDF" type="button">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -213,6 +420,7 @@
             <div class="vp-info">
                 <span class="vp-prog" id="viewerProgName"></span>
                 <span class="viewer-level-tag" id="viewerLevelTag"></span>
+                <span class="viewer-type-tag" id="viewerTypeTag"></span>
                 <span class="vp-code" id="viewerCourseCode"></span>
             </div>
         </div>
@@ -225,7 +433,248 @@
         </div>
     </div>
 
-    <script src="script.js" defer></script>
+    <!-- ============ DOWNLOAD CUSTOMIZATION MODAL ============ -->
+    <div class="modal-backdrop" id="downloadModal" role="dialog" aria-modal="true" aria-labelledby="dlModalTitle">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div class="modal-header-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                </div>
+                <div class="modal-header-text">
+                    <h3 id="dlModalTitle">Download Course Material</h3>
+                    <p id="dlModalSubtitle">Customized naming & destination</p>
+                </div>
+                <button class="modal-close" id="dlModalClose" aria-label="Close dialog">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="dl-course-info">
+                    <div class="dl-badges-row">
+                        <span class="dl-badge" id="dlModalBadge">UG</span>
+                        <span class="dl-type-badge" id="dlModalTypeBadge">SLM</span>
+                    </div>
+                    <div class="dl-info-details">
+                        <div class="dl-course-code" id="dlModalCode">Course Code</div>
+                        <div class="dl-course-name" id="dlModalName">Course Name</div>
+                        <div class="dl-course-extra" id="dlModalExtra" style="display:none"></div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="dlFilenameInput" class="form-label">
+                        File Name (Customizable)
+                        <span class="form-sublabel">You can edit the name before saving</span>
+                    </label>
+                    <div class="filename-input-wrap">
+                        <input type="text" id="dlFilenameInput" class="form-input" autocomplete="off" spellcheck="false"
+                            placeholder="course_file">
+                        <span class="filename-ext">.pdf</span>
+                    </div>
+                </div>
+
+                <div class="destination-banner" id="dlDestinationBanner">
+                    <div class="destination-icon" id="dlDestIcon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <div class="destination-text">
+                        <div class="destination-title" id="dlDestTitle">Where will this file go?</div>
+                        <div class="destination-desc" id="dlDestDesc">Internal Storage &gt; Downloads</div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-modal-secondary" id="dlChooseFolderBtn" type="button"
+                    title="Choose specific folder on your device">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
+                    </svg>
+                    <span>Choose Folder</span>
+                </button>
+                <button class="btn-modal-primary" id="dlStartBtn" type="button">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    <span>Download PDF</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ LIVE FLOATING PROGRESS CARD ============ -->
+    <div class="download-progress-card" id="downloadProgressCard" role="status" aria-live="polite">
+        <div class="dp-header">
+            <div class="dp-icon-spin" id="dpIcon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round">
+                    <circle cx="12" cy="12" r="10" opacity=".2" />
+                    <path d="M12 2a10 10 0 0 1 10 10" class="spin-path" />
+                </svg>
+            </div>
+            <div class="dp-titles">
+                <span class="dp-status" id="dpStatus">Downloading PDF&hellip;</span>
+                <span class="dp-filename" id="dpFilename">document.pdf</span>
+            </div>
+            <button class="dp-cancel" id="dpCancelBtn" aria-label="Cancel download"
+                title="Cancel download">&times;</button>
+        </div>
+        <div class="dp-bar-track">
+            <div class="dp-bar-fill" id="dpBarFill" style="width: 0%"></div>
+        </div>
+        <div class="dp-meta">
+            <span class="dp-numbers" id="dpNumbers">Connecting&hellip;</span>
+            <span class="dp-percent" id="dpPercent">0%</span>
+        </div>
+        <div class="dp-success-actions" id="dpSuccessActions" style="display:none">
+            <button class="dp-btn-open" id="dpOpenBtn" type="button">Open PDF</button>
+            <button class="dp-btn-dismiss" id="dpDismissBtn" type="button">Dismiss</button>
+        </div>
+    </div>
+
+    <!-- ============ MY DOWNLOADS DRAWER ============ -->
+    <div class="drawer-backdrop" id="myDownloadsDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+        <div class="drawer-panel">
+            <div class="drawer-header">
+                <div class="drawer-header-left">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    <h3 id="drawerTitle">Saved Materials</h3>
+                </div>
+                <button class="drawer-close" id="myDownloadsClose" aria-label="Close drawer">&times;</button>
+            </div>
+            <div class="drawer-body" id="myDownloadsList">
+                <!-- Dynamically populated -->
+            </div>
+            <div class="drawer-footer">
+                <button class="drawer-clear-btn" id="myDownloadsClearBtn" type="button">Clear History</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ STORAGE HELP MODAL ============ -->
+    <div class="modal-backdrop" id="storageHelpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div class="modal-header-icon help-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                        <line x1="12" y1="17" x2="12.01" y2="17" />
+                    </svg>
+                </div>
+                <div class="modal-header-text">
+                    <h3 id="helpTitle">Where do my downloads go?</h3>
+                    <p>Device storage guide</p>
+                </div>
+                <button class="modal-close" id="storageHelpClose" aria-label="Close dialog">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="guide-tabs" role="tablist">
+                    <button class="guide-tab active" data-tab="iphoneTab" type="button">iPhone / iPad</button>
+                    <button class="guide-tab" data-tab="androidTab" type="button">Android</button>
+                    <button class="guide-tab" data-tab="pcTab" type="button">Windows / Mac</button>
+                </div>
+                <div class="guide-content active" id="iphoneTab">
+                    <ol class="guide-steps">
+                        <li><strong>Open the "Files" App</strong>: Look for the blue folder icon on your home screen (or
+                            search for "Files").</li>
+                        <li><strong>Browse Downloads</strong>: Tap the <em>Browse</em> tab &rarr; tap <em>Downloads</em>
+                            (or check <em>Recents</em>).</li>
+                        <li><strong>Save to Specific Folder</strong>: When the PDF opens in Safari, tap the
+                            <strong>Share icon (↑)</strong> and select <strong>"Save to Files"</strong> to pick any
+                            iCloud or device folder, or tap <strong>"Books"</strong> to keep it in Apple Books.</li>
+                    </ol>
+                </div>
+                <div class="guide-content" id="androidTab">
+                    <ol class="guide-steps">
+                        <li><strong>Default Folder</strong>: Files save automatically to your phone's <code>Downloads</code> folder.</li>
+                        <li><strong>Find Your File</strong>: Open <em>Files by Google</em> or your phone's <em>File Manager</em> &rarr; tap <em>Downloads</em>.</li>
+                        <li><strong>Notification</strong>: Swipe down from the top of your screen to tap the finished download notification directly.</li>
+                    </ol>
+                </div>
+                <div class="guide-content" id="pcTab">
+                    <ol class="guide-steps">
+                        <li><strong>Default Folder</strong>: Saved to your computer's <code>Downloads</code> directory.</li>
+                        <li><strong>Choose Folder (Chrome / Edge)</strong>: Use the <em>"Choose Folder"</em> button in the download popup to pick any specific folder or USB drive.</li>
+                        <li><strong>Shortcut</strong>: Press <code>Ctrl + J</code> (Windows) or <code>Cmd + Option + L</code> (Mac) to view browser downloads.</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-modal-primary full-width" id="storageHelpDoneBtn" type="button">Got it!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ APP UPDATE MODAL (MINIMAL) ============ -->
+    <div class="modal-backdrop" id="updateModal" role="dialog" aria-modal="true" aria-labelledby="updateModalTitle">
+        <div class="modal-card update-modal-card">
+            <div class="modal-header">
+                <div class="modal-header-text">
+                    <h3 id="updateModalTitle">Update App</h3>
+                    <p id="appVersionLabel">v2026.09.09</p>
+                </div>
+                <button class="modal-close" id="updateModalClose" aria-label="Close dialog">&times;</button>
+            </div>
+            <div class="modal-body update-modal-body">
+                <div class="update-status-row" id="updateStatusBox">
+                    <span class="status-dot" id="statusIndicator"></span>
+                    <span id="updateStatusText">Ready to check for updates</span>
+                </div>
+
+                <button class="btn-update-check full-width" id="btnCheckUpdate" type="button">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" id="checkUpdateSvg">
+                        <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.2"/>
+                    </svg>
+                    <span id="btnCheckUpdateText">Check for Updates</span>
+                </button>
+
+                <div class="update-minimal-footer">
+                    <button class="link-force-update" id="btnForceUpdate" type="button">Clear cache &amp; reload</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PWA Install Banner -->
+    <div class="install-banner" id="installBanner" role="banner">
+        <div class="install-inner">
+            <div class="install-text">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Install SGOU Database for offline access</span>
+            </div>
+            <div class="install-actions">
+                <button class="install-btn" id="installBtn">INSTALL</button>
+                <button class="install-dismiss" id="installDismiss" aria-label="Dismiss">&times;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast & Update Notification Container -->
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js?v=20260909_02" defer></script>
 </body>
 
 </html>

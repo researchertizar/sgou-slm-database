@@ -2,17 +2,145 @@
     "cleanUrls": true,
     "rewrites": [
         {
-            "source": "/((?!.*\\.).*)",
+            "source": "/view/:course",
+            "destination": "/view.html?course=:course"
+        },
+        {
+            "source": "/sgou_slm_data.json",
+            "destination": "/data/sgou_slm_data.json"
+        },
+        {
+            "source": "/sgou_questions_cleaned.json",
+            "destination": "/data/sgou_questions_cleaned.json"
+        },
+        {
+            "source": "/sgou_assignments_cleaned.json",
+            "destination": "/data/sgou_assignments_cleaned.json"
+        },
+        {
+            "source": "/((?!view|.*\\.).*)",
             "destination": "/index.html"
         }
     ],
     "headers": [
         {
+            "source": "/(.*)",
+            "headers": [
+                {
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                },
+                {
+                    "key": "X-Frame-Options",
+                    "value": "SAMEORIGIN"
+                },
+                {
+                    "key": "Referrer-Policy",
+                    "value": "strict-origin-when-cross-origin"
+                },
+                {
+                    "key": "Permissions-Policy",
+                    "value": "camera=(), microphone=(), geolocation=()"
+                }
+            ]
+        },
+        {
+            "source": "/sw.js",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "no-cache, no-store, must-revalidate"
+                }
+            ]
+        },
+        {
+            "source": "/manifest.json",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "no-cache, no-store, must-revalidate"
+                },
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                },
+                {
+                    "key": "Content-Type",
+                    "value": "application/manifest+json; charset=utf-8"
+                }
+            ]
+        },
+        {
+            "source": "/(icon.*|apple-touch-icon.*|favicon.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                }
+            ]
+        },
+        {
+            "source": "/data/(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=86400, stale-while-revalidate=604800"
+                },
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                }
+            ]
+        },
+        {
             "source": "/sgou_slm_data.json",
             "headers": [
                 {
                     "key": "Cache-Control",
-                    "value": "public, max-age=3600, stale-while-revalidate=86400"
+                    "value": "public, max-age=86400, stale-while-revalidate=604800"
+                },
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                }
+            ]
+        },
+        {
+            "source": "/sgou_questions_cleaned.json",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=86400, stale-while-revalidate=604800"
+                },
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                }
+            ]
+        },
+        {
+            "source": "/data/(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=86400, stale-while-revalidate=604800"
+                },
+                {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                }
+            ]
+        },
+        {
+            "source": "/og-image(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=86400, stale-while-revalidate=604800"
                 },
                 {
                     "key": "Access-Control-Allow-Origin",
@@ -25,7 +153,7 @@
             "headers": [
                 {
                     "key": "Cache-Control",
-                    "value": "public, max-age=3600, stale-while-revalidate=86400"
+                    "value": "public, max-age=86400, stale-while-revalidate=604800"
                 },
                 {
                     "key": "Access-Control-Allow-Origin",
