@@ -176,30 +176,6 @@ html {
   outline: none;
 }
 
-/* Accessibility Skip Link */
-.skip-link {
-  position: absolute;
-  top: -120px;
-  left: 1rem;
-  z-index: 100000;
-  background: var(--accent);
-  color: #fff;
-  padding: .65rem 1.15rem;
-  border-radius: 6px;
-  font-family: var(--font-sans);
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
-  box-shadow: var(--shadow-lg);
-  transition: top .2s ease;
-}
-
-.skip-link:focus {
-  top: 1rem;
-  outline: 2px solid #fff;
-  outline-offset: 2px;
-}
-
 ::selection {
   background: var(--highlight);
   color: var(--ink);

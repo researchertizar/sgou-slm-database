@@ -3330,18 +3330,6 @@ class UIController {
 
   initDelegation() {
     document.addEventListener('click', e => {
-      // Accessibility Skip Link: smoothly focus search input without polluting URL or triggering router
-      const skipLink = e.target.closest('.skip-link');
-      if (skipLink) {
-        e.preventDefault();
-        const searchInput = $('searchInput');
-        if (searchInput) {
-          searchInput.focus({ preventScroll: false });
-          searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
-        return;
-      }
-
       // Keyboard Shortcuts Dialog
       if (e.target.closest('#shortcutsBtn')) {
         this.openShortcutsModal();
