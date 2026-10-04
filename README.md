@@ -38,11 +38,14 @@ The platform operates **100% on the client side** with zero framework bloat, del
 ## Key Capabilities & Features
 
 - **Categorized Material Navigation**: Switch instantly between **SLM Books**, **PYQs**, and **Assignments** with scoped degree level filtering (`All`, `FYUG`, `PG`, `UG`).
+- **Animated FLIP Card Pinning**: Star favourite programmes with a delightful pop micro-animation and smooth 60fps FLIP (First-Last-Invert-Play) transition, gliding cards into position with zero layout thrashing and persistent `localStorage` memory.
 - **Progressive Two-Stage Startup**: Delivers First Contentful Paint (FCP) in under **100ms** by rendering degree cards immediately and deferring token indexing to background idle cycles (`requestIdleCallback`).
 - **High-Speed Virtualized Search Engine**: Real-time multi-token search with an $O(1)$ LRU memoization cache and chunked DOM virtualization for stutter-free 60 FPS typing.
-- **Edge PDF Streaming Downloader**: Free-tier Vercel Edge Function (`/api/download`) streams upstream CloudFront documents via Web Streams, bypassing payload limits and CORS restrictions without memory buffering.
+- **Resilient Dual-Tier PDF Reader**: Fullscreen in-app viewer with direct CloudFront HTTP Range streaming on desktop, Google Docs Viewer on mobile, and zero-ghosting state transitions.
+- **Zero-Cost Edge Architecture**: 100% free-tier operation engineered to never exceed Vercel bandwidth or Edge limits by delegating binary PDF streaming directly to SGOU's university CDN.
 - **Offline Progressive Web App (PWA)**: Full offline functionality via Service Worker precaching (`sw.js`), complete with a non-intrusive update notification toast and one-click refresh.
 - **Standalone Document Viewer (`view.html`)**: Direct deep-linking with fallback resolution for both SLM and PYQ records, embedded iframe preview, and quick-copy share links.
+- **Search Engine & AI Discovery (SEO)**: Full Schema.org JSON-LD knowledge graph, dual XML sitemaps, Bing/Yandex IndexNow ping automation, and `llms.txt` for AI crawlers.
 - **Dual-Theme Design System**: Warm Antique Scholar palette featuring parchment light mode and obsidian scholar dark mode, meeting WCAG 2.1 AA contrast standards.
 
 ---
