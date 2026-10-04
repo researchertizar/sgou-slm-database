@@ -3562,7 +3562,7 @@ class UIController {
         e.stopPropagation();
         const progName = pinBtn.dataset.prog;
         const card = pinBtn.closest('.programme-card');
-        const grid = $('programmesGrid');
+        const grid = $('grid') || card.parentElement;
         if (!card || !grid) return;
 
         const isNowPinned = Storage.togglePinProgramme(progName);
