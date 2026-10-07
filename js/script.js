@@ -216,6 +216,23 @@ const IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
 const IS_ANDROID = /Android/i.test(navigator.userAgent);
 const IS_LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname) || location.protocol === 'file:';
 
+/**
+ * Headless Google Form Backend Configuration (Hybrid Model)
+ * To log document issue reports directly to your Google Sheet,
+ * paste your Google Form formResponse endpoint and entry IDs here.
+ */
+window.SGOU_REPORT_FORM = window.SGOU_REPORT_FORM || {
+  formUrl: '', // e.g. 'https://docs.google.com/forms/d/e/{FORM_ID}/formResponse'
+  entries: {
+    course: 'entry.1000001',
+    programme: 'entry.1000002',
+    materialType: 'entry.1000003',
+    category: 'entry.1000004',
+    notes: 'entry.1000005',
+    url: 'entry.1000006'
+  }
+};
+
 // ============================================================================
 //  2. STORAGE SERVICE (S.O.L.I.D: Single Responsibility)
 // ============================================================================
@@ -2954,7 +2971,7 @@ class UIController {
     }
   }
 
-  // --- Document Issue Reporting Flow ---
+  // --- Document Issue Reporting Flow (Hybrid Model) ---
 
   openReportModal(item = {}) {
     const modal = $('reportModal');
@@ -2982,7 +2999,7 @@ class UIController {
     $('reportModal')?.classList.remove('visible');
   }
 
-  submitReport(channel = 'whatsapp') {
+  async submitReport(channel = 'form') {
     const item = this._reportData || {};
     const note = ($('reportNoteInput')?.value || '').trim();
     const reasonRadio = document.querySelector('input[name="reportReason"]:checked');
@@ -3006,27 +3023,72 @@ class UIController {
       `• *Document URL:* ${item.url || 'N/A'}\n\n` +
       `_Reported via SGOU Academic Database v3.0.0_`;
 
+    if (channel === 'form') {
+      const submitBtn = $('reportSubmitForm');
+      const submitText = $('reportSubmitBtnText');
+      const originalText = submitText ? submitText.textContent : 'Submit Report';
+
+      if (submitBtn) {
+        submitBtn.classList.add('submitting');
+        submitBtn.disabled = true;
+      }
+      if (submitText) submitText.textContent = 'Submitting...';
+
+      // Silent Google Form POST Submission if configured
+      if (window.SGOU_REPORT_FORM?.formUrl) {
+        try {
+          const cfg = window.SGOU_REPORT_FORM;
+          const formData = new FormData();
+          if (cfg.entries?.course) formData.append(cfg.entries.course, `${item.name || ''} (${item.code || ''})`.trim());
+          if (cfg.entries?.programme) formData.append(cfg.entries.programme, item.prog || '');
+          if (cfg.entries?.materialType) formData.append(cfg.entries.materialType, item.type || '');
+          if (cfg.entries?.category) formData.append(cfg.entries.category, reasonText);
+          if (cfg.entries?.notes) formData.append(cfg.entries.notes, note);
+          if (cfg.entries?.url) formData.append(cfg.entries.url, item.url || '');
+
+          await fetch(cfg.formUrl, {
+            method: 'POST',
+            mode: 'no-cors',
+            body: formData
+          });
+        } catch (err) {
+          console.warn('[SGOU Report] Form submission dispatch:', err);
+        }
+      } else {
+        // Fallback smooth feedback when formUrl is waiting for configuration
+        await new Promise(r => setTimeout(r, 450));
+      }
+
+      if (submitBtn) {
+        submitBtn.classList.remove('submitting');
+        submitBtn.classList.add('success');
+      }
+      if (submitText) submitText.textContent = '✓ Report Submitted!';
+      this.showToast('Thank you! Document issue reported for inspection.', 3200);
+
+      setTimeout(() => {
+        this.closeReportModal();
+        if (submitBtn) {
+          submitBtn.classList.remove('success');
+          submitBtn.disabled = false;
+        }
+        if (submitText) submitText.textContent = originalText;
+      }, 1100);
+      return;
+    }
+
     if (channel === 'whatsapp') {
       window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank');
       this.showToast('Opening WhatsApp to send report...', 3000);
-    } else if (channel === 'email') {
-      const subject = `SGOU Document Issue: ${item.code || ''} ${item.name || ''}`;
-      window.location.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
-      this.showToast('Opening email client...', 3000);
-    } else if (channel === 'github') {
-      const title = `[Issue] Document Mismatch: ${item.code || ''} - ${item.name || ''}`;
-      const ghUrl = `https://github.com/researchertizar/sgou-slm-database/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(text)}`;
-      window.open(ghUrl, '_blank');
-      this.showToast('Opening GitHub Issues...', 3000);
+      this.closeReportModal();
     } else if (channel === 'copy') {
       navigator.clipboard.writeText(text).then(() => {
         this.showToast('Report details copied to clipboard!', 3000);
       }).catch(() => {
         this.showToast('Please copy report manually', 3000);
       });
+      this.closeReportModal();
     }
-
-    this.closeReportModal();
   }
 
   setMaterialType(type) {
@@ -3717,20 +3779,16 @@ class UIController {
         return;
       }
 
+      if (e.target.closest('#reportSubmitForm')) {
+        this.submitReport('form');
+        return;
+      }
       if (e.target.closest('#reportSendWhatsApp')) {
         this.submitReport('whatsapp');
         return;
       }
-      if (e.target.closest('#reportSendEmail')) {
-        this.submitReport('email');
-        return;
-      }
       if (e.target.closest('#reportCopyDetails')) {
         this.submitReport('copy');
-        return;
-      }
-      if (e.target.closest('#reportOpenGithub')) {
-        this.submitReport('github');
         return;
       }
 

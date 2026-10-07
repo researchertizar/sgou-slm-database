@@ -5030,7 +5030,7 @@ kbd {
   box-shadow: 0 0 0 2px rgba(180, 61, 40, 0.12);
 }
 
-/* Primary WhatsApp Action */
+/* Primary In-App Report Action */
 .report-primary-btn {
   width: 100%;
   height: 36px;
@@ -5038,7 +5038,7 @@ kbd {
   align-items: center;
   justify-content: center;
   gap: 7px;
-  background: #25d366;
+  background: var(--accent);
   color: #ffffff;
   border: none;
   border-radius: 7px;
@@ -5050,12 +5050,21 @@ kbd {
 }
 
 .report-primary-btn:hover {
-  background: #20bd5a;
+  filter: brightness(1.1);
   transform: translateY(-1px);
 }
 
 .report-primary-btn:active {
   transform: translateY(0);
+}
+
+.report-primary-btn.submitting {
+  opacity: 0.85;
+  cursor: wait;
+}
+
+.report-primary-btn.success {
+  background: #10b981 !important;
 }
 
 /* Secondary Actions Row */
@@ -5067,15 +5076,15 @@ kbd {
 
 .report-sub-btn {
   flex: 1;
-  height: 29px;
+  height: 30px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 5px;
   font-family: var(--font-sans);
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 500;
-  background: var(--bg-deep);
+  background: var(--surface);
   border: 1px solid var(--border-light);
   border-radius: 6px;
   color: var(--ink-soft);
@@ -5084,9 +5093,20 @@ kbd {
 }
 
 .report-sub-btn:hover {
-  background: var(--surface);
+  background: var(--surface-hover);
   border-color: var(--border);
   color: var(--ink);
+}
+
+.report-sub-btn.whatsapp-sub-btn {
+  color: #16a34a;
+}
+[data-theme="dark"] .report-sub-btn.whatsapp-sub-btn {
+  color: #22c55e;
+}
+.report-sub-btn.whatsapp-sub-btn:hover {
+  border-color: #22c55e;
+  background: rgba(34, 197, 94, 0.08);
 }
 
 .report-sub-btn:active {
