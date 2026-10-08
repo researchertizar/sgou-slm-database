@@ -2978,6 +2978,11 @@ class UIController {
 
     this.syncReportModalMode();
     modal.classList.add('visible');
+    Analytics.event('report_modal_open', {
+      item_id: item.code || '',
+      item_name: item.name || '',
+      item_category: item.type || 'SLM'
+    });
     setTimeout(() => $('reportReasonSelect')?.focus(), 60);
   }
 
@@ -3046,6 +3051,14 @@ class UIController {
     const courseTitle = item.name ? `${item.name} (${item.code || 'No Code'})` : (item.code || 'Course Material');
     const programme = item.prog || 'SGOU Academic Material';
     const docUrl = item.url || (item.code ? `https://sgou-slm-database.vercel.app/view.html?code=${item.code}` : window.location.href);
+
+    Analytics.event('report_document_issue', {
+      channel,
+      issue_type: reasonVal,
+      item_id: item.code || '',
+      item_name: item.name || '',
+      item_category: item.type || 'SLM'
+    });
 
     if (channel === 'form') {
       if (typeof navigator !== 'undefined' && navigator.onLine === false) {
