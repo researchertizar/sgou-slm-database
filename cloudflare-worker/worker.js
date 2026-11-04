@@ -117,6 +117,9 @@ export default {
           const dbBatch = [sessionStmt];
 
           for (const evt of events) {
+            // Filter non-actionable passive events from SQLite storage (GA4 already captures 100% of these)
+            if (evt.t === 'section_in_view') continue;
+
             const d = evt.d || {};
             dbBatch.push(eventStmt.bind(
               sid,
@@ -154,6 +157,9 @@ export default {
               `).bind(sid, d.course_code, d.page || 1, d.duration_ms ? (d.duration_ms / 1000) : 0));
             }
           }
+
+          // Safety guard: cap batch size to 30 statements per request to prevent D1 row write exhaustion
+          if (dbBatch.length > 30) dbBatch.length = 30;
 
           if (ctx && ctx.waitUntil) {
             ctx.waitUntil(env.DB.batch(dbBatch));

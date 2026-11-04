@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500;600&family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="../js/config.js?v=20261026_01"></script>
   <style>
     :root {
       --bg: #11100f;
@@ -1038,19 +1039,26 @@
         renderZeroSearches(filtered);
       });
 
+      function getApiBase() {
+        const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+        if (isLocal) return '';
+        const proxyBase = (window.SGOU_CONFIG && window.SGOU_CONFIG.PDF_PROXY_URL) ? window.SGOU_CONFIG.PDF_PROXY_URL : '';
+        return proxyBase.replace(/\/+$/, '');
+      }
+
       // Export handlers
       document.getElementById('btnExportJson').addEventListener('click', () => {
-        triggerDownload(`/api/analytics/query?action=export&format=json&token=${encodeURIComponent(currentToken)}`, 'sgou_telemetry_export.json');
+        triggerDownload(`${getApiBase()}/api/analytics/query?action=export&format=json&token=${encodeURIComponent(currentToken)}`, 'sgou_telemetry_export.json');
       });
       document.getElementById('btnExportCsv').addEventListener('click', () => {
-        triggerDownload(`/api/analytics/query?action=export&format=csv&token=${encodeURIComponent(currentToken)}`, 'sgou_telemetry_export.csv');
+        triggerDownload(`${getApiBase()}/api/analytics/query?action=export&format=csv&token=${encodeURIComponent(currentToken)}`, 'sgou_telemetry_export.csv');
       });
       document.getElementById('btnDownloadAiPrompt').addEventListener('click', () => {
-        triggerDownload(`/api/analytics/query?action=export&format=ai_prompt&token=${encodeURIComponent(currentToken)}`, 'sgou_telemetry_ai_brief.md');
+        triggerDownload(`${getApiBase()}/api/analytics/query?action=export&format=ai_prompt&token=${encodeURIComponent(currentToken)}`, 'sgou_telemetry_ai_brief.md');
       });
       document.getElementById('btnCopyAiPrompt').addEventListener('click', async () => {
         try {
-          const res = await fetch(`/api/analytics/query?action=export&format=ai_prompt&token=${encodeURIComponent(currentToken)}`);
+          const res = await fetch(`${getApiBase()}/api/analytics/query?action=export&format=ai_prompt&token=${encodeURIComponent(currentToken)}`);
           if (!res.ok) throw new Error('Failed to fetch AI prompt');
           const text = await res.text();
           await navigator.clipboard.writeText(text);
@@ -1078,7 +1086,8 @@
       }
 
       async function fetchApi(action, extraParams = '') {
-        const url = `/api/analytics/query?action=${action}&token=${encodeURIComponent(currentToken)}${extraParams}`;
+        const base = getApiBase();
+        const url = `${base}/api/analytics/query?action=${action}&token=${encodeURIComponent(currentToken)}${extraParams}`;
         const res = await fetch(url, { headers: { 'Authorization': `Bearer ${currentToken}` } });
         if (res.status === 401) {
           if (authStatusBadge) {

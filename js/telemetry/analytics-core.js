@@ -12,8 +12,17 @@
   if (window.__SGOU_TELEMETRY_INITIALIZED__) return;
   window.__SGOU_TELEMETRY_INITIALIZED__ = true;
 
-  const ENDPOINT = '/api/telemetry';
-  const BATCH_INTERVAL_MS = 15000; // Micro-batch flush every 15 seconds
+  function getTelemetryEndpoint() {
+    try {
+      const isLocalhost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+      if (isLocalhost) return '/api/telemetry';
+      const proxyBase = (window.SGOU_CONFIG && window.SGOU_CONFIG.PDF_PROXY_URL) ? window.SGOU_CONFIG.PDF_PROXY_URL : '';
+      if (proxyBase) return `${proxyBase.replace(/\/+$/, '')}/api/telemetry`;
+    } catch (_) {}
+    return '/api/telemetry';
+  }
+
+  const BATCH_INTERVAL_MS = 45000; // Optimized micro-batch: flush every 45s (prevents CF/Vercel rate limit saturation)
   const MAX_QUEUE_SIZE = 25;
   const eventQueue = [];
 
@@ -88,13 +97,14 @@
     });
 
     try {
+      const endpoint = getTelemetryEndpoint();
       if (navigator.sendBeacon) {
-        const sent = navigator.sendBeacon(ENDPOINT, payload);
+        const sent = navigator.sendBeacon(endpoint, payload);
         if (!sent) {
-          fetch(ENDPOINT, { method: 'POST', body: payload, keepalive: true, headers: { 'Content-Type': 'application/json' } }).catch(() => {});
+          fetch(endpoint, { method: 'POST', body: payload, keepalive: true, headers: { 'Content-Type': 'application/json' } }).catch(() => {});
         }
       } else {
-        fetch(ENDPOINT, { method: 'POST', body: payload, keepalive: true, headers: { 'Content-Type': 'application/json' } }).catch(() => {});
+        fetch(endpoint, { method: 'POST', body: payload, keepalive: true, headers: { 'Content-Type': 'application/json' } }).catch(() => {});
       }
     } catch (_) {
       // Offline fallback: preserve events if delivery throws
