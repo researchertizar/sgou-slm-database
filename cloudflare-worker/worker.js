@@ -194,19 +194,21 @@ export default {
     // 3. DASHBOARD QUERY ROUTE: /api/analytics/query (GET or POST)
     // ========================================================================
     if (pathname === '/api/analytics/query') {
-      // Validate Authorization token
+      // Validate Authorization token strictly via Cloudflare Environment Variable
+      const configuredSecret = (env && (env.ADMIN_SECRET || env.ADMIN_SECRET_TOKEN || '')).trim();
+      if (!configuredSecret) {
+        return new Response(JSON.stringify({ 
+          error: 'Server authentication misconfigured: ADMIN_SECRET environment variable is not configured in Cloudflare Worker settings.' 
+        }), {
+          status: 500,
+          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        });
+      }
+
       const authHeader = request.headers.get('Authorization') || '';
-      const token = authHeader.replace(/^Bearer\s+/i, '') || urlObj.searchParams.get('token');
-      const validTokens = [
-        (env && env.ADMIN_SECRET),
-        (env && env.ADMIN_SECRET_TOKEN),
-        'sgou_admin_production_secure_token_2026',
-        'sgou_telemetry_secret'
-      ].filter(Boolean);
+      const token = (authHeader.replace(/^Bearer\s+/i, '') || urlObj.searchParams.get('token') || '').trim();
 
-      const isValid = token && validTokens.some(t => timingSafeEqual(token, t));
-
-      if (!isValid) {
+      if (!token || !timingSafeEqual(token, configuredSecret)) {
         return new Response(JSON.stringify({ error: 'Unauthorized: Invalid or missing token' }), {
           status: 401,
           headers: { ...corsHeaders, 'Content-Type': 'application/json' }

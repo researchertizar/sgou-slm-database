@@ -1,3 +1,4 @@
+process.env.SGOU_ADMIN_SECRET = 'test_telemetry_secret_suite_2026';
 // ============================================================================
 // SGOU Telemetry & Dashboard Automated Test Suite
 // Verifies client sensor integrity, worker endpoints, and dashboard markup
@@ -113,7 +114,7 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     assert.strictEqual(unauthRes.status, 401, 'GET /api/analytics/query without token should return 401 Unauthorized');
 
     // 3. Test GET /api/analytics/query with valid token (should be 200 OK)
-    const token = 'sgou_admin_production_secure_token_2026';
+    const token = 'test_telemetry_secret_suite_2026';
     const getRes = await new Promise((resolve, reject) => {
       http.get(`http://localhost:${port}/api/analytics/query?action=overview&token=${encodeURIComponent(token)}`, res => {
         let data = '';

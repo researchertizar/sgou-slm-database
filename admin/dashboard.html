@@ -992,8 +992,8 @@
       const isLocalHost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
       let activeDataSource = isLocalHost ? (localStorage.getItem('sgou_dashboard_source') || 'local') : 'cloudflare';
 
-      let currentToken = localStorage.getItem('sgou_admin_token') || 'sgou_admin_production_secure_token_2026';
-      tokenInput.value = currentToken;
+      let currentToken = sessionStorage.getItem('sgou_admin_token') || localStorage.getItem('sgou_admin_token') || '';
+      tokenInput.value = currentToken || '';
 
       // 1. Data Source Switcher Initialization
       const dsContainer = document.getElementById('dataSourceContainer');
@@ -1104,10 +1104,20 @@
       document.addEventListener('click', () => exportDropdown?.classList.remove('open'));
 
       saveTokenBtn?.addEventListener('click', () => {
-        currentToken = tokenInput.value.trim();
+        const val = tokenInput.value.trim();
+        if (!val) {
+          showToast('Please enter your Admin Secret Token');
+          tokenInput.focus();
+          return;
+        }
+        currentToken = val;
+        sessionStorage.setItem('sgou_admin_token', currentToken);
         localStorage.setItem('sgou_admin_token', currentToken);
-        showToast('Admin Token saved. Re-authenticating…');
+        showToast('Secret saved — Authenticating…');
         loadAllData();
+      });
+      tokenInput?.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') saveTokenBtn?.click();
       });
 
       themeToggleBtn?.addEventListener('click', () => {
@@ -1181,9 +1191,17 @@
         const res = await fetch(url);
         if (res.status === 401) {
           if (authStatusBadge) {
-            authStatusBadge.innerHTML = '<span class="badge badge-danger">✗ 401 Unauthorized</span>';
+            authStatusBadge.innerHTML = '<span class="badge badge-danger">✗ 401 Unauthorized — Invalid Token</span>';
           }
-          throw new Error('HTTP 401 Unauthorized');
+          throw new Error('HTTP 401 Unauthorized: Invalid Secret Token');
+        }
+        if (res.status === 500) {
+          const errData = await res.json().catch(() => ({}));
+          const errMsg = errData.error || 'Server error';
+          if (authStatusBadge) {
+            authStatusBadge.innerHTML = '<span class="badge badge-danger">⚠️ ' + escapeHtml(errMsg) + '</span>';
+          }
+          throw new Error(errMsg);
         }
         if (res.status === 429) {
           if (authStatusBadge) {
@@ -1247,6 +1265,18 @@
       });
 
       async function loadAllData() {
+        if (!currentToken) {
+          if (authStatusBadge) {
+            authStatusBadge.innerHTML = '<span class="badge badge-warning">🔑 Enter Admin Secret Token to authenticate</span>';
+          }
+          if (lastUpdatedEl) lastUpdatedEl.textContent = 'Awaiting credentials';
+          document.getElementById('kpiTotalSessions').textContent = '—';
+          document.getElementById('kpiPeriodSessions').textContent = '—';
+          document.getElementById('kpiZeroSearches').textContent = '—';
+          document.getElementById('kpiRageClicks').textContent = '—';
+          document.getElementById('kpiAvgDwell').textContent = '—';
+          return;
+        }
         try {
           lastUpdatedEl.textContent = 'Updating…';
 

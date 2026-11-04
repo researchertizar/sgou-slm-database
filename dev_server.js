@@ -11,6 +11,27 @@ const path = require('path');
 const crypto = require('crypto');
 const { DatabaseSync } = require('node:sqlite');
 
+// Load .env configuration for local development environment if present
+const envFilePath = path.join(__dirname, '.env');
+if (fs.existsSync(envFilePath)) {
+  const envContent = fs.readFileSync(envFilePath, 'utf8');
+  envContent.split(/\r?\n/).forEach(line => {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) return;
+    const eqIdx = trimmed.indexOf('=');
+    if (eqIdx !== -1) {
+      const key = trimmed.slice(0, eqIdx).trim();
+      let val = trimmed.slice(eqIdx + 1).trim();
+      if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
+        val = val.slice(1, -1);
+      }
+      if (!process.env[key]) {
+        process.env[key] = val;
+      }
+    }
+  });
+}
+
 const PORT = process.argv[2] ? parseInt(process.argv[2], 10) : (process.env.PORT ? parseInt(process.env.PORT, 10) : 3030);
 
 const MIME_TYPES = {
@@ -68,9 +89,13 @@ function clearAuthFailures(ip) {
 }
 
 function verifyAdminToken(token) {
-  const configuredSecret = process.env.SGOU_ADMIN_SECRET || 'sgou_admin_production_secure_token_2026';
+  const configuredSecret = (process.env.SGOU_ADMIN_SECRET || '').trim();
+  if (!configuredSecret) {
+    return false; // Reject all requests if SGOU_ADMIN_SECRET is not configured in .env
+  }
+  if (!token) return false;
   const expectedHash = crypto.createHash('sha256').update(configuredSecret).digest();
-  const providedHash = crypto.createHash('sha256').update(String(token || '')).digest();
+  const providedHash = crypto.createHash('sha256').update(String(token).trim()).digest();
   return crypto.timingSafeEqual(expectedHash, providedHash);
 }
 

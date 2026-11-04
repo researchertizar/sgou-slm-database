@@ -20,5 +20,7 @@ binding = "DB"
 database_name = "sgou-telemetry"
 database_id = "your-d1-database-uuid"
 
-[vars]
-ADMIN_SECRET = "sgou_telemetry_secret"
+# Cloudflare Worker Secrets
+# Do NOT store secrets in plain text in this file.
+# Configure your secret via Cloudflare Web Dashboard (Settings -> Variables -> ADMIN_SECRET)
+# Or run: npx wrangler secret put ADMIN_SECRET
