@@ -48,7 +48,7 @@
     };
   }
 
-  // 3. Central Event Logger
+  // 3. Central Event Logger (Dual Telemetry: SQLite/D1 + Google Analytics)
   function log(eventType, details = {}) {
     eventQueue.push({
       t: eventType,
@@ -56,6 +56,19 @@
       url: window.location.pathname + window.location.search,
       d: details
     });
+
+    // Mirror to Google Analytics (gtag) if loaded
+    try {
+      if (typeof window.gtag === 'function') {
+        const gaPayload = {
+          event_category: 'telemetry',
+          page_location: window.location.href,
+          ...details
+        };
+        window.gtag('event', eventType, gaPayload);
+      }
+    } catch (_) {}
+
     if (eventQueue.length >= MAX_QUEUE_SIZE) {
       flush();
     }
@@ -292,19 +305,48 @@
   // Initial Session Entry Event
   log('session_start', { referrer: document.referrer ? new URL(document.referrer, location.href).hostname : 'direct' });
 
-  // Expose global telemetry API
+  // Expose global telemetry API (with native Google Analytics GA4 integration)
   window.SGOU_TELEMETRY = {
     log,
     flush,
     recordZeroSearch: (query, activeTab, activeLevel) => {
       log('zero_search', { q: query, tab: activeTab, lvl: activeLevel });
+      if (typeof window.gtag === 'function') {
+        try {
+          window.gtag('event', 'view_search_results', {
+            search_term: query,
+            results_count: 0,
+            category: activeTab,
+            level: activeLevel
+          });
+        } catch (_) {}
+      }
       flush();
     },
     recordDownload: (code, filename, method, itemType) => {
       log('document_download', { code, filename, method, type: itemType });
+      if (typeof window.gtag === 'function') {
+        try {
+          window.gtag('event', 'file_download', {
+            file_name: filename,
+            file_extension: 'pdf',
+            item_id: code,
+            item_type: itemType,
+            download_method: method
+          });
+        } catch (_) {}
+      }
     },
     recordConsumptionChoice: (code, choice) => {
       log('consumption_choice', { code, choice }); // 'canvas_reader' | 'modal_preview' | 'direct_download'
+      if (typeof window.gtag === 'function') {
+        try {
+          window.gtag('event', 'select_content', {
+            content_type: choice,
+            item_id: code
+          });
+        } catch (_) {}
+      }
     }
   };
 })();
