@@ -29,6 +29,7 @@ DEST_DIR = Path(r"D:\Github\sgou-slm-database")
 
 # Explicit Whitelist of Root Production Files
 ROOT_FILES = [
+    ".env.example",
     ".gitignore",
     ".vercelignore",
     "4a8f9c1d2e3b4a5f60718293a4b5c6d7.txt",
