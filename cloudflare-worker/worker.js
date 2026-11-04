@@ -19,6 +19,16 @@ const ALLOWED_ORIGINS = new Set([
   'https://www.sgou.ac.in'
 ]);
 
+function timingSafeEqual(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string') return false;
+  if (a.length !== b.length) return false;
+  let out = 0;
+  for (let i = 0; i < a.length; i++) {
+    out |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  }
+  return out === 0;
+}
+
 function getCorsOrigin(request) {
   const origin = request.headers.get('Origin');
   if (!origin) return '*'; // Direct browser navigation or non-browser client
@@ -189,7 +199,7 @@ export default {
       const token = authHeader.replace(/^Bearer\s+/i, '') || urlObj.searchParams.get('token');
       const expectedToken = (env && env.ADMIN_SECRET) || 'sgou_telemetry_secret';
 
-      if (!token || token !== expectedToken) {
+      if (!token || !timingSafeEqual(token, expectedToken)) {
         return new Response(JSON.stringify({ error: 'Unauthorized: Invalid or missing token' }), {
           status: 401,
           headers: { ...corsHeaders, 'Content-Type': 'application/json' }
