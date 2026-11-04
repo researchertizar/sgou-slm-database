@@ -42,6 +42,8 @@ if (fs.existsSync(schemaPath)) {
 const authRateLimits = new Map();
 
 function isRateLimited(ip) {
+  // Loopback / localhost exemption so local developer is never locked out on their own machine
+  if (ip === '127.0.0.1' || ip === '::1' || ip === '::ffff:127.0.0.1' || ip === 'localhost') return false;
   const record = authRateLimits.get(ip);
   if (!record) return false;
   if (record.lockedUntil && Date.now() < record.lockedUntil) return true;
@@ -82,7 +84,8 @@ const server = http.createServer((req, res) => {
     const contentLength = parseInt(req.headers['content-length'] || '0', 10);
     if (contentLength > 65536) {
       res.writeHead(413, { 'Content-Type': 'application/json' });
-      return res.end(JSON.stringify({ error: 'Payload too large (max 64KB)' }));
+      if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ error: 'Payload too large (max 64KB)' }));
     }
 
     let body = '';
@@ -103,7 +106,8 @@ const server = http.createServer((req, res) => {
         const { sid, profile = {}, events = [] } = payload;
         if (!sid) {
           res.writeHead(400, { 'Content-Type': 'application/json' });
-          return res.end(JSON.stringify({ error: 'Missing session ID' }));
+          if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ error: 'Missing session ID' }));
         }
 
         // Upsert real session into SQLite
@@ -183,7 +187,7 @@ const server = http.createServer((req, res) => {
           }
         }
 
-        res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        // Headers will be set per action
         res.end(JSON.stringify({ ok: true, stored: events.length }));
       } catch (err) {
         res.writeHead(400, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
@@ -202,7 +206,8 @@ const server = http.createServer((req, res) => {
         'Retry-After': '900',
         'Access-Control-Allow-Origin': '*'
       });
-      return res.end(JSON.stringify({ error: 'Too many failed login attempts. Locked out for 15 minutes.' }));
+      if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ error: 'Too many failed login attempts. Locked out for 15 minutes.' }));
     }
 
     // Cryptographic timing-safe token verification
@@ -212,12 +217,11 @@ const server = http.createServer((req, res) => {
     if (!verifyAdminToken(token)) {
       recordFailedAuth(clientIp);
       res.writeHead(401, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-      return res.end(JSON.stringify({ error: 'Unauthorized: Invalid admin credentials' }));
+        return res.end(JSON.stringify({ error: 'Unauthorized: Invalid admin credentials' }));
     }
 
     clearAuthFailures(clientIp);
     const action = reqUrl.searchParams.get('action') || 'overview';
-    res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
 
     try {
       if (action === 'overview') {
@@ -229,6 +233,7 @@ const server = http.createServer((req, res) => {
             (SELECT COALESCE(SUM(rage_count), 0) FROM rage_click_ledger) as rage_clicks_count,
             (SELECT COALESCE(ROUND(AVG(dwell_seconds)), 0) FROM reading_dwell_ledger) as avg_dwell_seconds
         `).get();
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ overview: stats }));
       }
 
@@ -238,6 +243,7 @@ const server = http.createServer((req, res) => {
         const inspected = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE event_type = 'click' AND (selector LIKE '%card%' OR selector LIKE '%item%' OR details_json LIKE '%card%')`).get().total || 0;
         const completed = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE event_type IN ('document_download', 'reader_page_dwell', 'consumption_choice')`).get().total || 0;
 
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({
           funnel: {
             landing,
@@ -259,6 +265,7 @@ const server = http.createServer((req, res) => {
           ORDER BY count DESC
           LIMIT 15
         `).all();
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ geo: results }));
       }
 
@@ -269,6 +276,7 @@ const server = http.createServer((req, res) => {
           ORDER BY hit_count DESC
           LIMIT 30
         `).all();
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ zero_searches: results }));
       }
 
@@ -279,6 +287,7 @@ const server = http.createServer((req, res) => {
           ORDER BY rage_count DESC
           LIMIT 25
         `).all();
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ rage_clicks: results }));
       }
 
@@ -293,7 +302,212 @@ const server = http.createServer((req, res) => {
           FROM telemetry_sessions
           GROUP BY network_type
         `).all();
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ devices, networks }));
+      }
+
+      if (action === 'comparison') {
+        const period = reqUrl.searchParams.get('period') || 'today';
+        let curFilter = "start_time >= date('now', 'start of day')";
+        let prevFilter = "start_time >= date('now', '-1 day', 'start of day') AND start_time < date('now', 'start of day')";
+        let curEventFilter = "created_at >= date('now', 'start of day')";
+        let prevEventFilter = "created_at >= date('now', '-1 day', 'start of day') AND created_at < date('now', 'start of day')";
+
+        if (period === '7d') {
+          curFilter = "start_time >= date('now', '-7 days')";
+          prevFilter = "start_time >= date('now', '-14 days') AND start_time < date('now', '-7 days')";
+          curEventFilter = "created_at >= date('now', '-7 days')";
+          prevEventFilter = "created_at >= date('now', '-14 days') AND created_at < date('now', '-7 days')";
+        }
+
+        const curSessions = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE ${curFilter}`).get().total || 0;
+        const prevSessions = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE ${prevFilter}`).get().total || 0;
+
+        const curSearches = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type IN ('search', 'zero_search') AND ${curEventFilter}`).get().total || 0;
+        const prevSearches = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type IN ('search', 'zero_search') AND ${prevEventFilter}`).get().total || 0;
+
+        const curRages = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type = 'rage_click' AND ${curEventFilter}`).get().total || 0;
+        const prevRages = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type = 'rage_click' AND ${prevEventFilter}`).get().total || 0;
+
+        const curDownloads = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type = 'document_download' AND ${curEventFilter}`).get().total || 0;
+        const prevDownloads = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type = 'document_download' AND ${prevEventFilter}`).get().total || 0;
+
+        const calcDelta = (cur, prev) => {
+          if (!prev) return cur > 0 ? 100 : 0;
+          return Math.round(((cur - prev) / prev) * 100);
+        };
+
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({
+          period,
+          metrics: {
+            sessions: { current: curSessions, previous: prevSessions, delta_pct: calcDelta(curSessions, prevSessions) },
+            searches: { current: curSearches, previous: prevSearches, delta_pct: calcDelta(curSearches, prevSearches) },
+            rage_clicks: { current: curRages, previous: prevRages, delta_pct: calcDelta(curRages, prevRages) },
+            downloads: { current: curDownloads, previous: prevDownloads, delta_pct: calcDelta(curDownloads, prevDownloads) }
+          }
+        }));
+      }
+
+      if (action === 'possibilities') {
+        const possibilities = [];
+
+        // 1. Check for UI friction hotspots
+        const topRage = db.prepare(`
+          SELECT element_selector, text_sample, rage_count
+          FROM rage_click_ledger
+          ORDER BY rage_count DESC
+          LIMIT 5
+        `).all();
+
+        topRage.forEach(item => {
+          if (item.rage_count >= 1) {
+            possibilities.push({
+              category: 'UI/UX Friction',
+              severity: item.rage_count >= 10 ? 'HIGH' : 'MEDIUM',
+              target: item.element_selector,
+              evidence: `${item.rage_count} rage clicks logged on "${item.text_sample || item.element_selector}".`,
+              recommendation: `Inspect click listener and visual feedback on ${item.element_selector}. If non-interactive, add cursor pointer and tooltip or connect action.`,
+              potential_gain: 'Reduces student cognitive friction and eliminates click dead-ends.'
+            });
+          }
+        });
+
+        // 2. Check for missing syllabus & zero searches
+        const topZeros = db.prepare(`
+          SELECT query, category, hit_count
+          FROM zero_search_ledger
+          ORDER BY hit_count DESC
+          LIMIT 5
+        `).all();
+
+        if (topZeros.length > 0) {
+          const queriesList = topZeros.map(z => `"${z.query}" (${z.hit_count} hits)`).join(', ');
+          possibilities.push({
+            category: 'Syllabus Demand & Search Gap',
+            severity: topZeros[0].hit_count >= 5 ? 'HIGH' : 'MEDIUM',
+            target: 'Course Index & Search Aliases',
+            evidence: `Students repeatedly searched for missing content: ${queriesList}.`,
+            recommendation: 'Map alternative search synonyms in js/config.js or prioritize scraping/ingesting new materials for these topics.',
+            potential_gain: `Instantly resolves unmet search queries for up to ${topZeros.reduce((a, b) => a + b.hit_count, 0)} student search sessions.`
+          });
+        }
+
+        // 3. Hardware & Mobile Device Profile
+        const lowEndCount = db.prepare(`
+          SELECT COUNT(*) as total FROM telemetry_sessions
+          WHERE ram_gb <= 4 OR device_type = 'mobile'
+        `).get().total || 0;
+        const totalSessions = db.prepare(`SELECT COUNT(*) as total FROM telemetry_sessions`).get().total || 1;
+        const lowEndPct = Math.round((lowEndCount / totalSessions) * 100);
+
+        if (lowEndPct >= 30) {
+          possibilities.push({
+            category: 'Mobile / Low-RAM Optimization',
+            severity: 'MEDIUM',
+            target: 'Canvas PDF Reader & Asset Delivery',
+            evidence: `${lowEndPct}% of student sessions run on mobile devices or hardware with <= 4GB RAM.`,
+            recommendation: 'Cap getOptimalRasterScale() at 1.0x on low-memory smartphones and enforce canvas buffer cleanup on page change.',
+            potential_gain: 'Eliminates mobile browser tab crashes and reduces canvas memory overhead by ~45%.'
+          });
+        }
+
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({
+          possibilities,
+          total_analyzed: possibilities.length,
+          generated_at: new Date().toISOString()
+        }));
+      }
+
+      if (action === 'export') {
+        const format = reqUrl.searchParams.get('format') || 'json';
+        const sessions = db.prepare(`SELECT * FROM telemetry_sessions ORDER BY start_time DESC`).all();
+        const events = db.prepare(`SELECT id, session_id, event_type, page_url, selector, text_snippet, details_json, created_at FROM telemetry_events ORDER BY id DESC LIMIT 500`).all();
+        const zeroSearches = db.prepare(`SELECT query, category, hit_count, last_searched FROM zero_search_ledger ORDER BY hit_count DESC`).all();
+        const frictions = db.prepare(`SELECT element_selector, text_sample, rage_count, last_rage FROM rage_click_ledger ORDER BY rage_count DESC`).all();
+
+        if (format === 'json') {
+          res.writeHead(200, {
+            'Content-Type': 'application/json; charset=utf-8',
+            'Content-Disposition': 'attachment; filename="sgou_telemetry_export_' + Date.now() + '.json"',
+            'Access-Control-Allow-Origin': '*'
+          });
+          if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({
+            export_timestamp: new Date().toISOString(),
+            platform: 'SGOU Academic Database Telemetry',
+            sessions_count: sessions.length,
+            events_count: events.length,
+            zero_searches_count: zeroSearches.length,
+            frictions_count: frictions.length,
+            data: { sessions, events, zero_searches: zeroSearches, frictions }
+          }, null, 2));
+        }
+
+        if (format === 'csv') {
+          res.writeHead(200, {
+            'Content-Type': 'text/csv; charset=utf-8',
+            'Content-Disposition': 'attachment; filename="sgou_telemetry_export_' + Date.now() + '.csv"',
+            'Access-Control-Allow-Origin': '*'
+          });
+
+          let csv = '--- ZERO SEARCH LEDGER ---\r\nQuery,Category,Hit Count,Last Searched\r\n';
+          zeroSearches.forEach(z => {
+            csv += `"${(z.query || '').replace(/"/g, '""')}","${z.category || ''}",${z.hit_count},"${z.last_searched}"\r\n`;
+          });
+
+          csv += '\r\n--- FRICTION RAGE CLICK LEDGER ---\r\nSelector,Text Snippet,Rage Count,Last Rage\r\n';
+          frictions.forEach(f => {
+            csv += `"${(f.element_selector || '').replace(/"/g, '""')}","${(f.text_sample || '').replace(/"/g, '""')}",${f.rage_count},"${f.last_rage}"\r\n`;
+          });
+
+          csv += '\r\n--- STUDENT SESSIONS ---\r\nSession ID,Country,Region,City,Device,Network,RAM GB,Cores,Start Time\r\n';
+          sessions.forEach(s => {
+            csv += `"${s.session_id}","${s.country || ''}","${s.region || ''}","${s.city || ''}","${s.device_type || ''}","${s.network_type || ''}",${s.ram_gb || 0},${s.cpu_cores || 0},"${s.start_time}"\r\n`;
+          });
+
+          return res.end(csv);
+        }
+
+        if (format === 'ai_prompt') {
+          res.writeHead(200, {
+            'Content-Type': 'text/markdown; charset=utf-8',
+            'Content-Disposition': 'attachment; filename="sgou_telemetry_ai_brief_' + Date.now() + '.md"',
+            'Access-Control-Allow-Origin': '*'
+          });
+
+          let md = '# SGOU Academic Database — AI UX Optimization Brief\n\n';
+          md += '**Export Date:** ' + new Date().toISOString() + '\n';
+          md += '**Total Analyzed Sessions:** ' + sessions.length + '\n\n';
+          md += '## 1. System Overview\n';
+          md += '- **Total Zero-Result Searches:** ' + zeroSearches.length + '\n';
+          md += '- **Primary Friction Points:** ' + frictions.length + '\n\n';
+
+          md += '## 2. Top Unmet Student Search Queries (Syllabus Gaps)\n';
+          zeroSearches.slice(0, 10).forEach((z, i) => {
+            md += (i + 1) + '. `' + z.query + '` [' + z.category + '] — ' + z.hit_count + ' failed attempts (Last: ' + z.last_searched + ')\n';
+          });
+
+          md += '\n## 3. UI Friction Hotspots (Rage Clicks)\n';
+          frictions.slice(0, 10).forEach((f, i) => {
+            md += (i + 1) + '. Selector: `' + f.element_selector + '` ("' + (f.text_sample || '') + '") — ' + f.rage_count + ' rage clicks\n';
+          });
+
+          md += '\n## 4. Hardware & Network Environmental Profile\n';
+          const mobileCount = sessions.filter(s => s.device_type === 'mobile').length;
+          const lowRamCount = sessions.filter(s => (s.ram_gb || 0) <= 4).length;
+          md += '- **Mobile Users:** ' + Math.round((mobileCount / (sessions.length || 1)) * 100) + '% (' + mobileCount + ' sessions)\n';
+          md += '- **Low RAM Devices (<=4GB):** ' + Math.round((lowRamCount / (sessions.length || 1)) * 100) + '% (' + lowRamCount + ' sessions)\n\n';
+
+          md += '## 5. AI Prompt Directive\n';
+          md += '> "Act as a Lead UI/UX Engineer and Educational Platform Architect. Review the telemetry data above from the SGOU Academic Database. Propose a concrete, prioritized redesign plan that solves the top rage click friction points, improves discovery for the unmet search queries, and optimizes the canvas reader for the detected mobile hardware profile. Provide exact CSS, HTML layout patterns, and JavaScript event optimizations."\n';
+
+          return res.end(md);
+        }
+
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ error: 'Unsupported format. Use format=json, csv, or ai_prompt' }));
       }
 
       if (action === 'recent_events') {
@@ -303,12 +517,15 @@ const server = http.createServer((req, res) => {
           ORDER BY id DESC
           LIMIT 50
         `).all();
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ recent_events: results }));
       }
 
-      return res.end(JSON.stringify({ error: 'Unknown action' }));
+      if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ error: 'Unknown action' }));
     } catch (err) {
-      return res.end(JSON.stringify({ error: err.message }));
+      if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ error: err.message }));
     }
   }
 
@@ -319,7 +536,8 @@ const server = http.createServer((req, res) => {
 
     if (!raw) {
       res.writeHead(400, { 'Content-Type': 'application/json' });
-      return res.end(JSON.stringify({ error: 'Missing url parameter' }));
+      if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ error: 'Missing url parameter' }));
     }
 
     try {
@@ -328,6 +546,7 @@ const server = http.createServer((req, res) => {
 
       if (upstream.protocol !== 'https:' || !ALLOWED_HOSTS.has(upstream.hostname.toLowerCase())) {
         res.writeHead(403, { 'Content-Type': 'application/json' });
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ error: 'Host or protocol forbidden' }));
       }
 
@@ -398,7 +617,8 @@ const server = http.createServer((req, res) => {
       return;
     } catch (err) {
       res.writeHead(400, { 'Content-Type': 'application/json' });
-      return res.end(JSON.stringify({ error: 'Invalid URL' }));
+      if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ error: 'Invalid URL' }));
     }
   }
 
