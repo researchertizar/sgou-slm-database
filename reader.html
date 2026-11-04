@@ -2277,18 +2277,63 @@
       }
 
       // Toolbar Controls
-      document.getElementById('prevBtn').addEventListener('click', function () { scrollToPage(currentPage - 1); });
-      document.getElementById('nextBtn').addEventListener('click', function () { scrollToPage(currentPage + 1); });
+      document.getElementById('prevBtn').addEventListener('click', function () {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'reader_page_nav', {
+            to_page: Math.max(1, currentPage - 1),
+            from_page: currentPage,
+            total_pages: totalPages,
+            method: 'prev_btn',
+            item_id: courseCode || ''
+          });
+        }
+        scrollToPage(currentPage - 1);
+      });
+      document.getElementById('nextBtn').addEventListener('click', function () {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'reader_page_nav', {
+            to_page: Math.min(totalPages, currentPage + 1),
+            from_page: currentPage,
+            total_pages: totalPages,
+            method: 'next_btn',
+            item_id: courseCode || ''
+          });
+        }
+        scrollToPage(currentPage + 1);
+      });
       document.getElementById('zoomInBtn').addEventListener('click', function () {
         applySmoothScale(currentScale * 1.2, null, null, false);
         showToast('Zoom: ' + Math.round(currentScale * 100) + '%');
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'reader_zoom_change', {
+            zoom_level: Math.round(currentScale * 100),
+            method: 'zoom_in',
+            item_id: courseCode || ''
+          });
+        }
       });
       document.getElementById('zoomOutBtn').addEventListener('click', function () {
         applySmoothScale(currentScale * 0.833, null, null, false);
         showToast('Zoom: ' + Math.round(currentScale * 100) + '%');
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'reader_zoom_change', {
+            zoom_level: Math.round(currentScale * 100),
+            method: 'zoom_out',
+            item_id: courseCode || ''
+          });
+        }
       });
       if (zoomPresetBtn) {
-        zoomPresetBtn.addEventListener('click', toggleFitZoom);
+        zoomPresetBtn.addEventListener('click', function () {
+          toggleFitZoom();
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'reader_zoom_change', {
+              zoom_level: Math.round(currentScale * 100),
+              method: 'preset_toggle',
+              item_id: courseCode || ''
+            });
+          }
+        });
       }
 
       var activeFocusCleanup = null;
@@ -2390,6 +2435,15 @@
         var val = parseInt(jumpPageInput.value, 10);
         if (!isNaN(val) && val >= 1 && val <= totalPages) {
           jumpModal.classList.remove('active');
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'reader_page_nav', {
+              to_page: val,
+              from_page: currentPage,
+              total_pages: totalPages,
+              method: 'jump_input',
+              item_id: courseCode || ''
+            });
+          }
           scrollToPage(val, true); // Instant jump!
         }
       }
@@ -2399,7 +2453,14 @@
         else if (e.key === 'Escape') jumpModal.classList.remove('active');
       });
 
-      document.getElementById('retryBtn').addEventListener('click', loadDocument);
+      document.getElementById('retryBtn').addEventListener('click', function () {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'reader_error_retry', {
+            item_id: courseCode || ''
+          });
+        }
+        loadDocument();
+      });
 
       // --- Document Issue Report & Mismatch Warning System ---
       window.SGOU_REPORT_FORM = window.SGOU_REPORT_FORM || {

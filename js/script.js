@@ -522,6 +522,9 @@ class AnalyticsService {
       if (typeof window.gtag === 'function') {
         window.gtag('event', name, params);
       }
+      if (window.SGOU_TELEMETRY && typeof window.SGOU_TELEMETRY.log === 'function') {
+        window.SGOU_TELEMETRY.log(name, params);
+      }
     } catch {
       // Telemetry should never throw or break UI workflows
     }
@@ -1898,12 +1901,14 @@ class UIController {
         const q = input.value.trim();
         if (q.length >= 2) {
           Storage.addRecentSearch(q);
+          Analytics.trackSearch(q, document.querySelectorAll('.search-result-item').length);
           input.blur();
         }
       }
     });
 
     clear?.addEventListener('click', () => {
+      Analytics.event('clear_search', { previous_term: input.value });
       input.value = '';
       clear.classList.remove('visible');
       const kbdHint = $('searchKbdHint');
@@ -4187,6 +4192,7 @@ class UIController {
         supportChip.classList.add('active');
         const rawAmt = supportChip.getAttribute('data-amount');
         this._supportActiveAmount = (rawAmt === 'custom') ? null : Number(rawAmt);
+        Analytics.event('support_amount_select', { amount: this._supportActiveAmount || 'custom' });
         this.renderSupportQr(this._supportActiveAmount);
         return;
       }
@@ -4196,10 +4202,12 @@ class UIController {
         if (qrSec) {
           const isShown = qrSec.classList.toggle('show');
           if (toggleTxt) toggleTxt.textContent = isShown ? 'Hide QR Code' : 'Show QR Code';
+          Analytics.event('support_qr_toggle', { is_shown: isShown });
         }
         return;
       }
       if (e.target.closest('#supportCopyVpaBtn')) {
+        Analytics.event('support_copy_upi');
         this.copySupportVpa();
         return;
       }
@@ -4235,6 +4243,7 @@ class UIController {
       // Reset Category Filter from Empty Notice
       if (e.target.closest('#resetCategoryFilterBtn')) {
         this.activeLevel = 'ALL';
+        Analytics.event('reset_filter', { filter_type: 'level' });
         this.executeSearch();
         this.syncUrlFromState();
         return;
@@ -4244,16 +4253,18 @@ class UIController {
       const pyqToggle = e.target.closest('.course-pyq-toggle');
       if (pyqToggle) {
         e.preventDefault();
-        pyqToggle.classList.toggle('open');
+        const isOpen = pyqToggle.classList.toggle('open');
         const drawer = pyqToggle.nextElementSibling;
         if (drawer && drawer.classList.contains('course-pyq-drawer')) {
           drawer.classList.toggle('open');
         }
+        Analytics.event('toggle_pyq_drawer', { is_open: isOpen });
         return;
       }
 
       // Viewer Back: reliably closes viewer panel without exiting the application
       if (e.target.closest('#viewerBack')) {
+        Analytics.event('viewer_close', { item_id: $('viewerPanel')?._data?.code || '' });
         this.hideViewerPanel(true);
         return;
       }
@@ -4292,16 +4303,19 @@ class UIController {
         $('downloadProgressCard')?.classList.remove('visible');
         this.renderMyDownloads();
         $('myDownloadsDrawer')?.classList.add('visible');
+        Analytics.event('drawer_open', { drawer_name: 'my_downloads' });
         return;
       }
       if (e.target.closest('#myDownloadsClose')) {
         $('myDownloadsDrawer')?.classList.remove('visible');
+        Analytics.event('drawer_close', { drawer_name: 'my_downloads' });
         return;
       }
       if (e.target.closest('#myDownloadsClearBtn')) {
         Storage.clearDownloadHistory();
         this.updateDownloadStats();
         this.renderMyDownloads();
+        Analytics.event('clear_download_history');
         this.showToast('Download history cleared');
         return;
       }
@@ -4313,6 +4327,12 @@ class UIController {
         const name = myDlViewBtn.dataset.name;
         const code = myDlViewBtn.dataset.code;
         const type = myDlViewBtn.dataset.type || 'SLM';
+        Analytics.event('select_content', {
+          content_type: 'downloaded_item_view',
+          item_id: code,
+          item_name: name,
+          item_category: type
+        });
         $('myDownloadsDrawer')?.classList.remove('visible');
         this._viewerOpenedInSession = true;
         const vParams = new URLSearchParams();
@@ -4329,16 +4349,19 @@ class UIController {
       if (e.target.closest('#storageHelpBtn') || e.target.closest('#drawerStorageHelpBtn')) {
         $('myDownloadsDrawer')?.classList.remove('visible');
         $('storageHelpModal')?.classList.add('visible');
+        Analytics.event('modal_open', { modal_name: 'storage_help' });
         return;
       }
       if (e.target.closest('#storageHelpClose') || e.target.closest('#storageHelpDoneBtn')) {
         $('storageHelpModal')?.classList.remove('visible');
+        Analytics.event('modal_close', { modal_name: 'storage_help' });
         return;
       }
 
       // App Update Modal (Triggerable from drawer footer or header)
       if (e.target.closest('#appUpdateBtn') || e.target.closest('#drawerUpdateBtn')) {
         $('myDownloadsDrawer')?.classList.remove('visible');
+        Analytics.event('modal_open', { modal_name: 'app_update' });
         PWAService.openUpdateModal();
         return;
       }
@@ -4349,6 +4372,7 @@ class UIController {
         guideTab.classList.add('active');
         const target = document.getElementById(guideTab.dataset.tab);
         if (target) target.classList.add('active');
+        Analytics.event('guide_tab_switch', { tab_id: guideTab.dataset.tab });
         return;
       }
 
@@ -4399,6 +4423,19 @@ class UIController {
         const examDate = viewBtn.dataset.examdate || '';
         const url = viewBtn.dataset.url || '';
 
+        Analytics.event('select_content', {
+          content_type: 'document_view',
+          item_id: code,
+          item_name: name,
+          item_category: type,
+          programme: prog,
+          level: level,
+          exam_date: examDate
+        });
+        if (window.SGOU_TELEMETRY) {
+          window.SGOU_TELEMETRY.recordConsumptionChoice(code, 'canvas_reader');
+        }
+
         this._viewerOpenedInSession = true;
         if (href) {
           Router.navigate(href);
@@ -4436,6 +4473,10 @@ class UIController {
         if (!card || !grid) return;
 
         const isNowPinned = Storage.togglePinProgramme(progName);
+        Analytics.event('pin_programme', {
+          programme: progName,
+          is_pinned: isNowPinned
+        });
         this.showToast(isNowPinned ? `★ Pinned ${formatProgName(progName)} to top` : `Unpinned ${formatProgName(progName)}`);
 
         // Update star state and card styling immediately
@@ -4514,6 +4555,10 @@ class UIController {
       if (sfBtn && sfBtn.dataset.target) {
         e.preventDefault();
         const nextType = sfBtn.dataset.target;
+        Analytics.event('search_category_switch', {
+          target_category: nextType,
+          search_term: $('searchInput')?.value || ''
+        });
         this.setMaterialType(nextType);
         return;
       }
@@ -4522,6 +4567,12 @@ class UIController {
       const cardHeader = e.target.closest('.card-header');
       if (cardHeader && cardHeader.closest('.programme-card')) {
         const card = cardHeader.closest('.programme-card');
+        const isCurrentlyOpen = card.classList.contains('open');
+        Analytics.event('select_content', {
+          content_type: 'programme_card',
+          item_id: card.dataset.prog || '',
+          action: isCurrentlyOpen ? 'collapse' : 'expand'
+        });
         this.toggleCard(card);
         return;
       }
@@ -4536,6 +4587,11 @@ class UIController {
         semTab.classList.add('active');
         const content = document.getElementById(semTab.dataset.content);
         if (content) content.classList.add('active');
+        Analytics.event('select_content', {
+          content_type: 'semester_tab',
+          item_id: semTab.dataset.content || '',
+          programme: card.dataset.prog || ''
+        });
         return;
       }
 
@@ -4586,6 +4642,7 @@ class UIController {
       const codeChip = e.target.closest('.search-result-code[data-code]');
       if (codeChip) {
         copyToClipboard(codeChip.dataset.code);
+        Analytics.event('copy_course_code', { course_code: codeChip.dataset.code });
         this.showToast('Code copied: ' + codeChip.dataset.code);
         return;
       }
@@ -4596,6 +4653,7 @@ class UIController {
         const input = $('searchInput');
         if (input) {
           input.value = recentPill.dataset.q;
+          Analytics.event('quick_search_pill_click', { search_term: recentPill.dataset.q });
           this.executeSearch();
           this.syncUrlFromState();
         }
@@ -4605,6 +4663,7 @@ class UIController {
       // Clear Recent Searches
       if (e.target.closest('#clearRecentBtn')) {
         Storage.clearRecentSearches();
+        Analytics.event('clear_recent_searches');
         this.hideRecentSearches();
         this.showToast('Search history cleared');
         return;
@@ -4619,7 +4678,7 @@ class UIController {
           p.classList.toggle('active', isActive);
           p.setAttribute('aria-pressed', isActive ? 'true' : 'false');
         });
-        Analytics.trackFilter(this.activeLevel);
+        Analytics.trackFilter(this.activeLevel, 'level');
         this.executeSearch();
         this.syncUrlFromState();
         return;
@@ -4627,6 +4686,10 @@ class UIController {
 
       // Load more search results
       if (e.target.closest('#loadMoreSearchBtn')) {
+        Analytics.event('load_more_search_results', {
+          search_term: $('searchInput')?.value || '',
+          rendered_count: document.querySelectorAll('.search-result-item').length
+        });
         this.loadRemainingSearchResults();
         return;
       }
@@ -4800,10 +4863,16 @@ const PWAService = {
     }
 
     // Manual check button
-    $('btnCheckUpdate')?.addEventListener('click', () => this.checkManualUpdate());
+    $('btnCheckUpdate')?.addEventListener('click', () => {
+      Analytics.event('manual_check_update');
+      this.checkManualUpdate();
+    });
 
     // Force hard update button
-    $('btnForceUpdate')?.addEventListener('click', () => this.forceHardUpdate());
+    $('btnForceUpdate')?.addEventListener('click', () => {
+      Analytics.event('force_hard_update');
+      this.forceHardUpdate();
+    });
 
     // Escape key
     document.addEventListener('keydown', (e) => {
