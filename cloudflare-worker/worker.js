@@ -193,14 +193,17 @@ export default {
       const action = urlObj.searchParams.get('action') || 'overview';
 
       if (!env || !env.DB) {
-        // Mock payload if D1 not yet bound in environment
         return new Response(JSON.stringify({
-          status: 'd1_unbound_mock',
-          overview: { total_sessions: 1420, today_sessions: 185, active_last_hour: 28, zero_searches_count: 14, rage_clicks_count: 8 },
-          geo: [{ region: 'Kerala', city: 'Kollam', count: 540 }, { region: 'Kerala', city: 'Thiruvananthapuram', count: 320 }, { region: 'Kerala', city: 'Ernakulam', count: 210 }, { region: 'Kerala', city: 'Kozhikode', count: 180 }],
-          zero_searches: [{ query: 'fyug semester 3 syllabus', category: 'FYUG', hit_count: 42 }, { query: 'bca cloud computing', category: 'UG', hit_count: 28 }, { query: 'mcom project guide', category: 'PG', hit_count: 19 }],
-          rage_clicks: [{ element_selector: 'button#viewerClose', text_sample: 'Close', rage_count: 34 }, { element_selector: 'div.badge-pill', text_sample: 'FYUG 2024', rage_count: 19 }],
-          devices: { mobile: 78, desktop: 22, network_4g: 74, network_3g: 21, network_broadband: 5 }
+          status: 'awaiting_d1_binding',
+          message: 'Cloudflare D1 binding [DB] not detected. Run `npx wrangler d1 create sgou-telemetry` to initialize.',
+          overview: { total_sessions: 0, today_sessions: 0, zero_searches_count: 0, rage_clicks_count: 0, avg_dwell_seconds: 0 },
+          geo: [],
+          zero_searches: [],
+          rage_clicks: [],
+          devices: [],
+          networks: [],
+          recent_events: [],
+          funnel: { landing: 0, searched: 0, inspected: 0, completed: 0, pct_searched: 0, pct_inspected: 0, pct_completed: 0 }
         }), {
           status: 200,
           headers: { ...corsHeaders, 'Content-Type': 'application/json' }
@@ -208,6 +211,24 @@ export default {
       }
 
       try {
+        if (action === 'funnel') {
+          const landing = await env.DB.prepare('SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions').first('total') || 0;
+          const searched = await env.DB.prepare("SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE event_type IN ('search', 'search_focused', 'search_hesitation')").first('total') || 0;
+          const inspected = await env.DB.prepare("SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE event_type = 'click' AND (selector LIKE '%card%' OR selector LIKE '%item%' OR details_json LIKE '%card%')").first('total') || 0;
+          const completed = await env.DB.prepare("SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE event_type IN ('document_download', 'reader_page_dwell', 'consumption_choice')").first('total') || 0;
+
+          return new Response(JSON.stringify({
+            funnel: {
+              landing,
+              searched,
+              inspected,
+              completed,
+              pct_searched: landing ? Math.round((searched / landing) * 100) : 0,
+              pct_inspected: landing ? Math.round((inspected / landing) * 100) : 0,
+              pct_completed: landing ? Math.round((completed / landing) * 100) : 0
+            }
+          }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+        }
         if (action === 'overview') {
           const sessionsCount = await env.DB.prepare('SELECT COUNT(*) as total FROM telemetry_sessions').first('total');
           const todayCount = await env.DB.prepare("SELECT COUNT(*) as today FROM telemetry_sessions WHERE start_time >= date('now', 'start of day')").first('today');

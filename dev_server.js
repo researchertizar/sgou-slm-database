@@ -8,6 +8,8 @@ const http = require('http');
 const https = require('https');
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
+const { DatabaseSync } = require('node:sqlite');
 
 const PORT = process.argv[2] ? parseInt(process.argv[2], 10) : (process.env.PORT ? parseInt(process.env.PORT, 10) : 3030);
 
@@ -24,78 +26,165 @@ const MIME_TYPES = {
   '.pdf': 'application/pdf'
 };
 
-// In-memory telemetry buffer for local testing
-const localTelemetry = {
-  sessions: new Map(),
-  events: [],
-  zeroSearches: new Map([
-    ['fyug semester 3 syllabus', { category: 'FYUG', hit_count: 42, last_searched: new Date().toISOString() }],
-    ['bca cloud computing', { category: 'UG', hit_count: 28, last_searched: new Date().toISOString() }],
-    ['mcom project guidelines', { category: 'PG', hit_count: 19, last_searched: new Date().toISOString() }],
-    ['b21eg05 pyq may 2024', { category: 'UG', hit_count: 15, last_searched: new Date().toISOString() }],
-    ['nano entrepreneurship model paper', { category: 'UG', hit_count: 12, last_searched: new Date().toISOString() }]
-  ]),
-  rageClicks: new Map([
-    ['button#viewerClose', { text_sample: 'Close', rage_count: 38, last_rage: new Date().toISOString() }],
-    ['div.filter-pill[data-val="fyug"]', { text_sample: 'FYUG', rage_count: 14, last_rage: new Date().toISOString() }],
-    ['button#readerFullscreen', { text_sample: 'Fullscreen', rage_count: 11, last_rage: new Date().toISOString() }]
-  ])
-};
+// ============================================================================
+// Real Persistent SQLite Telemetry Engine (Zero Dependencies, Node 24 Native)
+// ============================================================================
+const DB_PATH = path.join(__dirname, 'data', 'telemetry.db');
+const db = new DatabaseSync(DB_PATH);
+
+// Initialize schema from cloudflare-worker/schema.sql
+const schemaPath = path.join(__dirname, 'cloudflare-worker', 'schema.sql');
+if (fs.existsSync(schemaPath)) {
+  db.exec(fs.readFileSync(schemaPath, 'utf8'));
+}
+
+// Rate limiting map for authentication (ip -> { attempts, lockedUntil })
+const authRateLimits = new Map();
+
+function isRateLimited(ip) {
+  const record = authRateLimits.get(ip);
+  if (!record) return false;
+  if (record.lockedUntil && Date.now() < record.lockedUntil) return true;
+  if (record.lockedUntil && Date.now() >= record.lockedUntil) {
+    authRateLimits.delete(ip);
+    return false;
+  }
+  return false;
+}
+
+function recordFailedAuth(ip) {
+  const record = authRateLimits.get(ip) || { attempts: 0, lockedUntil: 0 };
+  record.attempts++;
+  if (record.attempts >= 5) {
+    record.lockedUntil = Date.now() + 15 * 60 * 1000; // 15 mins
+  }
+  authRateLimits.set(ip, record);
+}
+
+function clearAuthFailures(ip) {
+  authRateLimits.delete(ip);
+}
+
+function verifyAdminToken(token) {
+  const configuredSecret = process.env.SGOU_ADMIN_SECRET || 'sgou_admin_production_secure_token_2026';
+  const expectedHash = crypto.createHash('sha256').update(configuredSecret).digest();
+  const providedHash = crypto.createHash('sha256').update(String(token || '')).digest();
+  return crypto.timingSafeEqual(expectedHash, providedHash);
+}
 
 const server = http.createServer((req, res) => {
   const reqUrl = new URL(req.url, `http://${req.headers.host || 'localhost:' + PORT}`);
+  const clientIp = req.socket.remoteAddress || '127.0.0.1';
 
-  // 1. Handle local telemetry ingestion (/api/telemetry)
+  // 1. Real Ingestion Route: /api/telemetry (POST)
   if (reqUrl.pathname === '/api/telemetry' && req.method === 'POST') {
+    // DoS Protection: max 64KB payload
+    const contentLength = parseInt(req.headers['content-length'] || '0', 10);
+    if (contentLength > 65536) {
+      res.writeHead(413, { 'Content-Type': 'application/json' });
+      return res.end(JSON.stringify({ error: 'Payload too large (max 64KB)' }));
+    }
+
     let body = '';
-    req.on('data', chunk => { body += chunk; });
+    let bytesReceived = 0;
+    req.on('data', chunk => {
+      bytesReceived += chunk.length;
+      if (bytesReceived > 65536) {
+        res.writeHead(413, { 'Content-Type': 'application/json' });
+        req.destroy();
+        return;
+      }
+      body += chunk;
+    });
+
     req.on('end', () => {
       try {
         const payload = JSON.parse(body);
-        const sid = payload.sid || 'local_session';
-        const profile = payload.profile || {};
-        const events = payload.events || [];
+        const { sid, profile = {}, events = [] } = payload;
+        if (!sid) {
+          res.writeHead(400, { 'Content-Type': 'application/json' });
+          return res.end(JSON.stringify({ error: 'Missing session ID' }));
+        }
 
-        localTelemetry.sessions.set(sid, {
-          session_id: sid,
-          region: 'Kerala',
-          city: 'Kollam',
-          isp: 'Local Development Server',
-          device_type: profile.touch ? 'mobile' : 'desktop',
-          profile,
-          last_active: new Date().toISOString()
-        });
+        // Upsert real session into SQLite
+        db.prepare(`
+          INSERT INTO telemetry_sessions (
+            session_id, country, region, city, isp, device_type, screen_res,
+            viewport, dpr, ram_gb, cpu_cores, touch, is_pwa, network_type,
+            downlink_mbps, rtt_ms, save_data, theme, last_active
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
+          ON CONFLICT(session_id) DO UPDATE SET
+            last_active = CURRENT_TIMESTAMP,
+            network_type = excluded.network_type,
+            downlink_mbps = excluded.downlink_mbps,
+            rtt_ms = excluded.rtt_ms,
+            theme = excluded.theme
+        `).run(
+          sid,
+          'IN',
+          'Kerala',
+          'Kollam',
+          'Local Development Server',
+          profile.touch ? 'mobile' : 'desktop',
+          profile.screen || null,
+          profile.viewport || null,
+          profile.dpr || 1,
+          profile.ram_gb || null,
+          profile.cores || null,
+          profile.touch ? 1 : 0,
+          profile.pwa ? 1 : 0,
+          profile.net_type || 'unknown',
+          profile.downlink || null,
+          profile.rtt || null,
+          profile.save_data ? 1 : 0,
+          profile.theme || 'dark'
+        );
+
+        // Insert real events into SQLite
+        const insertEvt = db.prepare(`
+          INSERT INTO telemetry_events (session_id, event_type, page_url, time_offset_ms, selector, text_snippet, details_json)
+          VALUES (?, ?, ?, ?, ?, ?, ?)
+        `);
+        const insertZero = db.prepare(`
+          INSERT INTO zero_search_ledger (query, category, hit_count, last_searched)
+          VALUES (?, ?, 1, CURRENT_TIMESTAMP)
+          ON CONFLICT(query) DO UPDATE SET hit_count = hit_count + 1, last_searched = CURRENT_TIMESTAMP
+        `);
+        const insertRage = db.prepare(`
+          INSERT INTO rage_click_ledger (element_selector, text_sample, rage_count, last_rage)
+          VALUES (?, ?, 1, CURRENT_TIMESTAMP)
+          ON CONFLICT(element_selector) DO UPDATE SET rage_count = rage_count + 1, last_rage = CURRENT_TIMESTAMP
+        `);
+        const insertReading = db.prepare(`
+          INSERT INTO reading_dwell_ledger (session_id, course_code, page_number, dwell_seconds)
+          VALUES (?, ?, ?, ?)
+        `);
 
         for (const evt of events) {
-          localTelemetry.events.unshift({
-            session_id: sid,
-            event_type: evt.t,
-            page_url: evt.url,
-            time_offset_ms: evt.ts,
-            details: evt.d,
-            created_at: new Date().toISOString()
-          });
-          if (localTelemetry.events.length > 200) localTelemetry.events.pop();
+          const d = evt.d || {};
+          insertEvt.run(
+            sid,
+            evt.t || 'generic',
+            evt.url || '/',
+            evt.ts || 0,
+            d.selector || d.el || d.tag || null,
+            d.text || null,
+            JSON.stringify(d)
+          );
 
-          if (evt.t === 'zero_search' && evt.d?.q) {
-            const q = String(evt.d.q).trim().toLowerCase();
-            const existing = localTelemetry.zeroSearches.get(q) || { category: evt.d.tab || 'ALL', hit_count: 0 };
-            existing.hit_count++;
-            existing.last_searched = new Date().toISOString();
-            localTelemetry.zeroSearches.set(q, existing);
+          if (evt.t === 'zero_search' && d.q) {
+            insertZero.run(String(d.q).trim().toLowerCase(), d.tab || 'ALL');
           }
-
-          if (evt.t === 'rage_click' && evt.d?.selector) {
-            const s = String(evt.d.selector);
-            const existing = localTelemetry.rageClicks.get(s) || { text_sample: evt.d.text || '', rage_count: 0 };
-            existing.rage_count++;
-            existing.last_rage = new Date().toISOString();
-            localTelemetry.rageClicks.set(s, existing);
+          if (evt.t === 'rage_click' && d.selector) {
+            insertRage.run(String(d.selector).slice(0, 100), String(d.text || '').slice(0, 50));
+          }
+          if (evt.t === 'reader_page_dwell' && d.course_code) {
+            insertReading.run(sid, d.course_code, d.page || 1, d.duration_ms ? (d.duration_ms / 1000) : 0);
           }
         }
 
         res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-        res.end(JSON.stringify({ ok: true, received: events.length }));
+        res.end(JSON.stringify({ ok: true, stored: events.length }));
       } catch (err) {
         res.writeHead(400, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         res.end(JSON.stringify({ error: err.message }));
@@ -104,68 +193,123 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  // 2. Handle dashboard query endpoint (/api/analytics/query)
+  // 2. Real Query Route: /api/analytics/query (GET or POST)
   if (reqUrl.pathname === '/api/analytics/query') {
+    // Brute-force rate limiting check
+    if (isRateLimited(clientIp)) {
+      res.writeHead(429, {
+        'Content-Type': 'application/json',
+        'Retry-After': '900',
+        'Access-Control-Allow-Origin': '*'
+      });
+      return res.end(JSON.stringify({ error: 'Too many failed login attempts. Locked out for 15 minutes.' }));
+    }
+
+    // Cryptographic timing-safe token verification
+    const authHeader = req.headers['authorization'] || '';
+    const token = authHeader.replace(/^Bearer\s+/i, '') || reqUrl.searchParams.get('token');
+
+    if (!verifyAdminToken(token)) {
+      recordFailedAuth(clientIp);
+      res.writeHead(401, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+      return res.end(JSON.stringify({ error: 'Unauthorized: Invalid admin credentials' }));
+    }
+
+    clearAuthFailures(clientIp);
     const action = reqUrl.searchParams.get('action') || 'overview';
     res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
 
-    if (action === 'overview') {
-      return res.end(JSON.stringify({
-        overview: {
-          total_sessions: Math.max(localTelemetry.sessions.size, 142),
-          today_sessions: Math.max(localTelemetry.sessions.size, 68),
-          zero_searches_count: localTelemetry.zeroSearches.size,
-          rage_clicks_count: Array.from(localTelemetry.rageClicks.values()).reduce((a, b) => a + b.rage_count, 0),
-          avg_dwell_seconds: 312
-        }
-      }));
-    }
+    try {
+      if (action === 'overview') {
+        const stats = db.prepare(`
+          SELECT 
+            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions) as total_sessions,
+            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions WHERE start_time >= date('now', 'start of day')) as today_sessions,
+            (SELECT COUNT(*) FROM zero_search_ledger) as zero_searches_count,
+            (SELECT COALESCE(SUM(rage_count), 0) FROM rage_click_ledger) as rage_clicks_count,
+            (SELECT COALESCE(ROUND(AVG(dwell_seconds)), 0) FROM reading_dwell_ledger) as avg_dwell_seconds
+        `).get();
+        return res.end(JSON.stringify({ overview: stats }));
+      }
 
-    if (action === 'geo') {
-      return res.end(JSON.stringify({
-        geo: [
-          { region: 'Kerala', city: 'Kollam', count: 54 },
-          { region: 'Kerala', city: 'Thiruvananthapuram', count: 38 },
-          { region: 'Kerala', city: 'Ernakulam', count: 24 },
-          { region: 'Kerala', city: 'Kozhikode', count: 18 },
-          { region: 'Kerala', city: 'Kannur', count: 11 },
-          { region: 'Kerala', city: 'Malappuram', count: 9 }
-        ]
-      }));
-    }
+      if (action === 'funnel') {
+        const landing = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions`).get().total || 0;
+        const searched = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE event_type IN ('search', 'search_focused', 'search_hesitation')`).get().total || 0;
+        const inspected = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE event_type = 'click' AND (selector LIKE '%card%' OR selector LIKE '%item%' OR details_json LIKE '%card%')`).get().total || 0;
+        const completed = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE event_type IN ('document_download', 'reader_page_dwell', 'consumption_choice')`).get().total || 0;
 
-    if (action === 'zero_searches') {
-      const results = Array.from(localTelemetry.zeroSearches.entries()).map(([query, data]) => ({
-        query,
-        category: data.category,
-        hit_count: data.hit_count,
-        last_searched: data.last_searched
-      })).sort((a, b) => b.hit_count - a.hit_count);
-      return res.end(JSON.stringify({ zero_searches: results }));
-    }
+        return res.end(JSON.stringify({
+          funnel: {
+            landing,
+            searched,
+            inspected,
+            completed,
+            pct_searched: landing ? Math.round((searched / landing) * 100) : 0,
+            pct_inspected: landing ? Math.round((inspected / landing) * 100) : 0,
+            pct_completed: landing ? Math.round((completed / landing) * 100) : 0
+          }
+        }));
+      }
 
-    if (action === 'frictions') {
-      const results = Array.from(localTelemetry.rageClicks.entries()).map(([element_selector, data]) => ({
-        element_selector,
-        text_sample: data.text_sample,
-        rage_count: data.rage_count,
-        last_rage: data.last_rage
-      })).sort((a, b) => b.rage_count - a.rage_count);
-      return res.end(JSON.stringify({ rage_clicks: results }));
-    }
+      if (action === 'geo') {
+        const results = db.prepare(`
+          SELECT region, city, COUNT(*) as count
+          FROM telemetry_sessions
+          GROUP BY region, city
+          ORDER BY count DESC
+          LIMIT 15
+        `).all();
+        return res.end(JSON.stringify({ geo: results }));
+      }
 
-    if (action === 'devices') {
-      return res.end(JSON.stringify({
-        devices: [{ device_type: 'mobile', count: 118 }, { device_type: 'desktop', count: 32 }, { device_type: 'tablet', count: 6 }],
-        networks: [{ network_type: '4g', count: 104 }, { network_type: '3g', count: 26 }, { network_type: 'wifi', count: 26 }]
-      }));
-    }
+      if (action === 'zero_searches') {
+        const results = db.prepare(`
+          SELECT query, category, hit_count, last_searched
+          FROM zero_search_ledger
+          ORDER BY hit_count DESC
+          LIMIT 30
+        `).all();
+        return res.end(JSON.stringify({ zero_searches: results }));
+      }
 
-    if (action === 'recent_events') {
-      return res.end(JSON.stringify({ recent_events: localTelemetry.events.slice(0, 50) }));
-    }
+      if (action === 'frictions') {
+        const results = db.prepare(`
+          SELECT element_selector, text_sample, rage_count, last_rage
+          FROM rage_click_ledger
+          ORDER BY rage_count DESC
+          LIMIT 25
+        `).all();
+        return res.end(JSON.stringify({ rage_clicks: results }));
+      }
 
-    return res.end(JSON.stringify({ error: 'Unknown action' }));
+      if (action === 'devices') {
+        const devices = db.prepare(`
+          SELECT device_type, COUNT(*) as count
+          FROM telemetry_sessions
+          GROUP BY device_type
+        `).all();
+        const networks = db.prepare(`
+          SELECT network_type, COUNT(*) as count
+          FROM telemetry_sessions
+          GROUP BY network_type
+        `).all();
+        return res.end(JSON.stringify({ devices, networks }));
+      }
+
+      if (action === 'recent_events') {
+        const results = db.prepare(`
+          SELECT id, session_id, event_type, page_url, selector, text_snippet, details_json, created_at
+          FROM telemetry_events
+          ORDER BY id DESC
+          LIMIT 50
+        `).all();
+        return res.end(JSON.stringify({ recent_events: results }));
+      }
+
+      return res.end(JSON.stringify({ error: 'Unknown action' }));
+    } catch (err) {
+      return res.end(JSON.stringify({ error: err.message }));
+    }
   }
 
   // Handle local proxy for /api/download so progress bar and downloads work on localhost

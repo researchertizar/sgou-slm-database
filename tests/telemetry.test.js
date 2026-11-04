@@ -99,9 +99,20 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     assert.strictEqual(postRes.status, 200, 'POST /api/telemetry should return 200');
     assert.strictEqual(postRes.data.ok, true, 'Telemetry response should indicate ok: true');
 
-    // 2. Test GET /api/analytics/query
-    const getRes = await new Promise((resolve, reject) => {
+    // 2. Test GET /api/analytics/query without token (should be 401 Unauthorized)
+    const unauthRes = await new Promise((resolve, reject) => {
       http.get(`http://localhost:${port}/api/analytics/query?action=overview`, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(unauthRes.status, 401, 'GET /api/analytics/query without token should return 401 Unauthorized');
+
+    // 3. Test GET /api/analytics/query with valid token (should be 200 OK)
+    const token = 'sgou_admin_production_secure_token_2026';
+    const getRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=overview&token=${encodeURIComponent(token)}`, res => {
         let data = '';
         res.on('data', chunk => data += chunk);
         res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
@@ -111,6 +122,19 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     assert.strictEqual(getRes.status, 200, 'GET /api/analytics/query should return 200');
     assert.ok(getRes.data.overview, 'Should return overview object');
     assert.ok(getRes.data.overview.zero_searches_count >= 1, 'Should reflect zero searches');
+
+    // 4. Test GET /api/analytics/query?action=funnel with token
+    const funnelRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=funnel&token=${encodeURIComponent(token)}`, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+
+    assert.strictEqual(funnelRes.status, 200, 'GET /api/analytics/query?action=funnel should return 200');
+    assert.ok(funnelRes.data.funnel, 'Should return funnel object');
+    assert.strictEqual(funnelRes.data.funnel.landing >= 1, true, 'Funnel should record landing session');
   } finally {
     await new Promise(resolve => devServer.close(resolve));
   }

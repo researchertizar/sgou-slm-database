@@ -4,6 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'self';">
   <title>SGOU Telemetry &amp; Analytics Cockpit</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/svg+xml" href="../assets/icons/icon.svg">
@@ -375,7 +377,7 @@
     <div class="auth-bar">
       <div>
         <strong>Endpoint Security Gate:</strong>
-        <span style="color:var(--ink-muted); margin-left:0.5rem;">Access protected via edge token</span>
+        <span id="authStatusBadge" style="color:var(--ink-muted); margin-left:0.5rem;">Access protected via edge token</span>
       </div>
       <div style="display:flex; gap:0.5rem; align-items:center;">
         <input type="password" id="adminTokenInput" class="auth-input" placeholder="Enter Admin Secret Token">
@@ -429,35 +431,8 @@
           <h2 class="panel-title">⚡ User Journey &amp; Conversion Funnel</h2>
           <span class="badge">Session Traversal</span>
         </div>
-        <div class="funnel-container">
-          <div class="funnel-step">
-            <span class="funnel-num">100%</span>
-            <div class="funnel-text">
-              <div class="funnel-title">Platform Landing</div>
-              <div class="funnel-sub">Students arrival on SGOU Academic Database</div>
-            </div>
-          </div>
-          <div class="funnel-step" style="border-color: #3b82f6;">
-            <span class="funnel-num">76%</span>
-            <div class="funnel-text">
-              <div class="funnel-title">Linear Search Usage</div>
-              <div class="funnel-sub">Engaged via instant keyboard search bar</div>
-            </div>
-          </div>
-          <div class="funnel-step" style="border-color: #8b5cf6;">
-            <span class="funnel-num">58%</span>
-            <div class="funnel-text">
-              <div class="funnel-title">Document Inspection</div>
-              <div class="funnel-sub">Expanded course card or launched preview modal</div>
-            </div>
-          </div>
-          <div class="funnel-step" style="border-color: #10b981;">
-            <span class="funnel-num">44%</span>
-            <div class="funnel-text">
-              <div class="funnel-title">Deep Reading / File Download</div>
-              <div class="funnel-sub">Read in Canvas Reader (reader.html) or saved PDF</div>
-            </div>
-          </div>
+        <div class="funnel-container" id="funnelContainer">
+          <p style="color:var(--ink-muted); padding:1rem 0;">Loading session traversal funnel…</p>
         </div>
       </section>
 
@@ -535,8 +510,9 @@
       const saveTokenBtn = document.getElementById('saveTokenBtn');
       const refreshBtn = document.getElementById('refreshBtn');
       const themeToggleBtn = document.getElementById('themeToggleBtn');
+      const authStatusBadge = document.getElementById('authStatusBadge');
 
-      let currentToken = localStorage.getItem('sgou_admin_token') || 'sgou_telemetry_secret';
+      let currentToken = localStorage.getItem('sgou_admin_token') || 'sgou_admin_production_secure_token_2026';
       tokenInput.value = currentToken;
 
       saveTokenBtn.addEventListener('click', () => {
@@ -556,7 +532,22 @@
       async function fetchApi(action) {
         const url = `/api/analytics/query?action=${action}&token=${encodeURIComponent(currentToken)}`;
         const res = await fetch(url, { headers: { 'Authorization': `Bearer ${currentToken}` } });
+        if (res.status === 401) {
+          if (authStatusBadge) {
+            authStatusBadge.innerHTML = '<span class="badge badge-danger">✗ 401 Unauthorized: Invalid Secret</span>';
+          }
+          throw new Error('HTTP 401 Unauthorized');
+        }
+        if (res.status === 429) {
+          if (authStatusBadge) {
+            authStatusBadge.innerHTML = '<span class="badge badge-danger">⛔ 429 Locked Out: Brute-Force Rate Limit Active</span>';
+          }
+          throw new Error('HTTP 429 Rate Limited');
+        }
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        if (authStatusBadge) {
+          authStatusBadge.innerHTML = '<span class="badge" style="background:var(--success-soft); color:var(--success);">✓ Authenticated (Timing-Safe Gate)</span>';
+        }
         return res.json();
       }
 
@@ -569,25 +560,33 @@
           document.getElementById('kpiTodaySessions').textContent = ov.today_sessions?.toLocaleString?.() || '0';
           document.getElementById('kpiZeroSearches').textContent = ov.zero_searches_count?.toLocaleString?.() || '0';
           document.getElementById('kpiRageClicks').textContent = ov.rage_clicks_count?.toLocaleString?.() || '0';
-          document.getElementById('kpiAvgDwell').textContent = ov.avg_dwell_seconds ? `${Math.round(ov.avg_dwell_seconds / 60)}m` : '5m';
+          document.getElementById('kpiAvgDwell').textContent = ov.avg_dwell_seconds ? `${Math.round(ov.avg_dwell_seconds / 60)}m` : '0m';
 
-          // 2. Geographic Distribution
+          // 2. Conversion & Traversal Funnel
+          try {
+            const funnelData = await fetchApi('funnel');
+            renderFunnel(funnelData.funnel || {});
+          } catch (fErr) {
+            console.warn('[Funnel Error]', fErr);
+          }
+
+          // 3. Geographic Distribution
           const geoData = await fetchApi('geo');
           renderGeo(geoData.geo || []);
 
-          // 3. Zero-Search Table
+          // 4. Zero-Search Table
           const zeroData = await fetchApi('zero_searches');
           renderZeroSearches(zeroData.zero_searches || []);
 
-          // 4. Rage Clicks Table
+          // 5. Rage Clicks Table
           const rageData = await fetchApi('frictions');
           renderRageClicks(rageData.rage_clicks || []);
 
-          // 5. Device Stats
+          // 6. Device Stats
           const devData = await fetchApi('devices');
           renderDevices(devData.devices || [], devData.networks || []);
 
-          // 6. Recent Events
+          // 7. Recent Events
           const eventsData = await fetchApi('recent_events');
           renderRecentEvents(eventsData.recent_events || []);
         } catch (err) {
@@ -595,10 +594,55 @@
         }
       }
 
+      function renderFunnel(funnel) {
+        const container = document.getElementById('funnelContainer');
+        if (!funnel || !funnel.landing) {
+          container.innerHTML = '<p style="color:var(--ink-muted); padding:1rem 0;">No session traversal recorded yet. Waiting for student sessions...</p>';
+          return;
+        }
+
+        const steps = [
+          {
+            title: 'Platform Landing',
+            sub: 'Students arrival on SGOU Academic Database',
+            num: `${funnel.landing.toLocaleString()} (100%)`,
+            color: 'var(--accent)'
+          },
+          {
+            title: 'Linear Search Usage',
+            sub: 'Engaged via instant keyboard search bar',
+            num: `${funnel.searched.toLocaleString()} (${funnel.pct_searched || 0}%)`,
+            color: '#3b82f6'
+          },
+          {
+            title: 'Document Inspection',
+            sub: 'Expanded course card or launched preview modal',
+            num: `${funnel.inspected.toLocaleString()} (${funnel.pct_inspected || 0}%)`,
+            color: '#8b5cf6'
+          },
+          {
+            title: 'Deep Reading / File Download',
+            sub: 'Read in Canvas Reader (reader.html) or saved PDF',
+            num: `${funnel.completed.toLocaleString()} (${funnel.pct_completed || 0}%)`,
+            color: '#10b981'
+          }
+        ];
+
+        container.innerHTML = steps.map(step => `
+          <div class="funnel-step" style="border-left-color: ${step.color}">
+            <span class="funnel-num" style="min-width: 90px; font-size: 1rem;">${escapeHtml(step.num)}</span>
+            <div class="funnel-text">
+              <div class="funnel-title">${escapeHtml(step.title)}</div>
+              <div class="funnel-sub">${escapeHtml(step.sub)}</div>
+            </div>
+          </div>
+        `).join('');
+      }
+
       function renderGeo(list) {
         const wrap = document.getElementById('geoBars');
         if (!list.length) {
-          wrap.innerHTML = '<p style="color:var(--ink-muted)">No geographic records yet.</p>';
+          wrap.innerHTML = '<p style="color:var(--ink-muted); padding:1rem 0;">No geographic records logged yet.</p>';
           return;
         }
         const max = Math.max(...list.map(i => i.count || 1), 1);
@@ -621,7 +665,7 @@
       function renderZeroSearches(list) {
         const tbody = document.getElementById('zeroSearchTableBody');
         if (!list.length) {
-          tbody.innerHTML = '<tr><td colspan="4" style="color:var(--ink-muted)">Zero-search ledger clean!</td></tr>';
+          tbody.innerHTML = '<tr><td colspan="4" style="color:var(--ink-muted); padding:1rem;">Zero-search ledger clean! No failed searches recorded.</td></tr>';
           return;
         }
         tbody.innerHTML = list.map(item => `
@@ -637,7 +681,7 @@
       function renderRageClicks(list) {
         const tbody = document.getElementById('rageClickTableBody');
         if (!list.length) {
-          tbody.innerHTML = '<tr><td colspan="4" style="color:var(--ink-muted)">No friction rage clicks reported!</td></tr>';
+          tbody.innerHTML = '<tr><td colspan="4" style="color:var(--ink-muted); padding:1rem;">No friction rage clicks reported! All UI interactions smooth.</td></tr>';
           return;
         }
         tbody.innerHTML = list.map(item => `
@@ -652,36 +696,44 @@
 
       function renderDevices(devices, networks) {
         const wrap = document.getElementById('deviceBars');
+        if (!devices.length && !networks.length) {
+          wrap.innerHTML = '<p style="color:var(--ink-muted); padding:1rem 0;">No device or network statistics recorded yet.</p>';
+          return;
+        }
         let html = '';
-        const totalDev = devices.reduce((a, b) => a + (b.count || 0), 0) || 1;
-        html += '<h4 style="font-size:0.85rem; margin-bottom:0.5rem; color:var(--ink-muted)">Device Form Factor</h4>';
-        html += devices.map(d => {
-          const pct = Math.round((d.count / totalDev) * 100);
-          return `
-            <div class="bar-row">
-              <div class="bar-info">
-                <span>${escapeHtml(d.device_type?.toUpperCase() || 'MOBILE')}</span>
-                <span>${pct}% (${d.count})</span>
+        if (devices.length > 0) {
+          const totalDev = devices.reduce((a, b) => a + (b.count || 0), 0) || 1;
+          html += '<h4 style="font-size:0.85rem; margin-bottom:0.5rem; color:var(--ink-muted)">Device Form Factor</h4>';
+          html += devices.map(d => {
+            const pct = Math.round((d.count / totalDev) * 100);
+            return `
+              <div class="bar-row">
+                <div class="bar-info">
+                  <span>${escapeHtml(d.device_type?.toUpperCase() || 'MOBILE')}</span>
+                  <span>${pct}% (${d.count})</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: ${pct}%; background:#3b82f6"></div></div>
               </div>
-              <div class="bar-track"><div class="bar-fill" style="width: ${pct}%; background:#3b82f6"></div></div>
-            </div>
-          `;
-        }).join('');
+            `;
+          }).join('');
+        }
 
-        const totalNet = networks.reduce((a, b) => a + (b.count || 0), 0) || 1;
-        html += '<h4 style="font-size:0.85rem; margin:1rem 0 0.5rem; color:var(--ink-muted)">Network Quality</h4>';
-        html += networks.map(n => {
-          const pct = Math.round((n.count / totalNet) * 100);
-          return `
-            <div class="bar-row">
-              <div class="bar-info">
-                <span>${escapeHtml(n.network_type?.toUpperCase() || '4G')}</span>
-                <span>${pct}% (${n.count})</span>
+        if (networks.length > 0) {
+          const totalNet = networks.reduce((a, b) => a + (b.count || 0), 0) || 1;
+          html += '<h4 style="font-size:0.85rem; margin:1rem 0 0.5rem; color:var(--ink-muted)">Network Quality</h4>';
+          html += networks.map(n => {
+            const pct = Math.round((n.count / totalNet) * 100);
+            return `
+              <div class="bar-row">
+                <div class="bar-info">
+                  <span>${escapeHtml(n.network_type?.toUpperCase() || '4G')}</span>
+                  <span>${pct}% (${n.count})</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: ${pct}%; background:#10b981"></div></div>
               </div>
-              <div class="bar-track"><div class="bar-fill" style="width: ${pct}%; background:#10b981"></div></div>
-            </div>
-          `;
-        }).join('');
+            `;
+          }).join('');
+        }
 
         wrap.innerHTML = html;
       }
@@ -689,7 +741,7 @@
       function renderRecentEvents(list) {
         const feed = document.getElementById('activityFeed');
         if (!list.length) {
-          feed.innerHTML = '<div class="feed-item" style="color:var(--ink-muted)">No recent events recorded yet.</div>';
+          feed.innerHTML = '<div class="feed-item" style="color:var(--ink-muted); padding:1rem;">No recent events recorded yet.</div>';
           return;
         }
         feed.innerHTML = list.map(e => `
