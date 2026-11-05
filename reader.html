@@ -586,32 +586,7 @@
       color: #ffffff;
     }
 
-    /* Minimal Toast Notifications */
-    #readerToast {
-      position: absolute;
-      top: 18px;
-      left: 50%;
-      transform: translateX(-50%) translateY(-20px);
-      background: var(--toolbar-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--toolbar-border);
-      color: var(--text);
-      padding: 6px 14px;
-      border-radius: 20px;
-      font-size: 12px;
-      font-weight: 600;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
-      pointer-events: none;
-      opacity: 0;
-      transition: transform 0.22s ease, opacity 0.22s ease;
-      z-index: 180;
-      white-space: nowrap;
-    }
-    #readerToast.show {
-      transform: translateX(-50%) translateY(0);
-      opacity: 1;
-    }
+    /* Toast styling managed centrally by css/components/toast.css */
 
     /* Loading Overlay */
     #loadingOverlay {
@@ -1176,6 +1151,41 @@
         </svg>
       </button>
     </div>
+
+    <!-- Universal Floating Selection Action Toolbar (Desktop & Mobile) -->
+  <div id="selectionActionPill" role="toolbar" aria-label="Selected text actions" data-placement="top">
+    <button class="pill-btn" id="copySelectionBtn" type="button" title="Copy text (Ctrl+C)">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+      </svg>
+      <span>Copy</span>
+      <span class="pill-kbd" id="copyKbdHint">Ctrl+C</span>
+    </button>
+    <div class="pill-divider"></div>
+    <button class="pill-btn" id="quoteSelectionBtn" type="button" title="Copy as formatted academic citation">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 21c3 0 7-1 7-8V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v6c0 4.4 2.6 8 3 10z"></path>
+        <path d="M17 21c3 0 7-1 7-8V5c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v6c0 4.4 2.6 8 3 10z"></path>
+      </svg>
+      <span>Quote</span>
+    </button>
+    <div class="pill-divider"></div>
+    <button class="pill-btn" id="searchSelectionBtn" type="button" title="Search term on the web">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <span>Search</span>
+    </button>
+    <div class="pill-divider"></div>
+    <button class="pill-btn" id="closeSelectionBtn" type="button" title="Dismiss toolbar (Esc)" style="padding: 6px 7px;">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
 
     <!-- Quick Jump & Visual Scrubber Modal Dialog -->
     <div id="jumpModal">
@@ -2348,7 +2358,17 @@
           toolbarHidden = false;
         }
 
-        // Native-like double-tap zoom
+        // Disable double-click zoom on desktop mouse & when clicking text
+        var isDesktop = (container.clientWidth || window.innerWidth) >= 840;
+        var isMouse = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+        var inTextLayer = e.target && e.target.closest && e.target.closest('.textLayer');
+        var hasSelection = window.getSelection && window.getSelection().toString().trim().length > 0;
+        if (isDesktop || isMouse || inTextLayer || hasSelection) {
+          lastTapTime = 0;
+          return;
+        }
+
+        // Native-like double-tap zoom (Touch / Mobile only)
         var now = Date.now();
         var distX = Math.abs(e.clientX - lastTapX);
         var distY = Math.abs(e.clientY - lastTapY);
@@ -3129,12 +3149,79 @@
       });
 
       // Universal Floating Quick-Copy & Action Toolbar Handler (Desktop & Mobile)
-      var selectionPill = document.getElementById('selectionActionPill');
-      var copySelectionBtn = document.getElementById('copySelectionBtn');
-      var quoteSelectionBtn = document.getElementById('quoteSelectionBtn');
-      var searchSelectionBtn = document.getElementById('searchSelectionBtn');
-      var closeSelectionBtn = document.getElementById('closeSelectionBtn');
-      var copyKbdHint = document.getElementById('copyKbdHint');
+      var selectionPill = null;
+      var copySelectionBtn = null;
+      var quoteSelectionBtn = null;
+      var searchSelectionBtn = null;
+      var closeSelectionBtn = null;
+      var copyKbdHint = null;
+
+      function ensureSelectionToolbarInit() {
+        if (!selectionPill) {
+          selectionPill = document.getElementById('selectionActionPill');
+          copySelectionBtn = document.getElementById('copySelectionBtn');
+          quoteSelectionBtn = document.getElementById('quoteSelectionBtn');
+          searchSelectionBtn = document.getElementById('searchSelectionBtn');
+          closeSelectionBtn = document.getElementById('closeSelectionBtn');
+          copyKbdHint = document.getElementById('copyKbdHint');
+
+          var isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad|iPod/.test(navigator.platform || navigator.userAgent);
+          if (copyKbdHint) copyKbdHint.textContent = isMac ? '⌘C' : 'Ctrl+C';
+
+          if (copySelectionBtn) {
+            copySelectionBtn.onclick = async function (e) {
+              e.preventDefault();
+              e.stopPropagation();
+              var sel = window.getSelection();
+              var text = sel ? sel.toString().trim() : activeSelectionText;
+              if (!text) return;
+              await copyTextToClipboard(text, '✓ Copied to clipboard');
+              if (selectionPill) selectionPill.style.display = 'none';
+            };
+          }
+
+          if (quoteSelectionBtn) {
+            quoteSelectionBtn.onclick = async function (e) {
+              e.preventDefault();
+              e.stopPropagation();
+              var sel = window.getSelection();
+              var text = sel ? sel.toString().trim() : activeSelectionText;
+              if (!text) return;
+              var clean = text.replace(/[\r\n]+/g, ' ').trim();
+              var doc = (docName && docName !== 'Document') ? docName : 'SGOU Course SLM';
+              var code = courseCode ? ' (' + courseCode + ')' : '';
+              var citation = '"' + clean + '"\n\n— ' + doc + code + ', Page ' + (activeSelectionPage || currentPage);
+              await copyTextToClipboard(citation, '✓ Citation copied with source');
+              if (selectionPill) selectionPill.style.display = 'none';
+            };
+          }
+
+          if (searchSelectionBtn) {
+            searchSelectionBtn.onclick = function (e) {
+              e.preventDefault();
+              e.stopPropagation();
+              var sel = window.getSelection();
+              var text = sel ? sel.toString().trim() : activeSelectionText;
+              if (!text) return;
+              var query = text.replace(/[\r\n]+/g, ' ').trim().slice(0, 100);
+              var url = 'https://www.google.com/search?q=' + encodeURIComponent(query);
+              window.open(url, '_blank', 'noopener,noreferrer');
+              if (selectionPill) selectionPill.style.display = 'none';
+            };
+          }
+
+          if (closeSelectionBtn) {
+            closeSelectionBtn.onclick = function (e) {
+              e.preventDefault();
+              e.stopPropagation();
+              if (selectionPill) selectionPill.style.display = 'none';
+              var sel = window.getSelection();
+              if (sel) sel.removeAllRanges();
+            };
+          }
+        }
+        return selectionPill;
+      }
 
       var activeSelectionText = '';
       var activeSelectionPage = 1;
@@ -3145,6 +3232,7 @@
       if (copyKbdHint) copyKbdHint.textContent = isMac ? '⌘C' : 'Ctrl+C';
 
       function updateSelectionPill() {
+        ensureSelectionToolbarInit();
         if (!selectionPill) return;
         var sel = window.getSelection();
         if (!sel || sel.isCollapsed || !sel.toString().trim()) {
@@ -3325,7 +3413,7 @@
         selectionDebounce = setTimeout(updateSelectionPill, 40);
       });
       document.addEventListener('mouseup', function () {
-        setTimeout(updateSelectionPill, 10);
+        updateSelectionPill();
       });
       document.addEventListener('touchend', function () {
         setTimeout(updateSelectionPill, 10);
@@ -3360,41 +3448,6 @@
       checkAndDisplayMismatch();
     })();
   </script>
-
-  <!-- Universal Floating Selection Action Toolbar (Desktop & Mobile) -->
-  <div id="selectionActionPill" role="toolbar" aria-label="Selected text actions" data-placement="top">
-    <button class="pill-btn" id="copySelectionBtn" type="button" title="Copy text (Ctrl+C)">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-      </svg>
-      <span>Copy</span>
-      <span class="pill-kbd" id="copyKbdHint">Ctrl+C</span>
-    </button>
-    <div class="pill-divider"></div>
-    <button class="pill-btn" id="quoteSelectionBtn" type="button" title="Copy as formatted academic citation">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M3 21c3 0 7-1 7-8V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v6c0 4.4 2.6 8 3 10z"></path>
-        <path d="M17 21c3 0 7-1 7-8V5c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v6c0 4.4 2.6 8 3 10z"></path>
-      </svg>
-      <span>Quote</span>
-    </button>
-    <div class="pill-divider"></div>
-    <button class="pill-btn" id="searchSelectionBtn" type="button" title="Search term on the web">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-      </svg>
-      <span>Search</span>
-    </button>
-    <div class="pill-divider"></div>
-    <button class="pill-btn" id="closeSelectionBtn" type="button" title="Dismiss toolbar (Esc)" style="padding: 6px 7px;">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <line x1="18" y1="6" x2="6" y2="18"></line>
-        <line x1="6" y1="6" x2="18" y2="18"></line>
-      </svg>
-    </button>
-  </div>
 
 </body>
 </html>
