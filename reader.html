@@ -189,6 +189,95 @@
       transition: none !important;
     }
 
+    
+    /* Mozilla PDF.js Text Layer (Enables 100% Native Selection, Copying & Search) */
+    .textLayer {
+      position: absolute;
+      text-align: initial;
+      left: 0;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      overflow: hidden;
+      opacity: 1;
+      line-height: 1;
+      text-size-adjust: none;
+      forced-color-adjust: none;
+      transform-origin: 0 0;
+      z-index: 2;
+      pointer-events: auto;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    .textLayer span,
+    .textLayer br {
+      color: transparent;
+      position: absolute;
+      white-space: pre;
+      cursor: text;
+      transform-origin: 0% 0%;
+    }
+
+    /* SGOU Brand Terracotta Selection Highlight */
+    .textLayer ::selection {
+      background: rgba(229, 114, 90, 0.38);
+      color: transparent;
+    }
+
+    .textLayer ::-moz-selection {
+      background: rgba(229, 114, 90, 0.38);
+      color: transparent;
+    }
+
+    /* Floating Quick-Copy Selection Action Badge */
+    #selectionActionPill {
+      position: fixed;
+      z-index: 999;
+      display: none;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      transform: translate(-50%, -120%);
+      pointer-events: auto;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      animation: popIn 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    #selectionActionPill button {
+      background: none;
+      border: none;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    #selectionActionPill button:hover {
+      background: var(--surface-hover);
+      color: var(--accent);
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translate(-50%, -100%) scale(0.92); }
+      to { opacity: 1; transform: translate(-50%, -120%) scale(1); }
+    }
+
     .pdf-page-wrap canvas {
       display: block;
       width: 100%;
@@ -1519,12 +1608,12 @@
           }
         } catch (_) {}
 
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+          return '/api/download?url=' + encodeURIComponent(url) + '&inline=1';
+        }
         var proxyBase = (window.SGOU_CONFIG && window.SGOU_CONFIG.PDF_PROXY_URL) ? window.SGOU_CONFIG.PDF_PROXY_URL : '';
         if (proxyBase) {
           return proxyBase + '?url=' + encodeURIComponent(url) + '&inline=1';
-        }
-        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-          return '/api/download?url=' + encodeURIComponent(url) + '&inline=1';
         }
         return url;
       }
@@ -1660,6 +1749,7 @@
       var zoomInBtn = document.getElementById('zoomInBtn');
       var zoomOutBtn = document.getElementById('zoomOutBtn');
       var activeRenderTasks = {};
+      var activeTextTasks = {};
       var renderDebounceTimer = null;
       var isTeleporting = false;
       var MIN_SCALE = 0.35;
@@ -1918,8 +2008,11 @@
           var page = await pdfDoc.getPage(num);
           var rasterScale = getOptimalRasterScale(currentScale);
           var viewport = page.getViewport({ scale: rasterScale });
+          var textViewport = page.getViewport({ scale: currentScale });
 
           var existingCanvas = wrap.querySelector('canvas');
+          var existingTextLayer = wrap.querySelector('.textLayer');
+
           if (!existingCanvas) {
             // First time rendering: create canvas with opaque context for maximum GPU throughput
             var canvas = document.createElement('canvas');
@@ -1934,6 +2027,9 @@
             if (activeRenderTasks[num]) {
               try { activeRenderTasks[num].cancel(); } catch (_) {}
             }
+            if (activeTextTasks[num]) {
+              try { activeTextTasks[num].cancel(); } catch (_) {}
+            }
 
             var ctx = canvas.getContext('2d', { alpha: false, willReadFrequently: true });
             var renderTask = page.render({
@@ -1944,9 +2040,33 @@
             activeRenderTasks[num] = renderTask;
             await renderTask.promise;
             delete activeRenderTasks[num];
+
+            // Render TextLayer for 100% Native Selection & Copying
+            try {
+              var textContent = await page.getTextContent();
+              var textLayerDiv = document.createElement('div');
+              textLayerDiv.className = 'textLayer';
+              textLayerDiv.style.width = '100%';
+              textLayerDiv.style.height = '100%';
+              textLayerDiv.style.setProperty('--scale-factor', textViewport.scale);
+              wrap.appendChild(textLayerDiv);
+
+              var textTask = pdfjsLib.renderTextLayer({
+                textContentSource: textContent,
+                container: textLayerDiv,
+                viewport: textViewport,
+                textDivs: []
+              });
+              activeTextTasks[num] = textTask;
+              await textTask.promise;
+              delete activeTextTasks[num];
+            } catch (tErr) {
+              if (tErr && tErr.name !== 'RenderingCancelledException') {
+                console.warn('TextLayer render error page ' + num, tErr);
+              }
+            }
           } else {
             // Re-rendering existing page (e.g. after zoom change):
-            // Double-buffered rendering into off-screen canvas, then seamless atomic swap.
             var newCanvas = document.createElement('canvas');
             newCanvas.width = Math.floor(viewport.width);
             newCanvas.height = Math.floor(viewport.height);
@@ -1955,6 +2075,9 @@
 
             if (activeRenderTasks[num]) {
               try { activeRenderTasks[num].cancel(); } catch (_) {}
+            }
+            if (activeTextTasks[num]) {
+              try { activeTextTasks[num].cancel(); } catch (_) {}
             }
 
             var ctx = newCanvas.getContext('2d', { alpha: false, willReadFrequently: true });
@@ -1967,9 +2090,40 @@
             await renderTask.promise;
             delete activeRenderTasks[num];
 
-            // Atomic swap: replace old canvas with the freshly rendered canvas
+            // Render new TextLayer
+            var newTextLayer = null;
+            try {
+              var textContent = await page.getTextContent();
+              newTextLayer = document.createElement('div');
+              newTextLayer.className = 'textLayer';
+              newTextLayer.style.width = '100%';
+              newTextLayer.style.height = '100%';
+              newTextLayer.style.setProperty('--scale-factor', textViewport.scale);
+
+              var textTask = pdfjsLib.renderTextLayer({
+                textContentSource: textContent,
+                container: newTextLayer,
+                viewport: textViewport,
+                textDivs: []
+              });
+              activeTextTasks[num] = textTask;
+              await textTask.promise;
+              delete activeTextTasks[num];
+            } catch (tErr) {
+              if (tErr && tErr.name !== 'RenderingCancelledException') {
+                console.warn('TextLayer re-render error page ' + num, tErr);
+              }
+            }
+
+            // Atomic swap: replace old canvas & textLayer
             if (existingCanvas.parentNode === wrap) {
               wrap.replaceChild(newCanvas, existingCanvas);
+            }
+            if (existingTextLayer && existingTextLayer.parentNode === wrap) {
+              existingTextLayer.remove();
+            }
+            if (newTextLayer) {
+              wrap.appendChild(newTextLayer);
             }
           }
         } catch (e) {
@@ -2924,9 +3078,109 @@
         console.warn('[SGOU Reader Boundary] Handled unhandled rejection:', e.reason);
       });
 
+      // Floating Quick-Copy Selection Handler
+      var selectionPill = document.getElementById('selectionActionPill');
+      var copySelectionBtn = document.getElementById('copySelectionBtn');
+      var selectionDebounce = null;
+
+      function updateSelectionPill() {
+        if (!selectionPill) return;
+        var sel = window.getSelection();
+        if (!sel || sel.isCollapsed || !sel.toString().trim()) {
+          selectionPill.style.display = 'none';
+          return;
+        }
+
+        var text = sel.toString().trim();
+        if (!text) {
+          selectionPill.style.display = 'none';
+          return;
+        }
+
+        try {
+          var range = sel.getRangeAt(0);
+          var rect = range.getBoundingClientRect();
+          if (rect.width === 0 && rect.height === 0) {
+            selectionPill.style.display = 'none';
+            return;
+          }
+
+          var node = range.commonAncestorContainer;
+          if (node.nodeType === 3) node = node.parentNode;
+          if (!container.contains(node)) {
+            selectionPill.style.display = 'none';
+            return;
+          }
+
+          var top = Math.max(10, rect.top - 8);
+          var left = Math.max(80, Math.min(window.innerWidth - 80, rect.left + rect.width / 2));
+          selectionPill.style.top = top + 'px';
+          selectionPill.style.left = left + 'px';
+          selectionPill.style.display = 'flex';
+        } catch (_) {
+          selectionPill.style.display = 'none';
+        }
+      }
+
+      document.addEventListener('selectionchange', function () {
+        clearTimeout(selectionDebounce);
+        selectionDebounce = setTimeout(updateSelectionPill, 40);
+      });
+      document.addEventListener('mouseup', function () {
+        setTimeout(updateSelectionPill, 10);
+      });
+      document.addEventListener('touchend', function () {
+        setTimeout(updateSelectionPill, 10);
+      });
+      document.addEventListener('keyup', function () {
+        setTimeout(updateSelectionPill, 10);
+      });
+      container.addEventListener('scroll', function () {
+        if (selectionPill && selectionPill.style.display === 'flex') {
+          updateSelectionPill();
+        }
+      }, { passive: true });
+
+      if (copySelectionBtn) {
+        copySelectionBtn.addEventListener('click', async function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var sel = window.getSelection();
+          var text = sel ? sel.toString().trim() : '';
+          if (!text) return;
+
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(text);
+            } else {
+              document.execCommand('copy');
+            }
+            copySelectionBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> <span style="color:#10b981;">Copied!</span>';
+            setTimeout(function () {
+              copySelectionBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg> <span>Copy Text</span>';
+              if (selectionPill) selectionPill.style.display = 'none';
+            }, 1200);
+          } catch (err) {
+            console.warn('Copy failed:', err);
+          }
+        });
+      }
+
       loadDocument();
       checkAndDisplayMismatch();
     })();
   </script>
+
+  <!-- Floating Selection Copy Pill -->
+  <div id="selectionActionPill" role="toolbar" aria-label="Selected text actions">
+    <button id="copySelectionBtn" type="button" title="Copy text to clipboard">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+      </svg>
+      <span>Copy Text</span>
+    </button>
+  </div>
+
 </body>
 </html>
