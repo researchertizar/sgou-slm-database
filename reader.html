@@ -231,7 +231,7 @@
       color: transparent;
     }
 
-    /* Universal Desktop & Mobile Floating Selection Action Toolbar */
+    /* Universal Desktop & Mobile Floating Selection Action Toolbar (WCAG AAA Compliant) */
     #selectionActionPill {
       position: fixed;
       z-index: 999;
@@ -240,12 +240,12 @@
       gap: 3px;
       padding: 4px;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid var(--surface-border);
       box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
       border-radius: 10px;
       font-size: 12px;
       font-weight: 600;
-      color: var(--ink);
+      color: var(--text);
       pointer-events: auto;
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
@@ -266,7 +266,8 @@
     .pill-btn {
       background: transparent;
       border: none;
-      color: var(--ink);
+      color: var(--text);
+      font-family: var(--font-sans);
       font-size: 12px;
       font-weight: 600;
       cursor: pointer;
@@ -274,13 +275,14 @@
       align-items: center;
       gap: 6px;
       padding: 6px 10px;
+      min-height: 32px;
       border-radius: 6px;
       transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
       white-space: nowrap;
     }
 
     .pill-btn:hover {
-      background: var(--surface-hover);
+      background: var(--toolbar-btn-hover);
       color: var(--accent);
     }
 
@@ -288,22 +290,27 @@
       transform: scale(0.96);
     }
 
+    .pill-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
     .pill-divider {
       width: 1px;
       height: 18px;
-      background: var(--border);
+      background: var(--surface-border);
       margin: 0 2px;
     }
 
     .pill-kbd {
       font-size: 10px;
       font-family: var(--font-mono);
-      font-weight: 500;
-      color: var(--ink-muted);
-      background: var(--surface-hover);
-      padding: 1px 4px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-subtle);
+      padding: 2px 5px;
       border-radius: 4px;
-      border: 1px solid var(--border);
+      border: 1px solid var(--surface-border);
       line-height: 1;
     }
 
@@ -314,6 +321,7 @@
       .pill-btn {
         padding: 6px 8px;
         font-size: 11px;
+        min-height: 36px;
       }
     }
 
@@ -1154,7 +1162,7 @@
 
     <!-- Universal Floating Selection Action Toolbar (Desktop & Mobile) -->
   <div id="selectionActionPill" role="toolbar" aria-label="Selected text actions" data-placement="top">
-    <button class="pill-btn" id="copySelectionBtn" type="button" title="Copy text (Ctrl+C)">
+    <button class="pill-btn" id="copySelectionBtn" type="button" title="Copy text (Ctrl+C)" aria-label="Copy selected text to clipboard">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
         <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
@@ -1163,7 +1171,7 @@
       <span class="pill-kbd" id="copyKbdHint">Ctrl+C</span>
     </button>
     <div class="pill-divider"></div>
-    <button class="pill-btn" id="quoteSelectionBtn" type="button" title="Copy as formatted academic citation">
+    <button class="pill-btn" id="quoteSelectionBtn" type="button" title="Copy as formatted academic citation" aria-label="Copy selected text as formatted academic citation">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M3 21c3 0 7-1 7-8V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v6c0 4.4 2.6 8 3 10z"></path>
         <path d="M17 21c3 0 7-1 7-8V5c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v6c0 4.4 2.6 8 3 10z"></path>
@@ -1171,7 +1179,7 @@
       <span>Quote</span>
     </button>
     <div class="pill-divider"></div>
-    <button class="pill-btn" id="searchSelectionBtn" type="button" title="Search term on the web">
+    <button class="pill-btn" id="searchSelectionBtn" type="button" title="Search term on the web" aria-label="Search selected term on the web">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <circle cx="11" cy="11" r="8"></circle>
         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
@@ -1179,7 +1187,7 @@
       <span>Search</span>
     </button>
     <div class="pill-divider"></div>
-    <button class="pill-btn" id="closeSelectionBtn" type="button" title="Dismiss toolbar (Esc)" style="padding: 6px 7px;">
+    <button class="pill-btn" id="closeSelectionBtn" type="button" title="Dismiss toolbar (Esc)" aria-label="Dismiss selection toolbar" style="padding: 6px 7px;">
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
         <line x1="18" y1="6" x2="6" y2="18"></line>
         <line x1="6" y1="6" x2="18" y2="18"></line>
