@@ -1850,18 +1850,43 @@
                 }
             }
 
-            var rawPdfUrl = params.get('url') || '';
+            var rawPdfUrl = params.get('url') || params.get('file') || params.get('pdf') || params.get('src') || '';
             var pdfUrl = isValidPdfUrl(rawPdfUrl) ? rawPdfUrl : '';
             if (rawPdfUrl && !pdfUrl) {
                 console.warn('[Security] Rejected untrusted or invalid PDF URL:', rawPdfUrl);
             }
-            var name = params.get('name') || '';
+            var name = params.get('name') || params.get('title') || '';
             var code = courseCode;
             var prog = params.get('prog') || '';
             var level = params.get('level') || '';
             var matType = (params.get('type') || (params.get('examdate') ? 'PYQ' : (params.get('semester') && !code ? 'ASSIGNMENT' : 'SLM'))).toUpperCase();
             var examDate = params.get('examdate') || params.get('date') || '';
             var batch = params.get('batch') || '';
+
+            function normalizeCode(raw) {
+                if (!raw) return '';
+                return String(raw).toUpperCase().replace(/[^A-Z0-9]/g, '').trim();
+            }
+
+            function cleanCodeMatch(a, b) {
+                var na = normalizeCode(a);
+                var nb = normalizeCode(b);
+                if (!na || !nb) return false;
+                return na === nb || (na.length >= 5 && nb.length >= 5 && (na.startsWith(nb) || nb.startsWith(na)));
+            }
+
+            function renderFallbackMeta() {
+                if (pdfUrl || (rawPdfUrl && isValidPdfUrl(rawPdfUrl))) {
+                    name = name || courseCode || 'SGOU Course Document';
+                    code = code || courseCode;
+                    prog = prog || 'Sreenarayana Guru Open University';
+                    level = level || (courseCode && (courseCode.startsWith('M') || courseCode.includes('PG')) ? 'PG' : 'UG');
+                    pdfUrl = pdfUrl || rawPdfUrl;
+                    showCourse();
+                    return true;
+                }
+                return false;
+            }
 
             // Clean legacy hash from URL bar if present
             if (hash) {
@@ -1910,12 +1935,13 @@
             // ============================================
             // Resolve course from data if we only have a code
             // ============================================
-            if (courseCode && !pdfUrl) {
+            if (pdfUrl) {
+                showCourse();
+                return;
+            } else if (courseCode) {
                 if (titleEl) titleEl.textContent = 'Loading\u2026';
                 var dataPaths = ['./data/sgou_slm_data.json', '/data/sgou_slm_data.json', '/sgou_slm_data.json', '/data.json'];
                 tryFetch(0);
-            } else if (pdfUrl) {
-                showCourse();
             } else {
                 showError('No course code or PDF URL provided.');
             }
@@ -1949,7 +1975,7 @@
                                     if (found) return;
                                     var cCode = (c.code || '').toUpperCase().trim();
                                     var cName = (c.name || '').toUpperCase().trim();
-                                    if (cCode === target || (target.length > 4 && cName === target) || (target.length > 4 && cName.includes(target))) {
+                                    if (cCode === target || cleanCodeMatch(cCode, target) || (target.length > 4 && cName === target) || (target.length > 4 && cName.includes(target))) {
                                         found = {
                                             pdfUrl: c.pdf_url,
                                             name: c.name,
@@ -1987,6 +2013,7 @@
             function tryFetchQ(j) {
                 var qPaths = ['./data/sgou_questions_cleaned.json', '/data/sgou_questions_cleaned.json', '/sgou_questions_cleaned.json'];
                 if (j >= qPaths.length) {
+                    if (renderFallbackMeta()) return;
                     showError('Material "' + courseCode + '" not found in database.');
                     return;
                 }
@@ -2051,6 +2078,7 @@
                             });
                         });
                         if (!foundQ) {
+                            if (renderFallbackMeta()) return;
                             showError('Material "' + courseCode + '" not found in database.');
                             return;
                         }
