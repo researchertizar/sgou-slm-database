@@ -4745,7 +4745,7 @@ class UIController {
     const typeLabel = type === 'PYQ' ? 'Previous Year Exam Paper' : type === 'ASSIGNMENT' ? 'Assignment Booklet' : 'Course SLM';
 
     // Polished, authoritative academic share card formatted for instant student messaging
-    const text = `📚 *SGOU Academic Database*\n*${name}*${cleanCode ? ' (' + cleanCode + ')' : ''} — ${typeLabel}\n${cleanProg} · SNGOU\n\nDownload & read free:\n👉 ${shareUrl}`;
+    const text = `*SGOU Academic Database*\n*${name}*${cleanCode ? ' (' + cleanCode + ')' : ''} — ${typeLabel}\n${cleanProg} · SNGOU\n\nDownload & read free:\n${shareUrl}`;
 
     if (navigator.share) {
       try {
@@ -4770,7 +4770,7 @@ class UIController {
     const shareUrl = cleanCode
       ? `${location.origin}/?course=${encodeURIComponent(cleanCode)}${typeParam}`
       : `${location.origin}/?q=${encodeURIComponent(name)}${typeParam}`;
-    const text = `📚 *SGOU Academic Database*\n*${name}*${cleanCode ? ' (' + cleanCode + ')' : ''} — ${typeLabel}\n${prog} · SNGOU\n\nDownload & read free:\n👉 ${shareUrl}`;
+    const text = `*SGOU Academic Database*\n*${name}*${cleanCode ? ' (' + cleanCode + ')' : ''} — ${typeLabel}\n${prog} · SNGOU\n\nDownload & read free:\n${shareUrl}`;
     window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
     Analytics.trackShare(name, 'whatsapp');
   }

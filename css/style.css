@@ -5846,3 +5846,22 @@ kbd {
 .btn-favorites-filter.active svg {
   fill: currentColor;
 }
+
+
+/* ============================================================================
+ * Dark Mode Course Card Depth & Contrast Enhancement
+ * ============================================================================ */
+.course-card {
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+[data-theme="dark"] .course-card {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="dark"] .course-card:hover {
+  border-color: var(--primary, #60a5fa);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
