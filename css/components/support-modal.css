@@ -217,7 +217,7 @@
   align-items: center;
   justify-content: center;
   gap: 1px;
-  transition: all .16s ease;
+  transition: background .16s ease, border-color .16s ease, color .16s ease, transform .12s ease;
   white-space: nowrap;
   box-sizing: border-box;
   user-select: none;
@@ -423,7 +423,7 @@
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
-  transition: all .16s ease;
+  transition: background .16s ease, border-color .16s ease, color .16s ease, transform .12s ease;
   box-sizing: border-box;
   touch-action: manipulation;
 }
@@ -535,7 +535,7 @@
   font-weight: 500;
   color: var(--ink-soft, #57534e);
   cursor: pointer;
-  transition: all .16s ease;
+  transition: background .16s ease, border-color .16s ease, color .16s ease, transform .12s ease;
   box-sizing: border-box;
   touch-action: manipulation;
 }
@@ -633,7 +633,7 @@
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: all .15s ease;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .12s ease;
   padding: 0;
 }
 
@@ -659,7 +659,7 @@
   opacity: 0;
   pointer-events: none;
   transform: translateY(4px);
-  transition: all .18s ease;
+  transition: opacity .18s ease, transform .18s ease;
   z-index: 10;
   text-align: center;
 }
@@ -781,7 +781,7 @@
   align-items: center;
   gap: 4px;
   flex-shrink: 0;
-  transition: all .15s ease;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .12s ease;
 }
 
 [data-theme="dark"] .support-copy-btn {
@@ -845,7 +845,16 @@
   font-weight: 500;
   color: var(--ink-soft, #44403c);
   cursor: pointer;
-  transition: all .15s ease;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .12s ease;
+}
+
+.amount-chip:active,
+.support-share-fallback-btn:active,
+.support-toggle-qr-btn:active,
+.support-qr-icon-btn:active,
+.support-copy-btn:active,
+.support-done-btn:active {
+  transform: scale(0.97);
 }
 
 [data-theme="dark"] .support-done-btn {

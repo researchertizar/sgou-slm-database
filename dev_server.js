@@ -1246,11 +1246,14 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
 
     try {
       const upstream = new URL(raw);
-      const ALLOWED_HOSTS = new Set(['d198y4z1gpgoxg.cloudfront.net', 'sgou.ac.in', 'www.sgou.ac.in']);
+      const host = upstream.hostname.toLowerCase();
+      const isAllowedHost = host === 'd198y4z1gpgoxg.cloudfront.net' ||
+        host === 'sgou.ac.in' ||
+        host.endsWith('.sgou.ac.in') ||
+        host.endsWith('.workers.dev');
 
-      if (upstream.protocol !== 'https:' || !ALLOWED_HOSTS.has(upstream.hostname.toLowerCase())) {
-        res.writeHead(403, { 'Content-Type': 'application/json' });
-        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+      if (upstream.protocol !== 'https:' || !isAllowedHost) {
+        res.writeHead(403, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ error: 'Host or protocol forbidden' }));
       }
 
@@ -1274,7 +1277,17 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
         getOptions.headers['Range'] = req.headers.range;
       }
 
-      const upstreamReq = https.get(upstream, getOptions, upstreamRes => {
+      let targetUpstream = upstream;
+      if (host.endsWith('.workers.dev') && upstream.searchParams.has('url')) {
+        try {
+          const innerUrl = new URL(upstream.searchParams.get('url'));
+          if (innerUrl.protocol === 'https:' && (innerUrl.hostname === 'd198y4z1gpgoxg.cloudfront.net' || innerUrl.hostname.endsWith('sgou.ac.in'))) {
+            targetUpstream = innerUrl;
+          }
+        } catch (_) {}
+      }
+
+      const upstreamReq = https.get(targetUpstream, getOptions, upstreamRes => {
         if (upstreamRes.statusCode >= 300 && upstreamRes.statusCode < 400 && upstreamRes.headers.location) {
           if (!res.headersSent) {
             res.writeHead(302, { Location: upstreamRes.headers.location });
