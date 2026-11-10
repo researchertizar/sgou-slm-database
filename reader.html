@@ -1732,24 +1732,40 @@
 
           pdfDoc = await loadingTask.promise;
         } catch (err) {
-          // If proxy stream failed or returned error, fallback directly to raw file URL
-          if (!pdfData && targetUrl !== rawFile && rawFile) {
-            try {
-              console.warn('[PDF Reader] Proxy stream failed, retrying direct URL:', rawFile);
-              loadingMsg.textContent = 'Connecting direct preview\u2026';
-              var directTask = pdfjsLib.getDocument({
-                url: rawFile,
-                rangeChunkSize: 65536,
-                disableAutoFetch: false,
-                disableStream: false
-              });
-              pdfDoc = await directTask.promise;
-            } catch (directErr) {
-              console.error('[PDF Reader Direct Error]', directErr);
-              showError('Could not load document preview (' + (directErr.message || 'Error') + ')');
-              return;
+          // Multi-stage fallback cascade attempting alternate proxy or direct routes
+          var fallbackSuccess = false;
+          if (!pdfData && rawFile) {
+            var candidateUrls = [];
+            if (targetUrl !== rawFile) {
+              candidateUrls.push(rawFile);
             }
-          } else {
+            var proxyBase = (window.SGOU_CONFIG && window.SGOU_CONFIG.PDF_PROXY_URL) ? window.SGOU_CONFIG.PDF_PROXY_URL : '/api/download';
+            var fallbackProxyUrl = proxyBase + '?url=' + encodeURIComponent(rawFile) + '&inline=1';
+            if (targetUrl !== fallbackProxyUrl && candidateUrls.indexOf(fallbackProxyUrl) === -1) {
+              candidateUrls.push(fallbackProxyUrl);
+            }
+
+            for (var ci = 0; ci < candidateUrls.length; ci++) {
+              var tryFallbackLoad = candidateUrls[ci];
+              try {
+                console.warn('[PDF Reader] Retrying fallback route:', tryFallbackLoad);
+                loadingMsg.textContent = 'Connecting preview route ' + (ci + 1) + '\u2026';
+                var fallbackTask = pdfjsLib.getDocument({
+                  url: tryFallbackLoad,
+                  rangeChunkSize: 65536,
+                  disableAutoFetch: false,
+                  disableStream: false
+                });
+                pdfDoc = await fallbackTask.promise;
+                fallbackSuccess = true;
+                break;
+              } catch (retryErr) {
+                console.warn('[PDF Reader Fallback Retry Failed]', tryFallbackLoad, retryErr);
+              }
+            }
+          }
+
+          if (!fallbackSuccess) {
             console.error('[PDF Reader Error]', err);
             showError('Could not load document preview (' + (err.message || 'Error') + ')');
             return;
