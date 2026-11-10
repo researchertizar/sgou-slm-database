@@ -1946,22 +1946,9 @@ class FilterService {
    * Generates level filter pills with dynamic count badges for the active material category.
    */
   buildFilters() {
-    const container = $('filters');
-    if (!container) return;
-    container.innerHTML = '';
-
-    const counts = Catalog.getLevelCounts(this.activeType);
-
-    Catalog.levels.forEach(lv => {
-      const count = counts[lv] || 0;
-      const pill = document.createElement('button');
-      const isActive = this.activeLevel === lv;
-      pill.className = 'pill' + (isActive ? ' active' : '');
-      pill.dataset.level = lv;
-      pill.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-      pill.innerHTML = `${lv === 'ALL' ? 'All' : lv} <span class="pill-count">${count}</span>`;
-      container.appendChild(pill);
-    });
+    if (this.ui && typeof this.ui.buildFilters === 'function') {
+      return this.ui.buildFilters();
+    }
   }
 
   /**
@@ -2664,7 +2651,14 @@ class UIController {
         } catch (_) {}
         modal.style.display = 'none';
         if (level && level !== 'ALL') {
-          this.setLevel(level);
+          this.activeLevel = level;
+          document.querySelectorAll('#filters .pill').forEach(p => {
+            const isActive = p.dataset.level === this.activeLevel;
+            p.classList.toggle('active', isActive);
+            p.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+          });
+          this.executeSearch();
+          this.syncUrlFromState();
         }
       };
 
@@ -2768,14 +2762,14 @@ class UIController {
         if (searchInput && searchInput.value) {
           searchInput.value = '';
           this.filters.query = '';
-          this.applyFilters();
+          this.executeSearch();
         }
       } else if (tab === 'recent') {
         const shelf = $('continueReadingShelf');
         if (shelf && shelf.style.display !== 'none') {
           shelf.scrollIntoView({ behavior: 'smooth', block: 'start' });
         } else {
-          this.toast('No recent reading history found yet');
+          this.showToast('No recent reading history found yet');
         }
       } else if (tab === 'favorites') {
         this.toggleFavoritesFilter();
@@ -2787,6 +2781,14 @@ class UIController {
     });
   }
 
+  toast(message, durationMs) {
+    this.showToast(message, durationMs);
+  }
+
+  applyFilters() {
+    this.executeSearch();
+  }
+
   toggleFavoritesFilter() {
     this._filterFavoritesOnly = !this._filterFavoritesOnly;
     const btn = $('filterFavoritesBtn');
@@ -2796,7 +2798,7 @@ class UIController {
     }
     const pinned = Storage.getPinnedProgrammes();
     if (this._filterFavoritesOnly && (!pinned || pinned.length === 0)) {
-      this.toast('You have no pinned programmes yet. Tap the star icon on any card to favorite it.');
+      this.showToast('You have no pinned programmes yet. Tap the star icon on any card to favorite it.');
       this._filterFavoritesOnly = false;
       if (btn) {
         btn.classList.remove('active');
@@ -2804,7 +2806,7 @@ class UIController {
       }
       return;
     }
-    this.applyFilters();
+    this.executeSearch();
   }
 
   initSwitcher() {
@@ -3265,13 +3267,30 @@ class UIController {
       const count = counts[lv] || 0;
 
       const pill = document.createElement('button');
-      const isActive = this.activeLevel === lv;
+      const isActive = this.activeLevel === lv && !this._filterFavoritesOnly;
       pill.className = 'pill' + (isActive ? ' active' : '');
       pill.dataset.level = lv;
       pill.setAttribute('aria-pressed', isActive ? 'true' : 'false');
       pill.innerHTML = `${lv === 'ALL' ? 'All' : lv} <span class="pill-count">${count}</span>`;
       container.appendChild(pill);
     });
+
+    // Dedicated Favorites Filter Pill (H-07)
+    const pinned = Storage.getPinnedProgrammes();
+    const favBtn = document.createElement('button');
+    favBtn.className = 'pill btn-favorites-filter' + (this._filterFavoritesOnly ? ' active' : '');
+    favBtn.id = 'filterFavoritesBtn';
+    favBtn.type = 'button';
+    favBtn.setAttribute('aria-pressed', this._filterFavoritesOnly ? 'true' : 'false');
+    favBtn.setAttribute('title', 'Show Pinned / Favorited Programmes');
+    favBtn.innerHTML = `
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="${this._filterFavoritesOnly ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+      </svg>
+      <span>Favorites</span>
+      <span class="pill-count" id="favoritesCount">${pinned.length}</span>
+    `;
+    container.appendChild(favBtn);
   }
 
   // --- Programme Cards Rendering ---
@@ -5755,8 +5774,7 @@ class UIController {
         const searchInput = $('searchInput');
         if (searchInput) {
           searchInput.value = dymBtn.dataset.query;
-          this.filters.query = dymBtn.dataset.query;
-          this.applyFilters();
+          this.executeSearch();
           searchInput.focus();
         }
         return;

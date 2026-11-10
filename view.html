@@ -1866,7 +1866,7 @@
                     }
                     var host = parsed.hostname.toLowerCase();
                     var allowedHosts = ['sgou.ac.in', 'www.sgou.ac.in', 'd198y4z1gpgoxg.cloudfront.net'];
-                    if (allowedHosts.indexOf(host) !== -1) return true;
+                    if (allowedHosts.indexOf(host) !== -1 || host.endsWith('.workers.dev')) return true;
                     if (typeof window !== 'undefined' && window.location && host === window.location.hostname.toLowerCase()) return true;
                     return false;
                 } catch (e) {
@@ -2327,8 +2327,8 @@
                 }
                 if (dlBtn) dlBtn.onclick = triggerDownload;
                 if (bDl) bDl.onclick = triggerDownload;
+                var ldDl = document.getElementById('loadingDownload');
                 if (ldDl) ldDl.onclick = triggerDownload;
-                if (cmfDl) cmfDl.onclick = triggerDownload;
 
                 var bShare = document.getElementById('bottomShare');
                 var bCopy = document.getElementById('btnCopyLink');
@@ -2385,7 +2385,9 @@
             var activeBlobUrl = null;
 
             async function loadPDF(url) {
-                loadTimers.forEach(function (t) { clearTimeout(t); });
+                if (Array.isArray(loadTimers)) {
+                    loadTimers.forEach(function (t) { clearTimeout(t); });
+                }
                 loadTimers = [];
 
                 if (activeBlobUrl) {

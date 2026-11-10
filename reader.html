@@ -1583,7 +1583,7 @@
           }
           var host = parsed.hostname.toLowerCase();
           var allowedHosts = ['sgou.ac.in', 'www.sgou.ac.in', 'd198y4z1gpgoxg.cloudfront.net'];
-          if (allowedHosts.indexOf(host) !== -1) return true;
+          if (allowedHosts.indexOf(host) !== -1 || host.endsWith('.workers.dev')) return true;
           if (typeof window !== 'undefined' && window.location && host === window.location.hostname.toLowerCase()) return true;
           return false;
         } catch (e) {
