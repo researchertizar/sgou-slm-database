@@ -1154,6 +1154,100 @@ class SearchEngine {
       total: this.currentMatches.length
     };
   }
+
+  /**
+   * Levenshtein edit distance between strings for typo tolerance.
+   * @param {string} a
+   * @param {string} b
+   * @returns {number}
+   */
+  levenshteinDistance(a, b) {
+    if (a === b) return 0;
+    if (!a.length) return b.length;
+    if (!b.length) return a.length;
+
+    const matrix = [];
+    for (let i = 0; i <= b.length; i++) matrix[i] = [i];
+    for (let j = 0; j <= a.length; j++) matrix[0][j] = j;
+
+    for (let i = 1; i <= b.length; i++) {
+      for (let j = 1; j <= a.length; j++) {
+        if (b.charAt(i - 1) === a.charAt(j - 1)) {
+          matrix[i][j] = matrix[i - 1][j - 1];
+        } else {
+          matrix[i][j] = Math.min(
+            matrix[i - 1][j - 1] + 1,
+            Math.min(matrix[i][j - 1] + 1, matrix[i - 1][j] + 1)
+          );
+        }
+      }
+    }
+    return matrix[b.length][a.length];
+  }
+
+  /**
+   * Fuzzy matches token against target string.
+   * @param {string} token
+   * @param {string} target
+   * @returns {boolean}
+   */
+  fuzzyMatch(token, target) {
+    if (!token || !target) return false;
+    const t = token.toLowerCase();
+    const g = target.toLowerCase();
+    if (g.includes(t)) return true;
+    if (t.length >= 4 && this.levenshteinDistance(t, g) <= 2) return true;
+    return false;
+  }
+
+  /**
+   * Suggests "Did you mean?" corrections when a search query returns 0 hits.
+   * @param {string} rawQuery
+   * @returns {Array<string>}
+   */
+  suggestDidYouMean(rawQuery) {
+    const q = (rawQuery || '').toLowerCase().trim();
+    if (!q || q.length < 3) return [];
+
+    if (!this._vocabulary && this.catalog && this.catalog.searchIndex) {
+      const vocab = new Set();
+      for (let i = 0; i < this.catalog.searchIndex.length; i++) {
+        const item = this.catalog.searchIndex[i];
+        if (item.course_code) vocab.add(item.course_code.toLowerCase());
+        const words = (item.name || '').toLowerCase().split(/[^a-z0-9]+/);
+        for (const w of words) {
+          if (w.length >= 3 && w.length <= 16) vocab.add(w);
+        }
+      }
+      this._vocabulary = Array.from(vocab);
+    }
+
+    if (!this._vocabulary || !this._vocabulary.length) return [];
+
+    const qTokens = q.split(/\s+/).filter(t => t.length >= 3);
+    const suggestions = [];
+
+    for (const token of qTokens) {
+      let bestWord = null;
+      let minDistance = 3;
+      for (const word of this._vocabulary) {
+        if (word === token) continue;
+        const dist = this.levenshteinDistance(token, word);
+        if (dist < minDistance) {
+          minDistance = dist;
+          bestWord = word;
+        }
+      }
+      if (bestWord && minDistance <= 2) {
+        const suggestedQuery = q.replace(new RegExp('\\b' + er(token) + '\\b', 'gi'), bestWord);
+        if (suggestedQuery !== q && !suggestions.includes(suggestedQuery)) {
+          suggestions.push(suggestedQuery);
+        }
+      }
+    }
+
+    return suggestions.slice(0, 3);
+  }
 }
 
 const Search = new SearchEngine(Catalog);
@@ -2891,6 +2985,7 @@ class UIController {
 
       if (!matches.length) {
         const typeWord = this.activeType === 'PYQ' ? 'question papers' : this.activeType === 'ASSIGNMENT' ? 'assignments' : this.activeType === 'SLM' ? 'course textbooks' : 'materials';
+        const didYouMean = Search.suggestDidYouMean(q);
 
         let altSuggestion = null;
         if (this.activeType && this.activeType !== 'ALL') {
@@ -2920,6 +3015,12 @@ class UIController {
               <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/>
             </svg>
             <div class="empty-state-text">No ${typeWord} match &ldquo;${esc(q)}&rdquo;</div>
+            ${didYouMean && didYouMean.length ? `
+              <div class="search-did-you-mean" style="margin:0.85rem 0;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap">
+                <span class="dym-label" style="font-size:13px;color:var(--text-muted,#64748b)">Did you mean:</span>
+                ${didYouMean.map(s => `<button class="dym-chip" type="button" data-query="${ea(s)}" style="background:var(--surface,#fff);border:1px solid var(--border-color,#cbd5e1);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:500;cursor:pointer;color:var(--primary,#2563eb)">${esc(s)}</button>`).join('')}
+              </div>
+            ` : ''}
             ${altSuggestion ? `
               <div class="search-fallback-banner">
                 <div class="sf-msg">
@@ -5585,6 +5686,20 @@ class UIController {
           search_term: $('searchInput')?.value || ''
         });
         this.setMaterialType(nextType);
+        return;
+      }
+
+      // Did You Mean Search Suggestion Chip
+      const dymBtn = e.target.closest('.dym-chip');
+      if (dymBtn && dymBtn.dataset.query) {
+        e.preventDefault();
+        const searchInput = $('searchInput');
+        if (searchInput) {
+          searchInput.value = dymBtn.dataset.query;
+          this.filters.query = dymBtn.dataset.query;
+          this.applyFilters();
+          searchInput.focus();
+        }
         return;
       }
 
