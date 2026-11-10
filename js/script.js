@@ -3451,58 +3451,89 @@ class UIController {
 
     this._renderedProgrammes = sortedList;
 
-    grid.innerHTML = sortedList.map((prog, idx) => {
-      let sems;
-      if (activeType === 'ASSIGNMENT') {
-        sems = prog.semesters.filter(s => s.assignments && s.assignments.length > 0);
-      } else if (activeType === 'PYQ') {
-        sems = prog.semesters.filter(s => (s.courses && s.courses.some(c => c.pyqs && c.pyqs.length > 0)) || (s.generalPyqs && s.generalPyqs.length > 0));
-      } else if (activeType === 'SLM') {
-        sems = prog.semesters.filter(s => s.courses && s.courses.length > 0);
-      } else {
-        sems = prog.semesters;
-      }
+    const CHUNK_SIZE = 12;
+    const initialBatch = sortedList.slice(0, CHUNK_SIZE);
+    grid.innerHTML = initialBatch.map((prog, idx) => this.renderProgrammeCard(prog, idx, query, activeType, pinnedList)).join('');
 
-      if (!sems.length) return '';
+    if (sortedList.length > CHUNK_SIZE) {
+      let offset = CHUNK_SIZE;
+      const renderNextChunk = () => {
+        if (offset >= sortedList.length) {
+          this.initScrollReveal();
+          return;
+        }
+        const nextBatch = sortedList.slice(offset, offset + 8);
+        const html = nextBatch.map((prog, i) => this.renderProgrammeCard(prog, offset + i, query, activeType, pinnedList)).join('');
+        if (typeof document !== 'undefined' && document.createRange) {
+          const fragment = document.createRange().createContextualFragment(html);
+          grid.appendChild(fragment);
+        } else if (grid.insertAdjacentHTML) {
+          grid.insertAdjacentHTML('beforeend', html);
+        }
+        offset += 8;
+        if (offset < sortedList.length) {
+          requestAnimationFrame(renderNextChunk);
+        } else {
+          this.initScrollReveal();
+        }
+      };
+      requestAnimationFrame(renderNextChunk);
+    } else {
+      this.initScrollReveal();
+    }
+  }
 
-      let metaParts = [`${sems.length} sem`];
-      if (activeType === 'PYQ') {
-        metaParts.push(`${prog.totalPyq} Question Papers`);
-      } else if (activeType === 'ASSIGNMENT') {
-        metaParts.push(`${prog.totalAsgn} Assignment Booklets`);
-      } else if (activeType === 'SLM') {
-        metaParts.push(`${prog.totalSlm} Course Textbooks`);
-      } else {
-        if (prog.totalSlm > 0) metaParts.push(`${prog.totalSlm} SLM`);
-        if (prog.totalPyq > 0) metaParts.push(`${prog.totalPyq} PYQ`);
-        if (prog.totalAsgn > 0) metaParts.push(`${prog.totalAsgn} Asgn`);
-      }
+  renderProgrammeCard(prog, idx, query, activeType, pinnedList) {
+    let sems;
+    if (activeType === 'ASSIGNMENT') {
+      sems = prog.semesters.filter(s => s.assignments && s.assignments.length > 0);
+    } else if (activeType === 'PYQ') {
+      sems = prog.semesters.filter(s => (s.courses && s.courses.some(c => c.pyqs && c.pyqs.length > 0)) || (s.generalPyqs && s.generalPyqs.length > 0));
+    } else if (activeType === 'SLM') {
+      sems = prog.semesters.filter(s => s.courses && s.courses.length > 0);
+    } else {
+      sems = prog.semesters;
+    }
 
-      const isPinned = pinnedList.includes(prog.programme_name);
+    if (!sems.length) return '';
 
-      return `
-        <div class="programme-card${isPinned ? ' pinned' : ''}" data-prog="${ea(prog.programme_name)}" data-level="${ea(prog.level)}" data-idx="${idx}" role="listitem">
-          <div class="card-header" role="button" tabindex="0" aria-expanded="false" aria-controls="cb-${idx}">
-            <div class="card-header-main">
-              <div class="card-badge-row">
-                <span class="level-tag level-${ea(prog.level.toLowerCase())}">${esc(prog.level)}</span>
-                <span class="card-meta-text">${metaParts.join(' &middot; ')}</span>
-              </div>
-              <h2 class="programme-title">${hl(formatProgName(prog.programme_name), query)}</h2>
+    let metaParts = [`${sems.length} sem`];
+    if (activeType === 'PYQ') {
+      metaParts.push(`${prog.totalPyq} Question Papers`);
+    } else if (activeType === 'ASSIGNMENT') {
+      metaParts.push(`${prog.totalAsgn} Assignment Booklets`);
+    } else if (activeType === 'SLM') {
+      metaParts.push(`${prog.totalSlm} Course Textbooks`);
+    } else {
+      if (prog.totalSlm > 0) metaParts.push(`${prog.totalSlm} SLM`);
+      if (prog.totalPyq > 0) metaParts.push(`${prog.totalPyq} PYQ`);
+      if (prog.totalAsgn > 0) metaParts.push(`${prog.totalAsgn} Asgn`);
+    }
+
+    const isPinned = pinnedList.includes(prog.programme_name);
+
+    return `
+      <div class="programme-card${isPinned ? ' pinned' : ''}" data-prog="${ea(prog.programme_name)}" data-level="${ea(prog.level)}" data-idx="${idx}" role="listitem">
+        <div class="card-header" role="button" tabindex="0" aria-expanded="false" aria-controls="cb-${idx}">
+          <div class="card-header-main">
+            <div class="card-badge-row">
+              <span class="level-tag level-${ea(prog.level.toLowerCase())}">${esc(prog.level)}</span>
+              <span class="card-meta-text">${metaParts.join(' &middot; ')}</span>
             </div>
-            <button class="btn-pin-programme${isPinned ? ' active' : ''}" type="button" aria-label="${isPinned ? 'Unpin programme' : 'Pin to top of catalog'}" title="${isPinned ? 'Unpin programme' : 'Pin to top of catalog'}" data-prog="${ea(prog.programme_name)}">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="${isPinned ? '#f59e0b' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-              </svg>
-            </button>
-            <div class="card-chevron" aria-hidden="true">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-            </div>
+            <h2 class="programme-title">${hl(formatProgName(prog.programme_name), query)}</h2>
           </div>
-          <div class="card-body" id="cb-${idx}" aria-hidden="true" data-rendered="false"></div>
+          <button class="btn-pin-programme${isPinned ? ' active' : ''}" type="button" aria-label="${isPinned ? 'Unpin programme' : 'Pin to top of catalog'}" title="${isPinned ? 'Unpin programme' : 'Pin to top of catalog'}" data-prog="${ea(prog.programme_name)}">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="${isPinned ? '#f59e0b' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </button>
+          <div class="card-chevron" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
         </div>
-      `;
-    }).join('');
+        <div class="card-body" id="cb-${idx}" aria-hidden="true" data-rendered="false"></div>
+      </div>
+    `;
 
     this.initScrollReveal();
   }
