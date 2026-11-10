@@ -1136,6 +1136,13 @@
 
       <div class="bar-divider"></div>
 
+      <div id="networkPill" class="network-pill" aria-live="polite" title="Connection active — online">
+        <span class="network-dot"></span>
+        <span class="network-text">Online</span>
+      </div>
+
+      <div class="bar-divider"></div>
+
       <!-- Platform Theme Toggle (Dark / Light) -->
       <button type="button" class="bar-btn" id="themeToggle" title="Toggle theme (T)" aria-label="Toggle theme">
         <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1477,6 +1484,27 @@
           applyTheme(e.data.theme);
         }
       });
+
+      // --- Network Connectivity Pill Management ---
+      function syncNetworkPill() {
+        var p = document.getElementById('networkPill');
+        if (!p) return;
+        var isOnline = navigator.onLine;
+        if (isOnline) {
+          p.classList.remove('offline');
+          var t = p.querySelector('.network-text');
+          if (t) t.textContent = 'Online';
+          p.title = 'Connection active — online';
+        } else {
+          p.classList.add('offline');
+          var t = p.querySelector('.network-text');
+          if (t) t.textContent = 'Offline';
+          p.title = 'Offline — reading from cached device storage';
+        }
+      }
+      window.addEventListener('online', syncNetworkPill);
+      window.addEventListener('offline', syncNetworkPill);
+      syncNetworkPill();
 
       // --- Fullscreen Dynamic Management ---
       var fullscreenBtn = document.getElementById('fullscreenBtn');

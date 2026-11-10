@@ -4643,11 +4643,25 @@ class UIController {
     const update = () => {
       const isOnline = navigator.onLine;
       if (bar) bar.classList.toggle('visible', !isOnline);
+      const pills = document.querySelectorAll('#networkPill, .network-pill');
+      pills.forEach(pill => {
+        if (isOnline) {
+          pill.classList.remove('offline');
+          const textEl = pill.querySelector('.network-text');
+          if (textEl) textEl.textContent = 'Online';
+          pill.setAttribute('title', 'Connection active — cloud features enabled');
+        } else {
+          pill.classList.add('offline');
+          const textEl = pill.querySelector('.network-text');
+          if (textEl) textEl.textContent = 'Offline';
+          pill.setAttribute('title', 'Offline — reading from cached device storage');
+        }
+      });
       Analytics.trackNetwork(isOnline);
     };
     window.addEventListener('online', update);
     window.addEventListener('offline', update);
-    if (bar) bar.classList.toggle('visible', !navigator.onLine);
+    update();
   }
 
   initInstallPrompt() {

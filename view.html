@@ -1555,6 +1555,10 @@
             </div>
 
             <div class="topbar-actions">
+                <div id="networkPill" class="network-pill" aria-live="polite" title="Connection active — online">
+                    <span class="network-dot"></span>
+                    <span class="network-text">Online</span>
+                </div>
                 <button class="topbar-btn icon-only" id="topbarThemeToggle" aria-label="Toggle theme"
                     title="Toggle theme (T)" type="button">
                     <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none"
@@ -1822,6 +1826,26 @@
             var pathCode = ((pathParts[1] === 'view' || pathParts[1] === 'course') && pathParts[2]) ? decodeURIComponent(pathParts[2]) : '';
             var rawCode = params.get('code') || params.get('course') || pathCode || decodeURIComponent(hash || '');
             var courseCode = rawCode.trim();
+
+            function syncNetworkPill() {
+                var p = document.getElementById('networkPill');
+                if (!p) return;
+                var isOnline = navigator.onLine;
+                if (isOnline) {
+                    p.classList.remove('offline');
+                    var t = p.querySelector('.network-text');
+                    if (t) t.textContent = 'Online';
+                    p.title = 'Connection active — online';
+                } else {
+                    p.classList.add('offline');
+                    var t = p.querySelector('.network-text');
+                    if (t) t.textContent = 'Offline';
+                    p.title = 'Offline — reading from cached device storage';
+                }
+            }
+            window.addEventListener('online', syncNetworkPill);
+            window.addEventListener('offline', syncNetworkPill);
+            syncNetworkPill();
 
             function isValidPdfUrl(rawUrl) {
                 if (!rawUrl || typeof rawUrl !== 'string') return false;
