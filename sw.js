@@ -1,4 +1,4 @@
-const CACHE = 'sgou-v159';
+const CACHE = 'sgou-v160';
 const SHELL = [
     './',
     './index.html',
@@ -28,7 +28,9 @@ const SHELL = [
     './pdfjs/pdf.min.js',
     './pdfjs/pdf.worker.min.js',
     './opensearch.xml',
-    './data/pyq_overrides.json'
+    './data/pyq_overrides.json',
+    './data/sgou_slm_data.json',
+    './data/sgou_questions_cleaned.json'
 ];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
