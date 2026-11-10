@@ -2641,7 +2641,52 @@ class UIController {
     this.initInstallPrompt();
     this.initMobileBottomNav();
     this.initContinueReadingShelf();
+    this.initOnboarding();
+    this.updateFavoritesCount();
     this.updateDownloadStats();
+  }
+
+  initOnboarding() {
+    const modal = $('onboardingModal');
+    if (!modal) return;
+
+    let hasOnboarded = false;
+    try {
+      hasOnboarded = !!localStorage.getItem('sgou-onboarded');
+    } catch (_) {}
+
+    if (!hasOnboarded) {
+      modal.style.display = 'flex';
+
+      const finishOnboarding = (level) => {
+        try {
+          localStorage.setItem('sgou-onboarded', 'true');
+        } catch (_) {}
+        modal.style.display = 'none';
+        if (level && level !== 'ALL') {
+          this.setLevel(level);
+        }
+      };
+
+      modal.addEventListener('click', (e) => {
+        const card = e.target.closest('[data-level]');
+        if (card) {
+          e.preventDefault();
+          const lvl = card.dataset.level;
+          finishOnboarding(lvl);
+        } else if (e.target.id === 'onboardingBackdrop') {
+          finishOnboarding('ALL');
+        }
+      });
+    }
+  }
+
+  updateFavoritesCount() {
+    const el = $('favoritesCount');
+    if (el) {
+      const pinned = Storage.getPinnedProgrammes();
+      el.textContent = pinned.length;
+    }
   }
 
   initContinueReadingShelf() {
@@ -2744,10 +2789,19 @@ class UIController {
 
   toggleFavoritesFilter() {
     this._filterFavoritesOnly = !this._filterFavoritesOnly;
+    const btn = $('filterFavoritesBtn');
+    if (btn) {
+      btn.classList.toggle('active', !!this._filterFavoritesOnly);
+      btn.setAttribute('aria-pressed', this._filterFavoritesOnly ? 'true' : 'false');
+    }
     const pinned = Storage.getPinnedProgrammes();
     if (this._filterFavoritesOnly && (!pinned || pinned.length === 0)) {
       this.toast('You have no pinned programmes yet. Tap the star icon on any card to favorite it.');
       this._filterFavoritesOnly = false;
+      if (btn) {
+        btn.classList.remove('active');
+        btn.setAttribute('aria-pressed', 'false');
+      }
       return;
     }
     this.applyFilters();
@@ -3056,7 +3110,11 @@ class UIController {
         results.innerHTML = '';
       }
       if (viewControls) viewControls.style.display = '';
-      const filteredProgrammes = Catalog.filter(this.activeLevel, this.activeType);
+      let filteredProgrammes = Catalog.filter(this.activeLevel, this.activeType);
+      if (this._filterFavoritesOnly) {
+        const pinnedList = Storage.getPinnedProgrammes();
+        filteredProgrammes = filteredProgrammes.filter(p => pinnedList.includes(p.programme_name));
+      }
       if (grid) {
         grid.style.display = '';
         this.renderProgrammes(filteredProgrammes, '', this.activeType);
@@ -5599,6 +5657,7 @@ class UIController {
         if (!card || !grid) return;
 
         const isNowPinned = Storage.togglePinProgramme(progName);
+        this.updateFavoritesCount();
         Analytics.event('pin_programme', {
           programme: progName,
           is_pinned: isNowPinned
@@ -5700,6 +5759,14 @@ class UIController {
           this.applyFilters();
           searchInput.focus();
         }
+        return;
+      }
+
+      // Favorites Filter Button
+      const favFilterBtn = e.target.closest('#filterFavoritesBtn');
+      if (favFilterBtn) {
+        e.preventDefault();
+        this.toggleFavoritesFilter();
         return;
       }
 

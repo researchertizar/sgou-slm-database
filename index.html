@@ -508,6 +508,13 @@
                         <button class="pill" data-level="FYUG" aria-pressed="false">FYUG <span class="pill-count">24</span></button>
                         <button class="pill" data-level="UG" aria-pressed="false">UG <span class="pill-count">2</span></button>
                         <button class="pill" data-level="PG" aria-pressed="false">PG <span class="pill-count">11</span></button>
+                        <button class="pill btn-favorites-filter" id="filterFavoritesBtn" type="button" aria-pressed="false" title="Show Pinned / Favorited Programmes">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>Favorites</span>
+                            <span class="pill-count" id="favoritesCount">0</span>
+                        </button>
                     </div>
                 </div>
                 <div class="toolbar-center">
@@ -1267,6 +1274,41 @@
                     <button class="link-force-update" id="btnForceUpdate" type="button">Clear cache &amp;
                         reload</button>
                 </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ FIRST-VISIT ONBOARDING MODAL (H-06) ============ -->
+    <div class="modal" id="onboardingModal" role="dialog" aria-modal="true" aria-labelledby="onboardingTitle" style="display:none">
+        <div class="modal-backdrop" id="onboardingBackdrop"></div>
+        <div class="modal-dialog onboarding-dialog">
+            <div class="modal-header">
+                <div class="modal-header-main">
+                    <h2 class="modal-title" id="onboardingTitle">Welcome to SGOU Database</h2>
+                    <p class="modal-subtitle">Select your degree to focus your textbook and question paper catalog.</p>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="onboarding-grid">
+                    <button class="onboarding-card" type="button" data-level="FYUG">
+                        <span class="onboarding-card-badge">4-Year</span>
+                        <h3 class="onboarding-card-title">FYUG Degree</h3>
+                        <p class="onboarding-card-desc">Four Year Undergraduate Programmes (Semesters 1&ndash;8)</p>
+                    </button>
+                    <button class="onboarding-card" type="button" data-level="UG">
+                        <span class="onboarding-card-badge">3-Year</span>
+                        <h3 class="onboarding-card-title">UG Degree</h3>
+                        <p class="onboarding-card-desc">Bachelor Programmes: BA, BCom, BBA, BCA (Semesters 1&ndash;6)</p>
+                    </button>
+                    <button class="onboarding-card" type="button" data-level="PG">
+                        <span class="onboarding-card-badge">2-Year</span>
+                        <h3 class="onboarding-card-title">PG Degree</h3>
+                        <p class="onboarding-card-desc">Master Programmes: MA, MCom, MSW (Semesters 1&ndash;4)</p>
+                    </button>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-modal-secondary full-width" id="onboardingBrowseAllBtn" type="button" data-level="ALL">Browse Everything (All Degrees)</button>
             </div>
         </div>
     </div>
