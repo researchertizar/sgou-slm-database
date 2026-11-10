@@ -1317,19 +1317,25 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
 
         res.writeHead(upstreamRes.statusCode || 200, headers);
         upstreamRes.pipe(res);
+
+        upstreamRes.on('error', (err) => {
+          if (!res.destroyed) res.destroy(err);
+        });
       });
 
       upstreamReq.on('error', err => {
         if (!res.headersSent) {
           res.writeHead(502, { 'Content-Type': 'application/json' });
           res.end(JSON.stringify({ error: 'Upstream fetch failed', message: err.message }));
-        } else {
+        } else if (!res.destroyed) {
           res.destroy();
         }
       });
 
-      req.on('close', () => {
-        upstreamReq.destroy();
+      res.on('close', () => {
+        if (!res.writableEnded) {
+          upstreamReq.destroy();
+        }
       });
       return;
     } catch (err) {

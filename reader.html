@@ -332,10 +332,16 @@
       to { opacity: 1; }
     }
 
-        .pdf-page-wrap canvas {
+    .pdf-page-wrap canvas {
       display: block;
       width: 100%;
       height: 100%;
+      background: #ffffff;
+    }
+
+    html[data-theme="dark"] .pdf-page-wrap canvas,
+    #viewerContainer.filter-dark .pdf-page-wrap canvas {
+      background: #141210;
     }
 
     .page-placeholder {
@@ -2186,6 +2192,9 @@
             }
 
             var ctx = canvas.getContext('2d', { alpha: false, willReadFrequently: true });
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark' || (document.getElementById('viewerContainer') && document.getElementById('viewerContainer').classList.contains('filter-dark'));
+            ctx.fillStyle = isDark ? '#141210' : '#ffffff';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
             var renderTask = page.render({
               canvasContext: ctx,
               viewport: viewport,
@@ -2235,6 +2244,9 @@
             }
 
             var ctx = newCanvas.getContext('2d', { alpha: false, willReadFrequently: true });
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark' || (document.getElementById('viewerContainer') && document.getElementById('viewerContainer').classList.contains('filter-dark'));
+            ctx.fillStyle = isDark ? '#141210' : '#ffffff';
+            ctx.fillRect(0, 0, newCanvas.width, newCanvas.height);
             var renderTask = page.render({
               canvasContext: ctx,
               viewport: viewport,
@@ -2981,7 +2993,7 @@
               submitBtn.classList.remove('submitting');
               submitBtn.classList.add('success');
             }
-            if (submitText) submitText.textContent = 'Report Submitted ✓';
+            if (submitText) submitText.textContent = 'Report Submitted';
             showToast('Thank you! Document issue reported for inspection.');
 
             setTimeout(function () {
@@ -3301,7 +3313,7 @@
               var sel = window.getSelection();
               var text = sel ? sel.toString().trim() : activeSelectionText;
               if (!text) return;
-              await copyTextToClipboard(text, '✓ Copied to clipboard');
+              await copyTextToClipboard(text, 'Copied to clipboard');
               if (selectionPill) selectionPill.style.display = 'none';
             };
           }
@@ -3317,7 +3329,7 @@
               var doc = (docName && docName !== 'Document') ? docName : 'SGOU Course SLM';
               var code = courseCode ? ' (' + courseCode + ')' : '';
               var citation = '"' + clean + '"\n\n— ' + doc + code + ', Page ' + (activeSelectionPage || currentPage);
-              await copyTextToClipboard(citation, '✓ Citation copied with source');
+              await copyTextToClipboard(citation, 'Citation copied with source');
               if (selectionPill) selectionPill.style.display = 'none';
             };
           }
@@ -3442,7 +3454,7 @@
             document.execCommand('copy');
             document.body.removeChild(ta);
           }
-          showToast(successMsg || '✓ Copied to clipboard', 'success');
+          showToast(successMsg || 'Copied to clipboard', 'success');
           return true;
         } catch (err) {
           console.warn('Clipboard write failed:', err);
@@ -3459,7 +3471,7 @@
           var sel = window.getSelection();
           var text = sel ? sel.toString().trim() : activeSelectionText;
           if (!text) return;
-          await copyTextToClipboard(text, '✓ Copied to clipboard');
+          await copyTextToClipboard(text, 'Copied to clipboard');
           if (selectionPill) selectionPill.style.display = 'none';
         });
       }
@@ -3478,7 +3490,7 @@
           var code = courseCode ? ' (' + courseCode + ')' : '';
           var citation = '"' + clean + '"\n\n— ' + doc + code + ', Page ' + (activeSelectionPage || currentPage);
 
-          await copyTextToClipboard(citation, '✓ Citation copied with source');
+          await copyTextToClipboard(citation, 'Citation copied with source');
           if (selectionPill) selectionPill.style.display = 'none';
         });
       }
@@ -3514,7 +3526,7 @@
         if ((e.ctrlKey || e.metaKey) && (e.key === 'c' || e.key === 'C')) {
           var sel = window.getSelection();
           if (sel && !sel.isCollapsed && sel.toString().trim()) {
-            showToast('✓ Copied to clipboard', 'success');
+            showToast('Copied to clipboard', 'success');
             if (selectionPill) {
               setTimeout(function () {
                 selectionPill.style.display = 'none';

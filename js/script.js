@@ -2643,13 +2643,13 @@ class UIController {
     } catch (_) {}
 
     if (!hasOnboarded) {
-      modal.style.display = 'flex';
+      modal.classList.add('visible');
 
       const finishOnboarding = (level) => {
         try {
           localStorage.setItem('sgou-onboarded', 'true');
         } catch (_) {}
-        modal.style.display = 'none';
+        modal.classList.remove('visible');
         if (level && level !== 'ALL') {
           this.activeLevel = level;
           document.querySelectorAll('#filters .pill').forEach(p => {
@@ -2663,13 +2663,15 @@ class UIController {
       };
 
       modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          finishOnboarding('ALL');
+          return;
+        }
         const card = e.target.closest('[data-level]');
         if (card) {
           e.preventDefault();
           const lvl = card.dataset.level;
           finishOnboarding(lvl);
-        } else if (e.target.id === 'onboardingBackdrop') {
-          finishOnboarding('ALL');
         }
       });
     }
@@ -2753,20 +2755,43 @@ class UIController {
       if (!btn) return;
       const tab = btn.dataset.tab;
 
-      nav.querySelectorAll('.mobile-nav-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
+      // If viewer panel is open, dismiss it gracefully
+      const viewerPanel = $('viewerPanel');
+      if (viewerPanel && viewerPanel.classList.contains('visible')) {
+        this.hideViewerPanel(true);
+      }
 
       if (tab === 'browse') {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        nav.querySelectorAll('.mobile-nav-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        if (this._filterFavoritesOnly) {
+          this._filterFavoritesOnly = false;
+          const favFilterBtn = $('filterFavoritesBtn');
+          if (favFilterBtn) {
+            favFilterBtn.classList.remove('active');
+            favFilterBtn.setAttribute('aria-pressed', 'false');
+          }
+        }
+
         const searchInput = $('searchInput');
         if (searchInput && searchInput.value) {
           searchInput.value = '';
           this.filters.query = '';
-          this.executeSearch();
         }
+
+        const tbLeft = document.querySelector('.toolbar-left');
+        if (tbLeft) {
+          try { tbLeft.scrollTo({ left: 0, behavior: 'smooth' }); } catch (_) { tbLeft.scrollLeft = 0; }
+        }
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        this.executeSearch();
       } else if (tab === 'recent') {
         const shelf = $('continueReadingShelf');
         if (shelf && shelf.style.display !== 'none') {
+          nav.querySelectorAll('.mobile-nav-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
           shelf.scrollIntoView({ behavior: 'smooth', block: 'start' });
         } else {
           this.showToast('No recent reading history found yet');
@@ -2804,8 +2829,16 @@ class UIController {
         btn.classList.remove('active');
         btn.setAttribute('aria-pressed', 'false');
       }
-      return;
     }
+
+    // Sync mobile bottom nav buttons
+    const mobFavBtn = document.querySelector('.mobile-nav-btn[data-tab="favorites"]');
+    const mobBrowseBtn = document.querySelector('.mobile-nav-btn[data-tab="browse"]');
+    if (mobFavBtn && mobBrowseBtn) {
+      mobFavBtn.classList.toggle('active', !!this._filterFavoritesOnly);
+      mobBrowseBtn.classList.toggle('active', !this._filterFavoritesOnly);
+    }
+
     this.executeSearch();
   }
 
@@ -3403,7 +3436,7 @@ class UIController {
                           </div>
                           ${py.override ? `
                             <div class="pyq-override-notice">
-                              <span class="pyq-notice-icon">⚠️</span>
+                              <span class="pyq-notice-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
                               <div class="pyq-notice-body">
                                 <span class="pyq-notice-text"><strong>University Portal Error:</strong> ${esc(py.override.reason)}</span>
                                 ${py.override.recommendation ? `<span class="pyq-notice-hint">${esc(py.override.recommendation)}</span>` : ''}
@@ -3450,7 +3483,7 @@ class UIController {
                         </div>
                         ${py.override ? `
                           <div class="pyq-override-notice">
-                            <span class="pyq-notice-icon">⚠️</span>
+                            <span class="pyq-notice-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
                             <div class="pyq-notice-body">
                               <span class="pyq-notice-text"><strong>University Portal Error:</strong> ${esc(py.override.reason)}</span>
                               ${py.override.recommendation ? `<span class="pyq-notice-hint">${esc(py.override.recommendation)}</span>` : ''}
@@ -3599,7 +3632,7 @@ class UIController {
                               </div>
                               ${py.override ? `
                                 <div class="pyq-override-notice">
-                                  <span class="pyq-notice-icon">⚠️</span>
+                                  <span class="pyq-notice-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
                                   <div class="pyq-notice-body">
                                     <span class="pyq-notice-text"><strong>University Portal Error:</strong> ${esc(py.override.reason)}</span>
                                     ${py.override.recommendation ? `<span class="pyq-notice-hint">${esc(py.override.recommendation)}</span>` : ''}
@@ -3649,7 +3682,7 @@ class UIController {
                       </div>
                       ${py.override ? `
                         <div class="pyq-override-notice">
-                          <span class="pyq-notice-icon">⚠️</span>
+                          <span class="pyq-notice-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
                           <div class="pyq-notice-body">
                             <span class="pyq-notice-text"><strong>University Portal Error:</strong> ${esc(py.override.reason)}</span>
                             ${py.override.recommendation ? `<span class="pyq-notice-hint">${esc(py.override.recommendation)}</span>` : ''}
@@ -5681,7 +5714,7 @@ class UIController {
           programme: progName,
           is_pinned: isNowPinned
         });
-        this.showToast(isNowPinned ? `★ Pinned ${formatProgName(progName)} to top` : `Unpinned ${formatProgName(progName)}`);
+        this.showToast(isNowPinned ? `Pinned ${formatProgName(progName)} to top` : `Unpinned ${formatProgName(progName)}`);
 
         // Update star state and card styling immediately
         const svg = pinBtn.querySelector('svg');

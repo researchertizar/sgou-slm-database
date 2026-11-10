@@ -2532,21 +2532,65 @@ footer {
    =========================== */
 @media (max-width: 639px) {
   header {
-    padding: 12px 0 10px;
+    padding: 10px 0 8px;
+    overflow-x: hidden;
   }
 
   .header-inner {
-    padding: 0 16px;
+    padding: 0 12px;
+    gap: 8px;
   }
 
   header h1 {
-    font-size: 1.25rem;
-    gap: .5rem;
+    font-size: 1.15rem;
+    gap: .45rem;
+    min-width: 0;
+  }
+
+  header h1 .title-group {
+    font-size: 0.95rem;
+    line-height: 1.15;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .logo {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  .action-island {
+    gap: 4px;
+    padding: 2px 5px;
+    flex-shrink: 0;
+  }
+
+  .network-pill {
+    padding: 4px 6px;
+    min-width: 0;
+  }
+
+  .network-pill .network-text {
+    display: none;
+  }
+
+  /* Support button is already permanently present in the mobile bottom navigation bar */
+  #headerSupportBtn {
+    display: none !important;
+  }
+
+  .header-action-btn,
+  .theme-toggle {
     width: 32px;
     height: 32px;
+  }
+
+  .header-action-btn svg,
+  .theme-toggle svg {
+    width: 15px;
+    height: 15px;
   }
 
   /* Sticky controls - stable height, no layout thrashing or scroll jitter */
@@ -2633,7 +2677,10 @@ footer {
     min-width: 0;
     overflow-x: auto;
     scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
     flex-wrap: nowrap;
+    padding-bottom: 2px;
   }
 
   .toolbar-left::-webkit-scrollbar {
@@ -2642,6 +2689,7 @@ footer {
 
   .filters {
     flex-wrap: nowrap;
+    gap: 6px;
   }
 
   .toolbar-center {
@@ -2651,6 +2699,11 @@ footer {
   .toolbar-right {
     margin-left: auto;
     flex-shrink: 0;
+  }
+
+  /* Hide Keyboard Shortcuts toggle on mobile touchscreen devices (keyboard-only utility) */
+  #shortcutsBtn {
+    display: none !important;
   }
 
   .pill {
@@ -2846,7 +2899,21 @@ body.viewer-panel-open {
 /* Ensure ambient floating widgets don't overlay the PDF reader on mobile */
 .viewer-panel-open #installBanner,
 .viewer-panel-open .install-banner,
-.viewer-panel-open .back-to-top {
+.viewer-panel-open .back-to-top,
+.viewer-panel-open .mobile-bottom-nav,
+html.viewer-panel-open .mobile-bottom-nav,
+body.viewer-panel-open .mobile-bottom-nav {
+  display: none !important;
+}
+
+html.viewer-panel-open body,
+body.viewer-panel-open {
+  padding-bottom: 0 !important;
+}
+
+/* Ensure back-to-top button hides when any modal backdrop is visible */
+body:has(.modal-backdrop.visible) .back-to-top,
+body:has(.support-modal-backdrop.visible) .back-to-top {
   display: none !important;
 }
 
@@ -5770,12 +5837,12 @@ kbd {
  * Onboarding & Favorites Filter (H-06 & H-07)
  * ============================================================================ */
 .onboarding-dialog {
-  max-width: 540px;
-  width: 90%;
+  max-width: 520px;
+  width: 92%;
   background: var(--surface, #ffffff);
-  border-radius: var(--radius-lg, 16px);
-  padding: 1.5rem;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-lg, 18px);
+  padding: 1.75rem;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.25);
   margin: auto;
 }
 
@@ -5787,7 +5854,7 @@ kbd {
 .onboarding-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.75rem;
+  gap: 0.85rem;
   margin: 1.25rem 0;
 }
 
@@ -5795,10 +5862,10 @@ kbd {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 1rem 1.15rem;
+  padding: 1.1rem 1.25rem;
   background: var(--bg, #f8fafc);
   border: 1.5px solid var(--border-color, #e2e8f0);
-  border-radius: var(--radius-md, 10px);
+  border-radius: var(--radius-md, 12px);
   text-align: left;
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
