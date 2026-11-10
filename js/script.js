@@ -2545,7 +2545,56 @@ class UIController {
     this.initBackToTop();
     this.initOfflineDetection();
     this.initInstallPrompt();
+    this.initMobileBottomNav();
     this.updateDownloadStats();
+  }
+
+  initMobileBottomNav() {
+    const nav = $('mobileBottomNav');
+    if (!nav) return;
+
+    nav.addEventListener('click', (e) => {
+      const btn = e.target.closest('.mobile-nav-btn');
+      if (!btn) return;
+      const tab = btn.dataset.tab;
+
+      nav.querySelectorAll('.mobile-nav-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      if (tab === 'browse') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        const searchInput = $('searchInput');
+        if (searchInput && searchInput.value) {
+          searchInput.value = '';
+          this.filters.query = '';
+          this.applyFilters();
+        }
+      } else if (tab === 'recent') {
+        const shelf = $('continueReadingShelf');
+        if (shelf && shelf.style.display !== 'none') {
+          shelf.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          this.toast('No recent reading history found yet');
+        }
+      } else if (tab === 'favorites') {
+        this.toggleFavoritesFilter();
+      } else if (tab === 'support') {
+        if (window.SupportModal && typeof window.SupportModal.open === 'function') {
+          window.SupportModal.open();
+        }
+      }
+    });
+  }
+
+  toggleFavoritesFilter() {
+    this._filterFavoritesOnly = !this._filterFavoritesOnly;
+    const pinned = Storage.getPinnedProgrammes();
+    if (this._filterFavoritesOnly && (!pinned || pinned.length === 0)) {
+      this.toast('You have no pinned programmes yet. Tap the star icon on any card to favorite it.');
+      this._filterFavoritesOnly = false;
+      return;
+    }
+    this.applyFilters();
   }
 
   initSwitcher() {
