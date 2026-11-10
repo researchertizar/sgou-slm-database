@@ -2546,7 +2546,69 @@ class UIController {
     this.initOfflineDetection();
     this.initInstallPrompt();
     this.initMobileBottomNav();
+    this.initContinueReadingShelf();
     this.updateDownloadStats();
+  }
+
+  initContinueReadingShelf() {
+    const shelf = $('continueReadingShelf');
+    const container = $('recentCardsContainer');
+    const dismissBtn = $('dismissRecentShelfBtn');
+    if (!shelf || !container) return;
+
+    if (dismissBtn) {
+      dismissBtn.addEventListener('click', () => {
+        shelf.style.display = 'none';
+        sessionStorage.setItem('sgou_dismiss_shelf', 'true');
+      });
+    }
+
+    if (sessionStorage.getItem('sgou_dismiss_shelf') === 'true') {
+      shelf.style.display = 'none';
+      return;
+    }
+
+    this.renderContinueReading();
+  }
+
+  renderContinueReading() {
+    const shelf = $('continueReadingShelf');
+    const container = $('recentCardsContainer');
+    if (!shelf || !container) return;
+
+    let reads = [];
+    try {
+      reads = JSON.parse(localStorage.getItem('sgou-recent-reads') || '[]');
+      if (!Array.isArray(reads)) reads = [];
+    } catch (_) {
+      reads = [];
+    }
+
+    if (!reads.length) {
+      shelf.style.display = 'none';
+      return;
+    }
+
+    shelf.style.display = 'block';
+    container.innerHTML = reads.slice(0, 3).map((r) => {
+      const page = Math.max(1, parseInt(r.page, 10) || 1);
+      const total = Math.max(1, parseInt(r.totalPages, 10) || 1);
+      const pct = Math.min(100, Math.round((page / total) * 100));
+      const readUrl = `reader.html?file=${encodeURIComponent(r.url)}&code=${encodeURIComponent(r.courseCode || '')}&title=${encodeURIComponent(r.title || '')}&page=${page}`;
+
+      return `
+        <a href="${ea(readUrl)}" class="shelf-card" aria-label="Resume reading ${ea(r.title)}">
+          <div class="shelf-card-title">${esc(r.title)}</div>
+          <div class="shelf-card-meta">
+            <span>${r.courseCode ? esc(r.courseCode) + ' &middot; ' : ''}Page ${page} of ${total}</span>
+            <span>${pct}% complete</span>
+          </div>
+          <div class="shelf-progress" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100">
+            <div class="reading-progress-fill" style="width: ${pct}%"></div>
+          </div>
+        </a>
+      `;
+    }).join('');
   }
 
   initMobileBottomNav() {

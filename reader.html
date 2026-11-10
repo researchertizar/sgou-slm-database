@@ -1803,6 +1803,8 @@
         totalPages = pdfDoc.numPages;
         pageCountEl.textContent = totalPages;
 
+        saveReadingProgress(currentPage, totalPages);
+
         // Compute initial scale to fit container width cleanly
         var firstPage = await pdfDoc.getPage(1);
         var unscaledViewport = firstPage.getViewport({ scale: 1 });
@@ -1862,6 +1864,38 @@
         // Render active page and adjacent page sequentially on initial load
         queuePageRender(1, true);
         if (totalPages >= 2) queuePageRender(2, false);
+      }
+
+      function saveReadingProgress(pageNum, total) {
+        try {
+          var rawUrl = pdfUrl;
+          if (!rawUrl) return;
+          var urlParams = new URLSearchParams(window.location.search);
+          var title = docName || urlParams.get('title') || courseCode || 'Document';
+          var code = courseCode || urlParams.get('code') || '';
+          var prog = urlParams.get('prog') || '';
+
+          var key = 'sgou-recent-reads';
+          var reads = [];
+          try {
+            reads = JSON.parse(localStorage.getItem(key) || '[]');
+            if (!Array.isArray(reads)) reads = [];
+          } catch (_) { reads = []; }
+
+          reads = reads.filter(function(r) { return r.url !== rawUrl; });
+          reads.unshift({
+            url: rawUrl,
+            title: title,
+            courseCode: code,
+            prog: prog,
+            page: pageNum || 1,
+            totalPages: total || totalPages || 1,
+            updatedAt: Date.now()
+          });
+
+          if (reads.length > 8) reads = reads.slice(0, 8);
+          localStorage.setItem(key, JSON.stringify(reads));
+        } catch (_) {}
       }
 
       var zoomPresetBtn = document.getElementById('zoomPresetBtn');
@@ -2339,6 +2373,7 @@
           currentPage = activeNum;
           pageNumEl.textContent = currentPage;
           checkReadingMilestones(currentPage);
+          saveReadingProgress(currentPage, totalPages);
           if (window.AiCompanion && typeof window.AiCompanion.setContext === 'function') {
             var estimatedUnit = Math.max(1, Math.ceil(currentPage / 18));
             window.AiCompanion.setContext(courseCode, docName || courseCode, currentPage, estimatedUnit);
