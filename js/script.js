@@ -926,10 +926,15 @@ class CatalogService {
 
     const idx = [];
     this.programmes.forEach(progRecord => {
+      const progAcrs = AcademicQueryParser.getDegreeAcronyms(progRecord.programme_name);
+
       progRecord.semesters.forEach(sem => {
+        const semSyn = AcademicQueryParser.getSemSynonyms(sem.semester);
+
         // 1. Index SLM courses
         sem.courses.forEach(course => {
           if (!course.code) return;
+          const codeVariants = AcademicQueryParser.normalizeCode(course.code).join(' ');
 
           idx.push({
             type: 'SLM',
@@ -939,7 +944,7 @@ class CatalogService {
             progName: progRecord.programme_name,
             level: progRecord.level,
             semName: sem.semester,
-            tokens: `${course.code} ${course.name} ${progRecord.programme_name} ${progRecord.level} ${sem.semester} slm textbook book material`.toLowerCase()
+            tokens: `${course.code} ${codeVariants} ${course.name} ${progRecord.programme_name} ${progAcrs} ${progRecord.level} ${sem.semester} ${semSyn} slm textbook book material text`.toLowerCase()
           });
 
           // 2. Index associated PYQs
@@ -955,13 +960,14 @@ class CatalogService {
               progName: progRecord.programme_name,
               level: progRecord.level,
               semName: sem.semester,
-              tokens: `${course.code} ${py.clean_name} ${py.subject_name} ${py.exam_date} ${py.admission_batch} ${progRecord.programme_name} ${progRecord.level} ${sem.semester} pyq previous question paper exam`.toLowerCase()
+              tokens: `${course.code} ${codeVariants} ${py.clean_name} ${py.subject_name} ${py.exam_date} ${py.admission_batch} ${progRecord.programme_name} ${progAcrs} ${progRecord.level} ${sem.semester} ${semSyn} pyq previous question paper exam questions`.toLowerCase()
             });
           });
         });
 
         // 3. Index Semester General PYQs
         sem.generalPyqs.forEach(py => {
+          const codeVariants = AcademicQueryParser.normalizeCode(py.code || '').join(' ');
           idx.push({
             type: 'PYQ',
             code: py.code || '',
@@ -973,7 +979,7 @@ class CatalogService {
             progName: progRecord.programme_name,
             level: progRecord.level,
             semName: sem.semester,
-            tokens: `${py.code} ${py.clean_name} ${py.subject_name} ${py.exam_date} ${py.admission_batch} ${progRecord.programme_name} ${progRecord.level} ${sem.semester} pyq previous question paper exam`.toLowerCase()
+            tokens: `${py.code} ${codeVariants} ${py.clean_name} ${py.subject_name} ${py.exam_date} ${py.admission_batch} ${progRecord.programme_name} ${progAcrs} ${progRecord.level} ${sem.semester} ${semSyn} pyq previous question paper exam questions`.toLowerCase()
           });
         });
 
@@ -991,7 +997,7 @@ class CatalogService {
             progName: progRecord.programme_name,
             level: progRecord.level,
             semName: sem.semester,
-            tokens: `${asgn.title} ${asgn.clean_title} ${asgn.admission_batch} ${asgn.academic_year} ${progRecord.programme_name} ${progRecord.level} ${sem.semester} assignment booklet cia continuous assessment questions`.toLowerCase()
+            tokens: `${asgn.title} ${asgn.clean_title} ${asgn.admission_batch} ${asgn.academic_year} ${progRecord.programme_name} ${progAcrs} ${progRecord.level} ${sem.semester} ${semSyn} assignment booklet cia continuous assessment questions question`.toLowerCase()
           });
         });
       });
@@ -1052,6 +1058,94 @@ class CatalogService {
 const Catalog = new CatalogService();
 
 // ============================================================================
+//  4.5 ACADEMIC QUERY PARSER (Course Code Typos, Natural Language & Acronyms)
+// ============================================================================
+
+class AcademicQueryParser {
+  static normalizeCode(code) {
+    if (!code) return [];
+    const clean = code.toUpperCase().trim();
+    const variants = [clean.toLowerCase()];
+
+    if (clean.startsWith('SG')) {
+      variants.push(clean.slice(2).toLowerCase());
+    }
+
+    const match = clean.match(/^([SGBM]{1,3})?([BM])(\d{2})([A-Z]{2})(\d{2,3})([A-Z]{2})?$/);
+    if (match) {
+      const [_, sg, level, year, dept, num, type] = match;
+      variants.push((level + dept + num + (type || '')).toLowerCase());
+      variants.push((level + '2' + dept + num + (type || '')).toLowerCase());
+      variants.push((level + '22' + dept + num + (type || '')).toLowerCase());
+      variants.push((level + '23' + dept + num + (type || '')).toLowerCase());
+      variants.push((level + '24' + dept + num + (type || '')).toLowerCase());
+      variants.push((level + '26' + dept).toLowerCase());
+      variants.push((dept + year).toLowerCase());
+      variants.push((year + dept).toLowerCase());
+      variants.push((dept + num).toLowerCase());
+      if (type) {
+        variants.push((level + year + dept + type).toLowerCase());
+        variants.push((level + year + dept + '03' + type).toLowerCase());
+        variants.push((level + dept + type).toLowerCase());
+      }
+    }
+    return [...new Set(variants)];
+  }
+
+  static getDegreeAcronyms(progName) {
+    const p = (progName || '').toLowerCase();
+    const acrs = [];
+    if (p.includes('business administration')) acrs.push('bba');
+    if (p.includes('bachelor of commerce')) acrs.push('bcom');
+    if (p.includes('bachelor of computer applications')) acrs.push('bca');
+    if (p.includes('bachelor of arts')) acrs.push('ba');
+    if (p.includes('master of arts')) acrs.push('ma');
+    if (p.includes('master of commerce')) acrs.push('mcom');
+    if (p.includes('master of computer applications')) acrs.push('mca');
+    if (p.includes('master of business administration')) acrs.push('mba');
+    if (p.includes('social work')) acrs.push('msw');
+    return acrs.join(' ');
+  }
+
+  static getSemSynonyms(sem) {
+    const m = (sem || '').match(/S([1-6])/i);
+    if (!m) return '';
+    const num = m[1];
+    const words = ['', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth'];
+    const ords = ['', '1st', '2nd', '3rd', '4th', '5th', '6th'];
+    return `s${num} sem${num} semester${num} ${words[num]} ${ords[num]} ${words[num]} semester ${ords[num]} sem`;
+  }
+
+  static parse(query) {
+    let q = (query || '').toLowerCase().trim();
+    if (!q) return '';
+
+    // Typo corrections & slang mappings
+    q = q.replace(/semister/g, 'semester');
+    q = q.replace(/assignmnet/g, 'assignment');
+    q = q.replace(/\btext\b/g, 'slm');
+    q = q.replace(/\btextbook\b/g, 'slm');
+    q = q.replace(/\bquestion paper\b/g, 'pyq');
+    q = q.replace(/\bprevious question\b/g, 'pyq');
+
+    // Natural language ordinals
+    q = q.replace(/\bfirst\s+(?:sem|semester)\b/g, 's1');
+    q = q.replace(/\bsecond\s+(?:sem|semester)\b/g, 's2');
+    q = q.replace(/\bthird\s+(?:sem|semester)\b/g, 's3');
+    q = q.replace(/\bfourth\s+(?:sem|semester)\b/g, 's4');
+    q = q.replace(/\bfifth\s+(?:sem|semester)\b/g, 's5');
+    q = q.replace(/\bsixth\s+(?:sem|semester)\b/g, 's6');
+
+    // Numbered semester phrases like 'of2', 'of2nd sem', 'sem 2'
+    q = q.replace(/\b(?:of\s*|sem\s*)?([1-6])(?:st|nd|rd|th)?\s*sem(?:ester)?\b/g, (_, p1) => 's' + p1);
+    q = q.replace(/\bof\s*([1-6])\b/g, (_, p1) => 's' + p1);
+    q = q.replace(/\bof([1-6])(?:st|nd|rd|th)?\b/g, (_, p1) => 's' + p1);
+
+    return q;
+  }
+}
+
+// ============================================================================
 //  5. SEARCH ENGINE (S.O.L.I.D: Chunked Virtualization)
 // ============================================================================
 
@@ -1077,10 +1171,10 @@ class SearchEngine {
    * @returns {Array} Matching records
    */
   search(query, levelFilter = 'ALL', typeFilter = 'ALL') {
-    const q = (query || '').toLowerCase().trim();
-    if (!q && typeFilter === 'ALL' && levelFilter === 'ALL') return [];
+    const rawQ = (query || '').toLowerCase().trim();
+    if (!rawQ && typeFilter === 'ALL' && levelFilter === 'ALL') return [];
 
-    const cacheKey = `${q}::${levelFilter}::${typeFilter}`;
+    const cacheKey = `${rawQ}::${levelFilter}::${typeFilter}`;
     if (this._memoCache.has(cacheKey)) {
       this.currentMatches = this._memoCache.get(cacheKey);
       this.renderedCount = 0;
@@ -1092,35 +1186,40 @@ class SearchEngine {
       this.catalog.buildSearchIndex();
     }
 
-    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
-    const results = [];
-    const seenUrls = new Set();
+    const parsedQ = AcademicQueryParser.parse(rawQ);
+    const tokens = parsedQ ? parsedQ.split(/\s+/).filter(Boolean) : [];
 
-    for (let i = 0; i < this.catalog.searchIndex.length; i++) {
-      const item = this.catalog.searchIndex[i];
+    const executeFilter = (lvl) => {
+      const matched = [];
+      const seenUrls = new Set();
+      for (let i = 0; i < this.catalog.searchIndex.length; i++) {
+        const item = this.catalog.searchIndex[i];
+        if (lvl !== 'ALL' && item.level !== lvl) continue;
+        if (typeFilter !== 'ALL' && item.type !== typeFilter) continue;
 
-      // Level category check
-      if (levelFilter !== 'ALL' && item.level !== levelFilter) {
-        continue;
-      }
+        let matchesAll = true;
+        for (let j = 0; j < tokens.length; j++) {
+          if (!item.tokens.includes(tokens[j])) {
+            matchesAll = false;
+            break;
+          }
+        }
 
-      // Material type check
-      if (typeFilter !== 'ALL' && item.type !== typeFilter) {
-        continue;
-      }
-
-      // Search tokens check
-      let matchesAll = true;
-      for (let j = 0; j < tokens.length; j++) {
-        if (!item.tokens.includes(tokens[j])) {
-          matchesAll = false;
-          break;
+        if (matchesAll && !seenUrls.has(item.pdf_url)) {
+          seenUrls.add(item.pdf_url);
+          matched.push(item);
         }
       }
+      return matched;
+    };
 
-      if (matchesAll && !seenUrls.has(item.pdf_url)) {
-        seenUrls.add(item.pdf_url);
-        results.push(item);
+    let results = executeFilter(levelFilter);
+
+    // Cross-level acronym fallback: if zero results found under a specific level filter, fallback to ALL levels
+    if (results.length === 0 && levelFilter !== 'ALL' && tokens.length > 0) {
+      const fallbackResults = executeFilter('ALL');
+      if (fallbackResults.length > 0) {
+        results = fallbackResults;
       }
     }
 
@@ -3033,6 +3132,26 @@ class UIController {
     input.addEventListener('blur', () => {
       setTimeout(() => this.hideRecentSearches(), 200);
     });
+
+    const recent = $('recentSearches');
+    if (recent) {
+      recent.addEventListener('pointerdown', (e) => {
+        // Prevent search input from losing focus / blurring before tap/click can register
+        if (e.target.closest('.recent-pill, #clearRecentBtn')) {
+          e.preventDefault();
+        }
+      });
+    }
+
+    const searchResults = $('searchResults');
+    if (searchResults) {
+      searchResults.addEventListener('pointerdown', (e) => {
+        // Prevent search input from blurring and dropping mobile touch clicks
+        if (e.target.closest('.search-result-item, .search-result-code, .btn-view, .btn-download, .btn-share')) {
+          e.preventDefault();
+        }
+      });
+    }
 
     input.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') {
@@ -5509,10 +5628,20 @@ class UIController {
         return;
       }
 
-      // Viewer Download (Direct 1-Click Streaming)
+      // Viewer Download (Direct 1-Click Streaming with optimistic state)
       if (e.target.closest('#viewerPanelDownload')) {
+        const dlBtn = e.target.closest('#viewerPanelDownload');
+        if (dlBtn && dlBtn.classList.contains('is-downloading')) return;
         const panel = $('viewerPanel');
         if (panel?._data) {
+          if (dlBtn) {
+            dlBtn.classList.add('is-downloading');
+            dlBtn.setAttribute('aria-busy', 'true');
+            setTimeout(() => {
+              dlBtn.classList.remove('is-downloading');
+              dlBtn.removeAttribute('aria-busy');
+            }, 3000);
+          }
           Downloader.startDirectDownload(panel._data);
         }
         return;
@@ -5688,6 +5817,16 @@ class UIController {
           Router.navigate(`/?${vParams.toString()}`);
         }
         return;
+      }
+
+      // Search Result Item Card Body Tap: Forward tap to in-card .btn-view
+      const searchItem = e.target.closest('.search-result-item');
+      if (searchItem && !e.target.closest('.btn-download, .btn-share, .search-result-code, a, button')) {
+        const itemBtn = searchItem.querySelector('.btn-view');
+        if (itemBtn) {
+          itemBtn.click();
+          return;
+        }
       }
 
       // Hash Navigation

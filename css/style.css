@@ -1038,11 +1038,17 @@ main {
   align-items: center;
   gap: .85rem;
   box-shadow: var(--shadow-sm);
-  transition: border-color .2s, box-shadow .2s, background .3s;
+  transition: border-color .2s, box-shadow .2s, background .3s, transform .1s ease;
   will-change: opacity, transform;
   opacity: 0;
   transform: translateY(12px);
   contain: content;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.search-result-item:active {
+  transform: scale(0.985);
 }
 
 .search-result-item.animate-in {
@@ -1426,6 +1432,11 @@ main {
   background: var(--surface-hover);
 }
 
+.card-header:active {
+  transform: scale(0.985);
+  background: var(--surface-hover);
+}
+
 .card-header-main {
   min-width: 0;
   flex: 1;
@@ -1599,7 +1610,9 @@ main {
 .card-body {
   max-height: 0;
   overflow: hidden;
-  transition: max-height .4s var(--ease);
+  transition: max-height .32s cubic-bezier(0.16, 1, 0.3, 1);
+  content-visibility: auto;
+  contain-intrinsic-size: 0 450px;
 }
 
 /* Semester tabs */
@@ -1641,6 +1654,10 @@ main {
 
 .sem-tab:hover {
   color: var(--ink);
+}
+
+.sem-tab:active {
+  transform: scale(0.95);
 }
 
 .sem-tab.active {
@@ -3016,6 +3033,20 @@ body:has(.support-modal-backdrop.visible) .back-to-top {
 
 .vp-btn:active {
   transform: scale(.92);
+}
+
+.vp-btn.is-downloading {
+  pointer-events: none;
+  opacity: 0.75;
+}
+
+.vp-btn.is-downloading svg {
+  animation: vpDownloadSpin 0.75s linear infinite;
+}
+
+@keyframes vpDownloadSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 .vp-back {

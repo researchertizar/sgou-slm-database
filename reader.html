@@ -2048,7 +2048,7 @@
         renderDebounceTimer = setTimeout(function () {
           container.classList.remove('is-zooming-interactive');
           reRenderVisiblePages();
-        }, isInteractive ? 190 : 120);
+        }, 220);
       }
 
       function reRenderVisiblePages() {
@@ -2106,9 +2106,22 @@
         pageObserver = new IntersectionObserver(function (entries) {
           if (isTeleporting) return;
           entries.forEach(function (entry) {
+            var pageNum = parseInt(entry.target.dataset.page, 10);
             if (entry.isIntersecting) {
-              var pageNum = parseInt(entry.target.dataset.page, 10);
               queuePageRender(pageNum, Math.abs(pageNum - currentPage) <= 1);
+            } else if (Math.abs(pageNum - currentPage) > 2) {
+              // Reclaim GPU memory on memory-constrained devices (<= 4GB RAM)
+              var wrap = entry.target;
+              var oldCanvas = wrap.querySelector('canvas');
+              var oldText = wrap.querySelector('.textLayer');
+              if (oldCanvas) {
+                oldCanvas.width = 1;
+                oldCanvas.height = 1;
+                oldCanvas.remove();
+              }
+              if (oldText) oldText.remove();
+              wrap.classList.add('page-placeholder');
+              delete pageRenders[pageNum];
             }
           });
         }, {
@@ -2123,10 +2136,9 @@
       function getOptimalRasterScale(scale) {
         var dpr = window.devicePixelRatio || 1;
         var isMobile = (window.innerWidth <= 768) || ('ontouchstart' in window) || (typeof navigator !== 'undefined' && navigator.maxTouchPoints > 1);
-        // Low-memory device safeguard: cap density on devices with <= 3GB RAM to eliminate GPU canvas crashes
-        var isLowMem = typeof navigator !== 'undefined' && navigator.deviceMemory && navigator.deviceMemory <= 3;
-        var maxScale = isLowMem ? 1.0 : (isMobile ? 3.2 : 4.0);
-        var targetScale = Math.min(scale * Math.min(dpr, isLowMem ? 1.0 : 2.5), maxScale);
+        var memoryTier = (typeof navigator !== 'undefined' && navigator.deviceMemory) ? navigator.deviceMemory : 4;
+        var maxScale = memoryTier <= 2 ? 1.25 : (memoryTier <= 4 ? 1.5 : (isMobile ? 3.0 : 4.0));
+        var targetScale = Math.min(scale * Math.min(dpr, memoryTier <= 4 ? 1.5 : 2.5), maxScale);
         return Math.max(targetScale, 0.75);
       }
 
@@ -2469,12 +2481,11 @@
           toolbarHidden = false;
         }
 
-        // Disable double-click zoom on desktop mouse & when clicking text
+        // Disable double-click zoom on desktop mouse & when actively selecting text
         var isDesktop = (container.clientWidth || window.innerWidth) >= 840;
         var isMouse = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
-        var inTextLayer = e.target && e.target.closest && e.target.closest('.textLayer');
         var hasSelection = window.getSelection && window.getSelection().toString().trim().length > 0;
-        if (isDesktop || isMouse || inTextLayer || hasSelection) {
+        if (isDesktop || isMouse || hasSelection) {
           lastTapTime = 0;
           return;
         }
@@ -2616,7 +2627,7 @@
           clearTimeout(renderDebounceTimer);
           renderDebounceTimer = setTimeout(function () {
             reRenderVisiblePages();
-          }, 120);
+          }, 220);
         }
       }
 
