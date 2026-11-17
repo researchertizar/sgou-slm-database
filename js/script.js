@@ -1189,13 +1189,13 @@ class SearchEngine {
     const parsedQ = AcademicQueryParser.parse(rawQ);
     const tokens = parsedQ ? parsedQ.split(/\s+/).filter(Boolean) : [];
 
-    const executeFilter = (lvl) => {
+    const executeFilter = (lvl, typ) => {
       const matched = [];
       const seenUrls = new Set();
       for (let i = 0; i < this.catalog.searchIndex.length; i++) {
         const item = this.catalog.searchIndex[i];
         if (lvl !== 'ALL' && item.level !== lvl) continue;
-        if (typeFilter !== 'ALL' && item.type !== typeFilter) continue;
+        if (typ !== 'ALL' && item.type !== typ) continue;
 
         let matchesAll = true;
         for (let j = 0; j < tokens.length; j++) {
@@ -1213,11 +1213,11 @@ class SearchEngine {
       return matched;
     };
 
-    let results = executeFilter(levelFilter);
+    let results = executeFilter(levelFilter, typeFilter);
 
-    // Cross-level acronym fallback: if zero results found under a specific level filter, fallback to ALL levels
-    if (results.length === 0 && levelFilter !== 'ALL' && tokens.length > 0) {
-      const fallbackResults = executeFilter('ALL');
+    // Cross-level or cross-type fallback: if zero results found under active filters, fallback to ALL levels and/or ALL types
+    if (results.length === 0 && (levelFilter !== 'ALL' || typeFilter !== 'ALL') && tokens.length > 0) {
+      const fallbackResults = executeFilter('ALL', 'ALL');
       if (fallbackResults.length > 0) {
         results = fallbackResults;
       }
