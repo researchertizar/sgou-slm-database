@@ -7,7 +7,7 @@
     <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob:; frame-src 'self' https://d198y4z1gpgoxg.cloudfront.net https://docs.google.com https://drive.google.com blob:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://d198y4z1gpgoxg.cloudfront.net https://docs.google.com https://www.google-analytics.com https://*.google-analytics.com https://www.google.com https://*.google.com https://analytics.google.com https://*.workers.dev; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com;">
     <meta name="description"
-        content="Document Viewer — Preview, read, and download Sree Narayana Guru Open University (SGOU / SNGOU) SLM textbooks, previous year question papers (PYQs), and assignment booklets.">
+        content="Preview, read, and download official SGOU SLM textbooks, previous year question papers (PYQs), and assignment booklets offline.">
     <meta name="keywords"
         content="SGOU, SNGOU, Sree Narayana Guru Open University, SGOU SLM, SGOU PYQ, SGOU assignments, SGOU PDF viewer, Kerala Open University">
     <meta name="author" content="Ahayas">
@@ -70,7 +70,10 @@
           "isPartOf": {
             "@type": "WebSite",
             "name": "SGOU Academic Database",
-            "url": "https://sgou-slm-database.vercel.app/"
+            "url": "https://sgou-slm-database.vercel.app/",
+            "publisher": {
+              "@id": "https://sgou-slm-database.vercel.app/#organization"
+            }
           },
           "inLanguage": ["en-IN", "ml-IN"],
           "breadcrumb": {
@@ -92,15 +95,58 @@
           }
         },
         {
+          "@type": "Organization",
+          "@id": "https://sgou-slm-database.vercel.app/#organization",
+          "name": "SGOU Academic Database",
+          "legalName": "SGOU Academic Database",
+          "alternateName": [
+            "SGOU SLM Database",
+            "SNGOU Academic Database"
+          ],
+          "url": "https://sgou-slm-database.vercel.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://sgou-slm-database.vercel.app/#logo",
+            "url": "https://sgou-slm-database.vercel.app/assets/icons/icon-512.png",
+            "caption": "SGOU Academic Database Logo",
+            "width": 512,
+            "height": 512
+          },
+          "image": "https://sgou-slm-database.vercel.app/assets/images/og-image.png",
+          "description": "Free open-access digital academic database providing 1,300+ SLM textbooks, 1,040+ previous year question papers, and assignment booklets for SGOU students.",
+          "founder": {
+            "@type": "Person",
+            "name": "Ahayas",
+            "jobTitle": "Lead Engineer & Academic Curator",
+            "url": "https://sgou-slm-database.vercel.app/"
+          },
+          "sameAs": [
+            "https://github.com/researchertizar/sgou-slm-database",
+            "https://twitter.com/ahayas",
+            "https://sgou.ac.in"
+          ]
+        },
+        {
           "@type": "DigitalDocument",
           "@id": "https://sgou-slm-database.vercel.app/view#document",
           "name": "SGOU Course Academic Document",
           "encodingFormat": "application/pdf",
           "isAccessibleForFree": true,
           "publisher": {
-            "@type": "EducationalOrganization",
+            "@type": ["EducationalOrganization", "Organization"],
             "name": "Sree Narayana Guru Open University",
-            "url": "https://sgou.ac.in"
+            "legalName": "Sreenarayanaguru Open University",
+            "url": "https://sgou.ac.in",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://sgou-slm-database.vercel.app/assets/icons/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Sreenarayanaguru_Open_University",
+              "https://twitter.com/sgou_official"
+            ]
           }
         }
       ]
