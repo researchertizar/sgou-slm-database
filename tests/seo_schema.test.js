@@ -96,6 +96,8 @@ test('Zero-Emoji Compliance: SEO schema and metadata files contains zero emojis'
         path.join(ROOT_DIR, 'index.html'),
         path.join(ROOT_DIR, 'view.html'),
         path.join(ROOT_DIR, 'reader.html'),
+        path.join(ROOT_DIR, 'sw.js'),
+        path.join(ROOT_DIR, 'admin', 'dashboard.html'),
         __filename
     ];
     // Regex matching emoji characters
@@ -103,9 +105,22 @@ test('Zero-Emoji Compliance: SEO schema and metadata files contains zero emojis'
 
     for (const file of files) {
         const content = fs.readFileSync(file, 'utf-8');
-        // Check only the head section of HTML files for SEO tags
+        // Check head section for HTML, or full content for JS
         const headMatch = content.match(/<head[^>]*>([\s\S]*?)<\/head>/i);
         const textToCheck = headMatch ? headMatch[1] : content;
-        assert.ok(!emojiRegex.test(textToCheck), `${path.basename(file)} head section must not contain any emoji`);
+        assert.ok(!emojiRegex.test(textToCheck), `${path.basename(file)} must not contain any emoji`);
     }
+});
+
+test('Platform Upgrade & Intelligence Cockpit: v165 ServiceWorker and Advanced Analytics Integration', () => {
+    const swContent = fs.readFileSync(path.join(ROOT_DIR, 'sw.js'), 'utf-8');
+    assert.ok(swContent.includes("CACHE = 'sgou-v165'"), 'ServiceWorker must be upgraded to cache version sgou-v165');
+
+    const dashPath = path.join(ROOT_DIR, 'admin', 'dashboard.html');
+    const dashContent = fs.readFileSync(dashPath, 'utf-8');
+    assert.ok(dashContent.includes('hourlyStudyHeatmapContainer'), 'Dashboard must have 24-hour study intensity curve container');
+    assert.ok(dashContent.includes('degreeMarketShareContainer'), 'Dashboard must have degree market share breakdown container');
+    assert.ok(dashContent.includes('healthEdgeLatency'), 'Dashboard must have Edge latency indicator');
+    assert.ok(dashContent.includes('btnPeriod24h'), 'Dashboard must support 24h comparative period');
+    assert.ok(dashContent.includes('btnPeriod30d'), 'Dashboard must support 30d comparative period');
 });
