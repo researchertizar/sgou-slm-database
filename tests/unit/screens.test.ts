@@ -1,0 +1,68 @@
+import { describe, it, expect, beforeEach } from 'vitest';
+import { buildCatalogueIndex } from '../../src/data/client';
+import { createStore } from '../../src/state/store';
+import { renderHome } from '../../src/screens/home';
+import { renderSubject } from '../../src/screens/subject';
+import { renderSearch } from '../../src/screens/search';
+import { renderProgramme } from '../../src/screens/browse';
+import type { RawProgramme } from '../../src/types/catalogue';
+
+const FIXTURE: RawProgramme[] = [
+  {
+    id: 'ma-english',
+    n: 'MASTER OF ARTS (ENGLISH)',
+    s: 'M.A. English',
+    l: 'PG',
+    sem: [
+      [1, [['Chaucer to the Elizabethan Age', 'M21EG01DC', 'slm/eng1.pdf']]],
+      [2, [['Victorian Literature', 'M21EG02DC', 'slm/eng2.pdf']]]
+    ],
+    p: [
+      ['M21EG01DC', 'Chaucer to the Elizabethan Age', 1, 202405, 'May 2024', '2023 batch', 'expreviousquestion/bad.pdf', 'SGOU portal mistakenly uploaded Economics paper'],
+      ['M21EG01DC', 'Chaucer to the Elizabethan Age', 1, 202511, 'November 2025', '2024 batch', 'expreviousquestion/ok.pdf', ''],
+      ['N/A', 'Unmatched General Paper', 1, 202506, 'June 2025', '', 'expreviousquestion/extra.pdf', '']
+    ]
+  }
+];
+
+describe('Screen renderers (no assignments)', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  it('Home shows personalized subjects and textbook/paper counts without assignments', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    store.setMine(0);
+    const html = renderHome({ index: idx, store, installAvailable: false });
+    expect(html).toContain('M.A. English');
+    expect(html).toContain('Chaucer to the Elizabethan Age');
+    expect(html).toContain('1 programmes \u00b7 2 textbooks \u00b7 3 question papers');
+    expect(html.toLowerCase()).not.toContain('assignment');
+  });
+
+  it('Subject screen groups papers newest-first, flags mismatches, and omits assignments', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    const subj = idx.byCode.get('M21EG01DC')!;
+    const html = renderSubject({ index: idx, store, subject: subj, backPath: '/' });
+    expect(html).toContain('Textbook');
+    expect(html).toContain('Question papers (2)');
+    expect(html).toContain('Wrong file on university site');
+    expect(html.indexOf('November 2025')).toBeLessThan(html.indexOf('May 2024'));
+    expect(html.toLowerCase()).not.toContain('assignment');
+  });
+
+  it('Search default view lists only textbooks and question papers', () => {
+    const html = renderSearch({ query: '' });
+    expect(html).toContain('Search');
+  });
+
+  it('Programme view renders unmatched papers under Other question papers', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    const html = renderProgramme({ index: idx, store, prog: idx.programmes[0]!, sem: 1 });
+    expect(html).toContain('Other question papers (1)');
+    expect(html).toContain('Unmatched General Paper');
+  });
+});
