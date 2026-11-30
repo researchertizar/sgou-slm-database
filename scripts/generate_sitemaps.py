@@ -43,14 +43,14 @@ def generate_sitemaps():
                              attrib={"xmlns:image": "http://www.google.com/schemas/sitemap-image/1.1"})
 
     main_urls = [
-        {"loc": f"{BASE_URL}/", "priority": "1.0", "changefreq": "daily", "title": "SGOU Academic Database — SLM Textbooks, PYQs & Assignments"},
-        {"loc": f"{BASE_URL}/?type=slm", "priority": "0.9", "changefreq": "daily", "title": "SGOU Self-Learning Material (SLM) Textbooks"},
-        {"loc": f"{BASE_URL}/?type=pyq", "priority": "0.9", "changefreq": "daily", "title": "SGOU Previous Year Exam Question Papers (PYQ)"},
-        {"loc": f"{BASE_URL}/?type=assignment", "priority": "0.9", "changefreq": "daily", "title": "SGOU Continuous Assessment Assignment Booklets"},
-        {"loc": f"{BASE_URL}/?level=fyug", "priority": "0.9", "changefreq": "weekly", "title": "SGOU Four Year Undergraduate Programmes (FYUG)"},
-        {"loc": f"{BASE_URL}/?level=ug", "priority": "0.9", "changefreq": "weekly", "title": "SGOU Undergraduate Programmes (UG)"},
-        {"loc": f"{BASE_URL}/?level=pg", "priority": "0.9", "changefreq": "weekly", "title": "SGOU Postgraduate Programmes (PG)"},
-        {"loc": f"{BASE_URL}/view", "priority": "0.8", "changefreq": "weekly", "title": "SGOU Document Reader & PDF Viewer"},
+        {"loc": f"{BASE_URL}/", "priority": "1.0", "changefreq": "daily", "title": "SGOU Study — Textbooks & Question Papers"},
+        {"loc": f"{BASE_URL}/browse", "priority": "0.95", "changefreq": "weekly", "title": "Browse SGOU Programmes"},
+        {"loc": f"{BASE_URL}/search/book", "priority": "0.9", "changefreq": "daily", "title": "SGOU Self-Learning Material (SLM) Textbooks"},
+        {"loc": f"{BASE_URL}/search/paper", "priority": "0.9", "changefreq": "daily", "title": "SGOU Previous Year Exam Question Papers (PYQ)"},
+        {"loc": f"{BASE_URL}/browse?level=FYUG", "priority": "0.9", "changefreq": "weekly", "title": "SGOU Four Year Undergraduate Programmes (FYUG)"},
+        {"loc": f"{BASE_URL}/browse?level=UG", "priority": "0.9", "changefreq": "weekly", "title": "SGOU Undergraduate Programmes (UG)"},
+        {"loc": f"{BASE_URL}/browse?level=PG", "priority": "0.9", "changefreq": "weekly", "title": "SGOU Postgraduate Programmes (PG)"},
+        {"loc": f"{BASE_URL}/reader", "priority": "0.8", "changefreq": "weekly", "title": "SGOU Document Reader & PDF Viewer"},
         {"loc": f"{BASE_URL}/llms.txt", "priority": "0.7", "changefreq": "monthly", "title": "SGOU Academic Database AI Machine-Readable Index"},
     ]
 
@@ -116,12 +116,12 @@ def generate_sitemaps():
 
                 # Clean course deep link
                 url_el1 = ET.SubElement(urlset_courses, "url")
-                ET.SubElement(url_el1, "loc").text = f"{BASE_URL}/?course={code}"
+                ET.SubElement(url_el1, "loc").text = f"{BASE_URL}/course/{code}"
                 ET.SubElement(url_el1, "lastmod").text = TODAY
                 ET.SubElement(url_el1, "changefreq").text = "weekly"
                 ET.SubElement(url_el1, "priority").text = "0.75"
 
-                # Dedicated clean viewer link
+                # Legacy viewer deep link
                 url_el2 = ET.SubElement(urlset_courses, "url")
                 ET.SubElement(url_el2, "loc").text = f"{BASE_URL}/view/{code}"
                 ET.SubElement(url_el2, "lastmod").text = TODAY
