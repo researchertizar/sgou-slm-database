@@ -2,13 +2,12 @@
   "name": "sgou-study",
   "version": "2.0.0",
   "private": true,
-  "type": "module",
   "description": "SGOU Study — Offline-first PWA for Sree Narayana Guru Open University textbooks and previous year question papers",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "vitest run && node --test tests/*.test.js",
+    "test": "vitest run && python -m unittest tests.test_build_catalogue && node --test tests/dev_server_security.test.js tests/telemetry.test.js tests/seo_schema.test.js tests/csp_hardening.test.js",
     "test:unit": "vitest run",
     "test:e2e": "playwright test",
     "data:build": "python scripts/build_catalogue.py && python scripts/generate_sitemaps.py"
