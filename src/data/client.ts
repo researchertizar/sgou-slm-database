@@ -202,11 +202,13 @@ export function buildCatalogueIndex(raw: RawProgramme[]): CatalogueIndex {
       }
     ];
     subject.papers.forEach((p, idx) => {
+      const rawBatch = p.batch?.trim() || '';
+      const cleanBatch = rawBatch && rawBatch.toUpperCase() !== 'N/A' ? rawBatch : '';
       docs.push({
         spec: `c|${subject.key}|${idx + 1}`,
         kind: 'paper',
         title: `Question paper${p.session ? ` \u00b7 ${p.session}` : ''}`,
-        sub: p.batch || 'Batch not listed',
+        sub: cleanBatch || 'Batch not listed',
         session: p.session,
         url: fullUrl(p.path),
         bad: p.bad,

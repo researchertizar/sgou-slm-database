@@ -191,6 +191,10 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   const triggerAi = async (sel: string) => {
     const doc = docs[docIndex]!;
     const dockEl = isDesktop() ? (root.querySelector('#rAiDock') as HTMLElement) : null;
+    if (dockEl && !dockEl.hidden && !sel) {
+      dockEl.hidden = true;
+      return;
+    }
     const pageText = sel ? '' : (await controller?.getPageText(currentPage).catch(() => '')) || '';
     onOpenAi(doc, currentPage, sel, pageText, dockEl);
   };

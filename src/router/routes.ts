@@ -5,7 +5,7 @@ export type Route =
   | { name: 'home' }
   | { name: 'browse'; level?: Level | 'star' | '' }
   | { name: 'programme'; progId: string; sem?: number }
-  | { name: 'subject'; code?: string; key?: string }
+  | { name: 'subject'; code?: string; key?: string; prog?: string }
   | { name: 'search'; query?: string; assignmentRemovedNotice?: boolean }
   | { name: 'materialList'; kind: 'book' | 'paper' }
   | { name: 'library'; tab?: 'saved' | 'recent' | 'dl' }
@@ -60,7 +60,14 @@ export function parseUrl(url: URL, needsSetup = false): Route {
   // Legacy query parameters on root or view
   const legacyCourse = params.get('course');
   if (legacyCourse) {
-    return { name: 'subject', code: legacyCourse.trim().toUpperCase() };
+    const prog = params.get('prog') || undefined;
+    const key = params.get('k') || undefined;
+    return {
+      name: 'subject',
+      code: legacyCourse.trim().toUpperCase(),
+      ...(prog ? { prog } : {}),
+      ...(key ? { key } : {})
+    };
   }
 
   const legacyType = params.get('type')?.trim().toLowerCase();
@@ -138,7 +145,14 @@ export function parseUrl(url: URL, needsSetup = false): Route {
 
   const courseMatch = path.match(/^\/(?:course|view|subject)\/([^/]+)$/);
   if (courseMatch?.[1]) {
-    return { name: 'subject', code: decodeURIComponent(courseMatch[1]).trim().toUpperCase() };
+    const prog = params.get('prog') || undefined;
+    const key = params.get('k') || undefined;
+    return {
+      name: 'subject',
+      code: decodeURIComponent(courseMatch[1]).trim().toUpperCase(),
+      ...(prog ? { prog } : {}),
+      ...(key ? { key } : {})
+    };
   }
 
   return { name: 'home' };
@@ -150,9 +164,14 @@ export function toPath(route: Route): string {
     case 'setup': return '/setup';
     case 'browse': return route.level ? `/browse?level=${encodeURIComponent(route.level)}` : '/browse';
     case 'programme': return `/programme/${encodeURIComponent(route.progId)}${route.sem ? `?sem=${route.sem}` : ''}`;
-    case 'subject':
-      if (route.code) return `/course/${encodeURIComponent(route.code)}`;
-      return `/course/${encodeURIComponent(route.key ?? '')}`;
+    case 'subject': {
+      const base = route.code
+        ? `/course/${encodeURIComponent(route.code)}`
+        : `/course/${encodeURIComponent(route.key ?? '')}`;
+      if (route.prog) return `${base}?prog=${encodeURIComponent(route.prog)}`;
+      if (route.code && route.key) return `${base}?k=${encodeURIComponent(route.key)}`;
+      return base;
+    }
     case 'search': return route.query ? `/search?q=${encodeURIComponent(route.query)}` : '/search';
     case 'materialList': return `/search/${route.kind}`;
     case 'library': return route.tab && route.tab !== 'saved' ? `/library?tab=${route.tab}` : '/library';
@@ -173,7 +192,7 @@ export function toPath(route: Route): string {
 export function routeKey(route: Route): string {
   switch (route.name) {
     case 'programme': return `prog:${route.progId}:${route.sem ?? ''}`;
-    case 'subject': return `subj:${route.code ?? route.key ?? ''}`;
+    case 'subject': return `subj:${route.code ?? ''}:${route.prog ?? route.key ?? ''}`;
     case 'materialList': return `mat:${route.kind}`;
     case 'browse': return `browse:${route.level ?? ''}`;
     case 'library': return `lib:${route.tab ?? 'saved'}`;

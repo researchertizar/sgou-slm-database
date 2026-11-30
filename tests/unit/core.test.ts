@@ -73,6 +73,11 @@ describe('History API & legacy route parser', () => {
       name: 'subject',
       code: 'B21EG01LC'
     });
+    expect(parseUrl(new URL('https://sgou.test/course/b21eg01lc?prog=ba-english'))).toEqual({
+      name: 'subject',
+      code: 'B21EG01LC',
+      prog: 'ba-english'
+    });
     expect(parseUrl(new URL('https://sgou.test/view/B21EG01LC'))).toEqual({
       name: 'subject',
       code: 'B21EG01LC'
@@ -91,6 +96,22 @@ describe('History API & legacy route parser', () => {
       assignmentRemovedNotice: true
     });
     expect(toPath({ name: 'subject', code: 'B21EG01LC' })).toBe('/course/B21EG01LC');
+    expect(toPath({ name: 'subject', code: 'B21EG01LC', prog: 'ba-english' })).toBe('/course/B21EG01LC?prog=ba-english');
+  });
+
+  it('normalizes N/A batch on question papers instead of surfacing N/A', () => {
+    const idx = buildCatalogueIndex([
+      {
+        id: 'ba-test',
+        n: 'BA TEST',
+        s: 'B.A. Test',
+        l: 'UG',
+        sem: [[1, [['Sample Subject', 'B21TS01', 'slm/test.pdf']]]],
+        p: [['B21TS01', 'Sample Subject', 1, 202405, 'May 2024', 'N/A', 'expreviousquestion/na.pdf', '']]
+      }
+    ]);
+    const doc = idx.docsOf(idx.subjects[0]!)[1]!;
+    expect(doc.sub).toBe('Batch not listed');
   });
 });
 

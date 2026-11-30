@@ -55,6 +55,7 @@ function bootstrap(): void {
   const obState: OnboardingState = { step: 1, lv: '', pi: null, sem: 1 };
 
   setDialogWindowClassGetter(() => wsc);
+  document.documentElement.dataset.wsc = wsc;
 
   const root = document.getElementById('app')!;
   root.innerHTML = `
@@ -117,16 +118,34 @@ function bootstrap(): void {
   };
 
   const markSelectedRows = () => {
+    const curFull = location.pathname + location.search;
     const curPath = location.pathname;
     panePrimary.querySelectorAll<HTMLElement>('.li[data-nav]').forEach((el) => {
-      el.classList.toggle('sel', wsc === 'expanded' && el.dataset.nav === curPath);
+      const target = el.dataset.nav || '';
+      const matched = target.includes('?') ? target === curFull : target === curPath;
+      el.classList.toggle('sel', wsc === 'expanded' && matched);
     });
   };
 
   const resolveSubject = (route: Extract<Route, { name: 'subject' }>) => {
     if (!index) return undefined;
-    if (route.code) return index.byCode.get(route.code.toUpperCase());
-    if (route.key) return index.byKey.get(route.key);
+    if (route.key) {
+      const hit = index.byKey.get(route.key);
+      if (hit) return hit;
+    }
+    if (route.prog && route.code) {
+      const codeUpper = route.code.toUpperCase();
+      const prog = index.byProgId.get(route.prog.toLowerCase());
+      const hit = prog?.courses.find((c) => c.code.toUpperCase() === codeUpper);
+      if (hit) return hit;
+    }
+    if (route.code) {
+      const codeUpper = route.code.toUpperCase();
+      const mine = store.getMine();
+      const myProg = mine != null ? index.programmes[mine] : undefined;
+      const mineHit = myProg?.courses.find((c) => c.code.toUpperCase() === codeUpper);
+      return mineHit ?? index.byCode.get(codeUpper);
+    }
     return undefined;
   };
 
@@ -269,6 +288,7 @@ function bootstrap(): void {
     if (!index) return;
     wsc = computeWindowClass(window.innerWidth);
     appRoot.dataset.wsc = wsc;
+    document.documentElement.dataset.wsc = wsc;
 
     const needsSetup = store.getMine() === null && !store.get('skip', false);
     const parsed = parseUrl(new URL(location.href), needsSetup);

@@ -9,7 +9,7 @@ export function isDownloaded(store: AppStore, url: string): boolean {
 
 export function subjectRow(index: CatalogueIndex, subject: Subject, showProg = false): string {
   const prog = index.programmes[subject.pi]!;
-  const path = `/course/${encodeURIComponent(subject.code)}`;
+  const path = `/course/${encodeURIComponent(subject.code)}?prog=${encodeURIComponent(prog.id)}`;
   return `<button class="li tap" data-nav="${path}" data-subj-key="${escHtml(subject.key)}"><span class="lead sq">${icon('book')}</span><span class="bd"><span class="t">${escHtml(subject.name)}</span><span class="s">${escHtml(subject.code)}${showProg ? ` \u00b7 ${escHtml(prog.s)} \u00b7 Sem ${subject.sem}` : ''} \u00b7 ${escHtml(subjectMeta(subject))}</span></span>${icon('chev')}</button>`;
 }
 
@@ -37,8 +37,11 @@ export function emptyState(ic: IconName, title: string, body: string, topPad = 4
 
 export function extraPaperRow(paper: { code: string; title: string; session: string; batch: string; path: string; bad: string; pi: number; xi: number }): string {
   const spec = `x|${paper.pi}|${paper.xi}`;
-  const sub = `${paper.session || 'Date not listed'}${paper.batch ? ` \u00b7 ${paper.batch}` : ''}`;
-  return `<button class="li tap" data-read="${escHtml(spec)}"><span class="lead sq paper">${icon('paper')}</span><span class="bd"><span class="t">${escHtml(paper.title || paper.code || 'Question paper')}</span><span class="s">${escHtml(sub)}</span>${paper.bad ? `<span class="chip err">${icon('warn', 's')}Wrong file on university site</span>` : ''}</span></button>`;
+  const cleanBatch = paper.batch && paper.batch.trim().toUpperCase() !== 'N/A' ? paper.batch.trim() : '';
+  const cleanTitle = paper.title && paper.title.trim().toUpperCase() !== 'N/A' ? paper.title.trim() : '';
+  const cleanCode = paper.code && paper.code.trim().toUpperCase() !== 'N/A' ? paper.code.trim() : '';
+  const sub = `${paper.session || 'Date not listed'}${cleanBatch ? ` \u00b7 ${cleanBatch}` : ''}`;
+  return `<button class="li tap" data-read="${escHtml(spec)}"><span class="lead sq paper">${icon('paper')}</span><span class="bd"><span class="t">${escHtml(cleanTitle || cleanCode || 'Question paper')}</span><span class="s">${escHtml(sub)}</span>${paper.bad ? `<span class="chip err">${icon('warn', 's')}Wrong file on university site</span>` : ''}</span></button>`;
 }
 
 export function unmatchedPaperUrl(pathOrUrl: string): string {
