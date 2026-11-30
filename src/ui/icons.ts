@@ -3,7 +3,7 @@ export type IconName =
   | 'back' | 'chev' | 'x' | 'dl' | 'ok' | 'dots' | 'copy' | 'flag' | 'warn'
   | 'star' | 'moon' | 'info' | 'heart' | 'sync' | 'swap' | 'spark' | 'aa'
   | 'plus' | 'minus' | 'full' | 'link' | 'quote' | 'web' | 'trash' | 'kbd'
-  | 'org' | 'chart' | 'phone';
+  | 'org' | 'chart' | 'phone' | 'share';
 
 export const ICON_SPRITE = `
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -42,6 +42,7 @@ export const ICON_SPRITE = `
 <symbol id="i-org" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5M9 11h.01M15 11h.01"/></symbol>
 <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-3"/></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></symbol>
 </defs></svg>
 `;
 
