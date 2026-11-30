@@ -1,0 +1,2380 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SGOU Academic — UI/UX Interactive Prototype</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23A93522'/%3E%3Ctext x='16' y='21' font-family='Georgia,serif' font-size='15' font-weight='bold' text-anchor='middle' fill='%23fff'%3ESG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Noto+Sans+Malayalam:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* =========================================================================
+       SGOU ACADEMIC v2 — DESIGN TOKENS (Evolved Scholarly Warm Linen + Terracotta)
+       ========================================================================= */
+    :root {
+      color-scheme: light;
+      --font-serif: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Malayalam', sans-serif;
+      --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      /* Surfaces */
+      --bg: #F7F3EC;
+      --bg-deep: #EDE6DA;
+      --surface: #FFFFFF;
+      --surface-hover: #FBF8F3;
+      --glass: rgba(247, 243, 236, 0.84);
+      --scrim: rgba(20, 17, 14, 0.48);
+
+      /* Ink */
+      --ink: #1B1917;
+      --ink-2: #575049;
+      --ink-3: #766E64;
+      --line: rgba(27, 25, 23, 0.12);
+      --line-strong: rgba(27, 25, 23, 0.22);
+
+      /* Heritage Brand & Semantic Hues */
+      --brand: #A93522;
+      --brand-hover: #8D2B1B;
+      --brand-soft: rgba(169, 53, 34, 0.10);
+      --brand-ink: #FFFFFF;
+
+      --slm: #17594A;
+      --slm-soft: rgba(23, 89, 74, 0.11);
+      --pyq: #35489E;
+      --pyq-soft: rgba(53, 72, 158, 0.11);
+      --warn: #9A5200;
+      --warn-soft: rgba(154, 82, 0, 0.13);
+      --err: #B3261E;
+      --err-soft: rgba(179, 38, 30, 0.12);
+
+      --heart: #D81B51;
+      --heart-soft: rgba(216, 27, 81, 0.10);
+
+      --fyug: #235090;
+      --fyug-soft: rgba(35, 80, 144, 0.11);
+      --ug: #17594A;
+      --ug-soft: rgba(23, 89, 74, 0.11);
+      --pg: #63327A;
+      --pg-soft: rgba(99, 50, 122, 0.11);
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --radius-xl: 26px;
+
+      --shadow-sm: 0 1px 2px rgba(27, 25, 23, 0.05), 0 1px 3px rgba(27, 25, 23, 0.06);
+      --shadow-md: 0 6px 20px rgba(27, 25, 23, 0.08);
+      --shadow-lg: 0 18px 44px rgba(27, 25, 23, 0.18);
+      --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #11100E;
+      --bg-deep: #1B1916;
+      --surface: #1A1815;
+      --surface-hover: #24211D;
+      --glass: rgba(17, 16, 14, 0.86);
+      --scrim: rgba(0, 0, 0, 0.66);
+
+      --ink: #EDE8DF;
+      --ink-2: #B9B0A4;
+      --ink-3: #8E8579;
+      --line: rgba(237, 232, 223, 0.13);
+      --line-strong: rgba(237, 232, 223, 0.24);
+
+      --brand: #E5725A;
+      --brand-hover: #F08973;
+      --brand-soft: rgba(229, 114, 90, 0.16);
+      --brand-ink: #1A0E0B;
+
+      --slm: #5CD0B1;
+      --slm-soft: rgba(92, 208, 177, 0.14);
+      --pyq: #9BB0FF;
+      --pyq-soft: rgba(155, 176, 255, 0.15);
+      --warn: #F7B45C;
+      --warn-soft: rgba(247, 180, 92, 0.15);
+      --err: #FF8A80;
+      --err-soft: rgba(255, 138, 128, 0.15);
+
+      --heart: #FB7185;
+      --heart-soft: rgba(251, 113, 133, 0.15);
+
+      --fyug: #7AB4FF;
+      --fyug-soft: rgba(122, 180, 255, 0.15);
+      --ug: #5CD0B1;
+      --ug-soft: rgba(92, 208, 177, 0.15);
+      --pg: #D49DF0;
+      --pg-soft: rgba(212, 157, 240, 0.15);
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.65);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0; height: 100%;
+      background: var(--bg-deep); color: var(--ink);
+      font-family: var(--font-sans); font-size: 15px; line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input, textarea, select { font: inherit; color: inherit; }
+    button { background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+    a { color: inherit; text-decoration: none; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 2.5px solid var(--brand); outline-offset: 2px; border-radius: 6px; }
+
+    /* =========================================================================
+       PROTOTYPE DEV FRAME BAR (Switch Responsive / 390 / 768 / 1440 live)
+       ========================================================================= */
+    .proto-bar {
+      height: 44px;
+      background: #171512;
+      color: #EAE4DA;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 16px;
+      font-size: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      z-index: 90;
+    }
+    .proto-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .proto-tag {
+      background: rgba(229, 114, 90, 0.22);
+      color: #FFB09E;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 11px;
+      white-space: nowrap;
+    }
+    .proto-modes {
+      display: flex;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 3px;
+      border-radius: 9px;
+    }
+    .proto-btn {
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+      color: #B5ADA2;
+      white-space: nowrap;
+      transition: background 140ms var(--ease), color 140ms var(--ease);
+    }
+    .proto-btn:hover { color: #FFF; }
+    .proto-btn[aria-pressed="true"] { background: #2D2924; color: #FFF; }
+    .proto-right { display: flex; align-items: center; gap: 8px; }
+    @media (max-width: 680px) {
+      .proto-title-hint, .proto-modes .hide-sm { display: none; }
+    }
+
+    .stage {
+      height: calc(100dvh - 44px);
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      overflow: hidden;
+      padding: 0;
+    }
+    .stage[data-framed="true"] { padding: 14px; }
+
+    .app-shell {
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      transition: width 220ms var(--ease), border-radius 220ms var(--ease);
+    }
+    .stage[data-framed="true"] .app-shell {
+      border-radius: 26px;
+      border: 8px solid #1C1916;
+      box-shadow: var(--shadow-lg);
+      max-height: 860px;
+      margin: auto 0;
+    }
+    .stage[data-frame-size="mobile"] .app-shell { width: min(390px, 100%); }
+    .stage[data-frame-size="tablet"] .app-shell { width: min(768px, 100%); }
+    .stage[data-frame-size="desktop"] .app-shell { width: min(1440px, 100%); border-radius: 14px; border-width: 1px; border-color: var(--line-strong); }
+
+    /* =========================================================================
+       ADAPTIVE NAVIGATION CHROME
+       data-bp = "desktop" (>=1024px) | "tablet" (640-1023px) | "mobile" (<640px)
+       ========================================================================= */
+    .shell-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      position: relative;
+    }
+
+    /* Desktop Top Bar (only on desktop >=1024px) */
+    .desk-header {
+      display: none;
+      height: 64px;
+      padding: 0 28px;
+      align-items: center;
+      gap: 20px;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+      flex: none;
+      z-index: 20;
+    }
+    .app-shell[data-bp="desktop"] .desk-header { display: flex; }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      flex: none;
+    }
+    .brand-seal {
+      width: 36px; height: 36px;
+      border-radius: 9px;
+      background: var(--brand);
+      color: var(--brand-ink);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      flex: none;
+    }
+    .brand-name { font-family: var(--font-serif); font-size: 19px; line-height: 1.1; }
+    .brand-meta { font-size: 11.5px; color: var(--ink-3); }
+
+    .desk-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: 8px;
+    }
+    .desk-nav button {
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-2);
+      transition: background 140ms var(--ease), color 140ms var(--ease);
+    }
+    .desk-nav button:hover { background: var(--bg-deep); color: var(--ink); }
+    .desk-nav button[aria-current="page"] { background: var(--brand-soft); color: var(--brand); }
+
+    .desk-search-wrap {
+      flex: 1;
+      max-width: 440px;
+      margin-left: auto;
+      position: relative;
+    }
+    .search-field {
+      width: 100%;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 0 13px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      transition: border-color 140ms, box-shadow 140ms;
+    }
+    .search-field:focus-within { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+    .search-field input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font-size: 13.5px; }
+    .kbd {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      color: var(--ink-3);
+    }
+
+    .top-actions { display: flex; align-items: center; gap: 8px; flex: none; }
+    .net-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      height: 30px; padding: 0 10px;
+      border-radius: 999px;
+      font-size: 12px; font-weight: 600;
+      background: var(--slm-soft); color: var(--slm);
+    }
+    .net-pill.offline { background: var(--warn-soft); color: var(--warn); }
+    .net-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+
+    .icon-btn {
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      display: grid; place-items: center;
+      color: var(--ink-2);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      position: relative;
+      transition: background 140ms, border-color 140ms, color 140ms;
+    }
+    .icon-btn:hover { background: var(--surface-hover); color: var(--ink); border-color: var(--line-strong); }
+    .support-pill {
+      height: 38px;
+      padding: 0 13px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--heart);
+      background: var(--heart-soft);
+      border: 1px solid rgba(216, 27, 81, 0.22);
+    }
+    .support-pill:hover { filter: brightness(0.95); }
+    .count-badge {
+      position: absolute; top: -4px; right: -4px;
+      min-width: 17px; height: 17px; padding: 0 4px;
+      border-radius: 999px;
+      background: var(--brand); color: var(--brand-ink);
+      font-size: 10px; font-weight: 700;
+      display: grid; place-items: center;
+    }
+
+    /* Tablet Left Icon Rail (640-1023px only) */
+    .tablet-rail {
+      display: none;
+      width: 74px;
+      flex: none;
+      flex-direction: column;
+      align-items: center;
+      padding: 14px 8px;
+      gap: 6px;
+      background: var(--surface);
+      border-right: 1px solid var(--line);
+      z-index: 15;
+    }
+    .app-shell[data-bp="tablet"] .tablet-rail { display: flex; }
+    .rail-btn {
+      width: 58px;
+      padding: 8px 4px;
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+    .rail-btn[aria-current="page"] { background: var(--brand-soft); color: var(--brand); }
+    .rail-spacer { flex: 1; }
+
+    /* Mobile Top Header + Bottom Bar (<640px only) */
+    .mob-header {
+      display: none;
+      height: 56px;
+      padding: 0 14px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+      flex: none;
+      z-index: 20;
+    }
+    .app-shell[data-bp="mobile"] .mob-header { display: flex; }
+
+    .mob-bottom {
+      display: none;
+      height: 64px;
+      flex: none;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid var(--line);
+      padding: 4px 6px calc(4px + env(safe-area-inset-bottom, 0px));
+      z-index: 20;
+    }
+    .app-shell[data-bp="mobile"] .mob-bottom { display: grid; }
+    .tab-btn {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 3px; font-size: 11px; font-weight: 600; color: var(--ink-2);
+    }
+    .tab-btn .tab-pill {
+      width: 52px; height: 28px; border-radius: 14px;
+      display: grid; place-items: center;
+      transition: background 150ms var(--ease);
+    }
+    .tab-btn[aria-current="page"] { color: var(--brand); }
+    .tab-btn[aria-current="page"] .tab-pill { background: var(--brand-soft); }
+
+    /* Main Scroll Canvas */
+    .offline-banner {
+      background: var(--warn-soft);
+      color: var(--warn);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 16px;
+      text-align: center;
+      border-bottom: 1px solid rgba(154, 82, 0, 0.2);
+      flex: none;
+    }
+    .viewport-main {
+      flex: 1;
+      min-width: 0;
+      min-height: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      overscroll-behavior: contain;
+    }
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px 28px 56px;
+    }
+    .app-shell[data-bp="tablet"] .container { padding: 20px 20px 48px; }
+    .app-shell[data-bp="mobile"] .container { padding: 14px 14px 32px; }
+
+    /* =========================================================================
+       EDITORIAL TYPOGRAPHY & COMPONENTS
+       ========================================================================= */
+    .serif-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      line-height: 1.15;
+      margin: 0;
+    }
+    .h-display { font-size: clamp(1.65rem, 2.5vw, 2.25rem); }
+    .h-section { font-size: 1.3rem; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 42px;
+      padding: 0 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 13.5px;
+      background: var(--brand);
+      color: var(--brand-ink);
+      transition: background 140ms, transform 100ms;
+    }
+    .btn:hover { background: var(--brand-hover); }
+    .btn:active { transform: scale(0.98); }
+    .btn.sec { background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); }
+    .btn.sec:hover { background: var(--surface-hover); }
+    .btn.slm { background: var(--slm); color: #FFF; }
+    .btn.ghost { background: transparent; color: var(--brand); padding: 0 10px; min-height: 34px; }
+    .btn.sm { min-height: 34px; padding: 0 13px; font-size: 12.5px; }
+    .btn.block { width: 100%; }
+
+    .pill-row { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0; scrollbar-width: none; }
+    .pill-row::-webkit-scrollbar { display: none; }
+    .filter-pill {
+      flex: none;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .filter-pill:hover { border-color: var(--line-strong); color: var(--ink); }
+    .filter-pill[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 2px 8px; border-radius: 6px;
+      font-size: 11px; font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .badge.mono { font-family: var(--font-mono); background: var(--bg-deep); color: var(--ink); }
+    .badge.fyug { background: var(--fyug-soft); color: var(--fyug); }
+    .badge.ug { background: var(--ug-soft); color: var(--ug); }
+    .badge.pg { background: var(--pg-soft); color: var(--pg); }
+    .badge.slm { background: var(--slm-soft); color: var(--slm); }
+    .badge.pyq { background: var(--pyq-soft); color: var(--pyq); }
+    .badge.err { background: var(--err-soft); color: var(--err); }
+    .badge.ok { background: var(--slm-soft); color: var(--slm); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 26px 0 12px;
+    }
+    .sec-head h2 { margin: 0; font-size: 1.15rem; font-weight: 700; }
+    .sub { color: var(--ink-2); font-size: 13px; }
+    .muted { color: var(--ink-3); font-size: 12px; }
+
+    /* Jump Back In Shelf */
+    .resume-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .resume-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--brand);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 140ms var(--ease), border-color 140ms;
+    }
+    .resume-card:hover { transform: translateY(-1px); border-color: var(--brand); }
+    .progress-track { height: 4px; border-radius: 2px; background: var(--bg-deep); overflow: hidden; margin-top: 4px; }
+    .progress-track i { display: block; height: 100%; background: var(--brand); }
+
+    /* Programme Personalizer Hero (Optional, Non-Blocking) */
+    .study-hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .study-hero-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    /* Multi-column Grids on Desktop/Tablet, Clean Stack on Mobile */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .app-shell[data-bp="tablet"] .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .app-shell[data-bp="mobile"] .card-grid { grid-template-columns: 1fr; gap: 9px; }
+
+    .prog-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 15px 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: border-color 140ms, box-shadow 140ms;
+    }
+    .prog-card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-sm); }
+    .prog-card-main { flex: 1; min-width: 0; }
+    .prog-card-title { font-weight: 700; font-size: 14.5px; color: var(--ink); margin-top: 6px; line-height: 1.3; }
+    .prog-card-sub { font-size: 12.5px; color: var(--ink-2); margin-top: 4px; }
+    .star-btn {
+      width: 34px; height: 34px; border-radius: 50%;
+      display: grid; place-items: center; color: var(--ink-3); flex: none;
+    }
+    .star-btn:hover { background: var(--bg-deep); color: var(--ink); }
+    .star-btn[aria-pressed="true"] { color: var(--brand); }
+    .star-btn[aria-pressed="true"] svg { fill: currentColor; }
+
+    .subj-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 140ms, box-shadow 140ms;
+    }
+    .subj-card:hover { border-color: var(--brand); box-shadow: var(--shadow-sm); }
+
+    /* =========================================================================
+       SUBJECT WORKSPACE VIEW (Unified Book + Papers, Desktop 2-Col / Mobile Stack)
+       ========================================================================= */
+    .crumb {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 13px; font-weight: 600; color: var(--ink-2);
+      margin-bottom: 14px;
+    }
+    .crumb button:hover { color: var(--brand); text-decoration: underline; }
+
+    .subject-workspace {
+      display: grid;
+      grid-template-columns: 350px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    .app-shell[data-bp="tablet"] .subject-workspace,
+    .app-shell[data-bp="mobile"] .subject-workspace {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    .subj-sticky { position: sticky; top: 18px; }
+    .app-shell[data-bp="tablet"] .subj-sticky,
+    .app-shell[data-bp="mobile"] .subj-sticky { position: static; }
+
+    .slm-hero {
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--slm);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .session-group { margin-top: 14px; }
+    .session-label {
+      font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.04em; color: var(--ink-3);
+      margin: 14px 0 6px;
+    }
+    .doc-row {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .doc-row.flagged { border-color: rgba(179, 38, 30, 0.35); background: var(--err-soft); }
+    .doc-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      display: grid; place-items: center; flex: none;
+    }
+    .doc-icon.slm { background: var(--slm-soft); color: var(--slm); }
+    .doc-icon.pyq { background: var(--pyq-soft); color: var(--pyq); }
+    .doc-row-main { flex: 1; min-width: 0; }
+    .doc-row-actions { display: flex; align-items: center; gap: 6px; flex: none; }
+
+    .alert-box {
+      display: flex; align-items: flex-start; gap: 9px;
+      padding: 10px 12px; border-radius: var(--radius-md);
+      background: var(--err-soft); color: var(--err);
+      font-size: 12.5px; margin: 6px 0 10px;
+    }
+
+    /* =========================================================================
+       READER STUDIO OVERLAY (Mobile Fullscreen + Desktop AI Dock)
+       ========================================================================= */
+    .reader-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 45;
+      background: #23201C;
+      color: #F2ECE1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .reader-top {
+      height: 54px;
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #181613;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      flex: none;
+    }
+    .reader-top .r-ttl { flex: 1; min-width: 0; }
+    .reader-top .r-ttl b { display: block; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .reader-top .r-ttl span { display: block; font-size: 11.5px; color: #ACA396; }
+    .r-btn {
+      min-width: 36px; height: 36px; padding: 0 9px;
+      border-radius: 8px;
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      color: #EAE4DA; font-size: 12.5px; font-weight: 600;
+    }
+    .r-btn:hover { background: rgba(255, 255, 255, 0.1); }
+    .r-btn.ai-cta {
+      background: #E5725A; color: #1A0E0B;
+      border-radius: 999px; padding: 0 14px; font-weight: 700;
+    }
+    .r-btn.ai-cta:hover { background: #F08973; }
+    .r-prog { height: 3px; background: rgba(255, 255, 255, 0.12); flex: none; }
+    .r-prog i { display: block; height: 100%; background: #E5725A; transition: width 150ms; }
+
+    .reader-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      position: relative;
+    }
+    .reader-canvas {
+      flex: 1;
+      min-width: 0;
+      overflow: auto;
+      padding: 22px 16px 86px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      background: var(--rbg, #28241F);
+    }
+    .reader-overlay[data-comfort="sepia"] .reader-canvas { background: #D7C8A6; }
+    .reader-overlay[data-comfort="dark"] .reader-canvas { background: #0E0D0C; }
+    .reader-overlay[data-comfort="sepia"] .pdf-sheet { background: #F5EAD0; color: #261E14; }
+    .reader-overlay[data-comfort="dark"] .pdf-sheet { background: #191714; color: #E8E1D5; }
+
+    .pdf-sheet {
+      width: min(680px, 100%);
+      background: #FFFFFF;
+      color: #1B1917;
+      border-radius: 5px;
+      padding: 36px 38px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+      transform-origin: top center;
+      transition: transform 150ms var(--ease);
+      user-select: text;
+      -webkit-user-select: text;
+    }
+    .app-shell[data-bp="mobile"] .pdf-sheet { padding: 22px 18px; }
+    .pdf-sheet h3 { font-family: var(--font-serif); font-size: 1.45rem; margin: 10px 0 8px; }
+    .pdf-sheet p { font-size: 14.5px; line-height: 1.72; margin: 0 0 12px; }
+    .pdf-sheet-head {
+      display: flex; justify-content: space-between; font-size: 11px;
+      letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.65;
+      padding-bottom: 10px; border-bottom: 1px solid currentColor;
+      margin-bottom: 16px;
+    }
+
+    .reader-bottom {
+      height: 52px;
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      background: #181613;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      flex: none;
+    }
+    .r-group { display: flex; align-items: center; gap: 4px; }
+
+    /* Docked AI Studio Side Panel on Desktop (>=1024px) */
+    .ai-dock {
+      width: 380px;
+      flex: none;
+      background: var(--bg);
+      color: var(--ink);
+      border-left: 1px solid var(--line-strong);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      padding: 18px;
+    }
+    .app-shell:not([data-bp="desktop"]) .ai-dock { display: none !important; }
+
+    /* Floating Selection Pill inside Reader */
+    .sel-pill {
+      position: absolute;
+      bottom: 64px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+      border-radius: 999px;
+      padding: 4px 6px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      box-shadow: var(--shadow-lg);
+    }
+    .sel-pill button {
+      padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .sel-pill button:hover { background: var(--brand-soft); color: var(--brand); }
+
+    /* =========================================================================
+       NATIVE DIALOGS & MOBILE BOTTOM SHEETS
+       ========================================================================= */
+    .modal-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 70;
+      background: var(--scrim);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .app-shell[data-bp="mobile"] .modal-scrim {
+      align-items: flex-end;
+      padding: 0;
+    }
+    .modal-panel {
+      width: 100%;
+      max-width: 470px;
+      max-height: 88%;
+      overflow-y: auto;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+      padding: 22px;
+      box-shadow: var(--shadow-lg);
+      animation: modalIn 180ms var(--ease);
+    }
+    .app-shell[data-bp="mobile"] .modal-panel {
+      max-width: 100%;
+      border-radius: 24px 24px 0 0;
+      padding: 12px 18px 24px;
+    }
+    .sheet-handle {
+      display: none;
+      width: 38px; height: 4px; border-radius: 2px;
+      background: var(--line-strong); margin: 0 auto 12px;
+    }
+    .app-shell[data-bp="mobile"] .sheet-handle { display: block; }
+    @keyframes modalIn { from { opacity: 0; transform: translateY(14px); } }
+
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+    .modal-head h2 { margin: 0; font-family: var(--font-serif); font-size: 1.35rem; font-weight: 400; }
+    .field-input, .field-select, .field-textarea {
+      width: 100%; padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      color: var(--ink);
+      margin-top: 4px;
+    }
+    .field-label { display: block; font-size: 12.5px; font-weight: 600; color: var(--ink-2); margin-top: 12px; }
+
+    /* Support Tiers + QR Box */
+    .amt-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
+    .amt-chip {
+      border: 1.5px solid var(--line); border-radius: var(--radius-md);
+      padding: 9px 4px; text-align: center; font-weight: 700; font-size: 14px;
+      background: var(--bg);
+    }
+    .amt-chip span { display: block; font-size: 11px; font-weight: 500; color: var(--ink-2); margin-top: 1px; }
+    .amt-chip[aria-pressed="true"] { border-color: var(--brand); background: var(--brand-soft); color: var(--brand); }
+    .qr-card {
+      width: 168px; margin: 12px auto 6px; padding: 10px;
+      background: #FFFFFF; border: 1px solid var(--line); border-radius: var(--radius-md);
+      display: grid; place-items: center;
+    }
+
+    /* Toast */
+    .toast {
+      position: absolute;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 95;
+      background: #1B1917;
+      color: #F7F3EC;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      white-space: nowrap;
+      max-width: calc(100% - 28px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .app-shell[data-bp="mobile"] .toast { bottom: 76px; }
+
+    .ic { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+    .ic.sm { width: 16px; height: 16px; }
+  </style>
+</head>
+<body>
+
+  <!-- Prototype Viewport Switcher Bar -->
+  <div class="proto-bar">
+    <div class="proto-left">
+      <span class="proto-tag">UI/UX Prototype</span>
+      <span class="proto-title-hint">SGOU Academic v2 · Clickable Single-File Concept (Zero Assignments)</span>
+    </div>
+    <div class="proto-modes" role="group" aria-label="Viewport mode">
+      <button class="proto-btn" data-frame="auto" aria-pressed="true">Auto</button>
+      <button class="proto-btn" data-frame="desktop" aria-pressed="false">Desktop 1440</button>
+      <button class="proto-btn hide-sm" data-frame="tablet" aria-pressed="false">Tablet 768</button>
+      <button class="proto-btn" data-frame="mobile" aria-pressed="false">Mobile 390</button>
+    </div>
+    <div class="proto-right">
+      <button class="proto-btn" id="protoOfflineBtn" aria-pressed="false">Simulate Offline</button>
+      <button class="proto-btn" id="protoThemeBtn">Dark</button>
+    </div>
+  </div>
+
+  <!-- Main Stage -->
+  <div class="stage" id="stage" data-framed="false" data-frame-size="auto">
+    <div class="app-shell" id="appShell" data-bp="desktop">
+
+      <!-- Desktop Header (hidden on tablet/mobile) -->
+      <header class="desk-header">
+        <button class="brand-link" data-route="home">
+          <span class="brand-seal">SG</span>
+          <span>
+            <span class="brand-name">SGOU Academic</span>
+            <span class="brand-meta" id="deskCounts">37 programmes · 1,308 textbooks · 1,044 PYQs</span>
+          </span>
+        </button>
+
+        <nav class="desk-nav" aria-label="Primary">
+          <button data-route="home" aria-current="page">Home</button>
+          <button data-route="browse">Programmes</button>
+          <button data-route="library">Library <span class="badge mono" id="deskLibCount">0</span></button>
+          <button data-route="more">Help &amp; Settings</button>
+        </nav>
+
+        <div class="desk-search-wrap">
+          <label class="search-field">
+            <svg class="ic sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="deskSearchInput" type="search" placeholder="Search subjects, codes (B21EG01LC), or 'first sem'..." autocomplete="off">
+            <span class="kbd">/</span>
+          </label>
+        </div>
+
+        <div class="top-actions">
+          <div class="net-pill" id="deskNetPill"><span class="net-dot"></span><span id="deskNetText">Online</span></div>
+          <button class="support-pill" id="deskSupportBtn" title="Support SGOU Database (UPI)">
+            <svg class="ic sm" style="fill:currentColor" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span>Support</span>
+          </button>
+          <button class="icon-btn" id="deskThemeBtn" aria-label="Toggle light/dark theme" title="Toggle theme (T)">
+            <svg class="ic sm" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Mobile Header (hidden on tablet/desktop) -->
+      <header class="mob-header">
+        <button class="brand-link" data-route="home">
+          <span class="brand-seal" style="width:32px;height:32px;font-size:16px">SG</span>
+          <span>
+            <span class="brand-name" style="font-size:17px">SGOU Academic</span>
+            <span class="brand-meta" id="mobSubMeta">Textbooks &amp; PYQs</span>
+          </span>
+        </button>
+        <div class="top-actions">
+          <button class="icon-btn" id="mobSearchBtn" aria-label="Search"><svg class="ic sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+          <button class="icon-btn" id="mobSupportBtn" aria-label="Support Project" style="color:var(--heart)"><svg class="ic sm" style="fill:currentColor" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <button class="icon-btn" id="mobThemeBtn" aria-label="Theme"><svg class="ic sm" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        </div>
+      </header>
+
+      <!-- Single Accurate Offline Banner -->
+      <div class="offline-banner" id="offlineBanner" hidden>
+        You are offline — cached catalogue &amp; saved offline PDFs still open.
+      </div>
+
+      <div class="shell-body">
+        <!-- Tablet Side Rail -->
+        <aside class="tablet-rail" aria-label="Tablet navigation">
+          <button class="brand-seal" data-route="home" style="margin-bottom:10px" title="SGOU Academic">SG</button>
+          <button class="rail-btn" data-route="home" aria-current="page"><svg class="ic" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
+          <button class="rail-btn" data-route="browse"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Browse</span></button>
+          <button class="rail-btn" data-route="search"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>Search</span></button>
+          <button class="rail-btn" data-route="library"><svg class="ic" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg><span>Library</span></button>
+          <button class="rail-btn" data-route="more"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg><span>More</span></button>
+          <div class="rail-spacer"></div>
+          <button class="icon-btn" id="railSupportBtn" aria-label="Support Project" style="color:var(--heart)"><svg class="ic sm" style="fill:currentColor" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+          <button class="icon-btn" id="railThemeBtn" aria-label="Theme"><svg class="ic sm" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        </aside>
+
+        <!-- Primary Adaptive Viewport -->
+        <main class="viewport-main" id="mainScroll">
+          <div class="container" id="viewRoot"></div>
+        </main>
+      </div>
+
+      <!-- Mobile Bottom 4-Tab Bar -->
+      <nav class="mob-bottom" aria-label="Mobile navigation">
+        <button class="tab-btn" data-route="home" aria-current="page">
+          <span class="tab-pill"><svg class="ic" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></svg></span>
+          <span>Home</span>
+        </button>
+        <button class="tab-btn" data-route="browse">
+          <span class="tab-pill"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+          <span>Browse</span>
+        </button>
+        <button class="tab-btn" data-route="library">
+          <span class="tab-pill"><svg class="ic" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+          <span>Library</span>
+        </button>
+        <button class="tab-btn" data-route="more">
+          <span class="tab-pill"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg></span>
+          <span>More</span>
+        </button>
+      </nav>
+
+      <!-- Overlay Hosts -->
+      <div id="readerHost" hidden></div>
+      <div id="modalHost" hidden></div>
+      <div class="toast" id="toast" hidden></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. REAL SGOU SAMPLE CATALOGUE (No Assignments; Live data.json auto-upgrade)
+      // =========================================================================
+      const EMBEDDED_CATALOGUE = [
+        {
+          id: 'b-a-english-language-and-literature',
+          n: 'BACHELOR OF ARTS (ENGLISH LANGUAGE AND LITERATURE)',
+          s: 'B.A. English Language and Literature',
+          l: 'UG',
+          sem: [
+            [1, [
+              ['Introduction to Literature', 'B21EG01DC', 'slm/eng_intro.pdf'],
+              ['Reading and Writing English', 'B21EG01LC', 'slm/xoo9hBAB59zpMWup4on7dPTVXK1YNVDLhbCiT3Oa.pdf'],
+              ['History of Britain - I', 'B21HS01AN', 'slm/britain1.pdf'],
+              ['Environmental Studies', 'B21ES01AC', 'slm/7waKUbPPOgPAEjboveY74GXaVc4YvoMiUqpAPTgx.pdf']
+            ]],
+            [2, [
+              ['English for Communication', 'B21EG01AC', 'slm/fdOpinbJ8WWUrMVUsozk952JQN1xs7omdgtvFgli.pdf'],
+              ['മലയാളസാഹിത്യം : കവിത - കഥ - ഉപന്യാസം', 'B21ML01LC', 'slm/mkWRy8BSLNHIoF4Whz0iS6Iz4D2uQKsHDFKJCI32.pdf'],
+              ['History of Britain - II', 'B21HS02AN', 'slm/britain2.pdf']
+            ]],
+            [3, [
+              ['Literature and the Contemporary World', 'B21EG02LC', 'slm/YJSXbQQ9A8NO97S8u2fvAldOsZGwspuQ2Wsla6D6.pdf'],
+              ['Linguistics and Phonetics', 'B21EG03DC', 'slm/phonetics.pdf']
+            ]],
+            [4, [
+              ['Indian Writing in English', 'B21EG04DC', 'slm/indian_eng.pdf']
+            ]],
+            [5, [
+              ['Literary Criticism and Theory', 'B21EG05DC', 'slm/criticism.pdf']
+            ]],
+            [6, [
+              ['World Classics in Translation', 'B21EG06DC', 'slm/classics.pdf']
+            ]]
+          ],
+          p: [
+            ['B21EG01LC', 'Reading and Writing English', 1, 202510, 'October 2025', 'Common for 2023 July & 2024 January admissions', 'expreviousquestion/eng_oct25.pdf', ''],
+            ['B21EG01LC', 'Reading and Writing English', 1, 202504, 'April 2025', '2022, 2023 January, 2024 July Admissions', 'expreviousquestion/eng_apr25.pdf', ''],
+            ['B21EG01LC', 'Reading and Writing English', 1, 202405, 'May 2024', '2023 July admissions', 'expreviousquestion/eng_may24.pdf', ''],
+            ['B21EG01LC', 'Reading and Writing English', 1, 202405, 'May 2024', 'N/A', 'expreviousquestion/eng_may24_b.pdf', ''],
+            ['B21EG01LC', 'Reading and Writing English', 1, 202308, 'August 2023', 'N/A', 'expreviousquestion/eng_aug23.pdf', ''],
+            ['B21EG01DC', 'Introduction to Literature', 1, 202510, 'October 2025', '2024 January admissions', 'expreviousquestion/intro_lit_25.pdf', ''],
+            ['B21EG01DC', 'Introduction to Literature', 1, 202405, 'May 2024', '2022 admissions', 'expreviousquestion/intro_lit_24.pdf', 'SGOU portal mistakenly uploaded B.A. History paper inside this PDF link.'],
+            ['N/A', 'First Semester Common Malayalam Add-on Paper', 1, 202405, 'May 2024', '2022 admissions', 'expreviousquestion/unmatched_eng_s1.pdf', '']
+          ]
+        },
+        {
+          id: 'b-a-arabic',
+          n: 'BACHELOR OF ARTS (ARABIC)',
+          s: 'B.A. Arabic',
+          l: 'UG',
+          sem: [
+            [1, [
+              ['Reading and Writing English', 'B21EG01LC', 'slm/xoo9hBAB59zpMWup4on7dPTVXK1YNVDLhbCiT3Oa.pdf'],
+              ['Basic Structure of Arabic - Course 01', 'B21AR01DC', 'slm/xz2leHBWfRupb73kScLJiLud7QtGnJvV0LuEXtXv.pdf'],
+              ['Environmental Studies', 'B21ES01AC', 'slm/7waKUbPPOgPAEjboveY74GXaVc4YvoMiUqpAPTgx.pdf']
+            ]]
+          ],
+          p: [
+            ['B21EG01LC', 'Reading and Writing English', 1, 202405, 'May 2024', 'N/A', 'expreviousquestion/ar_eng1.pdf', ''],
+            ['B21EG01LC', 'Reading and Writing English', 1, 202308, 'August 2023', 'N/A', 'expreviousquestion/ar_eng2.pdf', '']
+          ]
+        },
+        {
+          id: 'b-c-a',
+          n: 'BACHELOR OF COMPUTER APPLICATIONS (BCA)',
+          s: 'BCA',
+          l: 'UG',
+          sem: [
+            [1, [
+              ['Computer Fundamentals & HTML', 'B21CA01DC', 'slm/ca_fund.pdf'],
+              ['Problem Solving Using C', 'B21CA02DC', 'slm/ca_c.pdf'],
+              ['Mathematics for Computing', 'B21CA01AN', 'slm/ca_math.pdf'],
+              ['Reading and Writing English', 'B21EG01LC', 'slm/xoo9hBAB59zpMWup4on7dPTVXK1YNVDLhbCiT3Oa.pdf']
+            ]],
+            [2, [
+              ['Data Structures Using C', 'B21CA03DC', 'slm/ca_ds.pdf'],
+              ['Database Management Systems', 'B21CA04DC', 'slm/ca_dbms.pdf']
+            ]]
+          ],
+          p: [
+            ['B21CA01DC', 'Computer Fundamentals & HTML', 1, 202603, 'March 2026', '2024 July admissions', 'expreviousquestion/ca01_mar26.pdf', ''],
+            ['B21CA01DC', 'Computer Fundamentals & HTML', 1, 202504, 'April 2025', '2023 January admissions', 'expreviousquestion/ca01_apr25.pdf', '']
+          ]
+        },
+        {
+          id: 'b-com-fyug',
+          n: 'BACHELOR OF COMMERCE (4 YEARS HONOURS)',
+          s: 'B.Com (FYUG)',
+          l: 'FYUG',
+          sem: [
+            [1, [
+              ['Financial Accounting Foundations', 'SGB24CM101DC', 'slm/fyug_fa.pdf'],
+              ['Business Management & Ethics', 'SGB24CM102DC', 'slm/fyug_bm.pdf']
+            ]],
+            [2, [
+              ['Digital Commerce Essentials', 'SGB24CM201SE', 'slm/fyug_dc.pdf']
+            ]]
+          ],
+          p: [
+            ['SGB24CM101DC', 'Financial Accounting Foundations', 1, 202603, 'March 2026', '2024 FYUG Batch', 'expreviousquestion/fyug_fa26.pdf', '']
+          ]
+        },
+        {
+          id: 'm-a-english',
+          n: 'MASTER OF ARTS (ENGLISH LANGUAGE AND LITERATURE)',
+          s: 'M.A. English',
+          l: 'PG',
+          sem: [
+            [1, [
+              ['Chaucer to the Elizabethan Age', 'M21EG01DC', 'slm/ma_chaucer.pdf'],
+              ['Literary Criticism: Aristotle to Eliot', 'M21EG02DC', 'slm/ma_crit.pdf']
+            ]],
+            [2, [
+              ['Romantic and Victorian Poetry', 'M21EG03DC', 'slm/ma_rom.pdf']
+            ]]
+          ],
+          p: [
+            ['M21EG01DC', 'Chaucer to the Elizabethan Age', 1, 202511, 'November 2025', '2024 batch', 'expreviousquestion/ma_eg1_25.pdf', '']
+          ]
+        },
+        {
+          id: 'm-com',
+          n: 'MASTER OF COMMERCE (M.COM)',
+          s: 'M.Com',
+          l: 'PG',
+          sem: [
+            [1, [
+              ['Corporate Accounting & Reporting', 'M21CM01DC', 'slm/mcom_ca.pdf'],
+              ['Quantitative Techniques', 'M21CM02DC', 'slm/mcom_qt.pdf']
+            ]]
+          ],
+          p: [
+            ['M21CM01DC', 'Corporate Accounting & Reporting', 1, 202511, 'November 2025', '2024 batch', 'expreviousquestion/mcom_25.pdf', '']
+          ]
+        }
+      ];
+
+      // =========================================================================
+      // 2. PERSISTENT STATE & CATALOGUE INDEXING
+      // =========================================================================
+      const STORE_KEY = 'sgou_v2_proto_state';
+      const loadState = () => {
+        try {
+          return JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+        } catch { return {}; }
+      };
+      const saveState = () => {
+        try { localStorage.setItem(STORE_KEY, JSON.stringify(state.prefs)); } catch {}
+      };
+
+      const state = {
+        catalog: null,
+        route: { name: 'home' },
+        historyStack: [],
+        frame: 'auto',
+        bp: 'desktop',
+        theme: 'light',
+        offline: false,
+        browseLevel: 'ALL',
+        browseQuery: '',
+        searchQuery: '',
+        libraryTab: 'saved',
+        reader: null,
+        prefs: Object.assign({
+          mineProgId: 'b-a-english-language-and-literature',
+          activeSemByProg: {},
+          starredProgs: ['b-a-english-language-and-literature'],
+          savedSubjects: ['b-a-english-language-and-literature::B21EG01LC'],
+          recentReads: [
+            {
+              progId: 'b-a-english-language-and-literature',
+              code: 'B21EG01LC',
+              title: 'Reading and Writing English',
+              kind: 'Textbook',
+              page: 14,
+              total: 243
+            }
+          ],
+          downloads: [],
+          aiQuotaUsed: 0,
+          aiMode: 'english',
+          supporterPass: null,
+          lastSupportNudgeAt: 0
+        }, loadState())
+      };
+
+      function normalizeBatch(raw) {
+        const t = (raw || '').trim();
+        return !t || t.toUpperCase() === 'N/A' ? 'Batch not listed' : t;
+      }
+
+      function buildCatalog(raw) {
+        const programmes = [];
+        const subjects = [];
+        const byProgId = new Map();
+        const bySubjUid = new Map();
+        let books = 0;
+        let papers = 0;
+        let flagged = 0;
+
+        raw.forEach((rp) => {
+          const semNums = rp.sem.map(([s]) => s).sort((a, b) => a - b);
+          const progCourses = [];
+          const byCodeInProg = new Map();
+
+          rp.sem.forEach(([semNum, tupleList]) => {
+            tupleList.forEach(([name, code, path]) => {
+              const uid = `${rp.id}::${code}`;
+              const subj = { uid, progId: rp.id, progShort: rp.s, level: rp.l, sem: semNum, name, code, path, papers: [] };
+              progCourses.push(subj);
+              subjects.push(subj);
+              bySubjUid.set(uid, subj);
+              const up = code.trim().toUpperCase();
+              const arr = byCodeInProg.get(up) || [];
+              arr.push(subj);
+              byCodeInProg.set(up, arr);
+              books++;
+            });
+          });
+
+          const extra = {};
+          rp.p.forEach(([code, title, sem, sortYm, session, batch, path, bad]) => {
+            papers++;
+            if (bad) flagged++;
+            const pObj = { code, title, sem, sortYm, session: session || 'Date not listed', batch: normalizeBatch(batch), path, bad };
+            const hits = code ? byCodeInProg.get(code.trim().toUpperCase()) : null;
+            if (hits && hits.length) {
+              hits.forEach((s) => s.papers.push(pObj));
+            } else {
+              (extra[sem] = extra[sem] || []).push(pObj);
+            }
+          });
+
+          progCourses.forEach((s) => s.papers.sort((a, b) => b.sortYm - a.sortYm));
+          const prog = { id: rp.id, n: rp.n, s: rp.s, l: rp.l, semNums, courses: progCourses, extra };
+          programmes.push(prog);
+          byProgId.set(rp.id, prog);
+        });
+
+        return { programmes, subjects, byProgId, bySubjUid, counts: { programmes: programmes.length, books, papers, flagged } };
+      }
+
+      // =========================================================================
+      // 3. v1 ACADEMIC QUERY PARSER + TYPO "DID YOU MEAN?" ENGINE
+      // =========================================================================
+      function parseAcademicQuery(raw) {
+        let q = (raw || '').toLowerCase().trim();
+        q = q.replace(/semister/g, 'semester');
+        q = q.replace(/\btextbooks?\b/g, 'slm').replace(/\bquestion papers?\b/g, 'pyq');
+        q = q.replace(/\bfirst\s+(?:sem|semester)\b/g, 'sem 1')
+             .replace(/\bsecond\s+(?:sem|semester)\b/g, 'sem 2')
+             .replace(/\bthird\s+(?:sem|semester)\b/g, 'sem 3')
+             .replace(/\b(bcom)\b/g, 'commerce');
+        return q;
+      }
+
+      function levenshtein(a, b) {
+        const dp = Array.from({ length: b.length + 1 }, (_, i) => [i]);
+        for (let j = 0; j <= a.length; j++) dp[0][j] = j;
+        for (let i = 1; i <= b.length; i++) {
+          for (let j = 1; j <= a.length; j++) {
+            dp[i][j] = b[i - 1] === a[j - 1]
+              ? dp[i - 1][j - 1]
+              : 1 + Math.min(dp[i - 1][j - 1], dp[i][j - 1], dp[i - 1][j]);
+          }
+        }
+        return dp[b.length][a.length];
+      }
+
+      function searchCatalog(rawQuery) {
+        const parsed = parseAcademicQuery(rawQuery);
+        const tokens = parsed.split(/\s+/).filter(Boolean);
+        if (!tokens.length) return { progs: [], subjects: [], suggestion: '' };
+
+        const progs = state.catalog.programmes.filter((p) => {
+          const hay = `${p.s} ${p.n} ${p.l}`.toLowerCase();
+          return tokens.every((t) => hay.includes(t));
+        });
+
+        const subjects = state.catalog.subjects.filter((s) => {
+          const hay = `${s.name} ${s.code} ${s.progShort} sem ${s.sem}`.toLowerCase();
+          return tokens.every((t) => hay.includes(t));
+        }).sort((a, b) => {
+          const q = parsed;
+          const score = (x) => (x.code.toLowerCase() === q ? 0 : x.code.toLowerCase().startsWith(q) ? 1 : x.name.toLowerCase().startsWith(q) ? 2 : 3);
+          return score(a) - score(b) || a.name.localeCompare(b.name);
+        });
+
+        let suggestion = '';
+        if (!progs.length && !subjects.length && rawQuery.trim().length >= 3) {
+          const vocab = new Set();
+          state.catalog.subjects.forEach((s) => {
+            s.name.toLowerCase().split(/[^a-z0-9]+/).forEach((w) => { if (w.length >= 4) vocab.add(w); });
+          });
+          let best = '';
+          const firstTok = tokens[0];
+          let minD = firstTok.length >= 8 ? 5 : 3;
+          for (const w of vocab) {
+            const d = levenshtein(firstTok, w);
+            if (d < minD) { minD = d; best = w; }
+          }
+          if (best) suggestion = best;
+        }
+        return { progs, subjects, suggestion };
+      }
+
+      // =========================================================================
+      // 4. UI HELPERS
+      // =========================================================================
+      const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => { el.hidden = true; }, 2600);
+      }
+
+      const LEVEL_CLASS = { FYUG: 'fyug', UG: 'ug', PG: 'pg' };
+      const LEVEL_LABEL = { FYUG: '4-year Honours', UG: '3-year Degree', PG: '2-year Master’s' };
+
+      function getSem(prog) {
+        const saved = state.prefs.activeSemByProg[prog.id];
+        return prog.semNums.includes(saved) ? saved : prog.semNums[0];
+      }
+
+      function navigate(route) {
+        if (state.route && JSON.stringify(state.route) !== JSON.stringify(route)) {
+          state.historyStack.push(state.route);
+        }
+        state.route = route;
+        document.getElementById('mainScroll').scrollTop = 0;
+        render();
+      }
+
+      function renderCountsMeta() {
+        const c = state.catalog.counts;
+        const label = state.catalog.isFull
+          ? `${c.programmes} programmes · ${c.books.toLocaleString()} textbooks · ${c.papers.toLocaleString()} PYQs`
+          : `Prototype sample (${c.programmes} programmes · ${c.books} textbooks · ${c.papers} PYQs shown)`;
+        document.getElementById('deskCounts').textContent = label;
+        document.getElementById('deskLibCount').textContent = String(state.prefs.savedSubjects.length + state.prefs.downloads.length);
+      }
+
+      function syncNavHighlight() {
+        const r = state.route.name;
+        const activeTab = r === 'programme' ? 'browse' : r;
+        document.querySelectorAll('[data-route]').forEach((el) => {
+          const target = el.dataset.route;
+          if (el.closest('nav') || el.closest('.tablet-rail')) {
+            el.setAttribute('aria-current', target === activeTab ? 'page' : 'false');
+          }
+        });
+      }
+
+      // =========================================================================
+      // 5. RENDER SCREENS
+      // =========================================================================
+      function renderSubjectCard(s, showProg) {
+        return `
+          <button class="subj-card" data-open-subj="${esc(s.uid)}">
+            <div style="min-width:0">
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+                <span class="badge mono">${esc(s.code)}</span>
+                ${showProg ? `<span class="badge ${LEVEL_CLASS[s.level]}">${esc(s.progShort)} · Sem ${s.sem}</span>` : ''}
+              </div>
+              <div style="font-weight:700;font-size:14.5px;margin-top:6px;line-height:1.3">${esc(s.name)}</div>
+              <div class="sub" style="margin-top:3px">SLM Textbook · ${s.papers.length} ${s.papers.length === 1 ? 'paper' : 'papers'}</div>
+            </div>
+            <svg class="ic sm" style="color:var(--ink-3)" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>`;
+      }
+
+      function renderProgrammeCard(p) {
+        const starred = state.prefs.starredProgs.includes(p.id);
+        const isMine = state.prefs.mineProgId === p.id;
+        return `
+          <div class="prog-card">
+            <button class="prog-card-main" data-open-prog="${esc(p.id)}">
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+                <span class="badge ${LEVEL_CLASS[p.l]}">${esc(p.l)}</span>
+                ${isMine ? `<span class="badge ok">My programme</span>` : ''}
+              </div>
+              <div class="prog-card-title">${esc(p.s)}</div>
+              <div class="prog-card-sub">${p.courses.length} subjects · ${LEVEL_LABEL[p.l]}</div>
+            </button>
+            <button class="star-btn" data-star-prog="${esc(p.id)}" aria-pressed="${starred}" aria-label="Star ${esc(p.s)}">
+              <svg class="ic sm" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+          </div>`;
+      }
+
+      function renderHome() {
+        const mine = state.catalog.byProgId.get(state.prefs.mineProgId);
+        const sem = mine ? getSem(mine) : 1;
+        const courses = mine ? mine.courses.filter((c) => c.sem === sem) : [];
+        const recent = state.prefs.recentReads || [];
+
+        const recentHtml = recent.length ? `
+          <div class="sec-head">
+            <h2>Jump back in</h2>
+            <button class="btn ghost sm" data-route="library">Open Library</button>
+          </div>
+          <div class="resume-strip">
+            ${recent.slice(0, 3).map((r) => {
+              const pct = Math.min(100, Math.round((r.page / Math.max(1, r.total)) * 100));
+              return `
+                <button class="resume-card" data-resume-read="${esc(r.progId)}::${esc(r.code)}" data-page="${r.page}">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+                    <span class="badge mono">${esc(r.code)}</span>
+                    <span class="muted">Page ${r.page} of ${r.total}</span>
+                  </div>
+                  <div style="font-weight:700;font-size:14px">${esc(r.title)}</div>
+                  <div class="progress-track"><i style="width:${pct}%"></i></div>
+                </button>`;
+            }).join('')}
+          </div>` : '';
+
+        const heroHtml = mine ? `
+          <section class="study-hero">
+            <div class="study-hero-top">
+              <div>
+                <span class="badge ${LEVEL_CLASS[mine.l]}">${esc(mine.l)} · ${LEVEL_LABEL[mine.l]}</span>
+                <h1 class="serif-title h-display" style="margin-top:6px">${esc(mine.s)}</h1>
+                <p class="sub" style="margin:4px 0 0">Pinned to your Home workspace — all textbooks &amp; previous papers in one place.</p>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <button class="btn sec sm" id="switchProgBtn">Switch programme</button>
+              </div>
+            </div>
+            <div class="pill-row" role="tablist" aria-label="Semester">
+              ${mine.semNums.map((s) => `<button class="filter-pill" role="tab" data-home-sem="${s}" aria-pressed="${s === sem}">Semester ${s}</button>`).join('')}
+            </div>
+            <div class="card-grid">
+              ${courses.map((c) => renderSubjectCard(c, false)).join('')}
+            </div>
+          </section>` : `
+          <section class="study-hero">
+            <div class="study-hero-top">
+              <div>
+                <h1 class="serif-title h-display">SGOU textbooks &amp; question papers, unified.</h1>
+                <p class="sub" style="margin:6px 0 0">Browse all 37 programmes immediately, or pin your degree below so your semester opens in one tap.</p>
+              </div>
+              <button class="btn" id="switchProgBtn">Pin your programme</button>
+            </div>
+          </section>`;
+
+        return `
+          ${heroHtml}
+          ${recentHtml}
+          <div class="sec-head">
+            <div>
+              <h2>Browse programmes</h2>
+              <span class="sub">Instant access across FYUG, UG &amp; PG — no assignments clutter</span>
+            </div>
+            <button class="btn ghost sm" data-route="browse">View directory</button>
+          </div>
+          <div class="card-grid">
+            ${state.catalog.programmes.slice(0, 6).map(renderProgrammeCard).join('')}
+          </div>`;
+      }
+
+      function renderBrowse() {
+        const levels = [
+          ['ALL', `All (${state.catalog.programmes.length})`],
+          ['FYUG', 'FYUG (4-yr)'],
+          ['UG', 'UG (3-yr)'],
+          ['PG', 'PG (2-yr)'],
+          ['STAR', `Starred (${state.prefs.starredProgs.length})`]
+        ];
+        const q = state.browseQuery.trim().toLowerCase();
+        const filtered = state.catalog.programmes.filter((p) => {
+          if (state.browseLevel === 'STAR' && !state.prefs.starredProgs.includes(p.id)) return false;
+          if (state.browseLevel !== 'ALL' && state.browseLevel !== 'STAR' && p.l !== state.browseLevel) return false;
+          if (q && !`${p.s} ${p.n} ${p.l}`.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        return `
+          <h1 class="serif-title h-display">Academic Programmes</h1>
+          <p class="sub" style="margin:4px 0 16px">Choose a degree to inspect semesters, textbooks, and past question papers.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:14px">
+            <div class="pill-row">
+              ${levels.map(([id, label]) => `<button class="filter-pill" data-blv="${id}" aria-pressed="${state.browseLevel === id}">${label}</button>`).join('')}
+            </div>
+            <label class="search-field" style="max-width:300px">
+              <svg class="ic sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input id="browseFilterInput" type="search" placeholder="Filter programmes…" value="${esc(state.browseQuery)}">
+            </label>
+          </div>
+          <div class="card-grid">
+            ${filtered.length ? filtered.map(renderProgrammeCard).join('') : `<div class="card" style="grid-column:1/-1;text-align:center;padding:34px"><b>No programmes match this filter</b><p class="sub">Try switching back to All programmes.</p></div>`}
+          </div>`;
+      }
+
+      function renderProgrammeView() {
+        const prog = state.catalog.byProgId.get(state.route.progId) || state.catalog.programmes[0];
+        const sem = state.route.sem && prog.semNums.includes(state.route.sem) ? state.route.sem : getSem(prog);
+        state.prefs.activeSemByProg[prog.id] = sem;
+        saveState();
+        const isMine = state.prefs.mineProgId === prog.id;
+        const courses = prog.courses.filter((c) => c.sem === sem);
+        const extra = prog.extra[sem] || [];
+
+        return `
+          <div class="crumb">
+            <button data-route="browse">Programmes</button> <span>/</span> <span>${esc(prog.s)}</span>
+          </div>
+          <div class="card" style="margin-bottom:16px">
+            <div class="study-hero-top">
+              <div>
+                <span class="badge ${LEVEL_CLASS[prog.l]}">${esc(prog.l)} · ${LEVEL_LABEL[prog.l]}</span>
+                <h1 class="serif-title h-display" style="margin-top:6px">${esc(prog.s)}</h1>
+                <p class="sub" style="margin:4px 0 0">${prog.courses.length} subjects across ${prog.semNums.length} semesters</p>
+              </div>
+              <button class="btn ${isMine ? 'sec' : ''} sm" data-pin-prog="${esc(prog.id)}">${isMine ? 'Pinned on Home' : 'Pin to Home'}</button>
+            </div>
+            <div class="pill-row" style="margin-top:14px">
+              ${prog.semNums.map((s) => `<button class="filter-pill" data-prog-sem="${s}" aria-pressed="${s === sem}">Semester ${s}</button>`).join('')}
+            </div>
+          </div>
+          <div class="sec-head"><h2>Semester ${sem} subjects (${courses.length})</h2></div>
+          <div class="card-grid">${courses.map((c) => renderSubjectCard(c, false)).join('')}</div>
+          ${extra.length ? `
+            <div class="sec-head"><h2>Other question papers (${extra.length})</h2><span class="sub">Published without a matching course code</span></div>
+            <div>${extra.map((p) => `
+              <div class="doc-row">
+                <span class="doc-icon pyq"><svg class="ic sm" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+                <div class="doc-row-main">
+                  <div style="font-weight:700;font-size:14px">${esc(p.title)}</div>
+                  <div class="sub">${esc(p.session)} · ${esc(p.batch)}</div>
+                </div>
+                <button class="btn sec sm" data-open-extra="${esc(prog.id)}::${esc(p.path)}">Open PDF</button>
+              </div>`).join('')}</div>` : ''}`;
+      }
+
+      function renderSubjectView() {
+        const s = state.catalog.bySubjUid.get(state.route.uid) || state.catalog.subjects[0];
+        const prog = state.catalog.byProgId.get(s.progId);
+        const saved = state.prefs.savedSubjects.includes(s.uid);
+        const isDlBook = state.prefs.downloads.some((d) => d.id === `${s.uid}::book`);
+
+        const groups = new Map();
+        s.papers.forEach((p) => {
+          const arr = groups.get(p.session) || [];
+          arr.push(p);
+          groups.set(p.session, arr);
+        });
+
+        const papersMarkup = s.papers.length ? Array.from(groups.entries()).map(([sess, items]) => `
+          <div class="session-group">
+            <div class="session-label">${esc(sess)}</div>
+            ${items.map((p, i) => {
+              const paperId = `${s.uid}::p::${p.path}`;
+              const pDl = state.prefs.downloads.some((d) => d.id === paperId);
+              return `
+                <div class="doc-row ${p.bad ? 'flagged' : ''}">
+                  <span class="doc-icon pyq"><svg class="ic sm" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+                  <div class="doc-row-main">
+                    <div style="font-weight:700;font-size:14px">${esc(p.batch)}</div>
+                    <div class="sub">Question paper ${pDl ? '· <span class="badge ok">Offline</span>' : ''}</div>
+                    ${p.bad ? `<div class="badge err" style="margin-top:4px">Wrong upload on university portal</div>` : ''}
+                  </div>
+                  <div class="doc-row-actions">
+                    <button class="btn sec sm" data-read-doc="${esc(s.uid)}" data-kind="paper" data-idx="${i}" data-path="${esc(p.path)}">Read</button>
+                    <button class="icon-btn" data-dl-doc="${esc(s.uid)}" data-kind="paper" data-path="${esc(p.path)}" title="Download PDF"><svg class="ic sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></button>
+                    <button class="icon-btn" data-report-doc="${esc(s.name)} · ${esc(sess)}" title="Report problem"><svg class="ic sm" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></button>
+                  </div>
+                </div>
+                ${p.bad ? `<div class="alert-box"><svg class="ic sm" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><span><b>Upstream Portal Issue:</b> ${esc(p.bad)} Report or check the other exam sessions above.</span></div>` : ''}`;
+            }).join('')}
+          </div>`).join('') : `<div class="card"><p class="sub" style="margin:0">No past question papers indexed for <b>${esc(s.code)}</b> yet.</p></div>`;
+
+        return `
+          <div class="crumb">
+            <button data-route="browse">Programmes</button> <span>/</span>
+            <button data-open-prog="${esc(prog.id)}">${esc(prog.s)}</button> <span>/</span>
+            <span>Sem ${s.sem}</span>
+          </div>
+          <div class="subject-workspace">
+            <div class="subj-sticky">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+                <span class="badge mono">${esc(s.code)}</span>
+                <button class="btn sec sm" data-save-subj="${esc(s.uid)}">${saved ? 'Saved in Library' : 'Save Subject'}</button>
+              </div>
+              <h1 class="serif-title h-display" style="margin-top:10px">${esc(s.name)}</h1>
+              <p class="sub" style="margin:6px 0 0">${esc(prog.s)} · ${LEVEL_LABEL[prog.l]} · Semester ${s.sem}</p>
+
+              <div class="slm-hero">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+                  <span class="badge slm">Official SLM Textbook</span>
+                  ${isDlBook ? '<span class="badge ok">Saved Offline</span>' : ''}
+                </div>
+                <div style="font-weight:700;font-size:15px;margin-top:8px">Self-Learning Material PDF</div>
+                <p class="sub" style="margin:4px 0 12px">Includes selectable text &amp; AI Study Companion</p>
+                <div style="display:flex;gap:8px;flex-wrap:wrap">
+                  <button class="btn slm" style="flex:1" data-read-doc="${esc(s.uid)}" data-kind="book">Read Textbook</button>
+                  <button class="btn sec" data-dl-doc="${esc(s.uid)}" data-kind="book">Download</button>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="sec-head" style="margin-top:0">
+                <h2>Previous Question Papers (${s.papers.length})</h2>
+                <span class="sub">Newest exam session first</span>
+              </div>
+              ${papersMarkup}
+            </div>
+          </div>`;
+      }
+
+      function renderSearchView() {
+        const res = searchCatalog(state.searchQuery);
+        return `
+          <h1 class="serif-title h-display">Search</h1>
+          <p class="sub" style="margin:4px 0 14px">Understands SGOU course codes, acronyms (bcom, bca), and natural phrases like “first sem”.</p>
+          <label class="search-field" style="height:46px;max-width:640px">
+            <svg class="ic sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="pageSearchInput" type="search" placeholder="Try B21EG01LC, enviornment, or first sem..." value="${esc(state.searchQuery)}">
+          </label>
+          <div class="pill-row" style="margin-top:10px">
+            <button class="filter-pill" data-fill-q="B21EG01LC">B21EG01LC</button>
+            <button class="filter-pill" data-fill-q="enviornment">Typo demo: enviornment</button>
+            <button class="filter-pill" data-fill-q="first sem">first sem</button>
+            <button class="filter-pill" data-fill-q="SGB24CM">FYUG SGB24CM</button>
+          </div>
+          <div id="searchResultsBox" style="margin-top:16px">
+            ${renderSearchResultsHtml(res)}
+          </div>`;
+      }
+
+      function renderSearchResultsHtml(res) {
+        if (!state.searchQuery.trim()) {
+          return `<div class="card"><p class="sub" style="margin:0">Type a subject name or course code above to see instant ranked matches across programmes.</p></div>`;
+        }
+        let html = '';
+        if (res.progs.length) {
+          html += `<div class="sec-head"><h2>Programmes (${res.progs.length})</h2></div><div class="card-grid">${res.progs.map(renderProgrammeCard).join('')}</div>`;
+        }
+        if (res.subjects.length) {
+          html += `<div class="sec-head"><h2>Subjects (${res.subjects.length})</h2></div><div class="card-grid">${res.subjects.map((s) => renderSubjectCard(s, true)).join('')}</div>`;
+        }
+        if (!html) {
+          html = `<div class="card" style="text-align:center;padding:30px">
+            <b>Nothing matched “${esc(state.searchQuery)}”</b>
+            ${res.suggestion ? `<p class="sub" style="margin:8px 0">Did you mean <button class="btn ghost sm" data-fill-q="${esc(res.suggestion)}">${esc(res.suggestion)}</button>?</p>` : '<p class="sub">Try a course code like B21EG01LC or B21CA01DC.</p>'}
+          </div>`;
+        }
+        return html;
+      }
+
+      function renderLibraryView() {
+        const tabs = [
+          ['saved', `Saved Subjects (${state.prefs.savedSubjects.length})`],
+          ['recent', `Recent Reads (${state.prefs.recentReads.length})`],
+          ['downloads', `Offline Downloads (${state.prefs.downloads.length})`]
+        ];
+        let body = '';
+        if (state.libraryTab === 'saved') {
+          const items = state.prefs.savedSubjects.map((u) => state.catalog.bySubjUid.get(u)).filter(Boolean);
+          body = items.length ? `<div class="card-grid">${items.map((s) => renderSubjectCard(s, true)).join('')}</div>` : `<div class="card"><p class="sub" style="margin:0">Save any subject to keep its textbook and papers handy here.</p></div>`;
+        } else if (state.libraryTab === 'recent') {
+          body = state.prefs.recentReads.length ? `<div class="resume-strip">${state.prefs.recentReads.map((r) => `
+            <button class="resume-card" data-resume-read="${esc(r.progId)}::${esc(r.code)}" data-page="${r.page}">
+              <span class="badge mono">${esc(r.code)}</span>
+              <b>${esc(r.title)}</b>
+              <span class="sub">Last stopped at page ${r.page} of ${r.total}</span>
+            </button>`).join('')}</div>` : `<div class="card"><p class="sub" style="margin:0">Documents you open appear here.</p></div>`;
+        } else {
+          body = state.prefs.downloads.length ? `
+            <div>${state.prefs.downloads.map((d, i) => `
+              <div class="doc-row">
+                <span class="doc-icon slm"><svg class="ic sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <div class="doc-row-main">
+                  <div style="font-weight:700;font-size:14px">${esc(d.fname)}.pdf</div>
+                  <div class="sub">${esc(d.sizeLabel)} · Stored in offline Cache Storage</div>
+                </div>
+                <button class="btn sec sm" data-del-dl="${i}">Delete</button>
+              </div>`).join('')}</div>` : `<div class="card"><p class="sub" style="margin:0">Downloaded files work offline and appear here.</p></div>`;
+        }
+        return `
+          <h1 class="serif-title h-display">Library</h1>
+          <div class="pill-row" style="margin:12px 0 18px">
+            ${tabs.map(([id, lbl]) => `<button class="filter-pill" data-lib-tab="${id}" aria-pressed="${state.libraryTab === id}">${lbl}</button>`).join('')}
+          </div>
+          ${body}`;
+      }
+
+      function renderMoreView() {
+        const mine = state.catalog.byProgId.get(state.prefs.mineProgId);
+        return `
+          <h1 class="serif-title h-display">Settings &amp; Community</h1>
+          <p class="sub" style="margin:4px 0 18px">Independent open-access repository maintained by Ahayas.</p>
+          <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+            <button class="card" id="morePinBtn" style="text-align:left">
+              <b>Pinned Programme</b>
+              <p class="sub" style="margin:4px 0 0">${mine ? esc(mine.s) : 'None pinned — tap to choose'}</p>
+            </button>
+            <button class="card" id="moreSupportBtn" style="text-align:left">
+              <b style="color:var(--heart)">Support SGOU Academic (UPI)</b>
+              <p class="sub" style="margin:4px 0 0">Voluntary student support &amp; Study Pass unlock / restore</p>
+            </button>
+            <button class="card" id="morePartnerBtn" style="text-align:left">
+              <b>Partner With Us (Institutions)</b>
+              <p class="sub" style="margin:4px 0 0">Tuitions, colleges &amp; publishers — direct WhatsApp inquiry</p>
+            </button>
+            <button class="card" id="moreReportBtn" style="text-align:left">
+              <b>Report a Wrong / Broken PDF</b>
+              <p class="sub" style="margin:4px 0 0">Send issue feedback cleanly via WhatsApp or clipboard</p>
+            </button>
+          </div>`;
+      }
+
+      // =========================================================================
+      // 6. INTERACTIVE READER + SELECTABLE TEXT + DESKTOP AI DOCK / MOBILE SHEET
+      // =========================================================================
+      const AI_MODES = {
+        malayalam: 'Malayalam',
+        english: 'Simple English',
+        questions: 'Exam Q&A',
+        revision: 'Revision'
+      };
+
+      function getMockAiOutput(doc, mode, page, sel) {
+        const ref = sel ? `Selected excerpt: “${sel.slice(0, 72)}…”` : `${doc.name} (Page ${page})`;
+        if (mode === 'malayalam') {
+          return `<h4 style="margin:0 0 6px">പ്രധാന ആശയങ്ങൾ (Core Concepts)</h4>
+            <p lang="ml">${esc(ref)} — അക്കാദമിക് വായനയും എഴുത്തും ഫലപ്രദമാക്കാൻ പ്രധാന ആശയങ്ങളും കീ വേർഡുകളും (Skimming &amp; Scanning) ഘടനാപരമായി തിരിച്ചറിയേണ്ടതുണ്ട്.</p>
+            <p lang="ml"><strong>പരീക്ഷാ ടിപ്പ്:</strong> SGOU 5-മാർക്ക് ചോദ്യങ്ങളിൽ നിരീക്ഷണങ്ങളും ഉദാഹരണങ്ങളും വ്യക്തമായി എഴുതുക.</p>`;
+        }
+        if (mode === 'questions') {
+          return `<h4 style="margin:0 0 6px">Predicted SGOU Exam Pattern</h4>
+            <p><b>Part A (2 Marks):</b> Define active reading and distinguish skimming from scanning.</p>
+            <p><b>Part B (5 Marks):</b> Explain how thesis statements structure academic paragraphs with an example.</p>`;
+        }
+        if (mode === 'revision') {
+          return `<h4 style="margin:0 0 6px">Rapid Revision Notes</h4>
+            <p>• <b>Core Thesis:</b> Purpose-driven reading improves comprehension speed.<br>• <b>Trap to avoid:</b> Do not confuse summary with paraphrase in Part A.</p>`;
+        }
+        return `<h4 style="margin:0 0 6px">Simple English Breakdown</h4>
+          <p>Based on <b>${esc(ref)}</b>: This unit trains you to preview chapter headings first, identify main arguments cleanly, and synthesize notes without copying portal jargon verbatim.</p>`;
+      }
+
+      function renderAiBodyHtml(doc) {
+        const qLeft = Math.max(0, 5 - state.prefs.aiQuotaUsed);
+        const hasPass = Boolean(state.prefs.supporterPass);
+        const hasAccess = hasPass || qLeft > 0;
+        const r = state.reader;
+        return `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+            <h3 style="margin:0;font-family:var(--font-serif);font-size:1.25rem;font-weight:400">Study Companion</h3>
+            <span class="badge ok">${hasPass ? esc(state.prefs.supporterPass.plan) : `${qLeft} / 5 free today`}</span>
+          </div>
+          <p class="sub" style="margin:6px 0 10px">${r.selectedText ? `Excerpt: “${esc(r.selectedText.slice(0, 64))}…”` : `${esc(doc.name)} · Page ${r.page}`}</p>
+          <div class="pill-row" style="flex-wrap:wrap">
+            ${Object.entries(AI_MODES).map(([k, lbl]) => `<button class="filter-pill" data-ai-mode="${k}" aria-pressed="${state.prefs.aiMode === k}">${lbl}</button>`).join('')}
+          </div>
+          ${!hasAccess ? `
+            <div class="card" style="margin-top:12px">
+              <b>Daily free questions used (5/5)</b>
+              <p class="sub" style="margin:4px 0 10px">Unlock 24h–30d Study Pass starting at ₹15 via UPI, or restore your existing Passkey.</p>
+              <button class="btn block" id="aiUnlockPassBtn">Unlock Study Pass (₹25)</button>
+              <button class="btn sec block" style="margin-top:8px" id="aiRestoreKeyBtn">Restore with Passkey</button>
+            </div>` : `
+            <div class="card" style="margin-top:12px;background:var(--bg)">
+              ${r.aiAnswer ? `<div>${r.aiAnswer}</div><button class="btn sec sm" style="margin-top:10px" id="aiRegenBtn">Regenerate</button>` : `<p class="sub" style="margin:0 0 10px">Explains this page directly from your SGOU textbook text.</p><button class="btn block" id="aiRunBtn">Explain ${r.selectedText ? 'Selected Text' : `Page ${r.page}`}</button>`}
+            </div>`}`;
+      }
+
+      function openReader(subj, kind, pathOverride, pageInit) {
+        state.reader = {
+          subj,
+          kind,
+          path: pathOverride || subj.path,
+          page: pageInit || 1,
+          total: kind === 'book' ? 243 : 4,
+          zoom: 100,
+          comfort: state.theme === 'dark' ? 'dark' : 'normal',
+          aiOpen: state.bp === 'desktop',
+          aiAnswer: '',
+          selectedText: ''
+        };
+        renderReader();
+      }
+
+      function renderReader() {
+        const host = document.getElementById('readerHost');
+        const r = state.reader;
+        if (!r) { host.hidden = true; host.innerHTML = ''; return; }
+        host.hidden = false;
+        const pct = Math.round((r.page / r.total) * 100);
+        const doc = { name: r.subj.name, code: r.subj.code };
+
+        host.innerHTML = `
+          <div class="reader-overlay" data-comfort="${r.comfort}">
+            <div class="reader-top">
+              <button class="r-btn" id="rCloseBtn" aria-label="Close reader">← Back</button>
+              <div class="r-ttl"><b>${esc(r.subj.name)}</b><span>${esc(r.subj.code)} · ${r.kind === 'book' ? 'SLM Textbook' : 'Question Paper'}</span></div>
+              <span class="net-pill ${state.offline ? 'offline' : ''}" style="height:26px;font-size:11px"><span class="net-dot"></span>${state.offline ? 'Offline' : 'Online'}</span>
+              <button class="r-btn" id="rThemeToggleBtn" title="Cycle reading light/sepia/dark">${r.comfort.toUpperCase()}</button>
+              <button class="r-btn" id="rDlReaderBtn" title="Download PDF">Download</button>
+            </div>
+            <div class="r-prog"><i style="width:${pct}%"></i></div>
+            <div class="reader-body">
+              <div class="reader-canvas" id="rCanvas">
+                <article class="pdf-sheet" style="transform:scale(${r.zoom / 100})">
+                  <div class="pdf-sheet-head"><span>Sree Narayana Guru Open University · ${esc(r.subj.code)}</span><span>Page ${r.page} of ${r.total}</span></div>
+                  <h3>${r.kind === 'book' ? `Unit ${Math.ceil(r.page / 18)}: Core Academic Concepts` : `Previous Year Examination Paper`}</h3>
+                  <p>Select any sentence on this textbook page to pop up the floating <b>AI Explain / Copy / Quote APA / Search</b> toolbar. On Desktop laptops, click <b>Ask AI</b> below to dock the Study Companion cleanly on the right without covering your page.</p>
+                  <p lang="ml">കേരളത്തിലെ വിദൂരവിദ്യാഭ്യാസ വിദ്യാർത്ഥികൾക്കായി തയ്യാറാക്കിയ SGOU പഠനസഹായി. ഓരോ പാഠഭാഗവും മലയാളത്തിലോ ലളിതമായ ഇംഗ്ലീഷിലോ വേഗത്തിൽ മനസ്സിലാക്കാൻ AI Study Companion സഹായിക്കുന്നു.</p>
+                  <p class="sub" style="margin-top:20px">Sample citation preview: SGOU (${new Date().getFullYear()}). <i>${esc(r.subj.name)} (${esc(r.subj.code)})</i>. Sree Narayana Guru Open University.</p>
+                </article>
+              </div>
+              ${r.aiOpen && state.bp === 'desktop' ? `<aside class="ai-dock" id="rAiDock">${renderAiBodyHtml(doc)}</aside>` : ''}
+              <div class="sel-pill" id="rSelPill" hidden>
+                <button data-sel-act="ai">Ask AI</button>
+                <button data-sel-act="copy">Copy</button>
+                <button data-sel-act="cite">Quote</button>
+                <button data-sel-act="web">Search</button>
+              </div>
+            </div>
+            <div class="reader-bottom">
+              <div class="r-group">
+                <button class="r-btn" id="rPrevPage" ${r.page <= 1 ? 'disabled style="opacity:.4"' : ''}>‹ Prev</button>
+                <button class="r-btn" id="rJumpPage">${r.page} / ${r.total}</button>
+                <button class="r-btn" id="rNextPage" ${r.page >= r.total ? 'disabled style="opacity:.4"' : ''}>Next ›</button>
+              </div>
+              <div class="r-group">
+                <button class="r-btn" id="rZoomOut">−</button>
+                <span style="font-family:var(--font-mono);font-size:12px;min-width:42px;text-align:center">${r.zoom}%</span>
+                <button class="r-btn" id="rZoomIn">+</button>
+              </div>
+              <button class="r-btn ai-cta" id="rAskAiBtn">✦ Ask AI</button>
+            </div>
+          </div>`;
+
+        host.querySelector('#rCloseBtn').onclick = () => { state.reader = null; renderReader(); };
+        host.querySelector('#rPrevPage').onclick = () => { if (r.page > 1) { r.page--; r.aiAnswer = ''; renderReader(); } };
+        host.querySelector('#rNextPage').onclick = () => { if (r.page < r.total) { r.page++; r.aiAnswer = ''; renderReader(); } };
+        host.querySelector('#rZoomOut').onclick = () => { r.zoom = Math.max(70, r.zoom - 15); renderReader(); };
+        host.querySelector('#rZoomIn').onclick = () => { r.zoom = Math.min(150, r.zoom + 15); renderReader(); };
+        host.querySelector('#rThemeToggleBtn').onclick = () => {
+          const order = ['normal', 'sepia', 'dark'];
+          r.comfort = order[(order.indexOf(r.comfort) + 1) % order.length];
+          renderReader();
+        };
+        host.querySelector('#rDlReaderBtn').onclick = () => openDownloadModal(r.subj, r.kind);
+        host.querySelector('#rJumpPage').onclick = () => {
+          const val = prompt(`Jump to page (1 - ${r.total}):`, String(r.page));
+          const n = Number(val);
+          if (n >= 1 && n <= r.total) { r.page = Math.round(n); renderReader(); }
+        };
+        host.querySelector('#rAskAiBtn').onclick = () => {
+          if (state.bp === 'desktop') {
+            r.aiOpen = !r.aiOpen;
+            renderReader();
+          } else {
+            openModal('ai');
+          }
+        };
+
+        // Wire selection pill inside reader
+        host.querySelector('#rCanvas').addEventListener('mouseup', () => {
+          const t = (window.getSelection()?.toString() || '').trim();
+          const pill = host.querySelector('#rSelPill');
+          if (t) { r.selectedText = t; pill.hidden = false; } else { pill.hidden = true; }
+        });
+        host.querySelectorAll('[data-sel-act]').forEach((btn) => {
+          btn.onclick = () => {
+            const act = btn.dataset.selAct;
+            if (act === 'copy') { navigator.clipboard?.writeText(r.selectedText).catch(() => {}); showToast('Copied text'); }
+            else if (act === 'cite') { navigator.clipboard?.writeText(`“${r.selectedText}” (SGOU, ${r.subj.code})`).catch(() => {}); showToast('Citation copied'); }
+            else if (act === 'web') window.open(`https://www.google.com/search?q=${encodeURIComponent(r.selectedText)}`, '_blank', 'noopener');
+            else if (act === 'ai') {
+              r.aiAnswer = getMockAiOutput(doc, state.prefs.aiMode, r.page, r.selectedText);
+              if (state.bp === 'desktop') { r.aiOpen = true; renderReader(); } else openModal('ai');
+            }
+          };
+        });
+
+        wireAiPanelEvents(host.querySelector('#rAiDock'), doc);
+      }
+
+      function wireAiPanelEvents(container, doc) {
+        if (!container) return;
+        container.querySelectorAll('[data-ai-mode]').forEach((b) => {
+          b.onclick = () => {
+            state.prefs.aiMode = b.dataset.aiMode;
+            state.reader.aiAnswer = '';
+            saveState();
+            if (state.bp === 'desktop') renderReader(); else openModal('ai');
+          };
+        });
+        container.querySelector('#aiRunBtn')?.addEventListener('click', () => {
+          if (!state.prefs.supporterPass) state.prefs.aiQuotaUsed++;
+          state.reader.aiAnswer = getMockAiOutput(doc, state.prefs.aiMode, state.reader.page, state.reader.selectedText);
+          saveState();
+          if (state.bp === 'desktop') renderReader(); else openModal('ai');
+        });
+        container.querySelector('#aiRegenBtn')?.addEventListener('click', () => {
+          state.reader.aiAnswer = getMockAiOutput(doc, state.prefs.aiMode, state.reader.page, state.reader.selectedText);
+          if (state.bp === 'desktop') renderReader(); else openModal('ai');
+        });
+        container.querySelector('#aiUnlockPassBtn')?.addEventListener('click', () => openSupportModal(25, 'ai'));
+        container.querySelector('#aiRestoreKeyBtn')?.addEventListener('click', () => {
+          const code = prompt('Enter Passkey (try SGOU-PASS for demo):', 'SGOU-PASS');
+          if (code && code.trim().toUpperCase().startsWith('SGOU-')) {
+            state.prefs.supporterPass = { passkey: code.trim().toUpperCase(), plan: '30-Day Study Pass' };
+            saveState();
+            showToast('Study Pass restored!');
+            if (state.bp === 'desktop') renderReader(); else openModal('ai');
+          }
+        });
+      }
+
+      // =========================================================================
+      // 7. PRODUCTION MODALS (Support QR PNG/Share, Download, Partner, Report, Pin)
+      // =========================================================================
+      let activeSupportAmount = 25;
+      let activeSupportContext = 'home';
+
+      function openSupportModal(amt = 25, context = 'home') {
+        activeSupportAmount = amt;
+        activeSupportContext = context;
+        openModal('support');
+      }
+
+      function openDownloadModal(subj, kind) {
+        state.pendingDownload = { subj, kind };
+        openModal('download');
+      }
+
+      function openModal(type, extraLabel = '') {
+        const host = document.getElementById('modalHost');
+        host.hidden = false;
+
+        let inner = '';
+        if (type === 'support') {
+          const msg = activeSupportContext === 'download'
+            ? 'Saved to your device! You just saved ~₹280 in photocopy costs. Voluntary support keeps bandwidth fast.'
+            : 'Community-sustained academic archive by Ahayas. 100% free & ad-free for all SGOU learners.';
+          const upiUri = `upi://pay?pa=ahayas.info@oksbi&pn=Ahayas&am=${activeSupportAmount}&cu=INR&tn=Support%20SGOU%20Database`;
+          inner = `
+            <div class="modal-head"><h2>Support SGOU Academic</h2><button class="icon-btn" id="mClose">✕</button></div>
+            <p class="sub">${msg}</p>
+            <div class="amt-grid">
+              ${[[15, 'Chai'], [25, 'Pass · Popular'], [50, 'Notes'], [100, 'Semester']].map(([v, lbl]) => `
+                <button class="amt-chip" data-sup-amt="${v}" aria-pressed="${activeSupportAmount === v}">₹${v}<span>${lbl}</span></button>`).join('')}
+            </div>
+            <div class="qr-card" aria-label="UPI QR">
+              <svg width="140" height="140" viewBox="0 0 28 28" shape-rendering="crispEdges">
+                <rect width="28" height="28" fill="#fff"/>
+                <path fill="#1B1917" d="M2,2h7v7h-7zM3,3v5h5v-5zM4,4h3v3h-3z M19,2h7v7h-7zM20,3v5h5v-5zM21,4h3v3h-3z M2,19h7v7h-7zM3,20v5h5v-5zM4,21h3v3h-3z M11,3h2v2h-2zM15,3h2v4h-2zM11,7h3v2h-3zM12,11h4v4h-4zM18,12h3v2h-3zM23,11h3v5h-3zM4,12h4v2h-4zM11,17h2v5h-2zM15,18h4v2h-4zM21,19h5v4h-5z"/>
+              </svg>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <a class="btn" style="flex:1" href="${upiUri}">Pay ₹${activeSupportAmount} (UPI App)</a>
+              <button class="btn sec" id="supSaveQrBtn">Save / Share QR</button>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn sec sm" style="flex:1" id="supCopyIdBtn">Copy ID · ahayas.info@oksbi</button>
+              <button class="btn ghost sm" id="supRestoreBtn">Passkey Restore</button>
+            </div>`;
+        } else if (type === 'download') {
+          const { subj, kind } = state.pendingDownload;
+          const defName = `${subj.code}_${subj.name.replace(/[^a-z0-9]+/gi, '_')}_${kind === 'book' ? 'SLM' : 'PYQ'}`;
+          inner = `
+            <div class="modal-head"><h2>Download Study PDF</h2><button class="icon-btn" id="mClose">✕</button></div>
+            <p class="sub">${esc(subj.name)} (${esc(subj.code)})</p>
+            <label class="field-label" for="dlFname">File name</label>
+            <input id="dlFname" class="field-input" value="${esc(defName)}">
+            <p class="muted" style="margin-top:8px">Saves to device Downloads &amp; offline PWA Cache Storage.</p>
+            <div id="dlProgBox" hidden style="margin-top:12px">
+              <div class="progress-track" style="height:8px"><i id="dlBar" style="width:0%"></i></div>
+              <p class="sub" id="dlMsg" style="margin-top:6px">Connecting…</p>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:14px">
+              <button class="btn" style="flex:1" id="dlStartBtn">Download &amp; Save Offline</button>
+              <button class="btn sec" id="dlPickBtn">Choose Folder</button>
+            </div>`;
+        } else if (type === 'partner') {
+          inner = `
+            <div class="modal-head"><h2>Institution Partnership</h2><button class="icon-btn" id="mClose">✕</button></div>
+            <p class="sub">Direct academic placements &amp; study centre collaborations via WhatsApp.</p>
+            <label class="field-label" for="pOrg">Academy / Institution Name</label>
+            <input id="pOrg" class="field-input" placeholder="e.g. Malabar Study Centre">
+            <label class="field-label" for="pCat">Category</label>
+            <select id="pCat" class="field-select">
+              <option>Degree Tuition (FYUG, UG, PG)</option>
+              <option>Kerala PSC &amp; Govt Exams</option>
+              <option>Publishers &amp; Study Guides</option>
+            </select>
+            <label class="field-label" for="pDist">District</label>
+            <select id="pDist" class="field-select">
+              <option>All Kerala</option><option>Kollam</option><option>Malappuram</option><option>Ernakulam</option><option>Kozhikode</option><option>Thiruvananthapuram</option>
+            </select>
+            <button class="btn block" style="margin-top:16px" id="pSubmitBtn">Continue to WhatsApp (+91 9544572262)</button>`;
+        } else if (type === 'report') {
+          inner = `
+            <div class="modal-head"><h2>Report a File Issue</h2><button class="icon-btn" id="mClose">✕</button></div>
+            <p class="sub">${esc(extraLabel || 'General portal feedback')}</p>
+            <label class="field-label" for="repType">What is wrong?</label>
+            <select id="repType" class="field-select">
+              <option>Wrong document uploaded on SGOU portal</option>
+              <option>Blank or corrupted PDF</option>
+              <option>Incorrect semester or course code</option>
+            </select>
+            <label class="field-label" for="repNotes">Details (optional)</label>
+            <textarea id="repNotes" class="field-textarea" placeholder="Add page number or notes..."></textarea>
+            <div style="display:flex;gap:8px;margin-top:14px">
+              <button class="btn" style="flex:1" id="repWaBtn">Send via WhatsApp</button>
+              <button class="btn sec" id="repCopyBtn">Copy Report</button>
+            </div>`;
+        } else if (type === 'pin') {
+          inner = `
+            <div class="modal-head"><h2>Pin Your Programme</h2><button class="icon-btn" id="mClose">✕</button></div>
+            <p class="sub">Home will open directly on your active semester.</p>
+            <div style="display:grid;gap:8px;margin-top:12px">
+              ${state.catalog.programmes.map((p) => `
+                <button class="subj-card" data-choose-mine="${esc(p.id)}">
+                  <span><b>${esc(p.s)}</b><br><span class="sub">${esc(p.l)} · ${p.courses.length} subjects</span></span>
+                  ${state.prefs.mineProgId === p.id ? '<span class="badge ok">Pinned</span>' : ''}
+                </button>`).join('')}
+            </div>`;
+        } else if (type === 'ai') {
+          const doc = { name: state.reader.subj.name, code: state.reader.subj.code };
+          inner = `<div class="modal-head"><span class="muted">AI Assistant</span><button class="icon-btn" id="mClose">✕</button></div>${renderAiBodyHtml(doc)}`;
+        }
+
+        host.innerHTML = `<div class="modal-scrim" id="mScrim"><div class="modal-panel" role="dialog" aria-modal="true"><div class="sheet-handle"></div>${inner}</div></div>`;
+        host.querySelector('#mScrim').onclick = (e) => { if (e.target.id === 'mScrim') closeModal(); };
+        host.querySelector('#mClose')?.addEventListener('click', closeModal);
+
+        // Modal-specific wiring
+        if (type === 'support') {
+          host.querySelectorAll('[data-sup-amt]').forEach((b) => {
+            b.onclick = () => { activeSupportAmount = Number(b.dataset.supAmt); openModal('support'); };
+          });
+          host.querySelector('#supCopyIdBtn').onclick = () => { navigator.clipboard?.writeText('ahayas.info@oksbi').catch(() => {}); showToast('UPI ID copied'); };
+          host.querySelector('#supSaveQrBtn').onclick = () => showToast('QR PNG prepared for PhonePe / Gallery');
+          host.querySelector('#supRestoreBtn').onclick = () => {
+            const k = prompt('Enter Passkey (try SGOU-PASS):', 'SGOU-PASS');
+            if (k) { state.prefs.supporterPass = { passkey: k.toUpperCase(), plan: '30-Day Study Pass' }; saveState(); closeModal(); showToast('Study Pass active!'); }
+          };
+        } else if (type === 'download') {
+          const { subj, kind } = state.pendingDownload;
+          const runSim = () => {
+            host.querySelector('#dlProgBox').hidden = false;
+            host.querySelector('#dlStartBtn').disabled = true;
+            let pct = 15;
+            clearInterval(activeDownloadTimer);
+            activeDownloadTimer = setInterval(() => {
+              const bar = host.querySelector('#dlBar');
+              const msg = host.querySelector('#dlMsg');
+              if (!bar || !msg) {
+                clearInterval(activeDownloadTimer);
+                activeDownloadTimer = null;
+                return;
+              }
+              pct = Math.min(100, pct + 28);
+              bar.style.width = `${pct}%`;
+              msg.textContent = pct < 100 ? `Downloading · ${pct}%` : 'Saved offline!';
+              if (pct >= 100) {
+                clearInterval(activeDownloadTimer);
+                activeDownloadTimer = null;
+                const fname = (host.querySelector('#dlFname')?.value || subj.code).trim();
+                const id = `${subj.uid}::${kind}`;
+                state.prefs.downloads = state.prefs.downloads.filter((x) => x.id !== id);
+                state.prefs.downloads.unshift({ id, fname, sizeLabel: '3.8 MB' });
+                saveState();
+                renderCountsMeta();
+                closeModal();
+                render();
+                openSupportModal(25, 'download');
+              }
+            }, 180);
+          };
+          host.querySelector('#dlStartBtn').onclick = runSim;
+          host.querySelector('#dlPickBtn').onclick = runSim;
+        } else if (type === 'partner') {
+          host.querySelector('#pSubmitBtn').onclick = () => {
+            const org = host.querySelector('#pOrg').value.trim() || 'Partner Academy';
+            const cat = host.querySelector('#pCat').value;
+            const dist = host.querySelector('#pDist').value;
+            const txt = `SGOU Academic Partner Inquiry\nInstitution: ${org}\nCategory: ${cat}\nDistrict: ${dist}`;
+            window.open(`https://api.whatsapp.com/send?phone=919544572262&text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
+            closeModal();
+            showToast('Opening WhatsApp inquiry…');
+          };
+        } else if (type === 'report') {
+          const buildTxt = () => `SGOU Report (${extraLabel})\nIssue: ${host.querySelector('#repType').value}\nNotes: ${host.querySelector('#repNotes').value}`;
+          host.querySelector('#repCopyBtn').onclick = () => { navigator.clipboard?.writeText(buildTxt()).catch(() => {}); showToast('Report copied'); };
+          host.querySelector('#repWaBtn').onclick = () => { window.open(`https://api.whatsapp.com/send?phone=919544572262&text=${encodeURIComponent(buildTxt())}`, '_blank', 'noopener'); closeModal(); };
+        } else if (type === 'pin') {
+          host.querySelectorAll('[data-choose-mine]').forEach((b) => {
+            b.onclick = () => { state.prefs.mineProgId = b.dataset.chooseMine; saveState(); closeModal(); render(); showToast('Pinned to Home'); };
+          });
+        } else if (type === 'ai') {
+          wireAiPanelEvents(host.querySelector('.modal-panel'), { name: state.reader.subj.name, code: state.reader.subj.code });
+        }
+      }
+
+      let activeDownloadTimer = null;
+      function closeModal() {
+        clearInterval(activeDownloadTimer);
+        activeDownloadTimer = null;
+        const host = document.getElementById('modalHost');
+        host.hidden = true;
+        host.innerHTML = '';
+      }
+
+      // =========================================================================
+      // 8. MAIN RENDER + EVENT DELEGATION + RESPONSIVE OBSERVER
+      // =========================================================================
+      function render() {
+        syncNavHighlight();
+        renderCountsMeta();
+        const root = document.getElementById('viewRoot');
+        const r = state.route;
+
+        if (r.name === 'home') root.innerHTML = renderHome();
+        else if (r.name === 'browse') root.innerHTML = renderBrowse();
+        else if (r.name === 'programme') root.innerHTML = renderProgrammeView();
+        else if (r.name === 'subject') root.innerHTML = renderSubjectView();
+        else if (r.name === 'search') root.innerHTML = renderSearchView();
+        else if (r.name === 'library') root.innerHTML = renderLibraryView();
+        else if (r.name === 'more') root.innerHTML = renderMoreView();
+
+        // Bind per-screen inputs
+        root.querySelector('#browseFilterInput')?.addEventListener('input', (e) => {
+          state.browseQuery = e.target.value;
+          const curStart = e.target.selectionStart;
+          render();
+          const inp = document.getElementById('browseFilterInput');
+          if (inp) { inp.focus(); inp.setSelectionRange(curStart, curStart); }
+        });
+
+        root.querySelector('#pageSearchInput')?.addEventListener('input', (e) => {
+          state.searchQuery = e.target.value;
+          document.getElementById('deskSearchInput').value = state.searchQuery;
+          const box = document.getElementById('searchResultsBox');
+          if (box) box.innerHTML = renderSearchResultsHtml(searchCatalog(state.searchQuery));
+        });
+
+        // Wire direct page action buttons
+        root.querySelector('#switchProgBtn')?.addEventListener('click', () => openModal('pin'));
+        root.querySelector('#morePinBtn')?.addEventListener('click', () => openModal('pin'));
+        root.querySelector('#moreSupportBtn')?.addEventListener('click', () => openSupportModal(25, 'home'));
+        root.querySelector('#morePartnerBtn')?.addEventListener('click', () => openModal('partner'));
+        root.querySelector('#moreReportBtn')?.addEventListener('click', () => openModal('report', 'General portal feedback'));
+      }
+
+      // Delegated clicks inside App Shell
+      document.getElementById('appShell').addEventListener('click', (e) => {
+        const el = e.target.closest('[data-route],[data-open-prog],[data-open-subj],[data-star-prog],[data-home-sem],[data-prog-sem],[data-blv],[data-save-subj],[data-pin-prog],[data-read-doc],[data-dl-doc],[data-report-doc],[data-open-extra],[data-resume-read],[data-fill-q],[data-lib-tab],[data-del-dl]');
+        if (!el) return;
+
+        if (el.dataset.route) return navigate({ name: el.dataset.route });
+        if (el.dataset.openProg) return navigate({ name: 'programme', progId: el.dataset.openProg });
+        if (el.dataset.openSubj) return navigate({ name: 'subject', uid: el.dataset.openSubj });
+        if (el.dataset.starProg) {
+          const id = el.dataset.starProg;
+          const i = state.prefs.starredProgs.indexOf(id);
+          if (i >= 0) state.prefs.starredProgs.splice(i, 1); else state.prefs.starredProgs.push(id);
+          saveState(); return render();
+        }
+        if (el.dataset.homeSem) {
+          state.prefs.activeSemByProg[state.prefs.mineProgId] = Number(el.dataset.homeSem);
+          saveState(); return render();
+        }
+        if (el.dataset.progSem) {
+          state.route.sem = Number(el.dataset.progSem); return render();
+        }
+        if (el.dataset.blv) { state.browseLevel = el.dataset.blv; return render(); }
+        if (el.dataset.saveSubj) {
+          const uid = el.dataset.saveSubj;
+          const i = state.prefs.savedSubjects.indexOf(uid);
+          if (i >= 0) { state.prefs.savedSubjects.splice(i, 1); showToast('Removed from Library'); }
+          else { state.prefs.savedSubjects.push(uid); showToast('Saved to Library'); }
+          saveState(); return render();
+        }
+        if (el.dataset.pinProg) {
+          state.prefs.mineProgId = el.dataset.pinProg;
+          saveState(); render(); return showToast('Pinned to Home');
+        }
+        if (el.dataset.readDoc) {
+          const subj = state.catalog.bySubjUid.get(el.dataset.readDoc);
+          if (subj) openReader(subj, el.dataset.kind || 'book', el.dataset.path, 1);
+          return;
+        }
+        if (el.dataset.dlDoc) {
+          const subj = state.catalog.bySubjUid.get(el.dataset.dlDoc);
+          if (subj) openDownloadModal(subj, el.dataset.kind || 'book');
+          return;
+        }
+        if (el.dataset.reportDoc) return openModal('report', el.dataset.reportDoc);
+        if (el.dataset.openExtra) {
+          const [progId] = el.dataset.openExtra.split('::');
+          const prog = state.catalog.byProgId.get(progId);
+          if (prog) openReader({ name: 'Other Question Paper', code: prog.s, path: '' }, 'paper', '', 1);
+          return;
+        }
+        if (el.dataset.resumeRead) {
+          const subj = state.catalog.bySubjUid.get(el.dataset.resumeRead);
+          if (subj) openReader(subj, 'book', subj.path, Number(el.dataset.page) || 1);
+          return;
+        }
+        if (el.dataset.fillQ) {
+          state.searchQuery = el.dataset.fillQ;
+          document.getElementById('deskSearchInput').value = state.searchQuery;
+          return navigate({ name: 'search' });
+        }
+        if (el.dataset.libTab) { state.libraryTab = el.dataset.libTab; return render(); }
+        if (el.dataset.delDl !== undefined) {
+          state.prefs.downloads.splice(Number(el.dataset.delDl), 1);
+          saveState(); showToast('Removed offline file'); return render();
+        }
+      });
+
+      // Top bar + global search + keyboard shortcuts
+      const deskSearch = document.getElementById('deskSearchInput');
+      deskSearch.addEventListener('input', () => {
+        state.searchQuery = deskSearch.value;
+        if (state.route.name !== 'search') navigate({ name: 'search' });
+        else {
+          const inp = document.getElementById('pageSearchInput');
+          if (inp) inp.value = state.searchQuery;
+          const box = document.getElementById('searchResultsBox');
+          if (box) box.innerHTML = renderSearchResultsHtml(searchCatalog(state.searchQuery));
+        }
+      });
+
+      document.getElementById('mobSearchBtn').onclick = () => {
+        navigate({ name: 'search' });
+        setTimeout(() => document.getElementById('pageSearchInput')?.focus(), 40);
+      };
+      ['deskSupportBtn', 'mobSupportBtn', 'railSupportBtn'].forEach((id) => {
+        document.getElementById(id).onclick = () => openSupportModal(25, 'home');
+      });
+
+      const toggleTheme = () => {
+        state.theme = state.theme === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', state.theme);
+        document.getElementById('protoThemeBtn').textContent = state.theme === 'dark' ? 'Light' : 'Dark';
+        if (state.reader) {
+          state.reader.comfort = state.theme === 'dark' ? 'dark' : 'normal';
+          renderReader();
+        }
+      };
+      ['deskThemeBtn', 'mobThemeBtn', 'railThemeBtn', 'protoThemeBtn'].forEach((id) => {
+        document.getElementById(id).onclick = toggleTheme;
+      });
+
+      document.getElementById('protoOfflineBtn').onclick = (e) => {
+        state.offline = !state.offline;
+        e.target.setAttribute('aria-pressed', String(state.offline));
+        document.getElementById('offlineBanner').hidden = !state.offline;
+        document.getElementById('deskNetPill').classList.toggle('offline', state.offline);
+        document.getElementById('deskNetText').textContent = state.offline ? 'Offline' : 'Online';
+        if (state.reader) renderReader();
+      };
+
+      // Viewport preview frame switcher + ResizeObserver breakpoint computation
+      const shell = document.getElementById('appShell');
+      const stage = document.getElementById('stage');
+      document.querySelectorAll('[data-frame]').forEach((btn) => {
+        btn.onclick = () => {
+          document.querySelectorAll('[data-frame]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+          btn.setAttribute('aria-pressed', 'true');
+          const mode = btn.dataset.frame;
+          stage.dataset.frameSize = mode;
+          stage.dataset.framed = mode === 'auto' ? 'false' : 'true';
+        };
+      });
+
+      new ResizeObserver((entries) => {
+        const w = entries[0]?.contentRect.width || window.innerWidth;
+        const nextBp = w >= 1024 ? 'desktop' : w >= 640 ? 'tablet' : 'mobile';
+        if (nextBp !== shell.dataset.bp) {
+          state.bp = nextBp;
+          shell.dataset.bp = nextBp;
+          if (state.reader) renderReader();
+        }
+      }).observe(shell);
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (!document.getElementById('modalHost').hidden) return closeModal();
+          if (state.reader) { state.reader = null; return renderReader(); }
+        }
+        const tag = (document.activeElement?.tagName || '');
+        if (/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+        if (e.key === '/') {
+          e.preventDefault();
+          if (state.bp === 'desktop') deskSearch.focus();
+          else { navigate({ name: 'search' }); setTimeout(() => document.getElementById('pageSearchInput')?.focus(), 40); }
+        } else if (e.key === 't' || e.key === 'T') {
+          toggleTheme();
+        }
+      });
+
+      // Boot with embedded real sample, then seamlessly upgrade if served alongside ./data/data.json
+      state.catalog = buildCatalog(EMBEDDED_CATALOGUE);
+      state.catalog.isFull = false;
+      render();
+
+      fetch('./data/data.json')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((raw) => {
+          if (Array.isArray(raw) && raw.length) {
+            state.catalog = buildCatalog(raw);
+            state.catalog.isFull = true;
+            render();
+          }
+        })
+        .catch(() => {});
+    })();
+  </script>
+</body>
+</html>
