@@ -5,10 +5,12 @@ import { openSheet, closeSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
 import { showSnack } from '../ui/shell';
 
+const LOCAL_CACHE_PREFIX = 'sgou_ai_cache_v3_';
+
 const MODE_LABELS: Record<AiMode, string> = {
-  malayalam: 'Explain in Malayalam',
+  malayalam: 'Malayalam',
   english: 'Simple English',
-  questions: 'Exam Questions',
+  questions: 'Exam Q&A',
   revision: 'Revision'
 };
 
@@ -35,11 +37,35 @@ function apiBase(): string {
   return location.hostname === 'localhost' || location.hostname === '127.0.0.1' ? '' : (proxy ?? '').replace(/\/+$/, '');
 }
 
-function renderAiMarkup(text: string): string {
-  return text
-    .split(/\n{2,}/)
-    .map((p) => `<p>${escHtml(p.trim()).replace(/\n/g, '<br>')}</p>`)
-    .join('');
+/** Safely format plain Markdown from Gemini/Worker response into clean HTML. */
+function renderAiMarkup(raw: string): string {
+  const lines = raw.replace(/\r\n/g, '\n').split('\n');
+  let html = '';
+  let inList = false;
+  const inline = (s: string) =>
+    escHtml(s)
+      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+      .replace(/`([^`]+)`/g, '<code class="mono">$1</code>');
+
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    if (!line) {
+      if (inList) { html += '</ul>'; inList = false; }
+      continue;
+    }
+    if (/^#{1,4}\s+/.test(line)) {
+      if (inList) { html += '</ul>'; inList = false; }
+      html += `<p style="font-weight:700;margin-top:8px">${inline(line.replace(/^#{1,4}\s+/, ''))}</p>`;
+    } else if (/^[-*]\s+/.test(line)) {
+      if (!inList) { html += '<ul>'; inList = true; }
+      html += `<li>${inline(line.replace(/^[-*]\s+/, ''))}</li>`;
+    } else {
+      if (inList) { html += '</ul>'; inList = false; }
+      html += `<p>${inline(line)}</p>`;
+    }
+  }
+  if (inList) html += '</ul>';
+  return html || `<p>${escHtml(raw)}</p>`;
 }
 
 async function compressScreenshotToBase64(file: File): Promise<{ base64: string; kb: number }> {
@@ -90,38 +116,38 @@ export function openAiCompanion(params: AiCompanionParams): void {
     const contextSnippet = selectedText || pageText;
 
     const headerAction = dockEl
-      ? `<button class="ib" id="aiDockClose" aria-label="Close study companion">${icon('x')}</button>`
+      ? `<button class="circle-btn" id="aiDockClose" aria-label="Close study companion">${icon('x', 's')}</button>`
       : '';
 
     const html = `
       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-        <h2 style="margin:0;font-size:1.2rem">Study companion</h2>
+        <b style="font-family:var(--sg-serif);font-size:18px;font-weight:400">Study Companion</b>
         <span style="display:flex;align-items:center;gap:6px">
-          <span class="chip ok" style="margin:0">${supporter?.passkey ? 'Study Pass' : `${q.remaining} of ${q.limit} free today`}</span>
+          <span class="badge ok">${supporter?.passkey ? 'Study Pass' : `${q.remaining}/${q.limit} free`}</span>
           ${headerAction}
         </span>
       </div>
-      <p class="sub" style="margin:6px 0">${selectedText ? `Selected: \u201c${escHtml(selectedText.slice(0, 90))}${selectedText.length > 90 ? '\u2026' : ''}\u201d` : `${escHtml(doc.name)} \u00b7 page ${page}`}</p>
+      <p class="sub" style="margin:6px 0 8px">${selectedText ? `Excerpt: \u201c${escHtml(selectedText.slice(0, 80))}${selectedText.length > 80 ? '\u2026' : ''}\u201d` : `${escHtml(doc.name)} \u00b7 Page ${page}`}</p>
       <div class="pills" role="group" aria-label="Study companion modes">
         ${(Object.keys(MODE_LABELS) as AiMode[]).map((m) => `<button class="fc" data-aim="${m}" aria-pressed="${mode === m}">${MODE_LABELS[m]}</button>`).join('')}
       </div>
       ${
         !hasAccess && !answer && !busy
           ? `<div class="card" style="margin-top:10px">
-               <b>You have used today\u2019s free questions</b>
-               <p class="sub" style="margin:4px 0 12px">Unlock unlimited questions with a Study Pass (\u20b925), or come back tomorrow.</p>
-               <button class="btn block" id="aiUnlockBtn">Unlock with Study Pass \u00b7 \u20b925</button>
-               <label class="btn out block" style="margin-top:8px" for="aiRcp">Upload payment screenshot</label>
+               <b>Daily free limit reached</b>
+               <p class="sub" style="margin:4px 0 12px">Unlock 30-day Study Pass via UPI or upload your payment screenshot.</p>
+               <button class="btn block" id="aiUnlockBtn">Unlock Study Pass \u00b7 \u20b925</button>
+               <label class="btn out block" style="margin-top:8px" for="aiRcp">Verify Payment Screenshot</label>
                <input id="aiRcp" type="file" accept="image/*" hidden>
-               <p class="sub" id="aiRcn" style="font-size:.8rem;margin-top:8px"></p>
+               <p class="sub" id="aiRcn" style="font-size:12px;margin-top:8px"></p>
              </div>`
           : busy
             ? '<div class="shim"></div><div class="shim" style="width:85%"></div><div class="shim" style="width:60%"></div>'
             : errorMsg
-              ? `<div class="warn-box">${icon('warn')}<span>${escHtml(errorMsg)}</span></div><button class="btn tonal block" style="margin-top:10px" id="aiAskBtn">Try again</button>`
+              ? `<div class="warn-box">${icon('warn', 's')}<span>${escHtml(errorMsg)}</span></div><button class="btn tonal block" style="margin-top:10px" id="aiAskBtn">Try again</button>`
               : answer
-                ? `<div class="ai-out" lang="${mode === 'malayalam' ? 'ml' : 'en'}">${renderAiMarkup(answer)}</div>${hasAccess ? '<button class="btn tonal block" style="margin-top:10px" id="aiAskBtn">Explain again</button>' : ''}`
-                : `<div class="empty" style="padding:20px 8px 10px">${icon('spark')}<b>Pick a mode, then ask</b>Explains this page or selected text using SGOU\u2019s syllabus context.</div><button class="btn block" id="aiAskBtn">${icon('spark')}Explain this ${selectedText ? 'text' : 'page'}</button>`
+                ? `<div class="ai-out" lang="${mode === 'malayalam' ? 'ml' : 'en'}">${renderAiMarkup(answer)}</div>${hasAccess ? '<button class="btn out sm block" style="margin-top:10px" id="aiAskBtn">Regenerate</button>' : ''}`
+                : `<button class="btn block" style="margin-top:12px" id="aiAskBtn">${icon('spark', 's')}Explain ${selectedText ? 'Excerpt' : `Page ${page}`}</button>`
       }`;
 
     let host: HTMLElement;
@@ -133,7 +159,7 @@ export function openAiCompanion(params: AiCompanionParams): void {
         dockEl.hidden = true;
       });
     } else {
-      host = openSheet(html, keepSheet, 'Study companion');
+      host = openSheet(html, keepSheet, 'Study Companion');
     }
 
     host.querySelectorAll('[data-aim]').forEach((btn) => {
@@ -157,7 +183,7 @@ export function openAiCompanion(params: AiCompanionParams): void {
       if (!file || !msgEl) return;
       try {
         const { base64, kb } = await compressScreenshotToBase64(file);
-        msgEl.textContent = `Compressed to ${kb} KB. Verifying\u2026`;
+        msgEl.textContent = `Compressed (${kb} KB). Verifying\u2026`;
         const resp = await fetch(`${apiBase()}/api/support/verify-screenshot`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -166,16 +192,23 @@ export function openAiCompanion(params: AiCompanionParams): void {
             user_id: `user_${navigator.userAgent.slice(0, 15)}`
           })
         });
-        const data = (await resp.json().catch(() => ({}))) as { verified?: boolean; passkey?: string; message?: string };
-        if (resp.ok && data.verified && data.passkey) {
-          store.setSupporterPlan({ tier: 'pass', passkey: data.passkey });
-          showSnack('Study Pass unlocked');
+        const data = (await resp.json().catch(() => ({}))) as {
+          success?: boolean;
+          verified?: boolean;
+          passkey?: string;
+          plan_type?: string;
+          error?: string;
+          message?: string;
+        };
+        if (resp.ok && (data.success || data.verified) && data.passkey) {
+          store.setSupporterPlan({ tier: data.plan_type || 'pass', passkey: data.passkey });
+          showSnack(`Study Pass unlocked (${data.passkey})`);
           renderIntoTarget(true);
         } else {
-          msgEl.textContent = data.message || 'Verification pending or invalid screenshot.';
+          msgEl.textContent = data.error || data.message || 'Verification failed or screenshot unclear.';
         }
       } catch {
-        msgEl.textContent = 'Could not verify screenshot right now. Please try again.';
+        msgEl.textContent = 'Could not verify screenshot right now.';
       }
     });
 
@@ -187,29 +220,56 @@ export function openAiCompanion(params: AiCompanionParams): void {
         return;
       }
 
+      const cacheKey = await computeAiCacheKey(doc.code || doc.name, page, mode);
+
+      // Tier 1 local cache (Zero-token burn unless regenerating on excerpt)
+      if (!selectedText && !answer) {
+        try {
+          const cachedLocal = localStorage.getItem(`${LOCAL_CACHE_PREFIX}${cacheKey}`);
+          if (cachedLocal) {
+            answer = cachedLocal;
+            if (!sup?.passkey) store.incrementAiQuota();
+            renderIntoTarget(true);
+            return;
+          }
+        } catch {
+          // ignore localStorage read errors
+        }
+      }
+
       busy = true;
       errorMsg = '';
       answer = '';
       renderIntoTarget(true);
 
       try {
-        const cacheKey = await computeAiCacheKey(doc.code || doc.name, page, mode);
-        const cachedResp = await fetch(`${apiBase()}/api/ai-tutor?key=${encodeURIComponent(cacheKey)}`).catch(() => null);
-        if (cachedResp && cachedResp.ok) {
-          const cachedData = (await cachedResp.json().catch(() => ({}))) as { explanation?: string; answer?: string };
-          const text = cachedData.explanation || cachedData.answer;
-          if (text) {
-            answer = text;
-            if (!sup?.passkey) store.incrementAiQuota();
-            busy = false;
-            renderIntoTarget(true);
-            return;
+        if (!selectedText) {
+          const cachedResp = await fetch(`${apiBase()}/api/ai-tutor?key=${encodeURIComponent(cacheKey)}`).catch(() => null);
+          if (cachedResp && cachedResp.ok) {
+            const cachedData = (await cachedResp.json().catch(() => ({}))) as {
+              hit?: boolean;
+              content_markdown?: string;
+              explanation?: string;
+              answer?: string;
+            };
+            const text = cachedData.content_markdown || cachedData.explanation || cachedData.answer;
+            if (text) {
+              answer = text;
+              try { localStorage.setItem(`${LOCAL_CACHE_PREFIX}${cacheKey}`, text); } catch {}
+              if (!sup?.passkey) store.incrementAiQuota();
+              busy = false;
+              renderIntoTarget(true);
+              return;
+            }
           }
         }
 
+        const controller = new AbortController();
+        const timer = window.setTimeout(() => controller.abort(), 22000);
         const genResp = await fetch(`${apiBase()}/api/ai-tutor/generate`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
+          signal: controller.signal,
           body: JSON.stringify({
             course_code: doc.code,
             course_title: doc.name,
@@ -221,11 +281,25 @@ export function openAiCompanion(params: AiCompanionParams): void {
             passkey: sup?.passkey ?? ''
           })
         });
-        const genData = (await genResp.json().catch(() => ({}))) as { explanation?: string; answer?: string; error?: string };
+        window.clearTimeout(timer);
+
+        const genData = (await genResp.json().catch(() => ({}))) as {
+          content_markdown?: string;
+          explanation?: string;
+          answer?: string;
+          error?: string;
+        };
         if (!genResp.ok) {
           throw new Error(genData.error || `AI service returned ${genResp.status}`);
         }
-        answer = genData.explanation || genData.answer || 'No explanation returned for this page.';
+        const finalText = genData.content_markdown || genData.explanation || genData.answer || '';
+        if (!finalText) {
+          throw new Error('No explanation returned for this page.');
+        }
+        answer = finalText;
+        if (!selectedText) {
+          try { localStorage.setItem(`${LOCAL_CACHE_PREFIX}${cacheKey}`, finalText); } catch {}
+        }
         if (!sup?.passkey) store.incrementAiQuota();
       } catch (err) {
         errorMsg = err instanceof Error ? err.message : 'Unable to reach AI companion.';

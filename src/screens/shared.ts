@@ -1,47 +1,119 @@
-import { escHtml, fullUrl, subjectMeta } from '../data/client';
+import { escHtml, fullUrl, LEVEL_INFO, normalizeBatch, progMonogram } from '../data/client';
 import type { AppStore } from '../state/store';
-import type { CatalogueIndex, Doc, Subject } from '../types/catalogue';
+import type { CatalogueIndex, Doc, Programme, Subject } from '../types/catalogue';
 import { icon, type IconName } from '../ui/icons';
 
-export function isDownloaded(store: AppStore, url: string): boolean {
+export function isDownloaded(store: Pick<AppStore, 'getDownloads'>, url: string): boolean {
   return store.getDownloads().some((d) => d.url === url);
 }
 
 export function subjectRow(index: CatalogueIndex, subject: Subject, showProg = false): string {
   const prog = index.programmes[subject.pi]!;
   const path = `/course/${encodeURIComponent(subject.code)}?prog=${encodeURIComponent(prog.id)}`;
-  return `<button class="li tap" data-nav="${path}" data-subj-key="${escHtml(subject.key)}"><span class="lead sq">${icon('book')}</span><span class="bd"><span class="t">${escHtml(subject.name)}</span><span class="s">${escHtml(subject.code)}${showProg ? ` \u00b7 ${escHtml(prog.s)} \u00b7 Sem ${subject.sem}` : ''} \u00b7 ${escHtml(subjectMeta(subject))}</span></span>${icon('chev')}</button>`;
+  const papers = subject.papers.length;
+  const bookDl = isDownloaded(storeSafe(), fullUrl(subject.path));
+  const codeTop = subject.code.slice(0, 5);
+  const codeBot = subject.code.slice(5);
+
+  return `
+    <button class="subj-row" data-nav="${path}" data-subj-key="${escHtml(subject.key)}">
+      <span class="code-ico">${escHtml(codeTop)}<br>${escHtml(codeBot)}</span>
+      <span class="subj-info">
+        <b>${escHtml(subject.name)}</b>
+        <span class="subj-meta">
+          ${showProg ? `<span>${escHtml(prog.s)} \u00b7 Sem ${subject.sem}</span>` : ''}
+          <span class="badge slm">Textbook</span>
+          <span class="badge ${papers ? 'pyq' : 'soft'}">${papers ? `${papers} ${papers === 1 ? 'paper' : 'papers'}` : 'No PYQs'}</span>
+          ${bookDl ? '<span class="badge ok">Offline</span>' : ''}
+        </span>
+      </span>
+      <span style="color:var(--sg-ink-3)">${icon('chev', 's')}</span>
+    </button>`;
+}
+
+/** Light wrapper keeping `subjectRow(index, subject, showProg)` 3-arg signature compatible across tests. */
+function storeSafe(): Pick<AppStore, 'getDownloads'> {
+  try {
+    const raw = localStorage.getItem('sgou-st-dl');
+    const parsed = raw ? (JSON.parse(raw) as { url: string }[]) : [];
+    return { getDownloads: () => parsed as ReturnType<AppStore['getDownloads']> };
+  } catch {
+    return { getDownloads: () => [] };
+  }
+}
+
+export function programmeRow(prog: Programme, store: AppStore): string {
+  const stars = store.getStars();
+  const mine = store.getMine();
+  const starred = stars.includes(prog.index);
+  const navPath = `/programme/${encodeURIComponent(prog.id)}`;
+  return `
+    <div class="prog-row">
+      <button class="prog-main" data-nav="${navPath}">
+        <span class="prog-mono">${escHtml(progMonogram(prog))}</span>
+        <span>
+          <b>${escHtml(prog.s)}${mine === prog.index ? ' <span class="badge ok" style="margin-left:4px">Pinned</span>' : ''}</b>
+          <small>${LEVEL_INFO[prog.l].full} \u00b7 ${prog.courses.length} subjects</small>
+        </span>
+      </button>
+      <button class="star-btn" data-act="star" data-pi="${prog.index}" aria-pressed="${starred}" aria-label="${starred ? 'Remove star from ' : 'Star '}${escHtml(prog.s)}">
+        ${icon('star', 's')}
+      </button>
+    </div>`;
 }
 
 export function downloadIconButton(store: AppStore, doc: Doc): string {
   const on = isDownloaded(store, doc.url);
-  return `<button class="ib dl${on ? ' done' : ''}" data-dl="${escHtml(doc.spec)}" aria-label="${on ? 'Downloaded. Manage ' : 'Download '}${escHtml(doc.title)}">${icon(on ? 'ok' : 'dl')}</button>`;
+  return `<button class="circle-btn dl${on ? ' done' : ''}" data-dl="${escHtml(doc.spec)}" aria-label="${on ? 'Downloaded. Manage ' : 'Download '}${escHtml(doc.title)}">${icon(on ? 'ok' : 'dl', 's')}</button>`;
 }
 
 export function docRow(store: AppStore, doc: Doc): string {
-  const leadCls = doc.kind === 'book' ? '' : 'paper';
-  const title = doc.kind === 'paper' ? (doc.sub || 'Batch not listed') : 'Self-learning material';
-  const subtitle = doc.kind === 'book' ? 'Official SGOU textbook \u00b7 PDF' : 'Question paper';
-  const badge = doc.bad
-    ? `<span class="chip err">${icon('warn', 's')}Wrong file on university site</span>`
-    : isDownloaded(store, doc.url)
-      ? '<span class="chip ok">Available offline</span>'
-      : '';
+  const leadCls = doc.kind === 'book' ? 'slm' : 'pyq';
+  const title = doc.kind === 'paper' ? normalizeBatch(doc.sub) : 'Self-learning material';
+  const offline = isDownloaded(store, doc.url);
+  const subtitle = doc.kind === 'book'
+    ? `Official SGOU textbook${offline ? ' \u00b7 Offline' : ''}`
+    : `Question paper${offline ? ' \u00b7 Offline' : ''}`;
 
-  return `<div class="dr"><button class="li tap" data-read="${escHtml(doc.spec)}"><span class="lead sq ${leadCls}">${icon(doc.kind)}</span><span class="bd"><span class="t">${escHtml(title)}</span><span class="s">${escHtml(subtitle)}</span>${badge}</span></button>${downloadIconButton(store, doc)}</div>${doc.bad ? `<div class="warn-box">${icon('warn')}<span>${escHtml(doc.bad)} Check the other papers for this subject.</span></div>` : ''}`;
+  return `
+    <div class="doc-row${doc.bad ? ' flagged' : ''}">
+      <span class="doc-tag ${leadCls}">${doc.kind === 'book' ? 'SLM' : 'PYQ'}</span>
+      <div class="doc-main">
+        <b>${escHtml(title)}</b>
+        <small>${escHtml(subtitle)}</small>
+        ${doc.bad ? `<span class="badge err" style="margin-top:4px">Wrong file on university site</span>` : ''}
+      </div>
+      <div class="doc-acts">
+        <button class="btn out sm" data-read="${escHtml(doc.spec)}">Read</button>
+        ${downloadIconButton(store, doc)}
+        <button class="circle-btn" data-rep-spec="${escHtml(doc.spec)}" aria-label="Report issue">${icon('flag', 's')}</button>
+      </div>
+    </div>
+    ${doc.bad ? `<div class="warn-box">${icon('warn', 's')}<span><b>Upstream portal mismatch:</b> ${escHtml(doc.bad)} Check the other papers for this subject.</span></div>` : ''}`;
 }
 
-export function emptyState(ic: IconName, title: string, body: string, topPad = 44): string {
-  return `<div class="empty" style="padding-top:${topPad}px">${icon(ic)}<b>${escHtml(title)}</b>${escHtml(body)}</div>`;
+export function emptyState(ic: IconName, title: string, body: string, topPad = 40): string {
+  return `<div class="empty" style="padding-top:${topPad}px">${icon(ic)}<b>${escHtml(title)}</b><p class="sub" style="margin-top:4px">${escHtml(body)}</p></div>`;
 }
 
 export function extraPaperRow(paper: { code: string; title: string; session: string; batch: string; path: string; bad: string; pi: number; xi: number }): string {
   const spec = `x|${paper.pi}|${paper.xi}`;
-  const cleanBatch = paper.batch && paper.batch.trim().toUpperCase() !== 'N/A' ? paper.batch.trim() : '';
+  const cleanBatch = normalizeBatch(paper.batch);
   const cleanTitle = paper.title && paper.title.trim().toUpperCase() !== 'N/A' ? paper.title.trim() : '';
   const cleanCode = paper.code && paper.code.trim().toUpperCase() !== 'N/A' ? paper.code.trim() : '';
-  const sub = `${paper.session || 'Date not listed'}${cleanBatch ? ` \u00b7 ${cleanBatch}` : ''}`;
-  return `<button class="li tap" data-read="${escHtml(spec)}"><span class="lead sq paper">${icon('paper')}</span><span class="bd"><span class="t">${escHtml(cleanTitle || cleanCode || 'Question paper')}</span><span class="s">${escHtml(sub)}</span>${paper.bad ? `<span class="chip err">${icon('warn', 's')}Wrong file on university site</span>` : ''}</span></button>`;
+  const sub = `${paper.session || 'Date not listed'} \u00b7 ${cleanBatch}`;
+  return `
+    <div class="doc-row${paper.bad ? ' flagged' : ''}">
+      <span class="doc-tag pyq">PYQ</span>
+      <div class="doc-main">
+        <b>${escHtml(cleanTitle || cleanCode || 'Question paper')}</b>
+        <small>${escHtml(sub)}</small>
+        ${paper.bad ? `<span class="badge err" style="margin-top:4px">Wrong file on university site</span>` : ''}
+      </div>
+      <div class="doc-acts">
+        <button class="btn out sm" data-read="${escHtml(spec)}">Read</button>
+      </div>
+    </div>`;
 }
 
 export function unmatchedPaperUrl(pathOrUrl: string): string {

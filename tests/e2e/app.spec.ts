@@ -18,24 +18,38 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     // Home shows personalized programme & computed counts without assignments
     await expect(page.locator('#navBottom')).toBeVisible();
     await expect(page.locator('#navRail')).toBeHidden();
-    await expect(page.getByRole('heading', { name: 'B.A. Arabic' })).toBeVisible();
-    await expect(page.getByText('1,308 textbooks')).toBeVisible();
+    await expect(page.locator('.desk-top')).toBeHidden();
+    await expect(page.locator('.hero-h1')).toHaveText('B.A. Arabic');
+    await expect(page.locator('.feature-sub')).toContainText('1,308 textbooks');
     await expect(page.getByText(/assignment/i)).toHaveCount(0);
 
-    // Search by course code -> Subject screen
+    // Search typo suggestion + course code -> Subject screen
     await page.locator('#navBottom').getByRole('link', { name: 'Search', exact: true }).click();
     await expect(page.getByText('All textbooks')).toBeVisible();
     await expect(page.getByText('All question papers')).toBeVisible();
+    await page.fill('#sq', 'enviornment');
+    await expect(page.locator('#sr')).toContainText('Did you mean');
+    await expect(page.locator('#sr button[data-fill]')).toBeVisible();
     await page.fill('#sq', 'B21EG01LC');
     await page.locator('#sr button[data-nav^="/course/"]').first().click();
 
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    await expect(page.getByText('Textbook', { exact: true })).toBeVisible();
+    await expect(page.locator('.subj-grid')).toBeVisible();
+    await expect(page.getByText('Textbook', { exact: true }).first()).toBeVisible();
 
-    // Open Me -> Appearance dialog (dark mode) and verify Esc closes
-    await page.locator('#navBottom').getByRole('link', { name: 'Me', exact: true }).click();
-    await page.getByRole('button', { name: /Appearance/i }).click();
+    // Pop back from pushed Subject screen, then open More/Me -> Support UPI modal (5 chips + Best badge)
+    await page.getByRole('button', { name: 'Back', exact: true }).first().click();
+    await page.getByRole('button', { name: 'More and Settings' }).click();
+    await page.getByRole('button', { name: /Support SGOU Academic/i }).click();
     const dlg = page.locator('dialog#sgDialog');
+    await expect(dlg).toBeVisible();
+    await expect(dlg.locator('[data-amt]')).toHaveCount(5);
+    await expect(dlg).toContainText('Best');
+    await page.keyboard.press('Escape');
+    await expect(dlg).toHaveCount(0);
+
+    // Open Appearance dialog (dark mode) and verify Esc closes
+    await page.locator('.prog-row[data-act="theme"]').click();
     await expect(dlg).toBeVisible();
     await page.getByRole('radio', { name: 'Dark' }).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
@@ -57,25 +71,29 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     await page.goto('/browse');
     await expect(page.locator('#navRail')).toBeVisible();
     await expect(page.locator('#navBottom')).toBeHidden();
+    await expect(page.locator('.desk-top')).toBeHidden();
     await expect(page.locator('#appRoot')).toHaveAttribute('data-wsc', 'medium');
   });
 
-  test('Desktop (1440px): sidebar, top bar, master-detail split, legacy routes & 200% zoom', async ({ page }) => {
+  test('Desktop (1440px): single-row navbar, 2-col subject workspace, legacy routes & 200% zoom', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/?type=assignment');
     await expect(page).toHaveURL(/\/search$/);
     await expect(page.locator('#appRoot')).toHaveAttribute('data-wsc', 'expanded');
     await expect(page.locator('.desk-top')).toBeVisible();
+    await expect(page.locator('#navRail')).toBeHidden();
+    await expect(page.locator('#navBottom')).toBeHidden();
 
-    // Browse opens split-pane master-detail when selecting a subject via Search
+    // Selecting a subject via Search opens 2-column Subject workspace in #panePrimary
     await page.fill('#sq', 'B21EG01LC');
     await page.locator('#sr button[data-nav^="/course/"]').first().click();
-    await expect(page.locator('#paneDetail')).toBeVisible();
-    await expect(page.locator('#paneDetail')).toContainText('B21EG01LC');
+    await expect(page.locator('#panePrimary')).toBeVisible();
+    await expect(page.locator('.subj-grid')).toBeVisible();
+    await expect(page.locator('#panePrimary')).toContainText('B21EG01LC');
 
     // Legacy /view/:code route resolves cleanly
     await page.goto('/view/B21EG01LC');
-    await expect(page.locator('#paneDetail')).toContainText('B21EG01LC');
+    await expect(page.locator('#panePrimary')).toContainText('B21EG01LC');
 
     // 200% text scaling check without horizontal overflow
     await page.evaluate(() => {

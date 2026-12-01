@@ -30,7 +30,7 @@ export function showSnack(message: string): void {
 
   const nav = document.getElementById('navBottom');
   const reader = document.getElementById('sgReader');
-  if (nav && !nav.hidden && !reader) {
+  if (nav && getComputedStyle(nav).display !== 'none' && !reader) {
     el.style.bottom = `${nav.offsetHeight + 12}px`;
   }
 
@@ -49,7 +49,7 @@ export async function copyToClipboard(text: string, okMessage: string): Promise<
       return;
     }
   } catch {
-    // fall through to execCommand fallback
+    // fall through
   }
   const ta = document.createElement('textarea');
   ta.value = text;
@@ -66,22 +66,32 @@ export async function copyToClipboard(text: string, okMessage: string): Promise<
   showSnack(ok ? okMessage : 'Could not copy');
 }
 
-export const NAV_ITEMS: [tab: 'home' | 'browse' | 'search' | 'library' | 'me', icon: IconName, label: string, path: string][] = [
+export const MOBILE_NAV_ITEMS: [tab: 'home' | 'browse' | 'search' | 'library', icon: IconName, label: string, path: string][] = [
   ['home', 'home', 'Home', '/'],
-  ['browse', 'grid', 'Browse', '/browse'],
+  ['browse', 'grid', 'Programmes', '/browse'],
+  ['search', 'search', 'Search', '/search'],
+  ['library', 'mark', 'Library', '/library']
+];
+
+export const RAIL_NAV_ITEMS: [tab: 'home' | 'browse' | 'search' | 'library' | 'me', icon: IconName, label: string, path: string][] = [
+  ['home', 'home', 'Home', '/'],
+  ['browse', 'grid', 'Courses', '/browse'],
   ['search', 'search', 'Search', '/search'],
   ['library', 'mark', 'Library', '/library'],
-  ['me', 'user', 'Me', '/me']
+  ['me', 'user', 'More', '/me']
 ];
 
 export function renderNavItems(activeTab: string, railMode = false): string {
+  const items = railMode ? RAIL_NAV_ITEMS : MOBILE_NAV_ITEMS;
   const cls = railMode ? 'nav-item' : '';
-  return NAV_ITEMS.map(
-    ([tab, ic, label, href]) =>
-      `<a href="${href}" data-nav="${href}" class="${cls}"${tab === activeTab ? ' aria-current="page"' : ''}><span class="pill">${icon(ic)}</span><span>${label}</span></a>`
-  ).join('');
+  return items
+    .map(
+      ([tab, ic, label, href]) =>
+        `<a href="${href}" data-nav="${href}" class="${cls}"${tab === activeTab ? ' aria-current="page"' : ''}><span class="pill">${icon(ic)}</span><span>${label}</span></a>`
+    )
+    .join('');
 }
 
 export function topBarHtml(title: string, backPath: string | null, rightHtml = ''): string {
-  return `<div class="bar px">${backPath ? `<button class="ib" data-nav="${backPath}" aria-label="Back">${icon('back')}</button>` : ''}<div class="ttl"${backPath ? '' : ' style="padding-left:10px"'}>${title}</div>${rightHtml}</div>`;
+  return `<div class="bar px">${backPath ? `<button class="ib" data-nav="${backPath}" aria-label="Back">${icon('back')}</button>` : ''}<div class="ttl">${title}</div>${rightHtml}</div>`;
 }

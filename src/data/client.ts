@@ -14,23 +14,28 @@ export const CDN_PREFIX = 'https://d198y4z1gpgoxg.cloudfront.net/uploads/';
 export const LEVEL_INFO: Record<Level, { label: string; full: string; desc: string; group: string }> = {
   FYUG: {
     label: '4-year',
-    full: '4-year degree',
+    full: '4-year FYUG',
     desc: 'Four-year undergraduate (FYUG)',
     group: 'Undergraduate (FYUG)'
   },
   UG: {
     label: '3-year',
-    full: '3-year degree',
+    full: '3-year UG',
     desc: 'Three-year undergraduate',
     group: 'Undergraduate'
   },
   PG: {
     label: '2-year',
-    full: "2-year master's",
+    full: '2-year PG',
     desc: 'Two-year postgraduate',
     group: 'Postgraduate'
   }
 };
+
+export function normalizeBatch(raw: unknown): string {
+  const t = String(raw ?? '').trim();
+  return !t || t.toUpperCase() === 'N/A' ? 'Batch not listed' : t;
+}
 
 export function fullUrl(pathOrUrl: string): string {
   return /^https?:\/\//i.test(pathOrUrl) ? pathOrUrl : `${CDN_PREFIX}${pathOrUrl}`;
@@ -54,11 +59,16 @@ export function escHtml(s: unknown): string {
 }
 
 export function progMonogram(prog: Pick<Programme, 's'>): string {
-  const words = prog.s.replace(/[().]/g, ' ').split(/\s+/).filter(Boolean);
+  const clean = (prog.s || '').replace(/\([^)]*\)/g, '').trim();
+  const words = clean.replace(/\./g, ' ').split(/\s+/).filter(Boolean);
+  if (!words.length) return 'SG';
   const first = words[0] ?? 'SG';
   const second = words[1] ?? '';
-  const head = first.length <= 4 ? first.replace(/\./g, '') : first.charAt(0);
-  return `${head}${second ? second.charAt(0) : ''}`.toUpperCase();
+  if (first.length <= 4 && second && /^(BA|MA|MSC|BSC|MCOM|BCOM|BBA|BCA|MCA|MBA)$/i.test(first + second)) {
+    return (first + second).slice(0, 4).toUpperCase();
+  }
+  const head = first.length <= 4 ? first : first.charAt(0);
+  return `${head}${second ? second.slice(0, 2) : ''}`.slice(0, 4).toUpperCase();
 }
 
 export function extractYear(doc: Pick<Doc, 'session'>): string {
@@ -143,7 +153,7 @@ export function buildCatalogueIndex(raw: RawProgramme[]): CatalogueIndex {
         sem,
         sortYm,
         session,
-        batch,
+        batch: normalizeBatch(batch),
         path,
         bad,
         pi,
@@ -202,13 +212,11 @@ export function buildCatalogueIndex(raw: RawProgramme[]): CatalogueIndex {
       }
     ];
     subject.papers.forEach((p, idx) => {
-      const rawBatch = p.batch?.trim() || '';
-      const cleanBatch = rawBatch && rawBatch.toUpperCase() !== 'N/A' ? rawBatch : '';
       docs.push({
         spec: `c|${subject.key}|${idx + 1}`,
         kind: 'paper',
         title: `Question paper${p.session ? ` \u00b7 ${p.session}` : ''}`,
-        sub: cleanBatch || 'Batch not listed',
+        sub: normalizeBatch(p.batch),
         session: p.session,
         url: fullUrl(p.path),
         bad: p.bad,
@@ -241,7 +249,7 @@ export function buildCatalogueIndex(raw: RawProgramme[]): CatalogueIndex {
         spec,
         kind: 'paper',
         title: `Question paper${p.session ? ` \u00b7 ${p.session}` : ''}`,
-        sub: p.batch || 'Batch not listed',
+        sub: normalizeBatch(p.batch),
         session: p.session,
         url: fullUrl(p.path),
         bad: p.bad,
@@ -274,15 +282,69 @@ export function buildCatalogueIndex(raw: RawProgramme[]): CatalogueIndex {
   };
 }
 
+/** Normalize natural-language SGOU academic queries (v1 parity). */
+export function parseAcademicQuery(raw: string): string {
+  return (raw || '')
+    .toLowerCase()
+    .trim()
+    .replace(/semister/g, 'semester')
+    .replace(/\btextbooks?\b/g, 'slm')
+    .replace(/\bquestion papers?\b/g, 'pyq')
+    .replace(/\bfirst\s+(?:sem|semester)\b/g, 'sem 1')
+    .replace(/\bsecond\s+(?:sem|semester)\b/g, 'sem 2')
+    .replace(/\bthird\s+(?:sem|semester)\b/g, 'sem 3')
+    .replace(/\bfourth\s+(?:sem|semester)\b/g, 'sem 4')
+    .replace(/\bfifth\s+(?:sem|semester)\b/g, 'sem 5')
+    .replace(/\bsixth\s+(?:sem|semester)\b/g, 'sem 6')
+    .replace(/\b(bcom)\b/g, 'commerce');
+}
+
+function levenshtein(a: string, b: string): number {
+  const dp: number[][] = Array.from({ length: b.length + 1 }, (_, i) => [i]);
+  for (let j = 0; j <= a.length; j++) dp[0]![j] = j;
+  for (let i = 1; i <= b.length; i++) {
+    for (let j = 1; j <= a.length; j++) {
+      dp[i]![j] =
+        b[i - 1] === a[j - 1]
+          ? dp[i - 1]![j - 1]!
+          : 1 + Math.min(dp[i - 1]![j - 1]!, dp[i]![j - 1]!, dp[i - 1]![j]!);
+    }
+  }
+  return dp[b.length]![a.length]!;
+}
+
+/** Suggest a spelling correction from subject/programme vocabulary when zero matches occur. */
+export function suggestSearchTerm(index: CatalogueIndex, rawQuery: string): string {
+  const tokens = parseAcademicQuery(rawQuery).split(/\s+/).filter(Boolean);
+  if (!tokens.length || rawQuery.trim().length < 3) return '';
+  const vocab = new Set<string>();
+  for (const s of index.subjects) {
+    for (const w of s.name.toLowerCase().split(/[^a-z0-9]+/)) {
+      if (w.length >= 4) vocab.add(w);
+    }
+  }
+  const t0 = tokens[0]!;
+  let minD = t0.length >= 8 ? 5 : 3;
+  let best = '';
+  for (const w of vocab) {
+    const d = levenshtein(t0, w);
+    if (d < minD) {
+      minD = d;
+      best = w;
+    }
+  }
+  return best;
+}
+
 /** Rank search hits: exact code -> code prefix -> name prefix -> token contains. */
 export function searchSubjects(index: CatalogueIndex, rawQuery: string): Subject[] {
-  const q = rawQuery.trim().toLowerCase();
+  const q = parseAcademicQuery(rawQuery);
   if (!q) return [];
-  const tokens = q.split(/\s+/);
+  const tokens = q.split(/\s+/).filter(Boolean);
 
   const hits = index.subjects.filter((s) => {
     const prog = index.programmes[s.pi]!;
-    const hay = `${s.name} ${s.code} ${prog.s} ${prog.n}`.toLowerCase();
+    const hay = `${s.name} ${s.code} ${prog.s} ${prog.n} sem ${s.sem} ${s.papers.length ? 'pyq' : ''} slm`.toLowerCase();
     return tokens.every((tok) => hay.includes(tok));
   });
 

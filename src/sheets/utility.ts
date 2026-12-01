@@ -6,6 +6,39 @@ import { closeSheet, openSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
 import { applyTheme, copyToClipboard, showSnack } from '../ui/shell';
 
+function showFloatingProgressCard(params: {
+  fname: string;
+  pct: number;
+  loadedText: string;
+  onCancel: () => void;
+}): void {
+  let host = document.getElementById('dpHost');
+  if (!host) {
+    host = document.createElement('div');
+    host.id = 'dpHost';
+    document.body.appendChild(host);
+  }
+  host.innerHTML = `
+    <div class="dp-card" role="status" aria-live="polite">
+      <div class="dp-head">
+        <div class="modal-ico" style="width:32px;height:32px">${icon('dl', 's')}</div>
+        <div class="dp-titles">
+          <b>${params.pct >= 100 ? 'Saved offline' : 'Downloading PDF\u2026'}</b>
+          <small>${escHtml(params.fname)}.pdf</small>
+        </div>
+        <button class="circle-btn" id="dpCancelBtn" aria-label="Cancel download" style="width:28px;height:28px">${icon('x', 's')}</button>
+      </div>
+      <div class="dp-track"><i style="width:${params.pct}%"></i></div>
+      <div class="dp-meta"><span>${escHtml(params.loadedText)}</span><span>${params.pct}%</span></div>
+    </div>`;
+  host.querySelector('#dpCancelBtn')?.addEventListener('click', params.onCancel);
+}
+
+function clearFloatingProgressCard(): void {
+  const host = document.getElementById('dpHost');
+  if (host) host.innerHTML = '';
+}
+
 export function openDocActionsSheet(params: {
   store: AppStore;
   doc: Doc;
@@ -17,17 +50,25 @@ export function openDocActionsSheet(params: {
   const kindLabel = doc.kind === 'book' ? 'Textbook' : 'Question paper';
 
   const html = `
-    <h2>${escHtml(doc.name)}</h2>
-    <p class="sub">${escHtml(`${kindLabel}${doc.session ? ` \u00b7 ${doc.session}` : ''}${doc.kind === 'paper' ? ` \u00b7 ${doc.sub}` : ''}`)}</p>
-    <p class="sub" style="font-size:.8rem;margin:2px 0 8px">${escHtml(`${doc.code ? `${doc.code} \u00b7 ` : ''}${doc.prog} \u00b7 ${LEVEL_INFO[doc.lv].label} \u00b7 Semester ${doc.sem}`)}</p>
-    <button class="li tap" id="daDl"><span class="lead">${icon('dl')}</span><span class="bd"><span class="t">${isDl ? 'Downloaded. Manage' : 'Download'}</span><span class="s">Save for offline study</span></span></button>
-    <a class="li tap" href="${escHtml(doc.url)}" target="_blank" rel="noopener"><span class="lead">${icon('web')}</span><span class="bd"><span class="t">Open PDF in browser</span></span></a>
-    <button class="li tap" id="daShare"><span class="lead">${icon('share')}</span><span class="bd"><span class="t">Share link</span><span class="s">Copy or share this file</span></span></button>
-    <button class="li tap" id="daApa"><span class="lead">${icon('quote')}</span><span class="bd"><span class="t">Copy citation (APA)</span><span class="s" style="overflow-wrap:anywhere">${escHtml(formatApa(doc))}</span></span></button>
-    <button class="li tap" id="daMla"><span class="lead">${icon('quote')}</span><span class="bd"><span class="t">Copy citation (MLA)</span><span class="s" style="overflow-wrap:anywhere">${escHtml(formatMla(doc))}</span></span></button>
-    <button class="li tap" id="daReport"><span class="lead">${icon('flag')}</span><span class="bd"><span class="t">Report a problem</span><span class="s">Wrong file, blank PDF, wrong date</span></span></button>`;
+    <div class="modal-head">
+      <div class="modal-head-l">
+        <div class="modal-ico">${icon(doc.kind, 's')}</div>
+        <div><h2>${escHtml(doc.name)}</h2><p>${escHtml(`${kindLabel}${doc.session ? ` \u00b7 ${doc.session}` : ''}`)}</p></div>
+      </div>
+      <button class="circle-btn" id="daClose" aria-label="Close">${icon('x', 's')}</button>
+    </div>
+    <p class="sub" style="margin-bottom:10px">${escHtml(`${doc.code ? `${doc.code} \u00b7 ` : ''}${doc.prog} \u00b7 ${LEVEL_INFO[doc.lv].label} \u00b7 Semester ${doc.sem}`)}</p>
+    <div style="display:grid;gap:8px">
+      <button class="prog-row" id="daDl"><span class="prog-mono">${icon('dl', 's')}</span><span class="prog-main"><span><b>${isDl ? 'Manage Offline Download' : 'Download PDF'}</b><small>Save for offline reading</small></span></span></button>
+      <a class="prog-row" href="${escHtml(doc.url)}" target="_blank" rel="noopener"><span class="prog-mono">${icon('web', 's')}</span><span class="prog-main"><span><b>Open PDF in Browser</b><small>Direct link</small></span></span></a>
+      <button class="prog-row" id="daShare"><span class="prog-mono">${icon('share', 's')}</span><span class="prog-main"><span><b>Share Link</b><small>Copy or share document URL</small></span></span></button>
+      <button class="prog-row" id="daApa"><span class="prog-mono">${icon('quote', 's')}</span><span class="prog-main"><span><b>Copy Citation (APA)</b><small>Formatted academic citation</small></span></span></button>
+      <button class="prog-row" id="daMla"><span class="prog-mono">${icon('quote', 's')}</span><span class="prog-main"><span><b>Copy Citation (MLA)</b><small>Formatted academic citation</small></span></span></button>
+      <button class="prog-row" id="daReport"><span class="prog-mono" style="background:var(--sg-error-c);color:var(--sg-error)">${icon('flag', 's')}</span><span class="prog-main"><span><b>Report Problem</b><small>Wrong file, blank PDF, wrong date</small></span></span></button>
+    </div>`;
 
   const sh = openSheet(html, false, 'File actions');
+  sh.querySelector('#daClose')?.addEventListener('click', () => closeSheet());
   sh.querySelector('#daDl')?.addEventListener('click', onDownload);
   sh.querySelector('#daShare')?.addEventListener('click', () => {
     if (navigator.share) {
@@ -61,12 +102,21 @@ export function openDownloadSheet(params: {
   if (existing) {
     const mb = (existing.sizeBytes / (1024 * 1024)).toFixed(1);
     const sh = openSheet(
-      `<h2>Downloaded</h2><p class="sub">${escHtml(existing.fname)}.pdf \u00b7 ${mb} MB</p>
-       <button class="li tap" id="dlRead"><span class="lead">${icon('book')}</span><span class="bd"><span class="t">Open</span><span class="s">Read from offline storage</span></span></button>
-       <button class="li tap" id="dlDel"><span class="lead">${icon('trash')}</span><span class="bd"><span class="t">Delete download</span><span class="s">Free up space</span></span></button>`,
+      `<div class="modal-head">
+         <div class="modal-head-l">
+           <div class="modal-ico">${icon('ok', 's')}</div>
+           <div><h2>Saved Offline</h2><p>${escHtml(existing.fname)}.pdf \u00b7 ${mb} MB</p></div>
+         </div>
+         <button class="circle-btn" id="dlDoneClose" aria-label="Close">${icon('x', 's')}</button>
+       </div>
+       <div style="display:grid;gap:8px">
+         <button class="prog-row" id="dlRead"><span class="prog-mono">${icon('book', 's')}</span><span class="prog-main"><span><b>Open in Reader</b><small>Works completely offline</small></span></span></button>
+         <button class="prog-row" id="dlDel"><span class="prog-mono" style="background:var(--sg-error-c);color:var(--sg-error)">${icon('trash', 's')}</span><span class="prog-main"><span><b>Delete Offline Copy</b><small>Free up ${mb} MB storage</small></span></span></button>
+       </div>`,
       false,
-      'Downloaded'
+      'Saved Offline'
     );
+    sh.querySelector('#dlDoneClose')?.addEventListener('click', () => closeSheet());
     sh.querySelector('#dlRead')?.addEventListener('click', () => {
       closeSheet();
       onOpenDoc(existing.spec || doc.spec);
@@ -80,35 +130,58 @@ export function openDownloadSheet(params: {
     return;
   }
 
-  let abortCtrl: AbortController | null = null;
   const sh = openSheet(
-    `<h2>Download</h2>
-     <p class="sub">${escHtml(doc.name)} \u00b7 ${doc.kind === 'book' ? 'Textbook' : 'Question paper'}</p>
-     <label class="lb" for="fn">File name</label>
-     <div style="display:flex;align-items:center;gap:8px"><input id="fn" class="field" value="${escHtml(doc.fname)}" maxlength="120"><span class="sub" style="font-weight:600">.pdf</span></div>
-     <p class="sub" style="font-size:.82rem;margin-top:10px">Saves in offline app storage and downloads to your device. <button class="txt" style="min-height:24px;padding:0 4px" id="dlWhere">Where?</button></p>
-     <div id="dlst"></div>
-     <button class="btn block" style="margin-top:14px" id="dlGo">${icon('dl')}Download PDF</button>`,
+    `<div class="modal-head">
+       <div class="modal-head-l">
+         <div class="modal-ico">${icon('dl', 's')}</div>
+         <div><h2>Download Course Material</h2><p>Customized naming &amp; destination</p></div>
+       </div>
+       <button class="circle-btn" id="dlModalClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+       <span class="badge soft mono">${escHtml(doc.code || doc.lv)}</span>
+       <span class="badge ${doc.kind === 'book' ? 'slm' : 'pyq'}">${doc.kind === 'book' ? 'SLM' : 'PYQ'}</span>
+       <span style="font-size:13px;font-weight:700">${escHtml(doc.name)}</span>
+     </div>
+     <label class="lb" for="fn">File Name <span>Editable before saving</span></label>
+     <div class="fname-wrap">
+       <input id="fn" value="${escHtml(doc.fname)}" maxlength="120" autocomplete="off">
+       <span class="fname-ext">.pdf</span>
+     </div>
+     <div class="dest-banner">
+       <div class="modal-ico">${icon('dl', 's')}</div>
+       <div style="flex:1;min-width:0">
+         <b style="display:block;font-size:12.5px">Destination</b>
+         <small class="sub">Offline App Storage + Device Downloads</small>
+       </div>
+       <button class="text-link" id="dlWhere">Help</button>
+     </div>
+     <div class="modal-foot">
+       <button class="btn out" id="dlFolderBtn">Choose Folder</button>
+       <button class="btn" id="dlGo">${icon('dl', 's')}Download PDF</button>
+     </div>`,
     false,
-    'Download'
+    'Download Course Material'
   );
 
+  sh.querySelector('#dlModalClose')?.addEventListener('click', () => closeSheet());
   sh.querySelector('#dlWhere')?.addEventListener('click', () => openStorageHelpSheet());
-  sh.querySelector('#dlGo')?.addEventListener('click', async () => {
+
+  const runDownload = async () => {
     const fnInput = sh.querySelector('#fn') as HTMLInputElement;
-    const goBtn = sh.querySelector('#dlGo') as HTMLButtonElement;
-    const statusBox = sh.querySelector('#dlst') as HTMLElement;
     const fname = safeFilename(fnInput.value) || doc.fname;
+    const abortCtrl = new AbortController();
 
-    goBtn.hidden = true;
-    fnInput.disabled = true;
-    statusBox.innerHTML = `<div class="pbar" aria-hidden="true"><i id="dlPb"></i></div><div style="display:flex;justify-content:space-between;margin-top:8px"><span class="sub" id="dlPt">Connecting\u2026</span><button class="txt" style="min-height:28px" id="dlCancel">Cancel</button></div>`;
-
-    abortCtrl = new AbortController();
-    statusBox.querySelector('#dlCancel')?.addEventListener('click', () => {
-      abortCtrl?.abort();
-      closeSheet();
-      showSnack('Download cancelled');
+    closeSheet();
+    showFloatingProgressCard({
+      fname,
+      pct: 5,
+      loadedText: 'Connecting\u2026',
+      onCancel: () => {
+        abortCtrl.abort();
+        clearFloatingProgressCard();
+        showSnack('Download cancelled');
+      }
     });
 
     try {
@@ -118,78 +191,88 @@ export function openDownloadSheet(params: {
         store,
         signal: abortCtrl.signal,
         onProgress: (loaded, total) => {
-          const pb = statusBox.querySelector('#dlPb') as HTMLElement | null;
-          const pt = statusBox.querySelector('#dlPt') as HTMLElement | null;
           const mb = (loaded / (1024 * 1024)).toFixed(1);
-          if (total > 0) {
-            const pct = Math.min(100, Math.round((loaded / total) * 100));
-            if (pb) pb.style.width = `${pct}%`;
-            if (pt) pt.textContent = `${pct}% \u00b7 ${mb} of ${(total / (1024 * 1024)).toFixed(1)} MB`;
-          } else {
-            if (pb) pb.style.width = '60%';
-            if (pt) pt.textContent = `Downloading \u00b7 ${mb} MB`;
-          }
+          const pct = total > 0 ? Math.min(99, Math.round((loaded / total) * 100)) : 60;
+          const loadedText = total > 0 ? `${mb} / ${(total / (1024 * 1024)).toFixed(1)} MB` : `${mb} MB`;
+          showFloatingProgressCard({
+            fname,
+            pct,
+            loadedText,
+            onCancel: () => {
+              abortCtrl.abort();
+              clearFloatingProgressCard();
+              showSnack('Download cancelled');
+            }
+          });
         }
       });
 
       const mb = (sizeBytes / (1024 * 1024)).toFixed(1);
-      const showNudge = store.canShowSupportNudge();
-      if (showNudge) store.markSupportNudgeShown();
-
-      const doneSh = openSheet(
-        `<h2>Saved</h2><p class="sub">${escHtml(fname)}.pdf \u00b7 ${mb} MB. Opens offline.</p>
-         <button class="li tap" id="dlReadNow"><span class="lead">${icon('book')}</span><span class="bd"><span class="t">Open</span><span class="s">Read it now</span></span></button>
-         ${
-           showNudge
-             ? `<div class="card" style="margin-top:12px"><b>Keep this free for everyone</b><p class="sub" style="margin:4px 0 10px">Optional. Students chip in so SGOU material stays free and ad-free.</p><div style="display:flex;gap:8px"><button class="btn sm" id="dlSup">${icon('heart', 's')}Support</button><button class="btn sm out" id="dlNudgeOff">Not now</button></div></div>`
-             : '<button class="btn tonal block" style="margin-top:12px" id="dlDone">Done</button>'
-         }`,
-        true,
-        'Saved'
-      );
-      doneSh.querySelector('#dlReadNow')?.addEventListener('click', () => {
-        closeSheet();
-        onOpenDoc(doc.spec);
+      showFloatingProgressCard({
+        fname,
+        pct: 100,
+        loadedText: `${mb} MB saved`,
+        onCancel: clearFloatingProgressCard
       });
-      doneSh.querySelector('#dlSup')?.addEventListener('click', onSupportNudge);
-      doneSh.querySelector('#dlNudgeOff')?.addEventListener('click', () => closeSheet());
-      doneSh.querySelector('#dlDone')?.addEventListener('click', () => closeSheet());
+      window.setTimeout(clearFloatingProgressCard, 1200);
       onAfterChange();
+      showSnack(`${fname}.pdf saved offline`);
+
+      if (store.canShowSupportNudge()) {
+        store.markSupportNudgeShown();
+        window.setTimeout(onSupportNudge, 550);
+      }
     } catch (err) {
+      clearFloatingProgressCard();
       if (abortCtrl.signal.aborted) return;
-      fnInput.disabled = false;
-      goBtn.hidden = false;
-      statusBox.innerHTML = `<div class="warn-box">${icon('warn')}<span>${escHtml(err instanceof Error ? err.message : 'Download failed')}</span></div>`;
+      showSnack(err instanceof Error ? err.message : 'Download failed');
     }
-  });
+  };
+
+  sh.querySelector('#dlGo')?.addEventListener('click', () => void runDownload());
+  sh.querySelector('#dlFolderBtn')?.addEventListener('click', () => void runDownload());
 }
 
 export function openStorageHelpSheet(tab: 'ios' | 'and' | 'pc' = 'ios', keep = false): void {
   const tabs: Record<'ios' | 'and' | 'pc', [string, string]> = {
-    ios: ['iPhone / iPad', 'Open the Files app, tap Browse \u2192 On My iPhone \u2192 Downloads. Saved copies also open inside Library \u2192 Downloads offline.'],
-    and: ['Android', 'Open Files \u2192 Downloads. Saved copies also open inside Library \u2192 Downloads offline.'],
-    pc: ['Windows / Mac', 'Exported PDFs go to your browser\u2019s Downloads folder (Ctrl+J / Cmd+Shift+J). In-app offline copies stay in Library \u2192 Downloads.']
+    ios: ['iPhone / iPad', 'Open the Files app \u2192 Browse \u2192 On My iPhone \u2192 Downloads. Saved copies also open offline in Library \u2192 Offline.'],
+    and: ['Android', 'Open Files \u2192 Downloads. In-app offline copies remain available inside Library \u2192 Offline.'],
+    pc: ['Windows / Mac', 'PDF exports go to your browser\u2019s Downloads folder (Ctrl+J / Cmd+Shift+J). Offline copies stay cached in Library.']
   };
   const sh = openSheet(
-    `<h2>Where files are saved</h2><div class="chips" style="margin:8px 0">${(Object.keys(tabs) as ('ios' | 'and' | 'pc')[]).map((k) => `<button class="fc" data-stab="${k}" aria-pressed="${k === tab}">${tabs[k][0]}</button>`).join('')}</div><p style="line-height:1.55">${tabs[tab][1]}</p><button class="btn tonal block" style="margin-top:14px" id="stDone">Got it</button>`,
+    `<div class="modal-head">
+       <div class="modal-head-l"><div><h2>Where files are saved</h2><p>Offline storage &amp; browser downloads</p></div></div>
+       <button class="circle-btn" id="stClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div class="chips" style="margin:6px 0 12px">${(Object.keys(tabs) as ('ios' | 'and' | 'pc')[]).map((k) => `<button class="fc" data-stab="${k}" aria-pressed="${k === tab}">${tabs[k][0]}</button>`).join('')}</div>
+     <p style="line-height:1.55">${tabs[tab][1]}</p>
+     <button class="btn tonal block" style="margin-top:14px" id="stDone">Got it</button>`,
     keep,
     'Where files are saved'
   );
+  sh.querySelector('#stClose')?.addEventListener('click', () => closeSheet());
   sh.querySelectorAll('[data-stab]').forEach((b) => b.addEventListener('click', () => openStorageHelpSheet((b as HTMLElement).dataset.stab as 'ios' | 'and' | 'pc', true)));
   sh.querySelector('#stDone')?.addEventListener('click', () => closeSheet());
 }
 
 export function openInstallHelpSheet(tab: 'ios' | 'and' | 'pc' = 'ios', keep = false): void {
   const tabs: Record<'ios' | 'and' | 'pc', [string, string]> = {
-    ios: ['iPhone / iPad', 'Tap Share in Safari, then Add to Home Screen.'],
-    and: ['Android', 'Tap the browser menu (\u22ee), then Install app.'],
+    ios: ['iPhone / iPad', 'Tap Share in Safari, then choose Add to Home Screen.'],
+    and: ['Android', 'Tap the browser menu (\u22ee), then choose Install app.'],
     pc: ['Windows / Mac', 'Click the Install icon in the browser address bar.']
   };
   const sh = openSheet(
-    `<h2>Install for offline study</h2><p class="sub">Open the app from your home screen. Downloaded files work with no internet.</p><div class="chips" style="margin:8px 0">${(Object.keys(tabs) as ('ios' | 'and' | 'pc')[]).map((k) => `<button class="fc" data-itab="${k}" aria-pressed="${k === tab}">${tabs[k][0]}</button>`).join('')}</div><p style="line-height:1.55">${tabs[tab][1]}</p><button class="btn tonal block" style="margin-top:14px" id="inDone">Got it</button>`,
+    `<div class="modal-head">
+       <div class="modal-head-l"><div><h2>Install for offline study</h2><p>Home screen PWA experience</p></div></div>
+       <button class="circle-btn" id="inClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div class="chips" style="margin:6px 0 12px">${(Object.keys(tabs) as ('ios' | 'and' | 'pc')[]).map((k) => `<button class="fc" data-itab="${k}" aria-pressed="${k === tab}">${tabs[k][0]}</button>`).join('')}</div>
+     <p style="line-height:1.55">${tabs[tab][1]}</p>
+     <button class="btn tonal block" style="margin-top:14px" id="inDone">Got it</button>`,
     keep,
     'Install for offline study'
   );
+  sh.querySelector('#inClose')?.addEventListener('click', () => closeSheet());
   sh.querySelectorAll('[data-itab]').forEach((b) => b.addEventListener('click', () => openInstallHelpSheet((b as HTMLElement).dataset.itab as 'ios' | 'and' | 'pc', true)));
   sh.querySelector('#inDone')?.addEventListener('click', () => closeSheet());
 }
@@ -198,10 +281,15 @@ export function openThemeSheet(store: AppStore): void {
   const cur = store.getTheme();
   const opts: [ThemeMode, string][] = [['system', 'Match device'], ['light', 'Light'], ['dark', 'Dark']];
   const sh = openSheet(
-    `<h2>Appearance</h2><div role="radiogroup" style="margin-top:6px">${opts.map(([id, label]) => `<button class="rope tap" role="radio" aria-checked="${cur === id}" data-th="${id}"><span class="rad"></span><span>${label}</span></button>`).join('')}</div>`,
+    `<div class="modal-head">
+       <div class="modal-head-l"><div><h2>Appearance</h2><p>Choose your preferred theme</p></div></div>
+       <button class="circle-btn" id="thClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div role="radiogroup">${opts.map(([id, label]) => `<button class="rope" role="radio" aria-checked="${cur === id}" data-th="${id}"><span class="rad"></span><span>${label}</span></button>`).join('')}</div>`,
     false,
     'Appearance'
   );
+  sh.querySelector('#thClose')?.addEventListener('click', () => closeSheet());
   sh.querySelectorAll('[data-th]').forEach((b) =>
     b.addEventListener('click', () => {
       const m = (b as HTMLElement).dataset.th as ThemeMode;
@@ -215,30 +303,42 @@ export function openThemeSheet(store: AppStore): void {
 
 export function openShortcutsSheet(): void {
   const keys: [string, string][] = [
-    ['/', 'Focus search (also Ctrl/Cmd + K)'],
-    ['T', 'Switch light / dark theme'],
-    ['D', 'Open Downloads'],
-    ['J / K', 'Next / previous page in Reader'],
-    ['?', 'Show keyboard shortcuts'],
+    ['/', 'Focus Search (also Ctrl/Cmd + K)'],
+    ['T', 'Switch Light / Dark theme'],
+    ['D', 'Open Offline Library'],
+    ['J / K', 'Next / Previous page in Reader'],
+    ['?', 'Show Keyboard shortcuts'],
     ['Esc', 'Close dialog, exit fullscreen, or close Reader']
   ];
-  openSheet(
-    `<h2>Keyboard shortcuts</h2><div style="margin-top:8px">${keys.map(([k, desc]) => `<div class="li" style="min-height:48px"><span class="cbadge" style="min-width:68px;text-align:center">${k}</span><span class="bd">${desc}</span></div>`).join('')}</div>`,
+  const sh = openSheet(
+    `<div class="modal-head">
+       <div class="modal-head-l"><div><h2>Keyboard Shortcuts</h2><p>Fast navigation on desktop &amp; tablet</p></div></div>
+       <button class="circle-btn" id="kClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div>${keys.map(([k, desc]) => `<div class="doc-row"><span class="badge soft mono" style="min-width:66px;justify-content:center">${k}</span><span class="sub" style="color:var(--sg-ink)">${desc}</span></div>`).join('')}</div>`,
     false,
     'Keyboard shortcuts'
   );
+  sh.querySelector('#kClose')?.addEventListener('click', () => closeSheet());
 }
 
 export function openUpdatesSheet(index: CatalogueIndex, version: string, onReload: () => void): void {
   const sh = openSheet(
-    `<h2>Updates</h2><div class="card" style="margin-top:8px;display:flex;gap:12px;align-items:center"><span style="color:var(--sg-primary)">${icon('sync')}</span><span id="ut">Checking\u2026</span></div><p class="sub" style="margin-top:10px">Version ${escHtml(version)}. Catalogue: ${index.counts.books.toLocaleString()} textbooks, ${index.counts.papers.toLocaleString()} papers.</p><button class="btn out block" style="margin-top:12px" id="uForce">Clear shell cache & reload</button>`,
+    `<div class="modal-head">
+       <div class="modal-head-l"><div><h2>App Updates</h2><p>Version ${escHtml(version)}</p></div></div>
+       <button class="circle-btn" id="uClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div class="dest-banner"><span style="color:var(--sg-primary)">${icon('sync', 's')}</span><span id="ut">Checking\u2026</span></div>
+     <p class="sub" style="margin-top:10px">${index.counts.programmes} programmes \u00b7 ${index.counts.books.toLocaleString()} textbooks \u00b7 ${index.counts.papers.toLocaleString()} papers.</p>
+     <button class="btn out block" style="margin-top:12px" id="uForce">Refresh App Cache</button>`,
     false,
     'Updates'
   );
+  sh.querySelector('#uClose')?.addEventListener('click', () => closeSheet());
   window.setTimeout(() => {
     const ut = sh.querySelector('#ut');
-    if (ut) ut.textContent = 'You have the latest version.';
-  }, 600);
+    if (ut) ut.textContent = 'You are running the latest version.';
+  }, 500);
   sh.querySelector('#uForce')?.addEventListener('click', onReload);
 }
 
@@ -255,14 +355,23 @@ export function openSwitchProgrammeSheet(params: {
   if (mine != null && !list.includes(mine)) list.unshift(mine);
 
   const sh = openSheet(
-    `<h2>Your programmes</h2><p class="sub">Starred programmes. Pick the one Home shows.</p><div role="radiogroup" style="margin-top:6px">${list.map((pi) => {
-      const p = index.programmes[pi];
-      if (!p) return '';
-      return `<button class="rope tap" role="radio" aria-checked="${mine === pi}" data-setmine="${pi}"><span class="rad"></span><span style="flex:1">${escHtml(p.s)} <span class="sub">${LEVEL_INFO[p.l].label}</span></span></button>`;
-    }).join('')}</div><button class="btn tonal block" style="margin-top:12px" id="swSetup">Set up with semester</button><button class="btn out block" style="margin-top:8px" id="swBrowse">Browse programmes to star</button>`,
+    `<div class="modal-head">
+       <div class="modal-head-l"><div><h2>Pinned Programme</h2><p>Pick what Home highlights first</p></div></div>
+       <button class="circle-btn" id="swClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div role="radiogroup">${list.map((pi) => {
+       const p = index.programmes[pi];
+       if (!p) return '';
+       return `<button class="rope" role="radio" aria-checked="${mine === pi}" data-setmine="${pi}"><span class="rad"></span><span style="flex:1"><b>${escHtml(p.s)}</b> <span class="sub">${LEVEL_INFO[p.l].label}</span></span></button>`;
+     }).join('')}</div>
+     <div class="modal-foot">
+       <button class="btn out sm" id="swBrowse">Directory</button>
+       <button class="btn tonal sm" id="swSetup">Setup Wizard</button>
+     </div>`,
     false,
-    'Your programmes'
+    'Pinned Programme'
   );
+  sh.querySelector('#swClose')?.addEventListener('click', () => closeSheet());
   sh.querySelectorAll('[data-setmine]').forEach((b) =>
     b.addEventListener('click', () => {
       const pi = Number((b as HTMLElement).dataset.setmine);

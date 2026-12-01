@@ -5,8 +5,13 @@ import { icon, type IconName } from '../ui/icons';
 import { topBarHtml } from '../ui/shell';
 import { currentSemesterFor } from './home';
 
-function menuRow(ic: IconName, title: string, sub: string, attrs: string): string {
-  return `<button class="li tap" ${attrs}><span class="lead">${icon(ic)}</span><span class="bd"><span class="t">${title}</span>${sub ? `<span class="s">${sub}</span>` : ''}</span>${icon('chev')}</button>`;
+function moreRow(ic: IconName, title: string, sub: string, attrs: string, icoStyle = ''): string {
+  return `
+    <button class="prog-row" ${attrs} style="text-align:left">
+      <span class="prog-mono" style="${icoStyle}">${icon(ic, 's')}</span>
+      <span class="prog-main" style="flex:1"><span><b>${title}</b><small>${sub}</small></span></span>
+      <span style="color:var(--sg-ink-3)">${icon('chev', 's')}</span>
+    </button>`;
 }
 
 export function renderMe(index: CatalogueIndex, store: AppStore, version: string): string {
@@ -17,52 +22,22 @@ export function renderMe(index: CatalogueIndex, store: AppStore, version: string
   const themeText = themeLabels[store.getTheme()];
 
   return `
-    <div class="lt px"><h1>Me</h1></div>
-    <div class="px">
-      <div class="grp">
-        ${menuRow('grid', 'My programmes', prog ? `${escHtml(prog.s)} \u00b7 Sem ${currentSemesterFor(index, store, prog.index)}${stars.length > 1 ? ` \u00b7 ${stars.length} starred` : ''}` : 'Not set', 'data-act="switch"')}
-        ${menuRow('moon', 'Appearance', themeText, 'data-act="theme"')}
-        ${menuRow('phone', 'Install app', 'Study offline from your home screen', 'data-act="install"')}
-        ${menuRow('dl', 'Where files are saved', 'Offline storage and browser downloads', 'data-act="storage"')}
+    <div class="px" style="padding-top:18px">
+      <p class="over-kicker">Settings &amp; Community</p>
+      <h1 class="hero-h1">More</h1>
+      <div class="card-grid" style="margin-top:12px">
+        ${moreRow('grid', 'Pinned Programme', prog ? `${escHtml(prog.s)} \u00b7 Sem ${currentSemesterFor(index, store, prog.index)}${stars.length > 1 ? ` \u00b7 ${stars.length} starred` : ''}` : 'Choose programme', 'data-act="switch"')}
+        ${moreRow('moon', 'Appearance', themeText, 'data-act="theme"')}
+        ${moreRow('heart', 'Support SGOU Academic', 'Voluntary UPI contribution &amp; Study Pass', 'data-act="support"', 'background:var(--sg-heart-c);color:var(--sg-heart)')}
+        ${moreRow('org', 'Partner With Us', 'Colleges, tuitions &amp; institutional placements', 'data-act="partner"')}
+        ${moreRow('dl', 'Offline Storage &amp; Folders', 'Where files are saved on your device', 'data-act="storage"')}
+        ${moreRow('phone', 'Install App', 'Add to home screen for offline use', 'data-act="install"')}
+        ${moreRow('sync', 'Check for Updates', `Build ${escHtml(version)}`, 'data-act="upd"')}
+        ${moreRow('kbd', 'Keyboard Shortcuts', 'Desktop &amp; tablet navigation keys', 'data-act="keys"')}
+        ${moreRow('flag', 'Report a Problem', 'Flag broken, missing, or mismatched PDFs', 'data-act="helpr"', 'background:var(--sg-error-c);color:var(--sg-error)')}
+        ${moreRow('chart', 'Maintainer Console', 'Unmet searches, reports &amp; live analytics', 'data-nav="/me/maintainer"')}
       </div>
-      <div class="grp">
-        ${menuRow('heart', 'Support the project', 'Free and ad-free. Voluntary', 'data-act="support"')}
-        ${menuRow('org', 'Partner with us', 'Colleges, faculty, publishers', 'data-act="partner"')}
-      </div>
-      <div class="grp">
-        ${menuRow('sync', 'Check for updates', escHtml(version), 'data-act="upd"')}
-        ${menuRow('kbd', 'Keyboard shortcuts', 'For tablet and desktop', 'data-act="keys"')}
-        ${menuRow('flag', 'Report a problem', 'Wrong or broken file', 'data-act="helpr"')}
-      </div>
-      <div class="grp">
-        ${menuRow('info', 'Platform architecture', 'Adaptive layout and feature overview', 'data-nav="/me/review"')}
-        ${menuRow('chart', 'Maintainer tools', 'Catalogue health, reports, leads', 'data-nav="/me/maintainer"')}
-      </div>
-      <p class="sub" style="margin:20px 4px;font-size:.8rem">Independent student project, not run by Sree Narayana Guru Open University. Files come from the university\u2019s own servers. Built by Ahayas.</p>
-    </div>
-    <div class="pad-b"></div>`;
-}
-
-export function renderReview(index: CatalogueIndex): string {
-  const rows: [string, string, string][] = [
-    ['Adaptive shell', 'Mobile (<600px) bottom bar & sheets', 'Tablet (600\u20131023px) rail; Desktop (>=1024px) sidebar + master-detail + docked AI'],
-    ['Subject screen', 'One scrolling view per subject', 'Official textbook + past papers grouped by session (newest first)'],
-    ['Assignments', 'Discontinued', 'Removed due to unreliable upstream university updates'],
-    ['PDF Reader', 'Vendored PDF.js + text layer', 'Pinch/wheel zoom, comfort modes, text selection bar, CloudFront proxy fallback'],
-    ['Offline storage', 'Real Cache Storage', 'Streamed downloads stored in sgou-offline-docs with storage quota checks']
-  ];
-
-  return `
-    ${topBarHtml('Platform architecture', '/me')}
-    <div class="px" style="padding-top:12px">
-      <p class="sub">SGOU Study v2 unifies ${index.counts.programmes} programmes, ${index.counts.books.toLocaleString()} textbooks, and ${index.counts.papers.toLocaleString()} question papers into one adaptive PWA.</p>
-      <div class="sh">Architecture summary</div>
-      <div style="overflow-x:auto">
-        <table class="cov">
-          <thead><tr><th>Area</th><th>Mobile / Core</th><th>Tablet & Desktop</th></tr></thead>
-          <tbody>${rows.map((r) => `<tr><td><b>${r[0]}</b></td><td class="sub">${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody>
-        </table>
-      </div>
+      <p class="sub" style="margin:20px 2px 0;font-size:12px">Independent student resource portal by Ahayas. Source PDFs originate from Sree Narayana Guru Open University.</p>
     </div>
     <div class="pad-b"></div>`;
 }
@@ -74,33 +49,34 @@ export function renderMaintainer(index: CatalogueIndex, store: AppStore): string
   const leads = store.getLeads();
 
   return `
-    ${topBarHtml('Maintainer tools', '/me')}
-    <div class="px" style="padding-top:10px">
-      <div class="sh">Catalogue health</div>
-      <div class="grp">
-        <div class="stat" style="padding:10px 0">
-          <div><b>${index.counts.books.toLocaleString()}</b><span>textbooks</span></div>
-          <div><b>${index.counts.papers.toLocaleString()}</b><span>papers</span></div>
-          <div><b>${index.counts.programmes}</b><span>programmes</span></div>
-        </div>
-        <div class="stat" style="padding:4px 0 12px">
-          <div><b>${index.counts.flaggedPapers}</b><span>flagged wrong files</span></div>
-          <div><b>${noPapers}</b><span>subjects without papers</span></div>
-          <div><b>${index.counts.unmatchedPapers}</b><span>papers not matched to a subject</span></div>
-        </div>
+    <div class="mob-push-only">${topBarHtml('Maintainer', '/me')}</div>
+    <div class="px" style="padding-top:14px">
+      <div class="crumb desk-crumb"><button data-nav="/me">More</button> <span>/</span> <span>Maintainer Console</span></div>
+      <h1 class="hero-h1">Maintainer Console</h1>
+      <div class="card-grid cols-3" style="margin-top:12px">
+        <div class="card"><b>${index.counts.books.toLocaleString()}</b><p class="sub">SLM Textbooks</p></div>
+        <div class="card"><b>${index.counts.papers.toLocaleString()}</b><p class="sub">Question Papers (${index.counts.flaggedPapers} flagged)</p></div>
+        <div class="card"><b>${noPapers}</b><p class="sub">Subjects without PYQs \u00b7 ${index.counts.unmatchedPapers} unmatched</p></div>
       </div>
 
-      <div class="sh">Unmet searches (${unmet.length})</div>
-      ${unmet.length ? `<div class="sep">${unmet.map((u) => `<div class="li" style="min-height:48px"><span class="bd"><span class="t">${escHtml(u.q)}</span><span class="s">${new Date(u.t).toLocaleString()}</span></span></div>`).join('')}</div>` : '<p class="sub">Searches with zero hits on this device appear here.</p>'}
+      <div class="sec-head"><h2>Unmet searches (${unmet.length})</h2></div>
+      ${unmet.length ? `<div class="card">${unmet.map((u) => `<div style="padding:6px 0;border-bottom:1px solid var(--sg-line)"><b>${escHtml(u.q)}</b> <span class="sub">\u00b7 ${new Date(u.t).toLocaleString()}</span></div>`).join('')}</div>` : '<p class="sub">None recorded on this device.</p>'}
 
-      <div class="sh">Reports (${reports.length})</div>
-      ${reports.length ? `<div class="sep">${reports.map((r) => `<div class="li" style="min-height:48px"><span class="bd"><span class="t">${escHtml(r.issue)}</span><span class="s">${escHtml(r.doc)} \u00b7 ${new Date(r.t).toLocaleString()}</span></span></div>`).join('')}</div>` : '<p class="sub">No reports recorded on this device.</p>'}
+      <div class="sec-head"><h2>Reports (${reports.length})</h2></div>
+      ${reports.length ? `<div class="card">${reports.map((r) => `<div style="padding:6px 0;border-bottom:1px solid var(--sg-line)"><b>${escHtml(r.issue)}</b> <span class="sub">\u00b7 ${escHtml(r.doc)}</span></div>`).join('')}</div>` : '<p class="sub">No reports recorded on this device.</p>'}
 
-      <div class="sh">Partner leads (${leads.length})</div>
-      ${leads.length ? `<div class="sep">${leads.map((l) => `<div class="li" style="min-height:48px"><span class="bd"><span class="t">${escHtml(l.org)} \u00b7 ${escHtml(l.tier)}</span><span class="s">${escHtml(l.who)} \u00b7 ${escHtml(l.contact)}</span></span></div>`).join('')}</div>` : '<p class="sub">No leads recorded on this device.</p>'}
+      <div class="sec-head"><h2>Partner leads (${leads.length})</h2></div>
+      ${leads.length ? `<div class="card">${leads.map((l) => `<div style="padding:6px 0;border-bottom:1px solid var(--sg-line)"><b>${escHtml(l.org)}</b> <span class="sub">\u00b7 ${escHtml(l.tier)} (${escHtml(l.contact)})</span></div>`).join('')}</div>` : '<p class="sub">No leads recorded on this device.</p>'}
 
-      <div class="sh">Live Analytics Cockpit</div>
-      <a class="btn tonal block" style="margin-top:8px" href="/admin/dashboard.html" target="_blank" rel="noopener">Open Admin Analytics Dashboard</a>
+      <a class="btn tonal" style="margin-top:18px" href="/admin/dashboard.html" target="_blank" rel="noopener">Open Live Analytics Dashboard</a>
     </div>
     <div class="pad-b"></div>`;
+}
+
+export function renderReview(index: CatalogueIndex): string {
+  return renderMaintainer(index, {
+    getUnmetSearches: () => [],
+    getReports: () => [],
+    getLeads: () => []
+  } as unknown as AppStore);
 }

@@ -5,11 +5,12 @@ import { closeSheet, openSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
 import { copyToClipboard, showSnack } from '../ui/shell';
 
+const PARTNER_WA_PHONE = '919544572262';
 const REPORT_TYPES = [
   'Wrong document or syllabus mismatch',
   'Blank or corrupt PDF',
   'Incorrect date or subject code',
-  'Something else'
+  'Other issue'
 ];
 
 export function buildReportText(doc: Doc | null, issue: string, note: string): string {
@@ -26,21 +27,32 @@ export function buildReportText(doc: Doc | null, issue: string, note: string): s
 export function openReportSheet(store: AppStore, doc: Doc | null): void {
   const kindLabel = doc ? (doc.kind === 'book' ? 'Textbook' : 'Question paper') : '';
   const html = `
-    <h2>Report a problem</h2>
-    <p class="sub">${doc ? escHtml(`${doc.name} \u00b7 ${kindLabel}`) : 'General issue'}</p>
-    <div role="radiogroup" aria-label="What is wrong?" style="margin-top:6px">
-      ${REPORT_TYPES.map((t, i) => `<label class="rope"><input type="radio" name="rt" value="${escHtml(t)}"${i === 0 ? ' checked' : ''}><span>${escHtml(t)}</span></label>`).join('')}
+    <div class="modal-head">
+      <div class="modal-head-l">
+        <div class="modal-ico err">${icon('flag', 's')}</div>
+        <div><h2>Report Document Issue</h2><p>${doc ? escHtml(`${doc.name} \u00b7 ${kindLabel}`) : 'General issue'}</p></div>
+      </div>
+      <button class="circle-btn" id="repCloseBtn" aria-label="Close">${icon('x', 's')}</button>
     </div>
-    <textarea id="rn" class="field" placeholder="Add details (optional)" aria-label="Details"></textarea>
-    <button class="btn block" style="margin-top:14px" id="rSendBtn">Send report</button>
-    <div style="display:flex;gap:8px;margin-top:8px">
-      <button class="btn out" style="flex:1" id="rCopyBtn">${icon('copy')}Copy</button>
-      <a class="btn out" style="flex:1" id="rWaBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    <label class="lb" for="rt">Issue Type</label>
+    <select id="rt" class="field">
+      ${REPORT_TYPES.map((t) => `<option value="${escHtml(t)}">${escHtml(t)}</option>`).join('')}
+    </select>
+    <label class="lb" for="rn">Description <span>Optional</span></label>
+    <textarea id="rn" class="field" placeholder="e.g. Missing pages or incorrect exam year..."></textarea>
+    <div class="modal-foot">
+      <div style="display:flex;gap:6px">
+        <button class="btn out sm" id="rCopyBtn">${icon('copy', 's')}Copy</button>
+        <a class="btn out sm" id="rWaBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <button class="btn sm" id="rSendBtn">Submit</button>
     </div>`;
 
-  const sh = openSheet(html, false, 'Report a problem');
+  const sh = openSheet(html, false, 'Report Document Issue');
+  sh.querySelector('#repCloseBtn')?.addEventListener('click', () => closeSheet());
+
   const getValues = () => {
-    const issue = (sh.querySelector('input[name="rt"]:checked') as HTMLInputElement | null)?.value ?? REPORT_TYPES[0]!;
+    const issue = (sh.querySelector('#rt') as HTMLSelectElement | null)?.value ?? REPORT_TYPES[0]!;
     const note = (sh.querySelector('#rn') as HTMLTextAreaElement | null)?.value.trim() ?? '';
     return { issue, note };
   };
@@ -50,7 +62,7 @@ export function openReportSheet(store: AppStore, doc: Doc | null): void {
     const next = [{ issue, doc: doc ? `${doc.name} \u00b7 ${kindLabel}` : 'General', t: Date.now() }, ...store.getReports()];
     store.setReports(next);
     closeSheet();
-    showSnack('Report saved on this device');
+    showSnack('Report logged on this device');
   });
 
   sh.querySelector('#rCopyBtn')?.addEventListener('click', () => {
@@ -61,6 +73,6 @@ export function openReportSheet(store: AppStore, doc: Doc | null): void {
   const wa = sh.querySelector('#rWaBtn') as HTMLAnchorElement | null;
   wa?.addEventListener('click', () => {
     const { issue, note } = getValues();
-    wa.href = `https://wa.me/?text=${encodeURIComponent(buildReportText(doc, issue, note))}`;
+    wa.href = `https://wa.me/${PARTNER_WA_PHONE}?text=${encodeURIComponent(buildReportText(doc, issue, note))}`;
   });
 }

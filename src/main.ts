@@ -27,14 +27,14 @@ import {
   openUpdatesSheet
 } from './sheets/utility';
 import { createStore } from './state/store';
-import { trackEvent } from './telemetry/analytics';
+import { recordZeroSearch, trackEvent } from './telemetry/analytics';
 import type { CatalogueIndex, Doc, Level, WindowClass } from './types/catalogue';
 import { closeSheet, isSheetOpen, setDialogWindowClassGetter } from './ui/dialog';
 import { ICON_SPRITE, icon } from './ui/icons';
 import { applyTheme, computeWindowClass, renderNavItems, showSnack } from './ui/shell';
 
 declare const __APP_VERSION__: string;
-const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2026.11.30.1';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2026.12.01.1';
 
 interface DeferredPromptEvent extends Event {
   prompt(): Promise<void>;
@@ -64,16 +64,39 @@ function bootstrap(): void {
       <aside class="nav-rail" id="navRail" aria-label="Primary navigation"></aside>
       <div class="main-col">
         <header class="desk-top">
-          <button class="desk-search-btn" data-nav="/search" aria-label="Search subjects or course codes">
-            ${icon('search', 's')}<span>Search subjects or course codes\u2026</span><kbd>/</kbd>
-          </button>
-          <div style="display:flex;align-items:center;gap:8px">
-            <button class="btn sm out" data-act="support">${icon('heart', 's')}Support</button>
-            <button class="ib" data-act="theme" aria-label="Appearance">${icon('moon')}</button>
-            <button class="ib" data-act="keys" aria-label="Keyboard shortcuts">${icon('kbd')}</button>
+          <a href="/" data-nav="/" class="brand">
+            <span class="brand-mark">S</span>
+            <span class="brand-title">SGOU Academic</span>
+          </a>
+          <nav class="desk-nav" id="deskNav" aria-label="Primary navigation"></nav>
+          <div class="desk-search-wrap">
+            <label class="search-pill">
+              ${icon('search', 's')}
+              <input id="deskSearchInput" type="search" placeholder="Search subjects, codes, or semester..." aria-label="Search subjects or course codes" autocomplete="off">
+              <span class="kbd-hint">/</span>
+            </label>
+          </div>
+          <div class="desk-right">
+            <span class="net-pill" id="deskNetPill"><span class="net-dot"></span><span id="deskNetText">Online</span></span>
+            <button class="support-btn" data-act="support">${icon('heart', 's')}<span>Support</span></button>
+            <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>
+            <button class="circle-btn" data-act="keys" aria-label="Keyboard shortcuts">${icon('kbd', 's')}</button>
           </div>
         </header>
-        <div class="offbar" id="offbar" role="status" hidden>You are offline. Downloaded files still open.</div>
+
+        <header class="mob-top">
+          <a href="/" data-nav="/" class="brand">
+            <span class="brand-mark">S</span>
+            <span class="brand-title">SGOU Academic</span>
+          </a>
+          <div class="mob-top-actions">
+            <button class="circle-btn heart" data-act="support" aria-label="Support">${icon('heart', 's')}</button>
+            <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>
+            <button class="circle-btn" data-nav="/me" aria-label="More and Settings">${icon('dots', 's')}</button>
+          </div>
+        </header>
+
+        <div class="offbar" id="offbar" role="status" hidden>You are offline. Saved materials remain available.</div>
         <div class="panes">
           <main class="pane" id="panePrimary" tabindex="-1"></main>
           <section class="pane" id="paneDetail" aria-label="Subject details"></section>
@@ -87,10 +110,17 @@ function bootstrap(): void {
   const paneDetail = document.getElementById('paneDetail')!;
   const navRail = document.getElementById('navRail')!;
   const navBottom = document.getElementById('navBottom')!;
+  const deskNav = document.getElementById('deskNav')!;
+  const deskSearchInput = document.getElementById('deskSearchInput') as HTMLInputElement;
+  const deskNetPill = document.getElementById('deskNetPill')!;
+  const deskNetText = document.getElementById('deskNetText')!;
   const offbar = document.getElementById('offbar')!;
 
   const syncOnline = () => {
-    offbar.hidden = navigator.onLine !== false;
+    const on = navigator.onLine !== false;
+    offbar.hidden = on;
+    deskNetPill.classList.toggle('offline', !on);
+    deskNetText.textContent = on ? 'Online' : 'Offline';
   };
   window.addEventListener('online', syncOnline);
   window.addEventListener('offline', syncOnline);
@@ -115,16 +145,6 @@ function bootstrap(): void {
   const navigatePath = (path: string, replace = false) => {
     const parsed = parseUrl(new URL(path, location.origin), false);
     navigate(parsed, replace);
-  };
-
-  const markSelectedRows = () => {
-    const curFull = location.pathname + location.search;
-    const curPath = location.pathname;
-    panePrimary.querySelectorAll<HTMLElement>('.li[data-nav]').forEach((el) => {
-      const target = el.dataset.nav || '';
-      const matched = target.includes('?') ? target === curFull : target === curPath;
-      el.classList.toggle('sel', wsc === 'expanded' && matched);
-    });
   };
 
   const resolveSubject = (route: Extract<Route, { name: 'subject' }>) => {
@@ -186,7 +206,7 @@ function bootstrap(): void {
               doc,
               onOpenDoc: (sp) => openDocReader(sp, 1),
               onAfterChange: () => render(true),
-              onSupportNudge: () => openSupportSheet(store, 25, trackEvent)
+              onSupportNudge: () => openSupportSheet(store, 25, trackEvent, 'download')
             }),
           onReport: () => openReportSheet(store, doc)
         }),
@@ -199,7 +219,7 @@ function bootstrap(): void {
           selectedText,
           pageText,
           dockEl,
-          onUnlockSupport: () => openSupportSheet(store, 25, trackEvent)
+          onUnlockSupport: () => openSupportSheet(store, 25, trackEvent, 'ai')
         }),
       onClose: () => {
         activeReader = null;
@@ -244,7 +264,7 @@ function bootstrap(): void {
         if (!subj) {
           el.innerHTML = renderEmptyDetail();
         } else {
-          const backPath = wsc === 'expanded' ? null : toPath(lastListRoute);
+          const backPath = wsc === 'compact' ? toPath(lastListRoute) : null;
           el.innerHTML = renderSubject({ index, store, subject: subj, backPath });
         }
         break;
@@ -277,11 +297,19 @@ function bootstrap(): void {
 
     if (route.name === 'browse') bindBrowse(el, index, store, route.level ?? '');
     if (route.name === 'search') {
-      bindSearch(el, index, store, (q) => {
-        route.query = q;
-      }, markSelectedRows);
+      bindSearch(
+        el,
+        index,
+        store,
+        (q) => {
+          route.query = q;
+          if (deskSearchInput.value !== q) deskSearchInput.value = q;
+        },
+        () => {},
+        (q) => recordZeroSearch(q)
+      );
     }
-    if (route.name === 'materialList') bindMaterialList(el, index, route.kind, markSelectedRows);
+    if (route.name === 'materialList') bindMaterialList(el, index, route.kind, () => {});
   };
 
   const render = (force = false) => {
@@ -299,21 +327,12 @@ function bootstrap(): void {
 
     const isOnb = parsed.name === 'setup';
     appRoot.dataset.onb = isOnb ? '1' : '0';
+    appRoot.classList.toggle('push-depth', parsed.name === 'programme' || parsed.name === 'subject');
+    appRoot.dataset.split = '0';
 
     if (parsed.name !== 'subject' && !isOnb && parsed.name !== 'reader') {
       lastListRoute = parsed;
     }
-
-    const isSplitList =
-      wsc === 'expanded' &&
-      !isOnb &&
-      (parsed.name === 'subject' ||
-        lastListRoute.name === 'browse' ||
-        lastListRoute.name === 'programme' ||
-        lastListRoute.name === 'search' ||
-        lastListRoute.name === 'materialList' ||
-        lastListRoute.name === 'library');
-    appRoot.dataset.split = isSplitList ? '1' : '0';
 
     let anim = '';
     if (wsc === 'compact' && curRoute && !force) {
@@ -324,45 +343,30 @@ function bootstrap(): void {
       anim = 'fade';
     }
 
-    const leftRoute: Route =
-      wsc === 'expanded' && parsed.name === 'subject'
-        ? lastListRoute.name === 'subject'
-          ? { name: 'home' }
-          : lastListRoute
-        : parsed;
-
-    if (force || panePrimary.dataset.k !== routeKey(leftRoute)) {
-      mountPane(panePrimary, leftRoute, anim);
+    if (force || panePrimary.dataset.k !== routeKey(parsed)) {
+      mountPane(panePrimary, parsed, anim);
     }
-
-    if (isSplitList) {
-      const rightRoute: Route | { name: 'empty' } = parsed.name === 'subject' ? parsed : { name: 'empty' };
-      const rKey = rightRoute.name === 'empty' ? 'empty' : routeKey(rightRoute);
-      if (force || paneDetail.dataset.k !== rKey) {
-        mountPane(paneDetail, rightRoute, parsed.name === 'subject' ? 'fade' : '');
-      }
-    } else {
-      paneDetail.replaceChildren();
-      paneDetail.dataset.k = '';
-    }
+    paneDetail.replaceChildren();
+    paneDetail.dataset.k = '';
 
     const activeTab = tabForRoute(parsed, tabForRoute(lastListRoute));
-    navBottom.hidden = isOnb || wsc !== 'compact';
-    navRail.hidden = isOnb || wsc === 'compact';
+    const libCount = store.getSaved().length + store.getDownloads().length;
+
+    deskNav.innerHTML = `
+      <a href="/" data-nav="/"${activeTab === 'home' ? ' aria-current="page"' : ''}>Home</a>
+      <a href="/browse" data-nav="/browse"${activeTab === 'browse' ? ' aria-current="page"' : ''}>Programmes</a>
+      <a href="/library" data-nav="/library"${activeTab === 'library' ? ' aria-current="page"' : ''}>Library <span class="nav-pill-cnt">${libCount}</span></a>
+      <a href="/me" data-nav="/me"${activeTab === 'me' ? ' aria-current="page"' : ''}>More</a>`;
 
     navBottom.innerHTML = renderNavItems(activeTab, false);
-    const mine = store.getMine();
-    const curProg = mine != null ? index.programmes[mine] : undefined;
     navRail.innerHTML = `
-      <div class="brand-head">
-        <span class="brand-logo">SG</span>
-        <div><div class="brand-title">SGOU Study</div><div class="brand-sub">${index.counts.books.toLocaleString()} books \u00b7 ${index.counts.papers.toLocaleString()} papers</div></div>
-      </div>
+      <a href="/" data-nav="/" class="brand-mark" style="margin-bottom:8px">S</a>
       ${renderNavItems(activeTab, true)}
-      <div class="rail-foot">${curProg ? `<div><b>${curProg.s}</b><br><span class="sub">Active programme</span></div>` : '<span class="sub">Pick your programme in Home</span>'}</div>`;
+      <div class="rail-spacer"></div>
+      <button class="circle-btn" data-act="support" aria-label="Support" style="color:var(--sg-heart)">${icon('heart', 's')}</button>
+      <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>`;
 
     curRoute = parsed;
-    markSelectedRows();
 
     if (parsed.name === 'reader') {
       if (parsed.spec) {
@@ -392,7 +396,7 @@ function bootstrap(): void {
           isDesktop: () => wsc === 'expanded',
           onMoreActions: () => openDocActionsSheet({ store, doc: adHoc, onDownload: () => {}, onReport: () => openReportSheet(store, adHoc) }),
           onReportDoc: () => openReportSheet(store, adHoc),
-          onOpenAi: (d, pg, sel, pt, dockEl) => openAiCompanion({ store, doc: d, page: pg, selectedText: sel, pageText: pt, dockEl, onUnlockSupport: () => openSupportSheet(store, 25, trackEvent) }),
+          onOpenAi: (d, pg, sel, pt, dockEl) => openAiCompanion({ store, doc: d, page: pg, selectedText: sel, pageText: pt, dockEl, onUnlockSupport: () => openSupportSheet(store, 25, trackEvent, 'ai') }),
           onClose: () => {
             activeReader = null;
             navigate({ name: 'home' }, true);
@@ -402,7 +406,19 @@ function bootstrap(): void {
     }
   };
 
-  // Global delegated click handlers
+  deskSearchInput.addEventListener('input', () => {
+    const q = deskSearchInput.value;
+    if (curRoute?.name !== 'search') {
+      navigate({ name: 'search', query: q });
+    } else {
+      const sq = document.getElementById('sq') as HTMLInputElement | null;
+      if (sq && sq.value !== q) {
+        sq.value = q;
+        sq.dispatchEvent(new Event('input'));
+      }
+    }
+  });
+
   document.addEventListener('click', (e) => {
     const target = e.target as HTMLElement | null;
     if (!target || !index) return;
@@ -436,42 +452,40 @@ function bootstrap(): void {
           doc,
           onOpenDoc: (sp) => openDocReader(sp, 1),
           onAfterChange: () => render(true),
-          onSupportNudge: () => openSupportSheet(store, 25, trackEvent)
+          onSupportNudge: () => openSupportSheet(store, 25, trackEvent, 'download')
         });
       }
       return;
     }
 
+    const repEl = target.closest<HTMLElement>('[data-rep-spec]');
+    if (repEl) {
+      const doc = index.docFromSpec(repEl.dataset.repSpec || '');
+      openReportSheet(store, doc);
+      return;
+    }
+
     const fillEl = target.closest<HTMLElement>('[data-fill]');
     if (fillEl) {
+      const q = fillEl.dataset.fill || '';
       const sq = document.getElementById('sq') as HTMLInputElement | null;
       if (sq) {
-        sq.value = fillEl.dataset.fill || '';
+        sq.value = q;
+        deskSearchInput.value = q;
         sq.dispatchEvent(new Event('input'));
         sq.focus();
+      } else {
+        navigate({ name: 'search', query: q });
       }
       return;
     }
 
     const obLv = target.closest<HTMLElement>('[data-ob-lv]');
-    if (obLv) {
-      obState.lv = (obLv.dataset.obLv as Level) || '';
-      obState.pi = null;
-      render(true);
-      return;
-    }
+    if (obLv) { obState.lv = (obLv.dataset.obLv as Level) || ''; obState.pi = null; render(true); return; }
     const obPi = target.closest<HTMLElement>('[data-ob-pi]');
-    if (obPi) {
-      obState.pi = Number(obPi.dataset.obPi);
-      render(true);
-      return;
-    }
+    if (obPi) { obState.pi = Number(obPi.dataset.obPi); render(true); return; }
     const obSem = target.closest<HTMLElement>('[data-ob-sem]');
-    if (obSem) {
-      obState.sem = Number(obSem.dataset.obSem);
-      render(true);
-      return;
-    }
+    if (obSem) { obState.sem = Number(obSem.dataset.obSem); render(true); return; }
 
     const hsem = target.closest<HTMLElement>('[data-hsem]');
     if (hsem) {
@@ -482,25 +496,16 @@ function bootstrap(): void {
     }
 
     const blv = target.closest<HTMLElement>('[data-blv]');
-    if (blv) {
-      navigate({ name: 'browse', level: (blv.dataset.blv as Level | 'star' | '') ?? '' }, true);
-      return;
-    }
+    if (blv) { navigate({ name: 'browse', level: (blv.dataset.blv as Level | 'star' | '') ?? '' }, true); return; }
 
     const lt = target.closest<HTMLElement>('[data-lt]');
-    if (lt) {
-      navigate({ name: 'library', tab: (lt.dataset.lt as 'saved' | 'recent' | 'dl') ?? 'saved' }, true);
-      return;
-    }
+    if (lt) { navigate({ name: 'library', tab: (lt.dataset.lt as 'saved' | 'recent' | 'dl') ?? 'saved' }, true); return; }
 
     const actEl = target.closest<HTMLElement>('[data-act]');
     if (actEl) {
       const act = actEl.dataset.act;
       if (act === 'obopen') {
-        obState.step = 1;
-        obState.lv = '';
-        obState.pi = null;
-        obState.sem = 1;
+        obState.step = 1; obState.lv = ''; obState.pi = null; obState.sem = 1;
         navigate({ name: 'setup' });
       } else if (act === 'obnext') {
         obState.step = Math.min(3, obState.step + 1) as 1 | 2 | 3;
@@ -541,17 +546,13 @@ function bootstrap(): void {
         if (!stars.includes(pi)) stars.push(pi);
         store.setStars(stars);
         store.setMine(pi);
-        showSnack(`${index.programmes[pi]?.s ?? ''} is now on Home`);
+        showSnack(`${index.programmes[pi]?.s ?? ''} pinned to Home`);
         render(true);
       } else if (act === 'switch') {
         openSwitchProgrammeSheet({
           index,
           store,
-          onSelectMine: (pi) => {
-            store.setMine(pi);
-            showSnack(`${index?.programmes[pi]?.s ?? ''} is now on Home`);
-            render(true);
-          },
+          onSelectMine: (pi) => { store.setMine(pi); showSnack(`${index?.programmes[pi]?.s ?? ''} pinned to Home`); render(true); },
           onSetup: () => navigate({ name: 'setup' }),
           onBrowse: () => navigate({ name: 'browse' })
         });
@@ -562,22 +563,18 @@ function bootstrap(): void {
         if (pos > -1) saved.splice(pos, 1);
         else saved.unshift(key);
         store.setSaved(saved);
-        actEl.setAttribute('aria-pressed', String(pos < 0));
         showSnack(pos > -1 ? 'Removed from Library' : 'Saved to Library');
+        render(true);
       } else if (act === 'clear') {
-        store.setRecent([]);
-        showSnack('History cleared');
-        render(true);
+        store.setRecent([]); showSnack('History cleared'); render(true);
       } else if (act === 'rsclear') {
-        store.setRecentSearches([]);
-        render(true);
+        store.setRecentSearches([]); render(true);
       } else if (act === 'crhide') {
         const cr = store.getContinueReading();
         if (cr) store.setCrDismissedSpec(cr.spec);
         render(true);
       } else if (act === 'installhide') {
-        store.set('installHide', true);
-        render(true);
+        store.set('installHide', true); render(true);
       } else if (act === 'installPrompt' && deferredInstall) {
         void deferredInstall.prompt();
       } else if (act === 'install') {
@@ -589,7 +586,7 @@ function bootstrap(): void {
       } else if (act === 'keys') {
         openShortcutsSheet();
       } else if (act === 'support') {
-        openSupportSheet(store, 25, trackEvent);
+        openSupportSheet(store, 25, trackEvent, 'home');
       } else if (act === 'partner') {
         openPartnerSheet(store);
       } else if (act === 'helpr') {
@@ -605,46 +602,28 @@ function bootstrap(): void {
       } else if (act === 'chkupd') {
         showSnack('All downloaded files are current');
       } else if (act === 'dlclear') {
-        void clearAllOfflineDownloads(store).then(() => {
-          showSnack('Downloads cleared');
-          render(true);
-        });
+        void clearAllOfflineDownloads(store).then(() => { showSnack('Downloads cleared'); render(true); });
       } else if (act === 'dldel') {
         const dl = store.getDownloads()[Number(actEl.dataset.i)];
-        if (dl) {
-          void removeOfflineDownload(store, dl.url).then(() => {
-            showSnack('Download deleted');
-            render(true);
-          });
-        }
+        if (dl) void removeOfflineDownload(store, dl.url).then(() => { showSnack('Download deleted'); render(true); });
       }
     }
   });
 
-  // Global keyboard shortcuts & Escape hierarchy (Dialog -> Fullscreen -> Reader)
   document.addEventListener('keydown', (e) => {
     const tag = (document.activeElement as HTMLElement | null)?.tagName || '';
     if (e.key === 'Escape') {
-      if (isSheetOpen()) {
-        closeSheet();
-        return;
-      }
-      if (activeReader?.isFullscreen()) {
-        activeReader.exitFullscreen();
-        return;
-      }
-      if (activeReader) {
-        activeReader.close();
-        return;
-      }
+      if (isSheetOpen()) { closeSheet(); return; }
+      if (activeReader?.isFullscreen()) { activeReader.exitFullscreen(); return; }
+      if (activeReader) { activeReader.close(); return; }
       return;
     }
 
     if ((e.key === 'k' || e.key === 'K') && (e.ctrlKey || e.metaKey)) {
       e.preventDefault();
       activeReader?.close();
-      navigate({ name: 'search' });
-      setTimeout(() => (document.getElementById('sq') as HTMLInputElement | null)?.focus(), 50);
+      if (wsc === 'expanded') deskSearchInput.focus();
+      else { navigate({ name: 'search' }); setTimeout(() => (document.getElementById('sq') as HTMLInputElement | null)?.focus(), 50); }
       return;
     }
 
@@ -657,8 +636,8 @@ function bootstrap(): void {
     } else if (e.key === '/') {
       e.preventDefault();
       activeReader?.close();
-      navigate({ name: 'search' });
-      setTimeout(() => (document.getElementById('sq') as HTMLInputElement | null)?.focus(), 50);
+      if (wsc === 'expanded') deskSearchInput.focus();
+      else { navigate({ name: 'search' }); setTimeout(() => (document.getElementById('sq') as HTMLInputElement | null)?.focus(), 50); }
     } else if (e.key === 't' || e.key === 'T') {
       const darkNow = document.documentElement.getAttribute('data-theme') === 'dark' || (store.getTheme() === 'system' && matchMedia('(prefers-color-scheme:dark)').matches);
       const next = darkNow ? 'light' : 'dark';
@@ -680,9 +659,7 @@ function bootstrap(): void {
 
   new ResizeObserver(() => {
     const nextWsc = computeWindowClass(window.innerWidth);
-    if (nextWsc !== wsc && index) {
-      render(true);
-    }
+    if (nextWsc !== wsc && index) render(true);
   }).observe(document.documentElement);
 
   if ('serviceWorker' in navigator && import.meta.env.PROD) {

@@ -38,7 +38,7 @@ describe('Support, report, partner, and AI helpers', () => {
     expect(EMOJI_RE.test(rep)).toBe(false);
 
     const wa = buildPartnerWhatsAppUrl('ABC College', 'Dr. Rao', '+919999999999', 'Colleges & study centres');
-    expect(wa.startsWith('https://wa.me/')).toBe(true);
+    expect(wa.startsWith('https://wa.me/919544572262?text=')).toBe(true);
     expect(EMOJI_RE.test(decodeURIComponent(wa))).toBe(false);
   });
 

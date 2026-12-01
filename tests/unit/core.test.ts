@@ -1,5 +1,42 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { buildCatalogueIndex, searchSubjects, formatApa, formatMla } from '../../src/data/client';
+import {
+  buildCatalogueIndex,
+  searchSubjects,
+  parseAcademicQuery,
+  suggestSearchTerm,
+  normalizeBatch,
+  formatApa,
+  formatMla
+} from '../../src/data/client';
+
+describe('v2 query parsing, typo suggestion & batch normalization', () => {
+  it('normalizes N/A and blank paper batch labels', () => {
+    expect(normalizeBatch('N/A')).toBe('Batch not listed');
+    expect(normalizeBatch('')).toBe('Batch not listed');
+    expect(normalizeBatch('  n/a ')).toBe('Batch not listed');
+    expect(normalizeBatch('Jan 2024')).toBe('Jan 2024');
+  });
+
+  it('normalizes natural-language academic queries for search parity', () => {
+    expect(parseAcademicQuery('Bcom first semister Question Papers')).toBe('commerce sem 1 pyq');
+    expect(parseAcademicQuery('Second Semester Textbook')).toBe('sem 2 slm');
+  });
+
+  it('suggests spelling corrections when search finds zero hits', () => {
+    const idx = buildCatalogueIndex([
+      {
+        id: 'ba-en',
+        n: 'B.A. English',
+        s: 'B.A. English',
+        l: 'UG',
+        sem: [[1, [['Environmental Studies', 'B21ES01AC', 'env.pdf']]]],
+        p: []
+      }
+    ]);
+    expect(searchSubjects(idx, 'enviornment')).toHaveLength(0);
+    expect(suggestSearchTerm(idx, 'enviornment')).toBe('environmental');
+  });
+});
 import { parseUrl, toPath } from '../../src/router/routes';
 import { createStore } from '../../src/state/store';
 import { computeWindowClass } from '../../src/ui/shell';

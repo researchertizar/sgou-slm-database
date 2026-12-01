@@ -1,81 +1,93 @@
 import { escHtml } from '../data/client';
 import type { AppStore } from '../state/store';
 import { closeSheet, openSheet } from '../ui/dialog';
+import { icon } from '../ui/icons';
 import { showSnack } from '../ui/shell';
 
-const PARTNER_TIERS: [string, string][] = [
-  ['Colleges & study centres', 'Bulk access and offline mirrors for campuses.'],
-  ['Faculty & authors', 'Contribute solved question banks and Malayalam study guides.'],
-  ['Publishers & sponsors', 'Ethical, non-tracking academic sponsorship.']
+const PARTNER_WA_PHONE = '919544572262';
+const CATEGORIES = [
+  'Degree Tuition (B.Com, BCA, BA, BBA, M.Com)',
+  'Kerala PSC & Govt Exams',
+  'IT, Coding & Data Science',
+  'Study Abroad & Languages',
+  'Academic Publisher / Books'
+];
+const DISTRICTS = [
+  'All Kerala',
+  'Malappuram',
+  'Kollam',
+  'Ernakulam',
+  'Kozhikode',
+  'Thiruvananthapuram',
+  'Thrissur / Palakkad / Kannur'
 ];
 
-export function buildPartnerWhatsAppUrl(org: string, who: string, contact: string, tier: string): string {
-  const msg = `SGOU Study Partner Inquiry\nTier: ${tier}\nOrganisation: ${org}\nContact: ${who}\nPhone: ${contact}`;
-  return `https://wa.me/?text=${encodeURIComponent(msg)}`;
+export function buildPartnerWhatsAppUrl(org: string, who: string, contact: string, tier: string, district = 'All Kerala', note = ''): string {
+  const msg =
+    `SGOU Academic Partner Inquiry\n` +
+    `Institution: ${org}\nCategory: ${tier}\nDistrict: ${district}\nContact: ${who} (${contact})` +
+    (note ? `\nNote: ${note}` : '');
+  return `https://wa.me/${PARTNER_WA_PHONE}?text=${encodeURIComponent(msg)}`;
 }
 
-export function openPartnerSheet(store: AppStore, initialTier = PARTNER_TIERS[0]![0]): void {
-  let tier = initialTier;
-
-  const paint = (keep: boolean) => {
-    const prevOrg = (document.getElementById('po') as HTMLInputElement | null)?.value ?? '';
-    const prevWho = (document.getElementById('pw') as HTMLInputElement | null)?.value ?? '';
-    const prevCon = (document.getElementById('pc') as HTMLInputElement | null)?.value ?? '';
-
-    const html = `
-      <h2>Partner with us</h2>
-      <p class="sub">Tell us how you would like to help students.</p>
-      <div role="radiogroup" aria-label="Partner type">
-        ${PARTNER_TIERS.map(
-          ([t, d]) =>
-            `<button class="opt tap" style="margin-top:8px;padding:12px 14px" role="radio" aria-checked="${t === tier}" data-ptier="${escHtml(t)}"><span class="bd"><b style="font-size:.95rem;min-width:0">${escHtml(t)}</b><br><span class="sub" style="font-size:.8rem">${escHtml(d)}</span></span><span class="rad"></span></button>`
-        ).join('')}
+export function openPartnerSheet(store: AppStore): void {
+  const html = `
+    <div class="modal-head">
+      <div class="modal-head-l">
+        <div class="modal-ico">${icon('org', 's')}</div>
+        <div><h2>Institution Partnership</h2><p>Academic placements &amp; coaching inquiries</p></div>
       </div>
-      <label class="lb" for="po">Organisation</label>
-      <input id="po" class="field" autocomplete="organization" value="${escHtml(prevOrg)}">
-      <label class="lb" for="pw">Contact person</label>
-      <input id="pw" class="field" autocomplete="name" value="${escHtml(prevWho)}">
-      <label class="lb" for="pc">Phone or WhatsApp</label>
-      <input id="pc" class="field" inputmode="tel" autocomplete="tel" value="${escHtml(prevCon)}">
-      <button class="btn block" style="margin-top:16px" id="pSendBtn">Send inquiry</button>
-      <a class="btn out block" style="margin-top:8px" id="pWaBtn" href="#" target="_blank" rel="noopener">Open in WhatsApp</a>`;
+      <button class="circle-btn" id="pCloseBtn" aria-label="Close">${icon('x', 's')}</button>
+    </div>
+    <label class="lb" for="po">Institution Name *</label>
+    <input id="po" class="field" placeholder="Tuition center / Academy" autocomplete="organization">
+    <label class="lb" for="pCat">Category *</label>
+    <select id="pCat" class="field">${CATEGORIES.map((c) => `<option value="${escHtml(c)}">${escHtml(c)}</option>`).join('')}</select>
+    <label class="lb" for="pDist">District / Reach *</label>
+    <select id="pDist" class="field">${DISTRICTS.map((d) => `<option value="${escHtml(d)}">${escHtml(d)}</option>`).join('')}</select>
+    <label class="lb" for="pw">Contact Person *</label>
+    <input id="pw" class="field" placeholder="Your name" autocomplete="name">
+    <label class="lb" for="pc">WhatsApp / Phone *</label>
+    <input id="pc" class="field" inputmode="tel" placeholder="+91 ..." autocomplete="tel">
+    <label class="lb" for="pNotes">Note <span>Optional</span></label>
+    <textarea id="pNotes" class="field" placeholder="Specific courses or requirements..."></textarea>
+    <div class="modal-foot">
+      <button class="btn out" id="pSaveBtn">Save Locally</button>
+      <a class="btn" id="pWaBtn" href="#" target="_blank" rel="noopener">Continue to WhatsApp</a>
+    </div>`;
 
-    const sh = openSheet(html, keep, 'Partner with us');
-    sh.querySelectorAll('[data-ptier]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        tier = (btn as HTMLElement).dataset.ptier ?? PARTNER_TIERS[0]![0];
-        paint(true);
-      });
-    });
+  const sh = openSheet(html, false, 'Institution Partnership');
+  sh.querySelector('#pCloseBtn')?.addEventListener('click', () => closeSheet());
 
-    const readFields = () => ({
-      org: (sh.querySelector('#po') as HTMLInputElement).value.trim(),
-      who: (sh.querySelector('#pw') as HTMLInputElement).value.trim(),
-      contact: (sh.querySelector('#pc') as HTMLInputElement).value.trim()
-    });
+  const readFields = () => ({
+    org: (sh.querySelector('#po') as HTMLInputElement).value.trim(),
+    cat: (sh.querySelector('#pCat') as HTMLSelectElement).value,
+    dist: (sh.querySelector('#pDist') as HTMLSelectElement).value,
+    who: (sh.querySelector('#pw') as HTMLInputElement).value.trim(),
+    contact: (sh.querySelector('#pc') as HTMLInputElement).value.trim(),
+    note: (sh.querySelector('#pNotes') as HTMLTextAreaElement).value.trim()
+  });
 
-    sh.querySelector('#pSendBtn')?.addEventListener('click', () => {
-      const { org, who, contact } = readFields();
-      if (!org || !who || !contact) {
-        showSnack('Fill organisation, contact person and phone');
-        return;
-      }
-      store.setLeads([{ org, who, contact, tier, t: Date.now() }, ...store.getLeads()]);
-      closeSheet();
-      showSnack('Inquiry saved on this device');
-    });
+  sh.querySelector('#pSaveBtn')?.addEventListener('click', () => {
+    const f = readFields();
+    if (!f.org || !f.contact) {
+      showSnack('Enter institution name and phone number');
+      return;
+    }
+    store.setLeads([{ org: f.org, who: f.who || f.org, contact: f.contact, tier: f.cat, t: Date.now() }, ...store.getLeads()]);
+    closeSheet();
+    showSnack('Inquiry saved locally');
+  });
 
-    const wa = sh.querySelector('#pWaBtn') as HTMLAnchorElement | null;
-    wa?.addEventListener('click', (e) => {
-      const { org, who, contact } = readFields();
-      if (!org || !who || !contact) {
-        e.preventDefault();
-        showSnack('Fill organisation, contact person and phone');
-        return;
-      }
-      wa.href = buildPartnerWhatsAppUrl(org, who, contact, tier);
-    });
-  };
-
-  paint(false);
+  const wa = sh.querySelector('#pWaBtn') as HTMLAnchorElement | null;
+  wa?.addEventListener('click', (e) => {
+    const f = readFields();
+    if (!f.org || !f.contact) {
+      e.preventDefault();
+      showSnack('Enter institution name and phone number');
+      return;
+    }
+    store.setLeads([{ org: f.org, who: f.who || f.org, contact: f.contact, tier: f.cat, t: Date.now() }, ...store.getLeads()]);
+    wa.href = buildPartnerWhatsAppUrl(f.org, f.who || f.org, f.contact, f.cat, f.dist, f.note);
+  });
 }

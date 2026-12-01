@@ -1,27 +1,31 @@
-import { escHtml, LEVEL_INFO, progMonogram } from '../data/client';
+import { escHtml, LEVEL_INFO } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Level, Programme } from '../types/catalogue';
 import { icon } from '../ui/icons';
 import { topBarHtml } from '../ui/shell';
-import { emptyState, extraPaperRow, subjectRow } from './shared';
+import { emptyState, extraPaperRow, programmeRow, subjectRow } from './shared';
 
 export function renderBrowse(store: AppStore, activeLevel: Level | 'star' | '', query = ''): string {
   const stars = store.getStars();
   const tabs: [Level | 'star' | '', string][] = [
     ['', 'All'],
-    ['FYUG', '4-year'],
-    ['UG', '3-year'],
-    ['PG', '2-year'],
+    ['FYUG', '4-year FYUG'],
+    ['UG', '3-year UG'],
+    ['PG', '2-year PG'],
     ['star', `Starred (${stars.length})`]
   ];
 
   return `
-    <div class="lt px"><h1>Browse</h1></div>
-    <div class="px">
-      <div class="chips" role="group" aria-label="Level">
+    <div class="px" style="padding-top:18px">
+      <p class="over-kicker">Directory</p>
+      <h1 class="hero-h1">Programmes</h1>
+      <div class="chips" role="group" aria-label="Level" style="margin:10px 0 12px">
         ${tabs.map(([lv, label]) => `<button class="fc" data-blv="${lv}" aria-pressed="${activeLevel === lv}">${label}</button>`).join('')}
       </div>
-      <label class="sbox" style="height:48px;margin-top:10px">${icon('search', 's')}<input id="bf" type="search" placeholder="Filter, e.g. commerce" aria-label="Filter programmes" autocomplete="off" value="${escHtml(query)}"></label>
+      <label class="search-pill" style="max-width:480px;margin-bottom:14px">
+        ${icon('search', 's')}
+        <input id="bf" type="search" placeholder="Filter programmes..." aria-label="Filter programmes" autocomplete="off" value="${escHtml(query)}">
+      </label>
       <div id="bl"></div>
     </div>
     <div class="pad-b"></div>`;
@@ -35,7 +39,6 @@ export function bindBrowse(el: HTMLElement, index: CatalogueIndex, store: AppSto
   const draw = () => {
     const q = inp.value.trim().toLowerCase();
     const stars = store.getStars();
-    const mine = store.getMine();
     let html = '';
 
     (['FYUG', 'UG', 'PG'] as Level[]).forEach((lv) => {
@@ -48,13 +51,12 @@ export function bindBrowse(el: HTMLElement, index: CatalogueIndex, store: AppSto
       });
       if (!items.length) return;
 
-      html += `<div class="sh">${LEVEL_INFO[lv].desc.toUpperCase()}</div><div class="card-grid sep">${items
-        .map((p) => {
-          const starred = stars.includes(p.index);
-          const navPath = `/programme/${encodeURIComponent(p.id)}`;
-          return `<div class="dr"><button class="li tap" data-nav="${navPath}"><span class="lead">${escHtml(progMonogram(p))}</span><span class="bd"><span class="t">${escHtml(p.s)}${mine === p.index ? ' <span class="chip ok" style="margin:0 0 0 4px">Current</span>' : ''}</span><span class="s">${p.courses.length} subjects \u00b7 ${p.papers.length} papers</span></span></button><button class="ib" data-act="star" data-pi="${p.index}" aria-pressed="${starred}" aria-label="${starred ? 'Remove star from ' : 'Star '}${escHtml(p.s)}">${icon('star')}</button></div>`;
-        })
-        .join('')}</div>`;
+      html += `
+        <div class="sec-head" style="margin-top:14px">
+          <h2>${LEVEL_INFO[lv].group}</h2>
+          <span class="sub">${items.length} programmes</span>
+        </div>
+        <div class="card-grid cols-3">${items.map((p) => programmeRow(p, store)).join('')}</div>`;
     });
 
     list.innerHTML =
@@ -62,7 +64,7 @@ export function bindBrowse(el: HTMLElement, index: CatalogueIndex, store: AppSto
       emptyState(
         'search',
         activeLevel === 'star' && !q ? 'No starred programmes' : 'No programme found',
-        activeLevel === 'star' && !q ? 'Tap the star on a programme to keep it here.' : 'Try a shorter word.'
+        activeLevel === 'star' && !q ? 'Tap the star icon on any programme to pin it here.' : 'Try a shorter word.'
       );
   };
 
@@ -85,19 +87,41 @@ export function renderProgramme(params: { index: CatalogueIndex; store: AppStore
   const courses = prog.courses.filter((c) => c.sem === sem);
   const extra = prog.extra[sem] ?? [];
 
-  let body = `<div class="sh">${courses.length} subjects</div><div class="sep">${courses.map((c) => subjectRow(index, c)).join('')}</div>`;
-  if (extra.length) {
-    body += `<div class="sh">Other question papers (${extra.length})</div><div class="sep">${extra.map((p) => extraPaperRow(p)).join('')}</div>`;
-  }
+  const starBtn = `<button class="ib" data-act="star" data-pi="${prog.index}" aria-pressed="${starred}" aria-label="Star programme">${icon('star', 's')}</button>`;
 
   return `
-    ${topBarHtml(escHtml(prog.s), '/browse', `<button class="ib" data-act="star" data-pi="${prog.index}" aria-pressed="${starred}" aria-label="Star programme">${icon('star')}</button>`)}
-    <div class="px">
-      <div class="sub" style="margin-top:8px">${LEVEL_INFO[prog.l].desc} \u00b7 ${prog.courses.length} subjects${mine === prog.index ? '' : ` \u00b7 <button class="txt" style="min-height:28px;padding:0 6px" data-act="mine" data-pi="${prog.index}">Make current</button>`}</div>
-      <div class="chips" style="margin-top:10px" role="tablist" aria-label="Semester">
-        ${prog.semNums.map((s) => `<button class="fc" role="tab" data-nav="/programme/${encodeURIComponent(prog.id)}?sem=${s}"${s === sem ? ' aria-current="true"' : ''}>Sem ${s}</button>`).join('')}
+    <div class="mob-push-only">
+      ${topBarHtml(escHtml(prog.s), '/browse', starBtn)}
+    </div>
+    <div class="px" style="padding-top:14px">
+      <div class="crumb desk-crumb">
+        <button data-nav="/browse">Programmes</button> <span>/</span> <span>${escHtml(prog.s)}</span>
       </div>
-      ${body}
+      <div class="prog-hero">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+          <div>
+            <span class="over-kicker">${LEVEL_INFO[prog.l].desc}</span>
+            <h2>${escHtml(prog.s)}</h2>
+            <p class="sub">${prog.courses.length} subjects \u00b7 ${prog.semNums.length} semesters</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <button class="btn ${mine === prog.index ? 'tonal' : ''} sm" data-act="mine" data-pi="${prog.index}">
+              ${mine === prog.index ? 'Pinned to Home' : 'Pin to Home'}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="chips" style="margin-bottom:14px" role="tablist" aria-label="Semester">
+        ${prog.semNums.map((s) => `<button class="fc" role="tab" data-nav="/programme/${encodeURIComponent(prog.id)}?sem=${s}"${s === sem ? ' aria-current="true"' : ''}>Semester ${s}</button>`).join('')}
+      </div>
+
+      <div class="sec-head" style="margin-top:6px"><h2>Semester ${sem} subjects (${courses.length})</h2></div>
+      <div class="card-grid">${courses.map((c) => subjectRow(index, c)).join('')}</div>
+
+      ${extra.length ? `
+        <div class="sec-head"><h2>Other question papers (${extra.length})</h2></div>
+        <div>${extra.map((p) => extraPaperRow(p)).join('')}</div>` : ''}
     </div>
     <div class="pad-b"></div>`;
 }

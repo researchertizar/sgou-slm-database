@@ -1,15 +1,19 @@
-import { escHtml, LEVEL_INFO, progMonogram, searchSubjects } from '../data/client';
+import { escHtml, normalizeBatch, searchSubjects, suggestSearchTerm } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Level } from '../types/catalogue';
 import { icon } from '../ui/icons';
 import { topBarHtml } from '../ui/shell';
-import { emptyState, subjectRow } from './shared';
+import { emptyState, programmeRow, subjectRow } from './shared';
 
 export function renderSearch(params: { query?: string }): string {
   return `
-    <div class="lt px"><h1>Search</h1></div>
-    <div class="px">
-      <label class="sbox">${icon('search')}<input id="sq" type="search" placeholder="Subject name or code" aria-label="Search subjects and course codes" autocomplete="off" value="${escHtml(params.query ?? '')}"></label>
+    <div class="px" style="padding-top:18px">
+      <p class="over-kicker">Search</p>
+      <h1 class="hero-h1">Find courses &amp; codes</h1>
+      <label class="search-pill" style="height:46px;max-width:560px;margin:10px 0 12px">
+        ${icon('search', 's')}
+        <input id="sq" type="search" placeholder="Search subject name, course code, or sem..." aria-label="Search subjects and course codes" autocomplete="off" value="${escHtml(params.query ?? '')}">
+      </label>
       <div id="sr"></div>
     </div>
     <div class="pad-b"></div>`;
@@ -20,7 +24,8 @@ export function bindSearch(
   index: CatalogueIndex,
   store: AppStore,
   onQueryChange: (q: string) => void,
-  onSelectHighlight: () => void
+  onSelectHighlight: () => void,
+  onZeroSearch?: (q: string) => void
 ): void {
   const inp = el.querySelector('#sq') as HTMLInputElement | null;
   const out = el.querySelector('#sr') as HTMLElement | null;
@@ -38,6 +43,7 @@ export function bindSearch(
     if (!hits.length && !progHit) {
       const next = [{ q: v, t: Date.now() }, ...store.getUnmetSearches().filter((u) => u.q !== v)].slice(0, 30);
       store.setUnmetSearches(next);
+      onZeroSearch?.(v);
     }
   };
 
@@ -47,19 +53,30 @@ export function bindSearch(
     if (!q) {
       const recent = store.getRecentSearches();
       let html = `
-        <div class="sh">Browse by material</div>
-        <div class="sep">
-          <button class="li tap" data-nav="/search/book"><span class="lead sq">${icon('book')}</span><span class="bd"><span class="t">All textbooks</span><span class="s">${index.counts.books.toLocaleString()} SLM books</span></span>${icon('chev')}</button>
-          <button class="li tap" data-nav="/search/paper"><span class="lead sq paper">${icon('paper')}</span><span class="bd"><span class="t">All question papers</span><span class="s">${index.counts.papers.toLocaleString()} papers, newest first</span></span>${icon('chev')}</button>
+        <div class="quick-grid" style="margin-bottom:18px">
+          <button class="quick-tile" data-nav="/search/book">
+            <span class="q-ico slm">${icon('book', 's')}</span>
+            <span><b>All textbooks</b><small>${index.counts.books.toLocaleString()} SLM books</small></span>
+          </button>
+          <button class="quick-tile" data-nav="/search/paper">
+            <span class="q-ico pyq">${icon('paper', 's')}</span>
+            <span><b>All question papers</b><small>${index.counts.papers.toLocaleString()} PYQs</small></span>
+          </button>
         </div>
-        <div class="sh">Try a course code</div>
+        <div class="sec-head" style="margin-top:0"><h2>Popular queries</h2></div>
         <div class="chips">
-          <button class="fc" data-fill="B21EG01">B21EG01</button>
-          <button class="fc" data-fill="B21CM">B21CM</button>
+          <button class="fc" data-fill="B21EG01LC">B21EG01LC</button>
+          <button class="fc" data-fill="first sem">first sem</button>
+          <button class="fc" data-fill="bcom">bcom</button>
           <button class="fc" data-fill="accounting">accounting</button>
         </div>`;
       if (recent.length) {
-        html += `<div class="sh">Recent searches<button class="txt" data-act="rsclear" style="min-height:28px">Clear</button></div><div class="chips" style="flex-wrap:wrap">${recent.map((s) => `<button class="fc" data-fill="${escHtml(s)}">${icon('search', 's')}${escHtml(s)}</button>`).join('')}</div>`;
+        html += `
+          <div class="sec-head">
+            <h2>Recent searches</h2>
+            <button class="text-link" data-act="rsclear">Clear</button>
+          </div>
+          <div class="chips" style="flex-wrap:wrap">${recent.map((s) => `<button class="fc" data-fill="${escHtml(s)}">${icon('search', 's')}${escHtml(s)}</button>`).join('')}</div>`;
       }
       out.innerHTML = html;
       return;
@@ -72,22 +89,24 @@ export function bindSearch(
         const s = `${p.s} ${p.n}`.toLowerCase();
         return toks.every((t) => s.includes(t));
       })
-      .slice(0, 4);
+      .slice(0, 6);
 
     let html = '';
     if (progHits.length) {
-      html += `<div class="sh">Programmes</div><div class="sep">${progHits
-        .map(
-          (p) =>
-            `<button class="li tap" data-nav="/programme/${encodeURIComponent(p.id)}"><span class="lead">${escHtml(progMonogram(p))}</span><span class="bd"><span class="t">${escHtml(p.s)}</span><span class="s">${LEVEL_INFO[p.l].full}</span></span>${icon('chev')}</button>`
-        )
-        .join('')}</div>`;
+      html += `<div class="sec-head"><h2>Programmes (${progHits.length})</h2></div><div class="card-grid cols-3">${progHits.map((p) => programmeRow(p, store)).join('')}</div>`;
     }
     if (hits.length) {
-      html += `<div class="sh">${hits.length}${hits.length === 1 ? ' subject' : ' subjects'}${hits.length > 50 ? ' \u00b7 showing 50' : ''}</div><div class="sep">${hits.slice(0, 50).map((s) => subjectRow(index, s, true)).join('')}</div>`;
+      html += `<div class="sec-head"><h2>${hits.length} ${hits.length === 1 ? 'subject' : 'subjects'}${hits.length > 50 ? ' \u00b7 showing 50' : ''}</h2></div><div class="card-grid">${hits.slice(0, 50).map((s) => subjectRow(index, s, true)).join('')}</div>`;
     }
     if (!html) {
-      html = emptyState('search', 'Nothing found', 'Check the spelling or try the course code.');
+      const suggestion = suggestSearchTerm(index, q);
+      html = `
+        <div class="subj-card" style="text-align:center;padding:28px">
+          <b>Nothing matched \u201c${escHtml(q)}\u201d</b>
+          ${suggestion
+            ? `<p class="sub" style="margin-top:8px">Did you mean <button class="text-link" data-fill="${escHtml(suggestion)}">${escHtml(suggestion)}</button>?</p>`
+            : '<p class="sub" style="margin-top:6px">Check the spelling or try a course code.</p>'}
+        </div>`;
     }
     out.innerHTML = html;
     onSelectHighlight();
@@ -110,15 +129,17 @@ export function bindSearch(
 }
 
 export function renderMaterialList(kind: 'book' | 'paper'): string {
-  const title = kind === 'book' ? 'Textbooks' : 'Question papers';
-  const tabs: [Level | '', string][] = [['', 'All'], ['FYUG', '4-year'], ['UG', '3-year'], ['PG', '2-year']];
+  const title = kind === 'book' ? 'SLM Textbooks' : 'Question Papers';
+  const tabs: [Level | '', string][] = [['', 'All'], ['FYUG', '4-year FYUG'], ['UG', '3-year UG'], ['PG', '2-year PG']];
   return `
-    ${topBarHtml(title, '/search')}
-    <div class="px" style="padding-top:10px">
-      <div class="chips" role="group" aria-label="Level">
+    <div class="mob-push-only">${topBarHtml(title, '/search')}</div>
+    <div class="px" style="padding-top:14px">
+      <div class="crumb desk-crumb"><button data-nav="/search">Search</button> <span>/</span> <span>${title}</span></div>
+      <h1 class="hero-h1 desk-crumb">${title}</h1>
+      <div class="chips" role="group" aria-label="Level" style="margin:8px 0 12px">
         ${tabs.map(([lv, label]) => `<button class="fc" data-tlv="${lv}" aria-pressed="${lv === ''}">${label}</button>`).join('')}
       </div>
-      <label class="sbox" style="height:48px;margin-top:10px">${icon('search', 's')}<input id="tf" type="search" placeholder="Filter by name, code or programme" aria-label="Filter list" autocomplete="off"></label>
+      <label class="search-pill" style="max-width:480px;margin-bottom:12px">${icon('search', 's')}<input id="tf" type="search" placeholder="Filter by name, code or programme" aria-label="Filter list" autocomplete="off"></label>
       <div id="tl"></div>
     </div>
     <div class="pad-b"></div>`;
@@ -136,8 +157,8 @@ export function bindMaterialList(el: HTMLElement, index: CatalogueIndex, kind: '
     read?: string;
     t: string;
     s: string;
-    ic: 'book' | 'paper';
-    cls: string;
+    tag: 'SLM' | 'PYQ';
+    cls: 'slm' | 'pyq';
     sortOrder: number;
     bad: boolean;
   }
@@ -149,11 +170,11 @@ export function bindMaterialList(el: HTMLElement, index: CatalogueIndex, kind: '
       items.push({
         searchKey: `${s.name} ${s.code} ${prog.s}`.toLowerCase(),
         lv: prog.l,
-        nav: `/course/${encodeURIComponent(s.code)}`,
+        nav: `/course/${encodeURIComponent(s.code)}?prog=${encodeURIComponent(prog.id)}`,
         t: s.name,
         s: `${s.code} \u00b7 ${prog.s} \u00b7 Sem ${s.sem}`,
-        ic: 'book',
-        cls: '',
+        tag: 'SLM',
+        cls: 'slm',
         sortOrder: 0,
         bad: false
       });
@@ -166,9 +187,9 @@ export function bindMaterialList(el: HTMLElement, index: CatalogueIndex, kind: '
           lv: p.l,
           read: `x|${x.pi}|${x.xi}`,
           t: x.title || x.code || 'Question paper',
-          s: `${p.s} \u00b7 ${x.session || 'Date not listed'}${x.batch ? ` \u00b7 ${x.batch}` : ''}`,
-          ic: 'paper',
-          cls: 'paper',
+          s: `${p.s} \u00b7 ${x.session || 'Date not listed'} \u00b7 ${normalizeBatch(x.batch)}`,
+          tag: 'PYQ',
+          cls: 'pyq',
           sortOrder: -x.sortYm,
           bad: Boolean(x.bad)
         });
@@ -183,11 +204,11 @@ export function bindMaterialList(el: HTMLElement, index: CatalogueIndex, kind: '
   const draw = () => {
     const toks = inp.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const filtered = items.filter((it) => (!activeLv || it.lv === activeLv) && toks.every((t) => it.searchKey.includes(t)));
-    let html = `<div class="sh">${filtered.length.toLocaleString()} ${filtered.length === 1 ? 'item' : 'items'}</div><div class="sep">${filtered
+    let html = `<div class="sec-head" style="margin-top:4px"><span class="sub">${filtered.length.toLocaleString()} ${filtered.length === 1 ? 'item' : 'items'}</span></div><div class="card-grid">${filtered
       .slice(0, limit)
       .map(
         (it) =>
-          `<button class="li tap" ${it.nav ? `data-nav="${it.nav}"` : `data-read="${escHtml(it.read)}"`}><span class="lead sq ${it.cls}">${icon(it.ic)}</span><span class="bd"><span class="t">${escHtml(it.t)}</span><span class="s">${escHtml(it.s)}</span>${it.bad ? `<span class="chip err">${icon('warn', 's')}Wrong file on university site</span>` : ''}</span>${icon('chev')}</button>`
+          `<button class="doc-row" style="text-align:left;width:100%" ${it.nav ? `data-nav="${it.nav}"` : `data-read="${escHtml(it.read)}"`}><span class="doc-tag ${it.cls}">${it.tag}</span><span class="doc-main"><b>${escHtml(it.t)}</b><small>${escHtml(it.s)}</small>${it.bad ? '<span class="badge err" style="margin-top:4px">Wrong file on university site</span>' : ''}</span><span style="color:var(--sg-ink-3)">${icon('chev', 's')}</span></button>`
       )
       .join('')}</div>`;
     if (filtered.length > limit) {
