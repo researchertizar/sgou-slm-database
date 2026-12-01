@@ -7,7 +7,7 @@ import { parseUrl, routeDepth, routeKey, tabForRoute, toPath, type Route } from 
 import { bindBrowse, renderBrowse, renderProgramme } from './screens/browse';
 import { renderHome } from './screens/home';
 import { renderLibrary } from './screens/library';
-import { renderMaintainer, renderMe, renderReview } from './screens/me';
+import { renderMe, type InstallState } from './screens/me';
 import { renderOnboarding, type OnboardingState } from './screens/onboarding';
 import { bindMaterialList, bindSearch, renderMaterialList, renderSearch } from './screens/search';
 import { renderEmptyDetail, renderSubject } from './screens/subject';
@@ -38,6 +38,7 @@ const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : '
 
 interface DeferredPromptEvent extends Event {
   prompt(): Promise<void>;
+  userChoice?: Promise<{ outcome: 'accepted' | 'dismissed' }>;
 }
 
 function bootstrap(): void {
@@ -51,6 +52,17 @@ function bootstrap(): void {
   let lastListRoute: Route = { name: 'home' };
   let activeReader: ActiveReaderHandle | null = null;
   let deferredInstall: DeferredPromptEvent | null = null;
+  let installedRuntime =
+    Boolean(window.matchMedia?.('(display-mode: standalone)')?.matches) ||
+    Boolean(window.matchMedia?.('(display-mode: window-controls-overlay)')?.matches) ||
+    Boolean((navigator as { standalone?: boolean }).standalone);
+  let histSeq = typeof history.state?.sgIdx === 'number' ? Number(history.state.sgIdx) : 0;
+  let readerPopBypass = false;
+  const scrollCache = new Map<number, number>();
+
+  const isAppInstalled = () => installedRuntime;
+  const getInstallState = (): InstallState =>
+    isAppInstalled() ? 'installed' : deferredInstall ? 'prompt' : 'help';
 
   const obState: OnboardingState = { step: 1, lv: '', pi: null, sem: 1 };
 
@@ -126,20 +138,78 @@ function bootstrap(): void {
   window.addEventListener('offline', syncOnline);
   syncOnline();
 
+  const curHistIdx = (): number => (typeof history.state?.sgIdx === 'number' ? Number(history.state.sgIdx) : histSeq);
+
+  const saveCurrentScroll = () => {
+    const scr = panePrimary.querySelector('.screen') as HTMLElement | null;
+    if (scr) scrollCache.set(curHistIdx(), scr.scrollTop);
+  };
+
+  if (typeof history.state?.sgIdx !== 'number') {
+    history.replaceState({ sgIdx: histSeq, sgPath: location.pathname + location.search }, '', location.href);
+  }
+
   window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();
     deferredInstall = e as DeferredPromptEvent;
+    installedRuntime = false;
     render(true);
   });
 
+  window.addEventListener('appinstalled', () => {
+    deferredInstall = null;
+    installedRuntime = true;
+    showSnack('SGOU Academic installed');
+    render(true);
+  });
+
+  const navRelated = navigator as { getInstalledRelatedApps?: () => Promise<unknown[]> };
+  if (typeof navRelated.getInstalledRelatedApps === 'function') {
+    void navRelated
+      .getInstalledRelatedApps()
+      .then((apps) => {
+        if (Array.isArray(apps) && apps.length > 0 && !installedRuntime) {
+          installedRuntime = true;
+          render(true);
+        }
+      })
+      .catch(() => {});
+  }
+
+  const handleInstallAction = async () => {
+    if (isAppInstalled()) {
+      showSnack('SGOU Academic is already installed on this device');
+      return;
+    }
+    if (deferredInstall) {
+      const promptEvt = deferredInstall;
+      deferredInstall = null;
+      try {
+        await promptEvt.prompt();
+        const choice = await promptEvt.userChoice;
+        if (choice?.outcome === 'accepted') {
+          installedRuntime = true;
+          showSnack('Installing SGOU Academic...');
+        }
+      } catch {
+        openInstallHelpSheet();
+      }
+      render(true);
+      return;
+    }
+    openInstallHelpSheet();
+  };
+
   const navigate = (route: Route, replace = false) => {
     const nextPath = toPath(route);
+    saveCurrentScroll();
     if (replace) {
-      history.replaceState(null, '', nextPath);
+      history.replaceState({ sgIdx: curHistIdx(), sgPath: nextPath }, '', nextPath);
     } else if (location.pathname + location.search !== nextPath) {
-      history.pushState(null, '', nextPath);
+      histSeq = Math.max(histSeq, curHistIdx()) + 1;
+      history.pushState({ sgIdx: histSeq, sgPath: nextPath }, '', nextPath);
     }
-    render(false);
+    render(false, !replace);
   };
 
   const navigatePath = (path: string, replace = false) => {
@@ -189,7 +259,10 @@ function bootstrap(): void {
     const cr = store.getContinueReading();
     const initialPage = pageOverride ?? (cr && cr.spec === spec ? cr.page : 1);
 
-    activeReader?.close();
+    activeReader?.close(true);
+    if (curRoute?.name !== 'reader' && !history.state?.sgReader) {
+      history.pushState({ sgIdx: curHistIdx(), sgPath: location.pathname + location.search, sgReader: true }, '', location.href);
+    }
     activeReader = launchReader({
       docs,
       index: startIdx,
@@ -221,16 +294,24 @@ function bootstrap(): void {
           dockEl,
           onUnlockSupport: () => openSupportSheet(store, 25, trackEvent, 'ai')
         }),
-      onClose: () => {
+      onClose: (silent) => {
         activeReader = null;
+        if (!silent && history.state?.sgReader) {
+          readerPopBypass = true;
+          history.back();
+        }
         if (curRoute?.name === 'home') render(true);
       }
     });
     trackEvent('reader_open', { spec, title: docs[startIdx]?.name });
   };
 
-  const mountPane = (pane: HTMLElement, route: Route | { name: 'empty' }, anim: string) => {
+  const mountPane = (pane: HTMLElement, route: Route | { name: 'empty' }, anim: string, restoreScroll?: number) => {
     if (!index) return;
+    const nextKey = route.name === 'empty' ? 'empty' : routeKey(route);
+    const sameKey = pane.dataset.k === nextKey;
+    const prevScroll = sameKey ? ((pane.querySelector('.screen') as HTMLElement | null)?.scrollTop ?? 0) : 0;
+
     const el = document.createElement('div');
     el.className = `screen ${anim}`.trim();
 
@@ -246,7 +327,7 @@ function bootstrap(): void {
         el.innerHTML = renderOnboarding(index, obState);
         break;
       case 'home':
-        el.innerHTML = renderHome({ index, store, installAvailable: Boolean(deferredInstall) });
+        el.innerHTML = renderHome({ index, store, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
         break;
       case 'browse':
         el.innerHTML = renderBrowse(store, route.level ?? '');
@@ -264,7 +345,7 @@ function bootstrap(): void {
         if (!subj) {
           el.innerHTML = renderEmptyDetail();
         } else {
-          const backPath = wsc === 'compact' ? toPath(lastListRoute) : null;
+          const backPath = toPath(lastListRoute);
           el.innerHTML = renderSubject({ index, store, subject: subj, backPath });
         }
         break;
@@ -279,21 +360,15 @@ function bootstrap(): void {
         el.innerHTML = renderLibrary(index, store, route.tab ?? 'saved');
         break;
       case 'me':
-        el.innerHTML = renderMe(index, store, version);
-        break;
-      case 'review':
-        el.innerHTML = renderReview(index);
-        break;
-      case 'maintainer':
-        el.innerHTML = renderMaintainer(index, store);
+        el.innerHTML = renderMe(index, store, version, getInstallState());
         break;
       case 'reader':
-        el.innerHTML = renderHome({ index, store, installAvailable: Boolean(deferredInstall) });
+        el.innerHTML = renderHome({ index, store, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
         break;
     }
 
     pane.replaceChildren(el);
-    pane.dataset.k = routeKey(route);
+    pane.dataset.k = nextKey;
 
     if (route.name === 'browse') bindBrowse(el, index, store, route.level ?? '');
     if (route.name === 'search') {
@@ -304,15 +379,25 @@ function bootstrap(): void {
         (q) => {
           route.query = q;
           if (deskSearchInput.value !== q) deskSearchInput.value = q;
+          const nextQPath = toPath({ name: 'search', query: q });
+          if (location.pathname + location.search !== nextQPath) {
+            history.replaceState({ sgIdx: curHistIdx(), sgPath: nextQPath }, '', nextQPath);
+          }
         },
         () => {},
         (q) => recordZeroSearch(q)
       );
     }
     if (route.name === 'materialList') bindMaterialList(el, index, route.kind, () => {});
+
+    if (restoreScroll != null && restoreScroll > 0) {
+      el.scrollTop = restoreScroll;
+    } else if (sameKey && prevScroll > 0) {
+      el.scrollTop = prevScroll;
+    }
   };
 
-  const render = (force = false) => {
+  const render = (force = false, isPush = false) => {
     if (!index) return;
     wsc = computeWindowClass(window.innerWidth);
     appRoot.dataset.wsc = wsc;
@@ -322,7 +407,7 @@ function bootstrap(): void {
     const parsed = parseUrl(new URL(location.href), needsSetup);
     if (parsed.name === 'search' && parsed.assignmentRemovedNotice) {
       showSnack('Assignments were removed due to unreliable university updates.');
-      history.replaceState(null, '', '/search');
+      history.replaceState({ sgIdx: curHistIdx(), sgPath: '/search' }, '', '/search');
     }
 
     const isOnb = parsed.name === 'setup';
@@ -332,6 +417,11 @@ function bootstrap(): void {
 
     if (parsed.name !== 'subject' && !isOnb && parsed.name !== 'reader') {
       lastListRoute = parsed;
+    }
+    if (parsed.name === 'search') {
+      if (deskSearchInput.value !== (parsed.query ?? '')) deskSearchInput.value = parsed.query ?? '';
+    } else if (deskSearchInput.value && curRoute?.name === 'search') {
+      deskSearchInput.value = '';
     }
 
     let anim = '';
@@ -343,8 +433,9 @@ function bootstrap(): void {
       anim = 'fade';
     }
 
+    const savedScroll = !force && !isPush ? scrollCache.get(curHistIdx()) : undefined;
     if (force || panePrimary.dataset.k !== routeKey(parsed)) {
-      mountPane(panePrimary, parsed, anim);
+      mountPane(panePrimary, parsed, anim, savedScroll);
     }
     paneDetail.replaceChildren();
     paneDetail.dataset.k = '';
@@ -423,11 +514,23 @@ function bootstrap(): void {
     const target = e.target as HTMLElement | null;
     if (!target || !index) return;
 
+    const backEl = target.closest<HTMLElement>('[data-back]');
+    if (backEl) {
+      e.preventDefault();
+      closeSheet(true);
+      if (curHistIdx() > 0) {
+        history.back();
+      } else {
+        navigatePath(backEl.dataset.back || '/', true);
+      }
+      return;
+    }
+
     const navEl = target.closest<HTMLElement>('[data-nav]');
     if (navEl) {
       e.preventDefault();
       closeSheet(true);
-      navigatePath(navEl.dataset.nav || '/');
+      navigatePath(navEl.dataset.nav || '/', navEl.dataset.navReplace === '1');
       return;
     }
 
@@ -481,11 +584,34 @@ function bootstrap(): void {
     }
 
     const obLv = target.closest<HTMLElement>('[data-ob-lv]');
-    if (obLv) { obState.lv = (obLv.dataset.obLv as Level) || ''; obState.pi = null; render(true); return; }
+    if (obLv) {
+      obState.lv = (obLv.dataset.obLv as Level) || '';
+      obState.pi = null;
+      panePrimary.querySelectorAll<HTMLElement>('[data-ob-lv]').forEach((b) => {
+        b.setAttribute('aria-checked', String(b.dataset.obLv === obState.lv));
+      });
+      const nextBtn = panePrimary.querySelector<HTMLButtonElement>('[data-act="obnext"]');
+      if (nextBtn) nextBtn.disabled = !obState.lv;
+      return;
+    }
     const obPi = target.closest<HTMLElement>('[data-ob-pi]');
-    if (obPi) { obState.pi = Number(obPi.dataset.obPi); render(true); return; }
+    if (obPi) {
+      obState.pi = Number(obPi.dataset.obPi);
+      panePrimary.querySelectorAll<HTMLElement>('[data-ob-pi]').forEach((b) => {
+        b.setAttribute('aria-checked', String(Number(b.dataset.obPi) === obState.pi));
+      });
+      const nextBtn = panePrimary.querySelector<HTMLButtonElement>('[data-act="obnext"]');
+      if (nextBtn) nextBtn.disabled = obState.pi == null;
+      return;
+    }
     const obSem = target.closest<HTMLElement>('[data-ob-sem]');
-    if (obSem) { obState.sem = Number(obSem.dataset.obSem); render(true); return; }
+    if (obSem) {
+      obState.sem = Number(obSem.dataset.obSem);
+      panePrimary.querySelectorAll<HTMLElement>('[data-ob-sem]').forEach((b) => {
+        b.setAttribute('aria-checked', String(Number(b.dataset.obSem) === obState.sem));
+      });
+      return;
+    }
 
     const hsem = target.closest<HTMLElement>('[data-hsem]');
     if (hsem) {
@@ -510,9 +636,13 @@ function bootstrap(): void {
       } else if (act === 'obnext') {
         obState.step = Math.min(3, obState.step + 1) as 1 | 2 | 3;
         render(true);
+        const scr = panePrimary.querySelector('.screen') as HTMLElement | null;
+        if (scr) scr.scrollTop = 0;
       } else if (act === 'obback') {
         obState.step = Math.max(1, obState.step - 1) as 1 | 2 | 3;
         render(true);
+        const scr = panePrimary.querySelector('.screen') as HTMLElement | null;
+        if (scr) scr.scrollTop = 0;
       } else if (act === 'obskip') {
         store.set('skip', true);
         navigate({ name: 'home' }, true);
@@ -575,10 +705,8 @@ function bootstrap(): void {
         render(true);
       } else if (act === 'installhide') {
         store.set('installHide', true); render(true);
-      } else if (act === 'installPrompt' && deferredInstall) {
-        void deferredInstall.prompt();
-      } else if (act === 'install') {
-        openInstallHelpSheet();
+      } else if (act === 'installPrompt' || act === 'install') {
+        void handleInstallAction();
       } else if (act === 'storage') {
         openStorageHelpSheet();
       } else if (act === 'theme') {
@@ -647,14 +775,23 @@ function bootstrap(): void {
     } else if (e.key === 'd' || e.key === 'D') {
       activeReader?.close();
       navigate({ name: 'library', tab: 'dl' });
-    } else if (e.key === '?') {
+    } else if (e.key === '?' && wsc === 'expanded') {
       openShortcutsSheet();
     }
   });
 
   window.addEventListener('popstate', () => {
+    if (readerPopBypass) {
+      readerPopBypass = false;
+      return;
+    }
+    if (activeReader) {
+      closeSheet(true);
+      activeReader.close(true);
+      return;
+    }
     closeSheet(true);
-    render(false);
+    render(false, false);
   });
 
   new ResizeObserver(() => {

@@ -93,5 +93,5 @@ export function renderNavItems(activeTab: string, railMode = false): string {
 }
 
 export function topBarHtml(title: string, backPath: string | null, rightHtml = ''): string {
-  return `<div class="bar px">${backPath ? `<button class="ib" data-nav="${backPath}" aria-label="Back">${icon('back')}</button>` : ''}<div class="ttl">${title}</div>${rightHtml}</div>`;
+  return `<div class="bar px">${backPath ? `<button class="ib" data-back="${backPath}" aria-label="Back">${icon('back')}</button>` : ''}<div class="ttl">${title}</div>${rightHtml}</div>`;
 }

@@ -11,6 +11,7 @@ const SHELL = [
   '/',
   '/index.html',
   '/manifest.json',
+  '/assets/icons/icon-192.png?v=20260904_10',
   '/js/config.js',
   '/js/qrcode.min.js',
   '/pdfjs/pdf.min.js',

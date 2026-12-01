@@ -10,8 +10,6 @@ export type Route =
   | { name: 'materialList'; kind: 'book' | 'paper' }
   | { name: 'library'; tab?: 'saved' | 'recent' | 'dl' }
   | { name: 'me' }
-  | { name: 'review' }
-  | { name: 'maintainer' }
   | { name: 'reader'; spec?: string; url?: string; title?: string };
 
 const ROOT_NAMES = new Set(['setup', 'home', 'browse', 'search', 'library', 'me']);
@@ -34,9 +32,6 @@ export function tabForRoute(route: Route, fallbackTab: 'home' | 'browse' | 'sear
       return 'browse';
     case 'materialList':
       return 'search';
-    case 'review':
-    case 'maintainer':
-      return 'me';
     case 'subject':
       return fallbackTab;
     default:
@@ -122,8 +117,6 @@ export function parseUrl(url: URL, needsSetup = false): Route {
     return { name: 'library', tab: tab === 'recent' || tab === 'dl' ? tab : 'saved' };
   }
   if (path === '/me') return { name: 'me' };
-  if (path === '/me/review') return { name: 'review' };
-  if (path === '/me/maintainer') return { name: 'maintainer' };
   if (path === '/reader') {
     return {
       name: 'reader',
@@ -176,8 +169,6 @@ export function toPath(route: Route): string {
     case 'materialList': return `/search/${route.kind}`;
     case 'library': return route.tab && route.tab !== 'saved' ? `/library?tab=${route.tab}` : '/library';
     case 'me': return '/me';
-    case 'review': return '/me/review';
-    case 'maintainer': return '/me/maintainer';
     case 'reader': {
       const qs = new URLSearchParams();
       if (route.spec) qs.set('spec', route.spec);

@@ -113,7 +113,7 @@ export function renderProgramme(params: { index: CatalogueIndex; store: AppStore
       </div>
 
       <div class="chips" style="margin-bottom:14px" role="tablist" aria-label="Semester">
-        ${prog.semNums.map((s) => `<button class="fc" role="tab" data-nav="/programme/${encodeURIComponent(prog.id)}?sem=${s}"${s === sem ? ' aria-current="true"' : ''}>Semester ${s}</button>`).join('')}
+        ${prog.semNums.map((s) => `<button class="fc" role="tab" data-nav="/programme/${encodeURIComponent(prog.id)}?sem=${s}" data-nav-replace="1"${s === sem ? ' aria-current="true"' : ''}>Semester ${s}</button>`).join('')}
       </div>
 
       <div class="sec-head" style="margin-top:6px"><h2>Semester ${sem} subjects (${courses.length})</h2></div>

@@ -255,11 +255,18 @@ export function openStorageHelpSheet(tab: 'ios' | 'and' | 'pc' = 'ios', keep = f
   sh.querySelector('#stDone')?.addEventListener('click', () => closeSheet());
 }
 
-export function openInstallHelpSheet(tab: 'ios' | 'and' | 'pc' = 'ios', keep = false): void {
+export function detectInstallPlatform(): 'ios' | 'and' | 'pc' {
+  const ua = navigator.userAgent || '';
+  if (/iPad|iPhone|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios';
+  if (/Android/i.test(ua)) return 'and';
+  return 'pc';
+}
+
+export function openInstallHelpSheet(tab: 'ios' | 'and' | 'pc' = detectInstallPlatform(), keep = false): void {
   const tabs: Record<'ios' | 'and' | 'pc', [string, string]> = {
     ios: ['iPhone / iPad', 'Tap Share in Safari, then choose Add to Home Screen.'],
     and: ['Android', 'Tap the browser menu (\u22ee), then choose Install app.'],
-    pc: ['Windows / Mac', 'Click the Install icon in the browser address bar.']
+    pc: ['Windows / Mac', 'Click the Install icon in the browser address bar or browser menu (\u22ee).']
   };
   const sh = openSheet(
     `<div class="modal-head">
@@ -312,7 +319,7 @@ export function openShortcutsSheet(): void {
   ];
   const sh = openSheet(
     `<div class="modal-head">
-       <div class="modal-head-l"><div><h2>Keyboard Shortcuts</h2><p>Fast navigation on desktop &amp; tablet</p></div></div>
+       <div class="modal-head-l"><div><h2>Keyboard Shortcuts</h2><p>Fast navigation on desktop</p></div></div>
        <button class="circle-btn" id="kClose" aria-label="Close">${icon('x', 's')}</button>
      </div>
      <div>${keys.map(([k, desc]) => `<div class="doc-row"><span class="badge soft mono" style="min-width:66px;justify-content:center">${k}</span><span class="sub" style="color:var(--sg-ink)">${desc}</span></div>`).join('')}</div>`,

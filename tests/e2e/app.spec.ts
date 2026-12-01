@@ -3,13 +3,21 @@ import AxeBuilder from '@axe-core/playwright';
 
 test.describe('SGOU Study v2 Adaptive PWA', () => {
   test('Mobile (390px): 3-step onboarding -> home -> search -> subject -> dialog Esc & axe WCAG AA', async ({ page }) => {
+    test.setTimeout(60000);
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/');
 
-    // 3-step onboarding
+    // 3-step onboarding (Pick Your Programme scroll preserved when selecting an item)
     await expect(page.getByRole('heading', { name: /Study material for SGOU students/i })).toBeVisible();
+    await expect(page.locator('#navBottom')).toBeHidden();
     await page.getByRole('radio', { name: /3-year/i }).click();
     await page.getByRole('button', { name: 'Continue' }).click();
+    await page.locator('.screen').evaluate((el) => {
+      el.scrollTop = 260;
+    });
+    await page.getByRole('radio', { name: /B\.A\. History/i }).click();
+    const obScrollAfter = await page.locator('.screen').evaluate((el) => el.scrollTop);
+    expect(obScrollAfter).toBeGreaterThanOrEqual(200);
     await page.getByRole('radio', { name: /B\.A\. Arabic/i }).click();
     await page.getByRole('button', { name: 'Continue' }).click();
     await page.getByRole('radio', { name: /^1\b/i }).click();
@@ -31,15 +39,22 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     await expect(page.locator('#sr')).toContainText('Did you mean');
     await expect(page.locator('#sr button[data-fill]')).toBeVisible();
     await page.fill('#sq', 'B21EG01LC');
+    await expect(page).toHaveURL(/\/search\?q=B21EG01LC/);
     await page.locator('#sr button[data-nav^="/course/"]').first().click();
 
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     await expect(page.locator('.subj-grid')).toBeVisible();
     await expect(page.getByText('Textbook', { exact: true }).first()).toBeVisible();
 
-    // Pop back from pushed Subject screen, then open More/Me -> Support UPI modal (5 chips + Best badge)
+    // Pop back from pushed Subject screen preserves Search query, then open More/Me
     await page.getByRole('button', { name: 'Back', exact: true }).first().click();
+    await expect(page).toHaveURL(/\/search\?q=B21EG01LC/);
     await page.getByRole('button', { name: 'More and Settings' }).click();
+    await expect(page.getByText(/Maintainer Console/i)).toHaveCount(0);
+    await expect(page.locator('.desk-top [data-act="keys"]')).toBeHidden();
+    await expect(page.locator('.prog-row[data-act="keys"]')).toBeHidden();
+
+    // Support UPI modal (5 chips + Best badge) & Esc dismissal
     await page.getByRole('button', { name: /Support SGOU Academic/i }).click();
     const dlg = page.locator('dialog#sgDialog');
     await expect(dlg).toBeVisible();
@@ -53,10 +68,6 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     await expect(dlg).toBeVisible();
     await page.getByRole('radio', { name: 'Dark' }).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-
-    // Open shortcuts and dismiss with Escape
-    await page.getByRole('button', { name: /Keyboard shortcuts/i }).click();
-    await expect(dlg).toBeVisible();
     await page.keyboard.press('Escape');
     await expect(dlg).toHaveCount(0);
 
@@ -66,23 +77,38 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     expect(critical).toEqual([]);
   });
 
-  test('Tablet (768px): navigation rail visible, bottom bar hidden', async ({ page }) => {
+  test('Tablet (768px): navigation rail visible, bottom bar & keyboard shortcuts hidden', async ({ page }) => {
     await page.setViewportSize({ width: 768, height: 1024 });
-    await page.goto('/browse');
+    await page.goto('/me');
     await expect(page.locator('#navRail')).toBeVisible();
     await expect(page.locator('#navBottom')).toBeHidden();
     await expect(page.locator('.desk-top')).toBeHidden();
     await expect(page.locator('#appRoot')).toHaveAttribute('data-wsc', 'medium');
+    await expect(page.locator('.desk-top [data-act="keys"]')).toBeHidden();
+    await expect(page.locator('.prog-row[data-act="keys"]')).toBeHidden();
   });
 
-  test('Desktop (1440px): single-row navbar, 2-col subject workspace, legacy routes & 200% zoom', async ({ page }) => {
+  test('Desktop (1440px): clean onboarding without header/overflow, single-row navbar, shortcuts, routes & 200% zoom', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto('/');
+    await expect(page.locator('#appRoot')).toHaveAttribute('data-onb', '1');
+    await expect(page.locator('.desk-top')).toBeHidden();
+    const step1Overflow = await page.locator('.screen').evaluate((el) => el.scrollHeight > el.clientHeight);
+    expect(step1Overflow).toBe(false);
+
     await page.goto('/?type=assignment');
     await expect(page).toHaveURL(/\/search$/);
     await expect(page.locator('#appRoot')).toHaveAttribute('data-wsc', 'expanded');
     await expect(page.locator('.desk-top')).toBeVisible();
     await expect(page.locator('#navRail')).toBeHidden();
     await expect(page.locator('#navBottom')).toBeHidden();
+
+    // Open shortcuts on Desktop and dismiss with Escape
+    await page.locator('.desk-top [data-act="keys"]').click();
+    const dlg = page.locator('dialog#sgDialog');
+    await expect(dlg).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(dlg).toHaveCount(0);
 
     // Selecting a subject via Search opens 2-column Subject workspace in #panePrimary
     await page.fill('#sq', 'B21EG01LC');
@@ -105,6 +131,20 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     const axe = await new AxeBuilder({ page }).analyze();
     const critical = axe.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
     expect(critical).toEqual([]);
+  });
+
+  test('PWA installed detection shows Installed badge on More screen', async ({ page }) => {
+    await page.addInitScript(() => {
+      const orig = window.matchMedia.bind(window);
+      window.matchMedia = (q: string) =>
+        q === '(display-mode: standalone)'
+          ? ({ matches: true, media: q, onchange: null, addListener: () => {}, removeListener: () => {}, addEventListener: () => {}, removeEventListener: () => {}, dispatchEvent: () => false } as MediaQueryList)
+          : orig(q);
+    });
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto('/me');
+    await expect(page.getByText('App Installed')).toBeVisible();
+    await expect(page.getByText('Installed', { exact: true })).toBeVisible();
   });
 
   test('Offline status banner reacts to offline/online transitions', async ({ context, page }) => {

@@ -5,6 +5,7 @@ import { renderHome } from '../../src/screens/home';
 import { renderSubject } from '../../src/screens/subject';
 import { renderSearch } from '../../src/screens/search';
 import { renderProgramme } from '../../src/screens/browse';
+import { renderMe } from '../../src/screens/me';
 import type { RawProgramme } from '../../src/types/catalogue';
 
 const FIXTURE: RawProgramme[] = [
@@ -65,5 +66,19 @@ describe('Screen renderers (no assignments)', () => {
     const html = renderProgramme({ index: idx, store, prog: idx.programmes[0]!, sem: 1 });
     expect(html).toContain('Other question papers (1)');
     expect(html).toContain('Unmatched General Paper');
+  });
+
+  it('More screen omits Maintainer Console, marks shortcuts desktop-only, and reflects install state', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    const htmlPrompt = renderMe(idx, store, 'v2.0', 'prompt');
+    expect(htmlPrompt).not.toContain('Maintainer Console');
+    expect(htmlPrompt).not.toContain('/me/maintainer');
+    expect(htmlPrompt).toContain('desk-only');
+    expect(htmlPrompt).toContain('One-tap install for offline study');
+
+    const htmlInstalled = renderMe(idx, store, 'v2.0', 'installed');
+    expect(htmlInstalled).toContain('App Installed');
+    expect(htmlInstalled).toContain('Installed');
   });
 });

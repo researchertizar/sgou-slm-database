@@ -15,7 +15,7 @@ export interface ReaderLaunchParams {
   onMoreActions: (doc: Doc) => void;
   onReportDoc: (doc: Doc) => void;
   onOpenAi: (doc: Doc, page: number, selectedText: string, pageText: string, dockEl: HTMLElement | null) => void;
-  onClose: () => void;
+  onClose: (silent?: boolean) => void;
 }
 
 const COMFORT_MODES: [ComfortMode, string, string][] = [
@@ -28,7 +28,7 @@ const COMFORT_MODES: [ComfortMode, string, string][] = [
 export interface ActiveReaderHandle {
   isFullscreen: () => boolean;
   exitFullscreen: () => void;
-  close: () => void;
+  close: (silent?: boolean) => void;
   stepPage: (delta: number) => void;
   getCurrentDoc: () => Doc;
 }
@@ -216,7 +216,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   document.addEventListener('selectionchange', onSelectionChange);
 
   const wireChromeEvents = (doc: Doc) => {
-    root.querySelector('#rClose')?.addEventListener('click', close);
+    root.querySelector('#rClose')?.addEventListener('click', () => close(false));
     root.querySelector('#rFull')?.addEventListener('click', () => toggleFullscreen());
     root.querySelector('#rExitFs')?.addEventListener('click', () => toggleFullscreen(false));
     root.querySelector('#rMore')?.addEventListener('click', () => onMoreActions(doc));
@@ -259,12 +259,12 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     (root.querySelector('#rClose') as HTMLElement | null)?.focus();
   };
 
-  const close = () => {
+  const close = (silent = false) => {
     document.removeEventListener('selectionchange', onSelectionChange);
     controller?.destroy();
     closeSheet(true);
     root.remove();
-    onClose();
+    onClose(silent);
   };
 
   renderChrome();
