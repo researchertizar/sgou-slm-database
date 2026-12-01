@@ -27,7 +27,7 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
 
   const featureHero = prog
     ? `
-      <div class="feature-banner">
+      <div class="feature-banner mob-hide-pinned">
         <div class="feature-eyebrow">${LEVEL_INFO[prog.l].full}</div>
         <h2 class="feature-title">${escHtml(prog.s)}</h2>
         <p class="feature-sub">${c.programmes} programmes \u00b7 ${c.books.toLocaleString()} textbooks &amp; ${c.papers.toLocaleString()} question papers.</p>
@@ -75,7 +75,7 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
           <b>${escHtml(cr.title)}</b>
           <div class="prog"><i style="width:${Math.min(100, Math.round((cr.page / Math.max(1, cr.total)) * 100))}%"></i></div>
         </div>
-        <div style="display:flex;align-items:center;gap:6px">
+        <div style="display:flex;align-items:center;gap:6px;flex:none">
           <span class="sub" style="white-space:nowrap">p. ${cr.page}/${cr.total}</span>
           <button class="ib ghost" data-act="crhide" aria-label="Dismiss">${icon('x', 's')}</button>
         </div>
@@ -84,11 +84,11 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
 
   const installCard = !installHide && installAvailable
     ? `
-      <div class="card" style="margin-top:16px;display:flex;gap:12px;align-items:center">
-        <span style="color:var(--sg-primary)">${icon('phone')}</span>
-        <span style="flex:1;min-width:0"><b>Install SGOU Academic</b><small class="sub" style="display:block">Fast offline access from your home screen</small></span>
-        <button class="btn sm tonal" data-act="installPrompt">Install</button>
-        <button class="ib ghost" data-act="installhide" aria-label="Dismiss">${icon('x', 's')}</button>
+      <div class="card" style="margin-top:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;min-width:0">
+        <span style="color:var(--sg-primary);flex:none">${icon('phone', 's')}</span>
+        <span style="flex:1;min-width:0"><b style="display:block;font-size:13.5px">Install SGOU Academic</b><small class="sub" style="display:block">Fast offline access</small></span>
+        <button class="btn sm tonal" style="flex:none" data-act="installPrompt">Install</button>
+        <button class="ib ghost" style="width:30px;height:30px" data-act="installhide" aria-label="Dismiss">${icon('x', 's')}</button>
       </div>`
     : '';
 
@@ -98,8 +98,8 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
     const courses = prog.courses.filter((x) => x.sem === sem);
     pinnedSection = `
       <div class="sec-head">
-        <h2>${escHtml(prog.s)} \u00b7 Semester ${sem}</h2>
-        <button class="text-link" data-act="switch">Switch</button>
+        <h2>Semester ${sem} subjects</h2>
+        <button class="text-link" data-nav="/programme/${encodeURIComponent(prog.id)}">Programme</button>
       </div>
       <div class="chips" role="tablist" aria-label="Semester" style="margin-bottom:12px">
         ${prog.semNums.map((s) => `<button class="fc" role="tab" data-hsem="${s}" aria-pressed="${s === sem}">Sem ${s}</button>`).join('')}
@@ -117,13 +117,19 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
     </div>`;
 
   return `
-    <div class="px" style="padding-top:18px;padding-bottom:24px">
+    <div class="px" style="padding-top:16px;padding-bottom:24px">
       <div class="mob-only-intro">
-        <p class="over-kicker">Student Portal</p>
-        <h1 class="hero-h1">${prog ? escHtml(prog.s) : 'Find your study material'}</h1>
+        ${prog
+          ? `<p class="over-kicker">Your Programme \u00b7 ${LEVEL_INFO[prog.l].full}</p>
+             <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px">
+               <h1 class="hero-h1">${escHtml(prog.s)}</h1>
+               <button class="text-link" data-act="switch">Switch</button>
+             </div>`
+          : `<p class="over-kicker">Student Portal</p>
+             <h1 class="hero-h1">Find your study material</h1>`}
         <button class="mob-search-btn" data-nav="/search">
           ${icon('search', 's')}
-          <span>Search subject or course code</span>
+          <span>Search course, title or code...</span>
         </button>
       </div>
 
@@ -139,8 +145,6 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
           ${progsPreview}
         </div>
       </div>
-
-      <p class="sub" style="font-size:12px;margin:24px 0 0">${c.programmes} programmes \u00b7 ${c.books.toLocaleString()} textbooks \u00b7 ${c.papers.toLocaleString()} question papers</p>
     </div>
     <div class="pad-b"></div>`;
 }

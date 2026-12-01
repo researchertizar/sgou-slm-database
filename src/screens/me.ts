@@ -2,7 +2,6 @@ import { escHtml } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex } from '../types/catalogue';
 import { icon, type IconName } from '../ui/icons';
-import { topBarHtml } from '../ui/shell';
 import { currentSemesterFor } from './home';
 
 function moreRow(ic: IconName, title: string, sub: string, attrs: string, icoStyle = '', extraClass = ''): string {
@@ -34,17 +33,28 @@ export function renderMe(index: CatalogueIndex, store: AppStore, version: string
     <div class="px" style="padding-top:18px">
       <p class="over-kicker">Settings &amp; Community</p>
       <h1 class="hero-h1">More</h1>
-      <div class="card-grid" style="margin-top:12px">
+
+      <div class="me-group-title">Study Preferences</div>
+      <div class="card-grid">
         ${moreRow('grid', 'Pinned Programme', prog ? `${escHtml(prog.s)} \u00b7 Sem ${currentSemesterFor(index, store, prog.index)}${stars.length > 1 ? ` \u00b7 ${stars.length} starred` : ''}` : 'Choose programme', 'data-act="switch"')}
         ${moreRow('moon', 'Appearance', themeText, 'data-act="theme"')}
+        ${moreRow('kbd', 'Keyboard Shortcuts', 'Desktop navigation keys', 'data-act="keys"', '', 'desk-only')}
+      </div>
+
+      <div class="me-group-title">Offline &amp; App</div>
+      <div class="card-grid">
+        ${installRow}
+        ${moreRow('dl', 'Offline Storage &amp; Folders', 'Where files are saved on your device', 'data-act="storage"')}
+        ${moreRow('sync', 'Check for Updates', `Build ${escHtml(version)}`, 'data-act="upd"')}
+      </div>
+
+      <div class="me-group-title">Community</div>
+      <div class="card-grid">
         ${moreRow('heart', 'Support SGOU Academic', 'Voluntary UPI contribution &amp; Study Pass', 'data-act="support"', 'background:var(--sg-heart-c);color:var(--sg-heart)')}
         ${moreRow('org', 'Partner With Us', 'Colleges, tuitions &amp; institutional placements', 'data-act="partner"')}
-        ${moreRow('dl', 'Offline Storage &amp; Folders', 'Where files are saved on your device', 'data-act="storage"')}
-        ${installRow}
-        ${moreRow('sync', 'Check for Updates', `Build ${escHtml(version)}`, 'data-act="upd"')}
-        ${moreRow('kbd', 'Keyboard Shortcuts', 'Desktop navigation keys', 'data-act="keys"', '', 'desk-only')}
         ${moreRow('flag', 'Report a Problem', 'Flag broken, missing, or mismatched PDFs', 'data-act="helpr"', 'background:var(--sg-error-c);color:var(--sg-error)')}
       </div>
+
       <p class="sub" style="margin:20px 2px 0;font-size:12px">Independent student resource portal by Ahayas. Source PDFs originate from Sree Narayana Guru Open University.</p>
     </div>
     <div class="pad-b"></div>`;

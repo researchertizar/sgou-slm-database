@@ -39,7 +39,8 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('M.A. English');
     expect(html).toContain('Chaucer to the Elizabethan Age');
     expect(html).toContain('/course/M21EG01DC?prog=ma-english');
-    expect(html).toContain('1 programmes \u00b7 2 textbooks \u00b7 3 question papers');
+    expect(html).toContain('1 programmes \u00b7 2 textbooks &amp; 3 question papers.');
+    expect(html).not.toContain('No PYQs');
     expect(html.toLowerCase()).not.toContain('assignment');
   });
 

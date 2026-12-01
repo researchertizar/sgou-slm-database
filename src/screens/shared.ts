@@ -12,22 +12,21 @@ export function subjectRow(index: CatalogueIndex, subject: Subject, showProg = f
   const path = `/course/${encodeURIComponent(subject.code)}?prog=${encodeURIComponent(prog.id)}`;
   const papers = subject.papers.length;
   const bookDl = isDownloaded(storeSafe(), fullUrl(subject.path));
-  const codeTop = subject.code.slice(0, 5);
-  const codeBot = subject.code.slice(5);
 
   return `
     <button class="subj-row" data-nav="${path}" data-subj-key="${escHtml(subject.key)}">
-      <span class="code-ico">${escHtml(codeTop)}<br>${escHtml(codeBot)}</span>
+      <span class="q-ico slm" style="width:40px;height:40px">${icon('book', 's')}</span>
       <span class="subj-info">
         <b>${escHtml(subject.name)}</b>
         <span class="subj-meta">
+          <span class="badge mono-code">${escHtml(subject.code)}</span>
           ${showProg ? `<span>${escHtml(prog.s)} \u00b7 Sem ${subject.sem}</span>` : ''}
           <span class="badge slm">Textbook</span>
-          <span class="badge ${papers ? 'pyq' : 'soft'}">${papers ? `${papers} ${papers === 1 ? 'paper' : 'papers'}` : 'No PYQs'}</span>
+          ${papers ? `<span class="badge pyq">${papers} ${papers === 1 ? 'PYQ' : 'PYQs'}</span>` : ''}
           ${bookDl ? '<span class="badge ok">Offline</span>' : ''}
         </span>
       </span>
-      <span style="color:var(--sg-ink-3)">${icon('chev', 's')}</span>
+      <span style="color:var(--sg-ink-3);flex:none">${icon('chev', 's')}</span>
     </button>`;
 }
 

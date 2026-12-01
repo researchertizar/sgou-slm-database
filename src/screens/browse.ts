@@ -9,9 +9,9 @@ export function renderBrowse(store: AppStore, activeLevel: Level | 'star' | '', 
   const stars = store.getStars();
   const tabs: [Level | 'star' | '', string][] = [
     ['', 'All'],
-    ['FYUG', '4-year FYUG'],
-    ['UG', '3-year UG'],
-    ['PG', '2-year PG'],
+    ['FYUG', 'FYUG'],
+    ['UG', 'UG'],
+    ['PG', 'PG'],
     ['star', `Starred (${stars.length})`]
   ];
 

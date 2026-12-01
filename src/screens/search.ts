@@ -12,7 +12,7 @@ export function renderSearch(params: { query?: string }): string {
       <h1 class="hero-h1">Find courses &amp; codes</h1>
       <label class="search-pill" style="height:46px;max-width:560px;margin:10px 0 12px">
         ${icon('search', 's')}
-        <input id="sq" type="search" placeholder="Search subject name, course code, or sem..." aria-label="Search subjects and course codes" autocomplete="off" value="${escHtml(params.query ?? '')}">
+        <input id="sq" type="search" placeholder="Search course, title or code..." aria-label="Search subjects and course codes" autocomplete="off" value="${escHtml(params.query ?? '')}">
       </label>
       <div id="sr"></div>
     </div>
@@ -56,15 +56,15 @@ export function bindSearch(
         <div class="quick-grid" style="margin-bottom:18px">
           <button class="quick-tile" data-nav="/search/book">
             <span class="q-ico slm">${icon('book', 's')}</span>
-            <span><b>All textbooks</b><small>${index.counts.books.toLocaleString()} SLM books</small></span>
+            <span><b>SLM Textbooks</b><small>${index.counts.books.toLocaleString()} books</small></span>
           </button>
           <button class="quick-tile" data-nav="/search/paper">
             <span class="q-ico pyq">${icon('paper', 's')}</span>
-            <span><b>All question papers</b><small>${index.counts.papers.toLocaleString()} PYQs</small></span>
+            <span><b>Question Papers</b><small>${index.counts.papers.toLocaleString()} PYQs</small></span>
           </button>
         </div>
         <div class="sec-head" style="margin-top:0"><h2>Popular queries</h2></div>
-        <div class="chips">
+        <div class="chips chips-wrap">
           <button class="fc" data-fill="B21EG01LC">B21EG01LC</button>
           <button class="fc" data-fill="first sem">first sem</button>
           <button class="fc" data-fill="bcom">bcom</button>
@@ -76,7 +76,7 @@ export function bindSearch(
             <h2>Recent searches</h2>
             <button class="text-link" data-act="rsclear">Clear</button>
           </div>
-          <div class="chips" style="flex-wrap:wrap">${recent.map((s) => `<button class="fc" data-fill="${escHtml(s)}">${icon('search', 's')}${escHtml(s)}</button>`).join('')}</div>`;
+          <div class="chips chips-wrap">${recent.map((s) => `<button class="fc" data-fill="${escHtml(s)}">${icon('search', 's')}${escHtml(s)}</button>`).join('')}</div>`;
       }
       out.innerHTML = html;
       return;
@@ -130,7 +130,7 @@ export function bindSearch(
 
 export function renderMaterialList(kind: 'book' | 'paper'): string {
   const title = kind === 'book' ? 'SLM Textbooks' : 'Question Papers';
-  const tabs: [Level | '', string][] = [['', 'All'], ['FYUG', '4-year FYUG'], ['UG', '3-year UG'], ['PG', '2-year PG']];
+  const tabs: [Level | '', string][] = [['', 'All'], ['FYUG', 'FYUG'], ['UG', 'UG'], ['PG', 'PG']];
   return `
     <div class="mob-push-only">${topBarHtml(title, '/search')}</div>
     <div class="px" style="padding-top:14px">

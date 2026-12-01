@@ -10,7 +10,7 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     // 3-step onboarding (Pick Your Programme scroll preserved when selecting an item)
     await expect(page.getByRole('heading', { name: /Study material for SGOU students/i })).toBeVisible();
     await expect(page.locator('#navBottom')).toBeHidden();
-    await page.getByRole('radio', { name: /3-year/i }).click();
+    await page.getByRole('radio', { name: /3yr/i }).click();
     await page.getByRole('button', { name: 'Continue' }).click();
     await page.locator('.screen').evaluate((el) => {
       el.scrollTop = 260;
@@ -23,18 +23,20 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     await page.getByRole('radio', { name: /^1\b/i }).click();
     await page.getByRole('button', { name: 'Start studying' }).click();
 
-    // Home shows personalized programme & computed counts without assignments
+    // Home shows personalized programme without horizontal overflow or assignments
     await expect(page.locator('#navBottom')).toBeVisible();
     await expect(page.locator('#navRail')).toBeHidden();
     await expect(page.locator('.desk-top')).toBeHidden();
     await expect(page.locator('.hero-h1')).toHaveText('B.A. Arabic');
-    await expect(page.locator('.feature-sub')).toContainText('1,308 textbooks');
     await expect(page.getByText(/assignment/i)).toHaveCount(0);
+    await expect(page.getByText('No PYQs')).toHaveCount(0);
+    const mobHomeOverflow = await page.locator('.screen').evaluate((el) => el.scrollWidth > el.clientWidth);
+    expect(mobHomeOverflow).toBe(false);
 
     // Search typo suggestion + course code -> Subject screen
     await page.locator('#navBottom').getByRole('link', { name: 'Search', exact: true }).click();
-    await expect(page.getByText('All textbooks')).toBeVisible();
-    await expect(page.getByText('All question papers')).toBeVisible();
+    await expect(page.getByText('SLM Textbooks')).toBeVisible();
+    await expect(page.getByText('Question Papers')).toBeVisible();
     await page.fill('#sq', 'enviornment');
     await expect(page.locator('#sr')).toContainText('Did you mean');
     await expect(page.locator('#sr button[data-fill]')).toBeVisible();

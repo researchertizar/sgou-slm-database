@@ -13,22 +13,22 @@ export const CDN_PREFIX = 'https://d198y4z1gpgoxg.cloudfront.net/uploads/';
 
 export const LEVEL_INFO: Record<Level, { label: string; full: string; desc: string; group: string }> = {
   FYUG: {
-    label: '4-year',
-    full: '4-year FYUG',
+    label: '4yr',
+    full: '4yr FYUG',
     desc: 'Four-year undergraduate (FYUG)',
-    group: 'Undergraduate (FYUG)'
+    group: 'Undergraduate \u00b7 FYUG (4yr)'
   },
   UG: {
-    label: '3-year',
-    full: '3-year UG',
+    label: '3yr',
+    full: '3yr UG',
     desc: 'Three-year undergraduate',
-    group: 'Undergraduate'
+    group: 'Undergraduate \u00b7 UG (3yr)'
   },
   PG: {
-    label: '2-year',
-    full: '2-year PG',
+    label: '2yr',
+    full: '2yr PG',
     desc: 'Two-year postgraduate',
-    group: 'Postgraduate'
+    group: 'Postgraduate \u00b7 PG (2yr)'
   }
 };
 
@@ -60,15 +60,24 @@ export function escHtml(s: unknown): string {
 
 export function progMonogram(prog: Pick<Programme, 's'>): string {
   const clean = (prog.s || '').replace(/\([^)]*\)/g, '').trim();
-  const words = clean.replace(/\./g, ' ').split(/\s+/).filter(Boolean);
+  const compact = clean.replace(/\./g, ' ').trim();
+  const words = compact.split(/[\s-]+/).filter(Boolean);
   if (!words.length) return 'SG';
-  const first = words[0] ?? 'SG';
-  const second = words[1] ?? '';
-  if (first.length <= 4 && second && /^(BA|MA|MSC|BSC|MCOM|BCOM|BBA|BCA|MCA|MBA)$/i.test(first + second)) {
-    return (first + second).slice(0, 4).toUpperCase();
-  }
-  const head = first.length <= 4 ? first : first.charAt(0);
-  return `${head}${second ? second.slice(0, 2) : ''}`.slice(0, 4).toUpperCase();
+
+  const joined2 = `${words[0] ?? ''}${words[1] ?? ''}`.toUpperCase();
+  if (/^(BCOM|MCOM|BBA|BCA|MBA|MCA|MSW)$/.test(joined2)) return joined2;
+  const firstUp = (words[0] ?? '').toUpperCase();
+  if (/^(BCOM|MCOM|BBA|BCA|MBA|MCA|MSW)$/.test(firstUp)) return firstUp;
+
+  const rest = /^(BA|MA|BSC|MSC)$/.test(joined2)
+    ? words.slice(2)
+    : /^(BA|MA|BSC|MSC)$/.test(firstUp)
+      ? words.slice(1)
+      : words;
+  const sig = rest.filter((w) => !/^(and|of|in|for|the|ul|language|literature)$/i.test(w));
+  if (sig.length >= 2) return `${sig[0]!.charAt(0)}${sig[1]!.charAt(0)}`.toUpperCase();
+  if (sig.length === 1) return sig[0]!.slice(0, 2).toUpperCase();
+  return firstUp.slice(0, 3) || 'SG';
 }
 
 export function extractYear(doc: Pick<Doc, 'session'>): string {

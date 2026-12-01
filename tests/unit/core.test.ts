@@ -1,10 +1,12 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import {
   buildCatalogueIndex,
-  searchSubjects,
-  parseAcademicQuery,
-  suggestSearchTerm,
+  LEVEL_INFO,
   normalizeBatch,
+  parseAcademicQuery,
+  progMonogram,
+  searchSubjects,
+  suggestSearchTerm,
   formatApa,
   formatMla
 } from '../../src/data/client';
@@ -15,6 +17,15 @@ describe('v2 query parsing, typo suggestion & batch normalization', () => {
     expect(normalizeBatch('')).toBe('Batch not listed');
     expect(normalizeBatch('  n/a ')).toBe('Batch not listed');
     expect(normalizeBatch('Jan 2024')).toBe('Jan 2024');
+  });
+
+  it('uses concise degree labels and distinctive programme monograms', () => {
+    expect(LEVEL_INFO.FYUG.label).toBe('4yr');
+    expect(LEVEL_INFO.FYUG.full).toBe('4yr FYUG');
+    expect(progMonogram({ s: 'B.A. Arabic' })).toBe('AR');
+    expect(progMonogram({ s: 'B.A. Economics' })).toBe('EC');
+    expect(progMonogram({ s: 'B.A. Political Science' })).toBe('PS');
+    expect(progMonogram({ s: 'BCA' })).toBe('BCA');
   });
 
   it('normalizes natural-language academic queries for search parity', () => {
