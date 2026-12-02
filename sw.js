@@ -13,7 +13,7 @@ const SHELL = Array.from(
     '/',
     '/index.html',
     '/manifest.json',
-    '/assets/icons/icon-192.png?v=20261202_02',
+    '/assets/icons/icon-192.png?v=20261202_04',
     '/js/config.js',
     '/js/qrcode.min.js',
     '/js/theme-init.js',
