@@ -1141,6 +1141,26 @@ label.lb { display: flex; justify-content: space-between; font-size: 12px; font-
   border-radius: var(--sg-r-md); padding: 12px 16px; font-size: 13px; font-weight: 600;
   max-width: 420px; margin: 0 auto; box-shadow: var(--sg-e2);
 }
+.snack-update {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 10px 10px 16px; border: 1px solid #2A3F35;
+}
+.snack-update .snack-msg { flex: 1; min-width: 0; font-size: 13px; font-weight: 600; }
+.snack-upd-btn {
+  flex: none; border: 0; border-radius: var(--sg-r-full);
+  background: #5EEAD4; color: #073B36;
+  padding: 7px 14px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+  transition: transform var(--sg-dur-press) var(--sg-ease-out), opacity var(--sg-dur-hover) var(--sg-ease-out);
+}
+.snack-upd-btn:hover:not(:disabled) { opacity: 0.92; }
+.snack-upd-btn:active:not(:disabled) { transform: scale(0.97); }
+.snack-upd-btn:disabled { opacity: 0.72; cursor: progress; }
+.snack-dismiss {
+  flex: none; width: 32px; height: 32px; border-radius: var(--sg-r-full);
+  display: grid; place-items: center; color: #C3CEC8; cursor: pointer;
+  transition: background var(--sg-dur-hover) var(--sg-ease-out), color var(--sg-dur-hover) var(--sg-ease-out);
+}
+.snack-dismiss:hover { background: rgb(255 255 255 / 0.12); color: #FFFFFF; }
 .rope { display: flex; align-items: center; gap: 12px; padding: 10px 2px; width: 100%; min-height: 46px; }
 .rope input { accent-color: var(--sg-primary); width: 18px; height: 18px; }
 .pills { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-block: 4px; }

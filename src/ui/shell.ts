@@ -17,6 +17,18 @@ export function applyTheme(mode: ThemeMode): void {
 }
 
 let snackTimer: number | undefined;
+let updateToastTimer: number | undefined;
+
+function computeBottomToastOffset(includeUpdateToast = false): number | null {
+  const nav = document.getElementById('navBottom');
+  const reader = document.getElementById('sgReader');
+  let offset = nav && getComputedStyle(nav).display !== 'none' && !reader ? nav.offsetHeight + 12 : 16;
+  if (includeUpdateToast) {
+    const upd = document.getElementById('sgUpdateToast');
+    if (upd) offset += upd.offsetHeight + 10;
+  }
+  return offset > 16 ? offset : null;
+}
 
 export function showSnack(message: string): void {
   const prev = document.getElementById('sgSnack');
@@ -28,17 +40,57 @@ export function showSnack(message: string): void {
   el.textContent = message;
   document.body.appendChild(el);
 
-  const nav = document.getElementById('navBottom');
-  const reader = document.getElementById('sgReader');
-  if (nav && getComputedStyle(nav).display !== 'none' && !reader) {
-    el.style.bottom = `${nav.offsetHeight + 12}px`;
-  }
+  const offset = computeBottomToastOffset(true);
+  if (offset != null) el.style.bottom = `${offset}px`;
 
   window.clearTimeout(snackTimer);
   snackTimer = window.setTimeout(() => el.remove(), 2800);
 
   const announcer = document.getElementById('a11yAnnouncer');
   if (announcer) announcer.textContent = message;
+}
+
+export function dismissUpdateToast(): void {
+  window.clearTimeout(updateToastTimer);
+  document.getElementById('sgUpdateToast')?.remove();
+}
+
+export function showUpdateToast(onUpdate: () => void, onDismiss?: () => void): void {
+  const existing = document.getElementById('sgUpdateToast');
+  if (existing) existing.remove();
+
+  const el = document.createElement('div');
+  el.id = 'sgUpdateToast';
+  el.className = 'snack snack-update';
+  el.setAttribute('role', 'status');
+  el.setAttribute('aria-live', 'polite');
+  el.innerHTML = `
+    <span class="snack-msg">New version available!</span>
+    <button type="button" class="snack-upd-btn" data-upd-apply>Update Now</button>
+    <button type="button" class="snack-dismiss" data-upd-dismiss aria-label="Dismiss update">${icon('x', 'xs')}</button>`;
+  document.body.appendChild(el);
+
+  const offset = computeBottomToastOffset(false);
+  if (offset != null) el.style.bottom = `${offset}px`;
+
+  const applyBtn = el.querySelector<HTMLButtonElement>('[data-upd-apply]');
+  applyBtn?.addEventListener('click', () => {
+    applyBtn.disabled = true;
+    applyBtn.textContent = 'Updating\u2026';
+    window.clearTimeout(updateToastTimer);
+    onUpdate();
+  });
+
+  el.querySelector<HTMLButtonElement>('[data-upd-dismiss]')?.addEventListener('click', () => {
+    dismissUpdateToast();
+    onDismiss?.();
+  });
+
+  window.clearTimeout(updateToastTimer);
+  updateToastTimer = window.setTimeout(() => dismissUpdateToast(), 30000);
+
+  const announcer = document.getElementById('a11yAnnouncer');
+  if (announcer) announcer.textContent = 'New version available. Activate Update Now to reload.';
 }
 
 export async function copyToClipboard(text: string, okMessage: string): Promise<void> {

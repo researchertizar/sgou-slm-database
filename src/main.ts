@@ -26,12 +26,13 @@ import {
   openThemeSheet,
   openUpdatesSheet
 } from './sheets/utility';
+import { createPwaUpdateController } from './pwa/updates';
 import { createStore } from './state/store';
 import { recordZeroSearch, trackEvent } from './telemetry/analytics';
 import type { CatalogueIndex, Doc, Level, WindowClass } from './types/catalogue';
 import { closeSheet, isSheetOpen, setDialogWindowClassGetter } from './ui/dialog';
 import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
-import { applyTheme, computeWindowClass, renderNavItems, showSnack } from './ui/shell';
+import { applyTheme, computeWindowClass, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
 
 declare const __APP_VERSION__: string;
 const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2026.12.01.1';
@@ -63,6 +64,11 @@ function bootstrap(): void {
   const scrollCache = new Map<number, number>();
 
   const isAppInstalled = () => installedRuntime;
+  const pwaUpdates = createPwaUpdateController();
+  const applyAppUpdate = () => {
+    if (!pwaUpdates.applyUpdate()) location.reload();
+  };
+  let wasUpdateAvailable = false;
   const getInstallState = (): InstallState =>
     isAppInstalled() ? 'installed' : deferredInstall ? 'prompt' : 'help';
 
@@ -444,7 +450,7 @@ function bootstrap(): void {
         el.innerHTML = renderLibrary(index, store, route.tab ?? 'saved');
         break;
       case 'me':
-        el.innerHTML = renderMe(index, store, version, getInstallState());
+        el.innerHTML = renderMe(index, store, version, getInstallState(), pwaUpdates.getState().available);
         break;
       case 'reader':
         el.innerHTML = renderHome({ index, store, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
@@ -807,15 +813,36 @@ function bootstrap(): void {
       } else if (act === 'helpr') {
         openReportSheet(store, null);
       } else if (act === 'upd') {
-        openUpdatesSheet(index, version, async () => {
-          if ('caches' in window) {
-            const keys = await caches.keys();
-            await Promise.all(keys.filter((k) => k !== 'sgou-offline-docs').map((k) => caches.delete(k)));
+        openUpdatesSheet({
+          index,
+          version,
+          checkUpdates: () => pwaUpdates.checkForUpdates(),
+          onApplyUpdate: applyAppUpdate,
+          onRefreshCache: async () => {
+            if ('caches' in window) {
+              const keys = await caches.keys();
+              await Promise.all(keys.filter((k) => k !== 'sgou-offline-docs').map((k) => caches.delete(k)));
+            }
+            location.reload();
           }
-          location.reload();
         });
       } else if (act === 'chkupd') {
-        showSnack('All downloaded files are current');
+        if (!navigator.onLine) {
+          showSnack('Offline \u2014 connect to check for updates');
+          return;
+        }
+        showSnack('Checking for updates\u2026');
+        void pwaUpdates.checkForUpdates().then((res) => {
+          if (res.status === 'available') {
+            showUpdateToast(applyAppUpdate);
+            showSnack('New app update ready \u2014 tap Update Now');
+          } else if (res.status === 'error') {
+            showSnack(res.message);
+          } else {
+            const dlCount = store.getDownloads().length;
+            showSnack(`All ${dlCount} downloaded files are current`);
+          }
+        });
       } else if (act === 'dlclear') {
         void clearAllOfflineDownloads(store).then(() => { showSnack('Downloads cleared'); render(true); });
       } else if (act === 'dldel') {
@@ -886,9 +913,14 @@ function bootstrap(): void {
     if (nextWsc !== wsc && index) render(true);
   }).observe(document.documentElement);
 
-  if ('serviceWorker' in navigator && import.meta.env.PROD) {
-    void navigator.serviceWorker.register('/sw.js').catch(() => {});
-  }
+  pwaUpdates.subscribe((state) => {
+    if (state.available && !wasUpdateAvailable) {
+      wasUpdateAvailable = true;
+      showUpdateToast(applyAppUpdate);
+      if (index && curRoute?.name === 'me') render(true);
+    }
+  });
+  void pwaUpdates.init();
 
   void loadCatalogue()
     .then(({ index: loaded, manifest }) => {
