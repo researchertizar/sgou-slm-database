@@ -1,5 +1,6 @@
 import { escHtml, formatApa, LEVEL_INFO, safeFilename } from '../data/client';
 import { downloadForOffline, removeOfflineDownload, type SaveFileHandle } from '../offline/downloads';
+import type { UpdateCheckResult } from '../pwa/updates';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Doc, ThemeMode } from '../types/catalogue';
 import { closeSheet, openSheet } from '../ui/dialog';
@@ -349,24 +350,63 @@ export function openShortcutsSheet(): void {
   sh.querySelector('#kClose')?.addEventListener('click', () => closeSheet());
 }
 
-export function openUpdatesSheet(index: CatalogueIndex, version: string, onReload: () => void): void {
+export interface UpdatesSheetOptions {
+  index: CatalogueIndex;
+  version: string;
+  checkUpdates: () => Promise<UpdateCheckResult>;
+  onApplyUpdate: () => void;
+  onRefreshCache: () => void | Promise<void>;
+}
+
+export function openUpdatesSheet(opts: UpdatesSheetOptions): void {
+  const { index, version, checkUpdates, onApplyUpdate, onRefreshCache } = opts;
   const sh = openSheet(
     `<div class="modal-head">
        <div class="modal-head-l"><div><h2>App Updates</h2><p>Version ${escHtml(version)}</p></div></div>
        <button class="circle-btn" id="uClose" aria-label="Close">${icon('x', 's')}</button>
      </div>
-     <div class="dest-banner"><span style="color:var(--sg-primary)">${icon('sync', 's')}</span><span id="ut">Checking\u2026</span></div>
+     <div class="dest-banner" id="uBanner"><span id="uIco" style="color:var(--sg-primary)">${icon('sync', 's')}</span><span id="ut">Checking for updates\u2026</span></div>
      <p class="sub" style="margin-top:10px">${index.counts.programmes} programmes \u00b7 ${index.counts.books.toLocaleString()} textbooks \u00b7 ${index.counts.papers.toLocaleString()} papers.</p>
      <button class="btn out block" style="margin-top:12px" id="uForce">Refresh App Cache</button>`,
     false,
     'Updates'
   );
   sh.querySelector('#uClose')?.addEventListener('click', () => closeSheet());
-  window.setTimeout(() => {
-    const ut = sh.querySelector('#ut');
-    if (ut) ut.textContent = 'You are running the latest version.';
-  }, 500);
-  sh.querySelector('#uForce')?.addEventListener('click', onReload);
+
+  const ut = sh.querySelector('#ut');
+  const uIco = sh.querySelector<HTMLElement>('#uIco');
+  const forceBtn = sh.querySelector<HTMLButtonElement>('#uForce');
+  let mode: 'cache' | 'apply' = 'cache';
+
+  forceBtn?.addEventListener('click', () => {
+    if (!forceBtn) return;
+    forceBtn.disabled = true;
+    forceBtn.textContent = mode === 'apply' ? 'Updating\u2026' : 'Refreshing\u2026';
+    if (mode === 'apply') {
+      onApplyUpdate();
+    } else {
+      void onRefreshCache();
+    }
+  });
+
+  void checkUpdates().then((res) => {
+    if (!sh.isConnected) return;
+    if (ut) ut.textContent = res.message;
+    if (res.status === 'available') {
+      mode = 'apply';
+      if (uIco) {
+        uIco.style.color = 'var(--sg-ok)';
+        uIco.innerHTML = icon('ok', 's');
+      }
+      if (forceBtn) {
+        forceBtn.className = 'btn primary block';
+        forceBtn.textContent = 'Update & Restart Now';
+      }
+    } else if (res.status === 'error' && uIco) {
+      uIco.style.color = 'var(--sg-error)';
+      uIco.innerHTML = icon('warn', 's');
+    }
+  });
 }
 
 export function openSwitchProgrammeSheet(params: {

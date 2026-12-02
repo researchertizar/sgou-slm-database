@@ -222,4 +222,16 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await expect(page.getByRole('heading', { name: 'Programmes' })).toBeVisible();
     expect(swErrors).toEqual([]);
   });
+
+  test('App Updates sheet runs real version check on More screen', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/me');
+    await page.locator('.prog-row[data-act="upd"]').click();
+    const dlg = page.locator('dialog#sgDialog');
+    await expect(dlg).toBeVisible();
+    await expect(dlg.locator('#ut')).toContainText(/latest version|ready to install/i);
+    await expect(dlg.locator('#uForce')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(dlg).toHaveCount(0);
+  });
 });

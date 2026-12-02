@@ -15,7 +15,13 @@ function moreRow(ic: IconName, title: string, sub: string, attrs: string, icoSty
 
 export type InstallState = 'installed' | 'prompt' | 'help';
 
-export function renderMe(index: CatalogueIndex, store: AppStore, version: string, installState: InstallState = 'help'): string {
+export function renderMe(
+  index: CatalogueIndex,
+  store: AppStore,
+  version: string,
+  installState: InstallState = 'help',
+  updateAvailable = false
+): string {
   const mine = store.getMine();
   const prog = mine != null ? index.programmes[mine] : undefined;
   const stars = store.getStars();
@@ -45,7 +51,15 @@ export function renderMe(index: CatalogueIndex, store: AppStore, version: string
       <div class="card-grid">
         ${installRow}
         ${moreRow('dl', 'Offline Storage &amp; Folders', 'Where files are saved on your device', 'data-act="storage"')}
-        ${moreRow('sync', 'Check for Updates', `Build ${escHtml(version)}`, 'data-act="upd"')}
+        ${moreRow(
+          'sync',
+          updateAvailable
+            ? 'App Update Ready <span class="badge ok" style="margin-left:6px">Update ready</span>'
+            : 'Check for Updates',
+          updateAvailable ? `New version ready \u00b7 Build ${escHtml(version)}` : `Build ${escHtml(version)}`,
+          'data-act="upd"',
+          updateAvailable ? 'background:var(--sg-ok-c);color:var(--sg-ok)' : ''
+        )}
       </div>
 
       <div class="me-group-title">Community</div>

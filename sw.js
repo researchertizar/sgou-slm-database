@@ -29,7 +29,6 @@ self.addEventListener('install', (event) => {
     caches
       .open(CACHE)
       .then((cache) => Promise.all(SHELL.map((assetUrl) => cache.add(assetUrl).catch(() => undefined))))
-      .then(() => self.skipWaiting())
   );
 });
 
