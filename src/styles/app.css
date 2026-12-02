@@ -80,8 +80,10 @@ p, .sub, .s { text-wrap: pretty; }
    APP SHELL & RESPONSIVE CHROME
    ========================================================================= */
 .app-root {
-  height: 100dvh;
+  position: fixed;
+  inset: 0;
   width: 100%;
+  height: 100%;
   display: flex;
   background: var(--sg-bg);
   overflow: hidden;
@@ -92,6 +94,8 @@ p, .sub, .s { text-wrap: pretty; }
   flex: 1;
   min-width: 0;
   min-height: 0;
+  height: 100%;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -560,7 +564,9 @@ p, .sub, .s { text-wrap: pretty; }
   .quick-tile b { font-size: 13px; }
 }
 .quick-tile > span:last-child { min-width: 0; }
-.quick-tile:hover { border-color: var(--sg-line-strong); transform: translateY(-1px); }
+@media (hover: hover) {
+  .quick-tile:hover { border-color: var(--sg-line-strong); transform: translateY(-1px); }
+}
 .quick-tile:active { transform: scale(0.985); }
 .q-ico { width: 38px; height: 38px; border-radius: var(--sg-r-sm); display: grid; place-items: center; flex: none; }
 .q-ico.slm { background: var(--sg-book-c); color: var(--sg-book); }
@@ -676,7 +682,9 @@ html.og-mode ::-webkit-scrollbar { display: none !important; }
   text-align: left;
   transition: border-color var(--sg-dur-hover) ease, box-shadow var(--sg-dur-hover) ease, transform var(--sg-dur-press) var(--sg-ease-out);
 }
-.subj-row:hover { border-color: var(--sg-primary); box-shadow: var(--sg-e2); transform: translateY(-1px); }
+@media (hover: hover) {
+  .subj-row:hover { border-color: var(--sg-primary); box-shadow: var(--sg-e2); transform: translateY(-1px); }
+}
 .subj-row:active { transform: scale(0.985); }
 .code-ico {
   width: 44px;
@@ -1036,8 +1044,8 @@ dialog.scrim:not([open]) { display: none; }
   border-radius: var(--sg-r-xl) var(--sg-r-xl) 0 0;
   padding: var(--sg-sp-3) var(--sg-sp-5) calc(var(--sg-sp-5) + var(--sg-safe-b));
   box-shadow: var(--sg-e3);
-  animation: sgUp var(--sg-dur-surface) var(--sg-ease-out);
 }
+.sheet.entering { animation: sgUp var(--sg-dur-surface) var(--sg-ease-out); }
 .sheet.dragging { animation: none; transition: none; }
 .sheet .grab { touch-action: none; padding: 8px 0 10px; margin-top: -8px; cursor: grab; }
 .sheet::before {
@@ -1097,7 +1105,7 @@ dialog.scrim:not([open]) { display: none; }
   display: flex; flex-direction: column; align-items: center; gap: var(--sg-sp-2);
 }
 .qr-card-top { width: 100%; display: flex; align-items: center; justify-content: space-between; font-size: 11.5px; font-weight: 700; color: var(--sg-ink-3); }
-.qr { background: #FFFFFF; padding: 10px; border-radius: var(--sg-r-sm); border: 1px solid #E5EAE6; display: grid; place-items: center; }
+.qr { background: #FFFFFF; padding: 10px; border-radius: var(--sg-r-sm); border: 1px solid #E5EAE6; min-width: 154px; min-height: 154px; display: grid; place-items: center; }
 .qr svg { width: 132px; height: 132px; display: block; }
 
 .field, select.field {

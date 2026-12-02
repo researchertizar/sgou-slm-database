@@ -33,7 +33,7 @@ import { recordZeroSearch, trackEvent } from './telemetry/analytics';
 import type { CatalogueIndex, Doc, Level, WindowClass } from './types/catalogue';
 import { closeSheet, isSheetOpen, setDialogWindowClassGetter } from './ui/dialog';
 import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
-import { applyTheme, computeWindowClass, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
+import { applyTheme, computeWindowClass, dismissUpdateToast, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
 
 declare const __APP_VERSION__: string;
 const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2026.12.01.1';
@@ -67,6 +67,7 @@ function bootstrap(): void {
   const isAppInstalled = () => installedRuntime;
   const pwaUpdates = createPwaUpdateController();
   const applyAppUpdate = () => {
+    dismissUpdateToast();
     if (!pwaUpdates.applyUpdate()) location.reload();
   };
   let wasUpdateAvailable = false;
@@ -127,7 +128,7 @@ function bootstrap(): void {
       <aside class="install-banner" id="installBanner" role="region" aria-label="Install App" hidden>
         <div class="install-inner">
           <div class="install-brand-pill">
-            <span class="install-app-icon"><img src="/assets/icons/icon-192.png?v=20261202_02" alt="SGOU Scholar" width="34" height="34"></span>
+            <span class="install-app-icon"><img src="/assets/icons/icon-192.png?v=20261202_04" alt="SGOU Scholar" width="34" height="34"></span>
             <span class="install-text-group">
               <b class="install-title">SGOU Scholar App</b>
               <small class="install-subtitle">Offline study access</small>
@@ -922,7 +923,12 @@ function bootstrap(): void {
 
   new ResizeObserver(() => {
     const nextWsc = computeWindowClass(window.innerWidth);
-    if (nextWsc !== wsc && index) render(true);
+    if (nextWsc !== wsc) {
+      wsc = nextWsc;
+      appRoot.dataset.wsc = wsc;
+      document.documentElement.dataset.wsc = wsc;
+      if (index) render(true);
+    }
   }).observe(document.documentElement);
 
   pwaUpdates.subscribe((state) => {
