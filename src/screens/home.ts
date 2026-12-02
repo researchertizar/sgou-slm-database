@@ -7,7 +7,7 @@ import { programmeRow, subjectRow } from './shared';
 export interface HomeRenderParams {
   index: CatalogueIndex;
   store: AppStore;
-  installAvailable: boolean;
+  installAvailable?: boolean;
 }
 
 export function currentSemesterFor(index: CatalogueIndex, store: AppStore, pi: number): number {
@@ -16,20 +16,19 @@ export function currentSemesterFor(index: CatalogueIndex, store: AppStore, pi: n
   return prog.semNums.includes(saved) ? saved : (prog.semNums[0] ?? 1);
 }
 
-export function renderHome({ index, store, installAvailable }: HomeRenderParams): string {
+export function renderHome({ index, store }: HomeRenderParams): string {
   const c = index.counts;
   const mine = store.getMine();
   const prog = mine != null ? index.programmes[mine] : undefined;
   const cr = store.getContinueReading();
   const crDismissed = store.getCrDismissedSpec();
   const showCr = Boolean(cr && cr.spec !== crDismissed);
-  const installHide = store.get<boolean>('installHide', false);
 
   const featureHero = prog
     ? `
-      <div class="feature-banner mob-hide-pinned">
+      <div class="feature-banner">
         <div class="feature-eyebrow">${LEVEL_INFO[prog.l].full}</div>
-        <h2 class="feature-title">${escHtml(prog.s)}</h2>
+        <h1 class="feature-title">${escHtml(prog.s)}</h1>
         <p class="feature-sub">${c.programmes} programmes \u00b7 ${c.books.toLocaleString()} textbooks &amp; ${c.papers.toLocaleString()} question papers.</p>
         <div class="feature-actions">
           <button class="btn-white" data-nav="/programme/${encodeURIComponent(prog.id)}">Open Programme \u2192</button>
@@ -82,16 +81,6 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
       </div>`
     : '';
 
-  const installCard = !installHide && installAvailable
-    ? `
-      <div class="card" style="margin-top:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;min-width:0">
-        <span style="color:var(--sg-primary);flex:none">${icon('phone', 's')}</span>
-        <span style="flex:1;min-width:0"><b style="display:block;font-size:13.5px">Install SGOU Academic</b><small class="sub" style="display:block">Fast offline access</small></span>
-        <button class="btn sm tonal" style="flex:none" data-act="installPrompt">Install</button>
-        <button class="ib ghost" style="width:30px;height:30px" data-act="installhide" aria-label="Dismiss">${icon('x', 's')}</button>
-      </div>`
-    : '';
-
   let pinnedSection = '';
   if (prog) {
     const sem = currentSemesterFor(index, store, prog.index);
@@ -117,17 +106,13 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
     </div>`;
 
   return `
-    <div class="px" style="padding-top:16px;padding-bottom:24px">
+    <div class="px" style="padding-top:14px;padding-bottom:24px">
       <div class="mob-only-intro">
         ${prog
-          ? `<p class="over-kicker">Your Programme \u00b7 ${LEVEL_INFO[prog.l].full}</p>
-             <div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px">
-               <h1 class="hero-h1">${escHtml(prog.s)}</h1>
-               <button class="text-link" data-act="switch">Switch</button>
-             </div>`
+          ? ''
           : `<p class="over-kicker">Student Portal</p>
              <h1 class="hero-h1">Find your study material</h1>`}
-        <button class="mob-search-btn" data-nav="/search">
+        <button class="mob-search-btn" data-nav="/search"${prog ? ' style="margin-top:2px"' : ''}>
           ${icon('search', 's')}
           <span>Search course, title or code...</span>
         </button>
@@ -136,7 +121,6 @@ export function renderHome({ index, store, installAvailable }: HomeRenderParams)
       <div class="desk-home-grid">
         <div>
           ${featureHero}
-          ${installCard}
           ${pinnedSection}
         </div>
         <div class="desk-home-side">

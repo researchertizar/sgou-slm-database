@@ -23,15 +23,22 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     await page.getByRole('radio', { name: /^1\b/i }).click();
     await page.getByRole('button', { name: 'Start studying' }).click();
 
-    // Home shows personalized programme without horizontal overflow or assignments
+    // Home shows emerald hero card with pinned programme (no duplicate mobile title), Sem chips focus & no assignments
     await expect(page.locator('#navBottom')).toBeVisible();
     await expect(page.locator('#navRail')).toBeHidden();
     await expect(page.locator('.desk-top')).toBeHidden();
-    await expect(page.locator('.hero-h1')).toHaveText('B.A. Arabic');
+    await expect(page.locator('.feature-title')).toHaveText('B.A. Arabic');
+    await expect(page.locator('.mob-only-intro h1')).toHaveCount(0);
     await expect(page.getByText(/assignment/i)).toHaveCount(0);
     await expect(page.getByText('No PYQs')).toHaveCount(0);
     const mobHomeOverflow = await page.locator('.screen').evaluate((el) => el.scrollWidth > el.clientWidth);
     expect(mobHomeOverflow).toBe(false);
+
+    // Selecting Sem 5 keeps the selected pill focused & visible inside viewport
+    await page.locator('.chips [data-hsem="5"]').click();
+    const sem5Box = await page.locator('.chips [data-hsem="5"]').boundingBox();
+    expect(sem5Box).not.toBeNull();
+    expect((sem5Box?.x ?? -1) >= 0 && (sem5Box?.x ?? 0) + (sem5Box?.width ?? 0) <= 390).toBe(true);
 
     // Search typo suggestion + course code -> Subject screen
     await page.locator('#navBottom').getByRole('link', { name: 'Search', exact: true }).click();
@@ -147,6 +154,21 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     await page.goto('/me');
     await expect(page.getByText('App Installed')).toBeVisible();
     await expect(page.getByText('Installed', { exact: true })).toBeVisible();
+    await expect(page.locator('#installBanner')).toBeHidden();
+  });
+
+  test('Floating glass PWA install banner appears on prompt & dismisses cleanly', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/browse');
+    await expect(page.locator('#installBanner')).toBeHidden();
+    await page.evaluate(() => {
+      const ev = new Event('beforeinstallprompt');
+      Object.assign(ev, { prompt: () => Promise.resolve(), userChoice: Promise.resolve({ outcome: 'dismissed' }) });
+      window.dispatchEvent(ev);
+    });
+    await expect(page.locator('#installBanner')).toBeVisible();
+    await page.locator('#installBannerDismiss').click();
+    await expect(page.locator('#installBanner')).toBeHidden();
   });
 
   test('Offline status banner reacts to offline/online transitions', async ({ context, page }) => {

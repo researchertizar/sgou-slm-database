@@ -115,6 +115,21 @@ function bootstrap(): void {
         </div>
         <nav class="nav-bottom" id="navBottom" aria-label="Primary navigation"></nav>
       </div>
+      <aside class="install-banner" id="installBanner" role="region" aria-label="Install App" hidden>
+        <div class="install-inner">
+          <div class="install-brand-pill">
+            <span class="install-app-icon"><img src="/assets/icons/icon-192.png?v=20260904_10" alt="SGOU" width="34" height="34"></span>
+            <span class="install-text-group">
+              <b class="install-title">SGOU Academic App</b>
+              <small class="install-subtitle">Offline study access</small>
+            </span>
+          </div>
+          <div class="install-actions">
+            <button class="install-btn" id="installBannerBtn" type="button" data-act="installPrompt">Install</button>
+            <button class="install-dismiss" id="installBannerDismiss" type="button" data-act="installhide" aria-label="Dismiss install prompt">${icon('x', 's')}</button>
+          </div>
+        </div>
+      </aside>
     </div>`;
 
   const appRoot = document.getElementById('appRoot')!;
@@ -127,6 +142,11 @@ function bootstrap(): void {
   const deskNetPill = document.getElementById('deskNetPill')!;
   const deskNetText = document.getElementById('deskNetText')!;
   const offbar = document.getElementById('offbar')!;
+  const installBanner = document.getElementById('installBanner')!;
+
+  const syncInstallBanner = () => {
+    installBanner.hidden = isAppInstalled() || store.get('installHide', false) || !deferredInstall;
+  };
 
   const syncOnline = () => {
     const on = navigator.onLine !== false;
@@ -395,6 +415,17 @@ function bootstrap(): void {
     } else if (sameKey && prevScroll > 0) {
       el.scrollTop = prevScroll;
     }
+
+    const centerActiveChips = () => {
+      el.querySelectorAll<HTMLElement>('.chips').forEach((strip) => {
+        const active = strip.querySelector<HTMLElement>('[aria-pressed="true"], [aria-current="true"]');
+        if (!active || strip.scrollWidth <= strip.clientWidth) return;
+        const left = active.offsetLeft - Math.max(0, (strip.clientWidth - active.offsetWidth) / 2);
+        strip.scrollLeft = Math.max(0, left);
+      });
+    };
+    centerActiveChips();
+    requestAnimationFrame(centerActiveChips);
   };
 
   const render = (force = false, isPush = false) => {
@@ -458,6 +489,7 @@ function bootstrap(): void {
       <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>`;
 
     curRoute = parsed;
+    syncInstallBanner();
 
     if (parsed.name === 'reader') {
       if (parsed.spec) {
@@ -704,7 +736,7 @@ function bootstrap(): void {
         if (cr) store.setCrDismissedSpec(cr.spec);
         render(true);
       } else if (act === 'installhide') {
-        store.set('installHide', true); render(true);
+        store.set('installHide', true); syncInstallBanner();
       } else if (act === 'installPrompt' || act === 'install') {
         void handleInstallAction();
       } else if (act === 'storage') {
