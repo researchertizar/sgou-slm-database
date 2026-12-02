@@ -10,7 +10,7 @@ export type Route =
   | { name: 'materialList'; kind: 'book' | 'paper' }
   | { name: 'library'; tab?: 'saved' | 'recent' | 'dl' }
   | { name: 'me' }
-  | { name: 'reader'; spec?: string; url?: string; title?: string };
+  | { name: 'reader'; spec?: string; url?: string; title?: string; page?: number };
 
 const ROOT_NAMES = new Set(['setup', 'home', 'browse', 'search', 'library', 'me']);
 
@@ -52,8 +52,8 @@ export function parseUrl(url: URL, needsSetup = false): Route {
   const path = url.pathname.replace(/\/+$/, '') || '/';
   const params = url.searchParams;
 
-  // Legacy query parameters on root or view
-  const legacyCourse = params.get('course');
+  // Legacy query parameters on root, /view, or /view.html
+  const legacyCourse = params.get('course') ?? params.get('code');
   if (legacyCourse) {
     const prog = params.get('prog') || undefined;
     const key = params.get('k') || undefined;
@@ -117,12 +117,19 @@ export function parseUrl(url: URL, needsSetup = false): Route {
     return { name: 'library', tab: tab === 'recent' || tab === 'dl' ? tab : 'saved' };
   }
   if (path === '/me') return { name: 'me' };
-  if (path === '/reader') {
+  if (path === '/view' || path === '/view.html') {
+    const hashCode = decodeURIComponent(url.hash.replace(/^#\/?/, '')).trim();
+    if (hashCode) return { name: 'subject', code: hashCode.toUpperCase() };
+    return { name: 'home' };
+  }
+  if (path === '/reader' || path === '/reader.html') {
+    const rawPage = Number(params.get('page'));
     return {
       name: 'reader',
       spec: params.get('spec') ?? undefined,
-      url: params.get('url') ?? undefined,
-      title: params.get('title') ?? undefined
+      url: params.get('url') ?? params.get('file') ?? undefined,
+      title: params.get('title') ?? undefined,
+      ...(Number.isInteger(rawPage) && rawPage > 0 ? { page: rawPage } : {})
     };
   }
 

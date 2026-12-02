@@ -37,6 +37,9 @@ self.addEventListener('activate', (event) => {
     caches
       .keys()
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== OFFLINE_DOCS).map((k) => caches.delete(k))))
+      .then(() =>
+        caches.open(CACHE).then((cache) => cache.match('/data/data.json').then((hit) => (hit ? undefined : cache.add('/data/data.json').catch(() => undefined))))
+      )
       .then(() => self.clients.claim())
   );
 });
@@ -53,9 +56,9 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
 
-  // Never cache analytics or API calls
+  // Never cache analytics or API calls (except offline PDF lookup on /api/download)
   if (
-    url.pathname.startsWith('/api/') ||
+    (url.pathname.startsWith('/api/') && url.pathname !== '/api/download') ||
     url.hostname.includes('google-analytics.com') ||
     url.hostname.includes('googletagmanager.com')
   ) {
@@ -63,10 +66,11 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Offline-saved PDFs take precedence when cached in sgou-offline-docs
-  if (url.hostname === 'd198y4z1gpgoxg.cloudfront.net') {
+  if (url.hostname === 'd198y4z1gpgoxg.cloudfront.net' || url.pathname === '/api/download') {
+    const targetPdfUrl = url.pathname === '/api/download' ? url.searchParams.get('url') || req.url : req.url;
     event.respondWith(
       caches.open(OFFLINE_DOCS).then(async (cache) => {
-        const hit = await cache.match(req.url);
+        const hit = (await cache.match(targetPdfUrl)) || (await cache.match(req.url));
         if (hit) return hit;
         try {
           return await fetch(req);
@@ -94,6 +98,23 @@ self.addEventListener('fetch', (event) => {
         const network = fetch(req)
           .then((resp) => {
             if (resp.ok) void cache.put(req, resp.clone());
+            return resp;
+          })
+          .catch(() => cached);
+        return cached || (await network) || new Response('Offline', { status: 503 });
+      })
+    );
+    return;
+  }
+
+  // Stale-while-revalidate for Google Fonts stylesheets & font files
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+    event.respondWith(
+      caches.open(CACHE).then(async (cache) => {
+        const cached = await cache.match(req);
+        const network = fetch(req)
+          .then((resp) => {
+            if (resp && (resp.ok || resp.type === 'opaque')) void cache.put(req, resp.clone());
             return resp;
           })
           .catch(() => cached);
