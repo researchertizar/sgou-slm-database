@@ -1485,22 +1485,19 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
     return res.end('Forbidden');
   }
 
-  // Rewrite /view/:course, /course/:course, or clean /view, /course to view.html
-  if (
-    reqUrl.pathname === '/view' || reqUrl.pathname.startsWith('/view/') ||
-    reqUrl.pathname === '/course' || reqUrl.pathname.startsWith('/course/')
-  ) {
-    filePath = path.join(__dirname, 'view.html');
-  }
-
   // Rewrite /dashboard or /admin to admin/dashboard.html
   if (reqUrl.pathname === '/dashboard' || reqUrl.pathname === '/admin' || reqUrl.pathname === '/admin/dashboard') {
     filePath = path.join(__dirname, 'admin', 'dashboard.html');
-  }
-
-  // Rewrite /reader to reader.html
-  if (reqUrl.pathname === '/reader' || reqUrl.pathname.startsWith('/reader/')) {
-    filePath = path.join(__dirname, 'reader.html');
+  } else if (
+    reqUrl.pathname === '/view' || reqUrl.pathname.startsWith('/view/') ||
+    reqUrl.pathname === '/course' || reqUrl.pathname.startsWith('/course/') ||
+    reqUrl.pathname === '/programme' || reqUrl.pathname.startsWith('/programme/') ||
+    reqUrl.pathname === '/reader' || reqUrl.pathname.startsWith('/reader/') ||
+    reqUrl.pathname === '/browse' || reqUrl.pathname === '/search' || reqUrl.pathname.startsWith('/search/') ||
+    reqUrl.pathname === '/library' || reqUrl.pathname === '/me' || reqUrl.pathname.startsWith('/me/') ||
+    reqUrl.pathname === '/setup'
+  ) {
+    filePath = path.join(__dirname, 'index.html');
   }
 
   // Support clean URLs (e.g. /reader -> reader.html, /view -> view.html)

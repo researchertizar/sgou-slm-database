@@ -39,14 +39,18 @@ ROOT_FILES = [
     "llms.txt",
     "manifest.json",
     "opensearch.xml",
+    "package-lock.json",
+    "package.json",
+    "playwright.config.mts",
     "README.md",
     "robots.txt",
     "sitemap.xml",
     "sw.js",
-    "vercel.json",
-    "view.html",
-    "reader.html",
     "sync_to_github.cmd",
+    "tsconfig.json",
+    "vercel.json",
+    "vite.config.mts",
+    "vitest.config.mts",
 ]
 
 # Explicit Whitelist of Subdirectories to Sync (recursive)
@@ -54,25 +58,34 @@ SUBDIRS = [
     "admin",
     "assets",
     "cloudflare-worker",
-    "css",
     "data",
     "docs",
     "js",
     "pdfjs",
     "scripts",
     "sitemaps",
+    "src",
     "tests",
 ]
 
 # Directories and files explicitly forbidden in destination root
 FORBIDDEN_ROOT_NAMES = {
     "api",
+    "css",
+    "dist",
+    "node_modules",
+    "coverage",
+    "playwright-report",
+    "test-results",
     "scratch",
     "sr",
     "__pycache__",
     ".cache",
     ".system_generated",
     ".tempmediaStorage",
+    "prototype-v2.html",
+    "view.html",
+    "reader.html",
     "og-image-old.png",
     "og-image.png",
     "og-image-dark.png",
@@ -83,6 +96,7 @@ FORBIDDEN_ROOT_NAMES = {
     "icon.svg",
     "icon-192.png",
     "icon-512.png",
+    "icon-maskable-512.png",
     "style.css",
     "script.js",
     "sitemap-courses.xml",
@@ -107,18 +121,22 @@ def get_file_sha256(filepath):
 def sync_directory_recursive(src_dir, dest_dir, rel_prefix=""):
     copied = []
     skipped = []
+    cleaned = []
     dest_dir.mkdir(parents=True, exist_ok=True)
 
+    src_names = set()
     for item in src_dir.iterdir():
         if item.name == "__pycache__" or item.name.startswith(".") or item.name.endswith((".db", ".db-journal", ".sqlite", ".sqlite3")):
             continue
+        src_names.add(item.name)
         rel_path = f"{rel_prefix}/{item.name}" if rel_prefix else item.name
         dest_item = dest_dir / item.name
 
         if item.is_dir():
-            c, s = sync_directory_recursive(item, dest_item, rel_path)
+            c, s, cl = sync_directory_recursive(item, dest_item, rel_path)
             copied.extend(c)
             skipped.extend(s)
+            cleaned.extend(cl)
         elif item.is_file():
             if dest_item.exists() and get_file_sha256(item) == get_file_sha256(dest_item):
                 skipped.append(rel_path)
@@ -128,7 +146,21 @@ def sync_directory_recursive(src_dir, dest_dir, rel_prefix=""):
                 copied.append(rel_path)
                 print(f"  [COPIED]     {rel_path}")
 
-    return copied, skipped
+    for dest_item in list(dest_dir.iterdir()):
+        if dest_item.name == "__pycache__" or dest_item.name.startswith("."):
+            continue
+        if dest_item.name not in src_names:
+            rel_path = f"{rel_prefix}/{dest_item.name}" if rel_prefix else dest_item.name
+            if dest_item.is_dir():
+                shutil.rmtree(dest_item)
+                cleaned.append(f"{rel_path}/")
+                print(f"  [REMOVED DIR]  {rel_path}/")
+            else:
+                dest_item.unlink()
+                cleaned.append(rel_path)
+                print(f"  [REMOVED FILE] {rel_path}")
+
+    return copied, skipped, cleaned
 
 def sync():
     print("=" * 64)
@@ -178,9 +210,10 @@ def sync():
         if not src_subdir.exists():
             continue
 
-        c, s = sync_directory_recursive(src_subdir, dest_subdir, subdir)
+        c, s, cl = sync_directory_recursive(src_subdir, dest_subdir, subdir)
         copied.extend(c)
         skipped.extend(s)
+        cleaned.extend(cl)
 
     # 3. Clean Obsolete / Temporary Items from Destination Root
     print("\n--- 3. Cleaning Obsolete / Non-Production Items from Destination ---")

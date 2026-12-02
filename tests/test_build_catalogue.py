@@ -1,0 +1,38 @@
+import json
+import os
+import unittest
+
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+class TestBuildCatalogue(unittest.TestCase):
+    def test_build_catalogue_produces_expected_counts_without_assignments(self):
+        from scripts.build_catalogue import build_catalogue
+
+        result = build_catalogue(REPO_ROOT, write_output=False)
+        manifest = result["manifest"]
+        programmes = result["data"]
+
+        self.assertEqual(manifest["counts"]["programmes"], 37)
+        self.assertEqual(manifest["counts"]["books"], 1308)
+        self.assertEqual(manifest["counts"]["papers"], 1044)
+        self.assertEqual(manifest["counts"]["joinedPapers"], 1005)
+        self.assertEqual(manifest["counts"]["unmatchedPapers"], 39)
+        self.assertEqual(manifest["counts"]["flaggedPapers"], 1)
+        self.assertEqual(manifest["counts"]["undatedPapers"], 62)
+        self.assertNotIn("assignments", manifest["counts"])
+
+        for prog in programmes:
+            self.assertNotIn("a", prog)
+            self.assertIn(prog["l"], ("FYUG", "UG", "PG"))
+            self.assertTrue(prog["s"])
+            self.assertTrue(prog["id"])
+
+        # Ensure UTF-8 clean with zero mojibake
+        serialized = json.dumps(result, ensure_ascii=False)
+        self.assertNotIn("â€”", serialized)
+        self.assertNotIn("â€¢", serialized)
+
+
+if __name__ == "__main__":
+    unittest.main()

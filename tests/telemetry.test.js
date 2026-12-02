@@ -12,20 +12,17 @@ const http = require('http');
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
-test('Client Sensor: analytics-core.js integrity & capabilities', () => {
-  const sensorPath = path.join(REPO_ROOT, 'js', 'telemetry', 'analytics-core.js');
-  assert.ok(fs.existsSync(sensorPath), 'analytics-core.js must exist on disk');
+test('Client Sensor: src/telemetry/analytics.ts integrity & capabilities', () => {
+  const sensorPath = path.join(REPO_ROOT, 'src', 'telemetry', 'analytics.ts');
+  assert.ok(fs.existsSync(sensorPath), 'src/telemetry/analytics.ts must exist on disk');
 
   const content = fs.readFileSync(sensorPath, 'utf8');
-  assert.ok(content.includes('rage_click'), 'Must implement rage click detection');
-  assert.ok(content.includes('dead_click'), 'Must implement dead click detection');
-  assert.ok(content.includes('search_hesitation'), 'Must implement search hesitation tracking');
-  assert.ok(content.includes('reader_page_dwell'), 'Must implement reader page dwell observer');
+  assert.ok(content.includes('trackEvent'), 'Must expose trackEvent API');
   assert.ok(content.includes('recordZeroSearch'), 'Must expose recordZeroSearch API');
   assert.ok(content.includes('sendBeacon'), 'Must use navigator.sendBeacon for zero-bloat delivery');
   assert.ok(content.includes('sgou_telemetry_uid'), 'Must generate and store persistent user ID');
-  assert.ok(content.includes('isReturningUser'), 'Must track returning learner identification');
-  assert.ok(content.includes('isActiveSession'), 'Must track active interaction state');
+  assert.ok(content.includes('isReturning'), 'Must track returning learner identification');
+  assert.ok(content.includes('/api/telemetry'), 'Must post telemetry batches to /api/telemetry');
 });
 
 test('Edge Worker: Cloudflare Worker telemetry and query endpoints', () => {

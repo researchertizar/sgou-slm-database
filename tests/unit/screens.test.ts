@@ -1,0 +1,93 @@
+import { describe, it, expect, beforeEach } from 'vitest';
+import { buildCatalogueIndex } from '../../src/data/client';
+import { createStore } from '../../src/state/store';
+import { renderHome } from '../../src/screens/home';
+import { renderSubject } from '../../src/screens/subject';
+import { renderSearch } from '../../src/screens/search';
+import { renderProgramme } from '../../src/screens/browse';
+import { renderMe } from '../../src/screens/me';
+import { RAIL_NAV_ITEMS } from '../../src/ui/shell';
+import type { RawProgramme } from '../../src/types/catalogue';
+
+const FIXTURE: RawProgramme[] = [
+  {
+    id: 'ma-english',
+    n: 'MASTER OF ARTS (ENGLISH)',
+    s: 'M.A. English',
+    l: 'PG',
+    sem: [
+      [1, [['Chaucer to the Elizabethan Age', 'M21EG01DC', 'slm/eng1.pdf']]],
+      [2, [['Victorian Literature', 'M21EG02DC', 'slm/eng2.pdf']]]
+    ],
+    p: [
+      ['M21EG01DC', 'Chaucer to the Elizabethan Age', 1, 202405, 'May 2024', '2023 batch', 'expreviousquestion/bad.pdf', 'SGOU portal mistakenly uploaded Economics paper'],
+      ['M21EG01DC', 'Chaucer to the Elizabethan Age', 1, 202511, 'November 2025', '2024 batch', 'expreviousquestion/ok.pdf', ''],
+      ['N/A', 'Unmatched General Paper', 1, 202506, 'June 2025', '', 'expreviousquestion/extra.pdf', '']
+    ]
+  }
+];
+
+describe('Screen renderers (no assignments)', () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  it('Home shows personalized subjects and textbook/paper counts without assignments', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    store.setMine(0);
+    const html = renderHome({ index: idx, store, installAvailable: false });
+    expect(html).toContain('M.A. English');
+    expect(html).toContain('Chaucer to the Elizabethan Age');
+    expect(html).toContain('/course/M21EG01DC?prog=ma-english');
+    expect(html).toContain('2 subjects \u00b7 2 semesters \u00b7 Official SLM &amp; PYQs.');
+    expect(html).toContain('mob-hide-pinned');
+    expect(html).toContain('home-browse-slot');
+    expect(html).not.toContain('No PYQs');
+    expect(html.toLowerCase()).not.toContain('assignment');
+  });
+
+  it('Tablet navigation rail uses Programmes label consistently', () => {
+    const browseItem = RAIL_NAV_ITEMS.find(([id]) => id === 'browse');
+    expect(browseItem?.[2]).toBe('Programmes');
+  });
+
+  it('Subject screen groups papers newest-first, flags mismatches, and omits assignments', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    const subj = idx.byCode.get('M21EG01DC')!;
+    const html = renderSubject({ index: idx, store, subject: subj, backPath: '/' });
+    expect(html).toContain('Textbook');
+    expect(html).toContain('Question papers (2)');
+    expect(html).toContain('Wrong file on university site');
+    expect(html.indexOf('November 2025')).toBeLessThan(html.indexOf('May 2024'));
+    expect(html.toLowerCase()).not.toContain('assignment');
+  });
+
+  it('Search default view lists only textbooks and question papers', () => {
+    const html = renderSearch({ query: '' });
+    expect(html).toContain('Search');
+  });
+
+  it('Programme view renders unmatched papers under Other question papers', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    const html = renderProgramme({ index: idx, store, prog: idx.programmes[0]!, sem: 1 });
+    expect(html).toContain('Other question papers (1)');
+    expect(html).toContain('Unmatched General Paper');
+  });
+
+  it('More screen omits Maintainer Console, marks shortcuts desktop-only, and reflects install state', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    const htmlPrompt = renderMe(idx, store, 'v2.0', 'prompt');
+    expect(htmlPrompt).not.toContain('Maintainer Console');
+    expect(htmlPrompt).not.toContain('/me/maintainer');
+    expect(htmlPrompt).toContain('desk-only');
+    expect(htmlPrompt).toContain('One-tap install for offline study');
+
+    const htmlInstalled = renderMe(idx, store, 'v2.0', 'installed');
+    expect(htmlInstalled).toContain('App Installed');
+    expect(htmlInstalled).toContain('Installed');
+  });
+});

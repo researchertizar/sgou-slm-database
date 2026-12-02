@@ -1,0 +1,192 @@
+import type { Level } from '../types/catalogue';
+
+export type Route =
+  | { name: 'setup' }
+  | { name: 'home' }
+  | { name: 'browse'; level?: Level | 'star' | '' }
+  | { name: 'programme'; progId: string; sem?: number }
+  | { name: 'subject'; code?: string; key?: string; prog?: string }
+  | { name: 'search'; query?: string; assignmentRemovedNotice?: boolean }
+  | { name: 'materialList'; kind: 'book' | 'paper' }
+  | { name: 'library'; tab?: 'saved' | 'recent' | 'dl' }
+  | { name: 'me' }
+  | { name: 'reader'; spec?: string; url?: string; title?: string };
+
+const ROOT_NAMES = new Set(['setup', 'home', 'browse', 'search', 'library', 'me']);
+
+export function routeDepth(route: Route): number {
+  if (ROOT_NAMES.has(route.name)) return 0;
+  if (route.name === 'subject') return 2;
+  return 1;
+}
+
+export function tabForRoute(route: Route, fallbackTab: 'home' | 'browse' | 'search' | 'library' | 'me' = 'home'): 'home' | 'browse' | 'search' | 'library' | 'me' {
+  switch (route.name) {
+    case 'home':
+    case 'browse':
+    case 'search':
+    case 'library':
+    case 'me':
+      return route.name;
+    case 'programme':
+      return 'browse';
+    case 'materialList':
+      return 'search';
+    case 'subject':
+      return fallbackTab;
+    default:
+      return 'home';
+  }
+}
+
+function normalizeLevel(raw: string | null): Level | 'star' | '' | undefined {
+  if (!raw) return undefined;
+  const up = raw.trim().toUpperCase();
+  if (up === 'FYUG' || up === 'UG' || up === 'PG') return up;
+  if (raw.trim().toLowerCase() === 'star') return 'star';
+  return '';
+}
+
+/** Parse clean History API URLs as well as legacy query/hash deep links. */
+export function parseUrl(url: URL, needsSetup = false): Route {
+  const path = url.pathname.replace(/\/+$/, '') || '/';
+  const params = url.searchParams;
+
+  // Legacy query parameters on root or view
+  const legacyCourse = params.get('course');
+  if (legacyCourse) {
+    const prog = params.get('prog') || undefined;
+    const key = params.get('k') || undefined;
+    return {
+      name: 'subject',
+      code: legacyCourse.trim().toUpperCase(),
+      ...(prog ? { prog } : {}),
+      ...(key ? { key } : {})
+    };
+  }
+
+  const legacyType = params.get('type')?.trim().toLowerCase();
+  if (legacyType === 'slm' || legacyType === 'book') {
+    return { name: 'materialList', kind: 'book' };
+  }
+  if (legacyType === 'pyq' || legacyType === 'paper') {
+    return { name: 'materialList', kind: 'paper' };
+  }
+  if (legacyType === 'assignment' || legacyType === 'asg') {
+    return { name: 'search', query: '', assignmentRemovedNotice: true };
+  }
+
+  const legacyLevel = normalizeLevel(params.get('level'));
+  if (legacyLevel !== undefined && path === '/') {
+    return { name: 'browse', level: legacyLevel };
+  }
+
+  const legacySearch = params.get('search') ?? params.get('q');
+  if (legacySearch !== null && (path === '/' || path === '/search')) {
+    return { name: 'search', query: legacySearch };
+  }
+
+  // Legacy hash URLs from prototype
+  const hash = url.hash.replace(/^#/, '');
+  if (hash && path === '/') {
+    if (hash === 'onb') return { name: 'setup' };
+    if (hash === 'browse' || hash === 'search' || hash === 'library' || hash === 'me' || hash === 'home') {
+      return { name: hash };
+    }
+    if (hash === 't-book') return { name: 'materialList', kind: 'book' };
+    if (hash === 't-paper') return { name: 'materialList', kind: 'paper' };
+    if (hash === 't-asg') return { name: 'search', query: '', assignmentRemovedNotice: true };
+    const mc = hash.match(/^c(\d+-\d+)$/);
+    if (mc?.[1]) return { name: 'subject', key: mc[1] };
+    const mp = hash.match(/^p(\d+)(?:-s(\d+))?$/);
+    if (mp?.[1]) return { name: 'programme', progId: mp[1], sem: mp[2] ? Number(mp[2]) : undefined };
+  }
+
+  // Clean History API routes
+  if (path === '/') return needsSetup ? { name: 'setup' } : { name: 'home' };
+  if (path === '/setup') return { name: 'setup' };
+  if (path === '/browse') return { name: 'browse', level: legacyLevel ?? '' };
+  if (path === '/search') return { name: 'search', query: params.get('q') ?? '' };
+  if (path === '/search/book') return { name: 'materialList', kind: 'book' };
+  if (path === '/search/paper') return { name: 'materialList', kind: 'paper' };
+  if (path === '/search/asg' || path === '/search/assignment') {
+    return { name: 'search', query: '', assignmentRemovedNotice: true };
+  }
+  if (path === '/library') {
+    const tab = params.get('tab');
+    return { name: 'library', tab: tab === 'recent' || tab === 'dl' ? tab : 'saved' };
+  }
+  if (path === '/me') return { name: 'me' };
+  if (path === '/reader') {
+    return {
+      name: 'reader',
+      spec: params.get('spec') ?? undefined,
+      url: params.get('url') ?? undefined,
+      title: params.get('title') ?? undefined
+    };
+  }
+
+  const progMatch = path.match(/^\/programme\/([^/]+)$/);
+  if (progMatch?.[1]) {
+    const semParam = Number(params.get('sem'));
+    return {
+      name: 'programme',
+      progId: decodeURIComponent(progMatch[1]),
+      sem: Number.isInteger(semParam) && semParam > 0 ? semParam : undefined
+    };
+  }
+
+  const courseMatch = path.match(/^\/(?:course|view|subject)\/([^/]+)$/);
+  if (courseMatch?.[1]) {
+    const prog = params.get('prog') || undefined;
+    const key = params.get('k') || undefined;
+    return {
+      name: 'subject',
+      code: decodeURIComponent(courseMatch[1]).trim().toUpperCase(),
+      ...(prog ? { prog } : {}),
+      ...(key ? { key } : {})
+    };
+  }
+
+  return { name: 'home' };
+}
+
+export function toPath(route: Route): string {
+  switch (route.name) {
+    case 'home': return '/';
+    case 'setup': return '/setup';
+    case 'browse': return route.level ? `/browse?level=${encodeURIComponent(route.level)}` : '/browse';
+    case 'programme': return `/programme/${encodeURIComponent(route.progId)}${route.sem ? `?sem=${route.sem}` : ''}`;
+    case 'subject': {
+      const base = route.code
+        ? `/course/${encodeURIComponent(route.code)}`
+        : `/course/${encodeURIComponent(route.key ?? '')}`;
+      if (route.prog) return `${base}?prog=${encodeURIComponent(route.prog)}`;
+      if (route.code && route.key) return `${base}?k=${encodeURIComponent(route.key)}`;
+      return base;
+    }
+    case 'search': return route.query ? `/search?q=${encodeURIComponent(route.query)}` : '/search';
+    case 'materialList': return `/search/${route.kind}`;
+    case 'library': return route.tab && route.tab !== 'saved' ? `/library?tab=${route.tab}` : '/library';
+    case 'me': return '/me';
+    case 'reader': {
+      const qs = new URLSearchParams();
+      if (route.spec) qs.set('spec', route.spec);
+      if (route.url) qs.set('url', route.url);
+      if (route.title) qs.set('title', route.title);
+      const str = qs.toString();
+      return str ? `/reader?${str}` : '/reader';
+    }
+  }
+}
+
+export function routeKey(route: Route): string {
+  switch (route.name) {
+    case 'programme': return `prog:${route.progId}:${route.sem ?? ''}`;
+    case 'subject': return `subj:${route.code ?? ''}:${route.prog ?? route.key ?? ''}`;
+    case 'materialList': return `mat:${route.kind}`;
+    case 'browse': return `browse:${route.level ?? ''}`;
+    case 'library': return `lib:${route.tab ?? 'saved'}`;
+    default: return route.name;
+  }
+}

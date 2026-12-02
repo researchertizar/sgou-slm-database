@@ -72,13 +72,16 @@ test('Dev Server Functionality: Legitimate routes and clean URLs serve normally'
   const indexRes = await makeRequest(port, '/index.html');
   assert.strictEqual(indexRes.statusCode, 200, 'index.html must return 200 OK');
 
-  const viewRes = await makeRequest(port, '/view.html');
-  assert.strictEqual(viewRes.statusCode, 200, 'view.html must return 200 OK');
+  const courseRes = await makeRequest(port, '/course/B21EG01LC');
+  assert.strictEqual(courseRes.statusCode, 200, 'Clean /course/:code must return 200 OK');
 
   const cleanViewRes = await makeRequest(port, '/view');
   assert.strictEqual(cleanViewRes.statusCode, 200, 'Clean /view must return 200 OK');
 
   const cleanReaderRes = await makeRequest(port, '/reader');
   assert.strictEqual(cleanReaderRes.statusCode, 200, 'Clean /reader must return 200 OK');
+
+  const browseRes = await makeRequest(port, '/browse');
+  assert.strictEqual(browseRes.statusCode, 200, 'Clean /browse must return 200 OK');
 });
 
