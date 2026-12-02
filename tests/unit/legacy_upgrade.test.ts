@@ -100,14 +100,20 @@ describe('Legacy v1 -> v2 seamless upgrade compatibility', () => {
     expect(store.getMine()).toBe(1);
   });
 
-  it('vercel.json rewrites legacy .html routes and sw.js caches Google Fonts + proxy offline PDFs', () => {
+  it('vercel.json rewrites legacy .html routes without cleanUrls .html destination conflict and sw.js caches Google Fonts + proxy offline PDFs', () => {
     const root = path.resolve(__dirname, '../..');
     const vercel = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8')) as {
+      cleanUrls?: boolean;
       rewrites: { source: string; destination: string }[];
     };
     const sources = vercel.rewrites.map((r) => r.source);
     expect(sources).toContain('/view.html');
     expect(sources).toContain('/reader.html');
+    if (vercel.cleanUrls) {
+      for (const r of vercel.rewrites) {
+        expect(r.destination.endsWith('.html')).toBe(false);
+      }
+    }
 
     const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
     expect(sw).toContain('fonts.googleapis.com');
