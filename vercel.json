@@ -17,6 +17,7 @@
     { "source": "/icon.svg", "destination": "/assets/icons/icon.svg" },
     { "source": "/icon-192.png", "destination": "/assets/icons/icon-192.png" },
     { "source": "/icon-512.png", "destination": "/assets/icons/icon-512.png" },
+    { "source": "/icon-maskable-512.png", "destination": "/assets/icons/icon-maskable-512.png" },
     { "source": "/api/:path*", "destination": "https://sgou-pdf-proxy.researcher-tizar.workers.dev/api/:path*" },
     { "source": "/((?!admin|dashboard|api|data|assets|pdfjs|sitemaps|.*\\.).*)", "destination": "/index.html" }
   ],

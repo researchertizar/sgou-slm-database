@@ -24,7 +24,7 @@ const DISTRICTS = [
 
 export function buildPartnerWhatsAppUrl(org: string, who: string, contact: string, tier: string, district = 'All Kerala', note = ''): string {
   const msg =
-    `SGOU Academic Partner Inquiry\n` +
+    `SGOU Scholar Partner Inquiry\n` +
     `Institution: ${org}\nCategory: ${tier}\nDistrict: ${district}\nContact: ${who} (${contact})` +
     (note ? `\nNote: ${note}` : '');
   return `https://wa.me/${PARTNER_WA_PHONE}?text=${encodeURIComponent(msg)}`;

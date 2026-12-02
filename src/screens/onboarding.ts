@@ -1,6 +1,6 @@
 import { escHtml, LEVEL_INFO } from '../data/client';
 import type { CatalogueIndex, Level } from '../types/catalogue';
-import { icon } from '../ui/icons';
+import { brandMarkSvg, icon } from '../ui/icons';
 
 export interface OnboardingState {
   step: 1 | 2 | 3;
@@ -15,7 +15,7 @@ export function renderOnboarding(index: CatalogueIndex, ob: OnboardingState): st
     const levels: Level[] = ['FYUG', 'UG', 'PG'];
     body = `
       <div class="ob-head-row">
-        <div class="logo">S</div>
+        <div class="logo">${brandMarkSvg()}</div>
         <span class="ob-step">Step 1 of 3</span>
       </div>
       <h1 class="ob-h1">Study material for SGOU students</h1>

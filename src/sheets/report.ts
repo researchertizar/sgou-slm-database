@@ -16,7 +16,7 @@ const REPORT_TYPES = [
 export function buildReportText(doc: Doc | null, issue: string, note: string): string {
   const kind = doc ? (doc.kind === 'book' ? 'Textbook' : 'Question paper') : '';
   return (
-    `SGOU Study report\nIssue: ${issue}` +
+    `SGOU Scholar report\nIssue: ${issue}` +
     (doc
       ? `\nSubject: ${doc.name} (${doc.code || 'N/A'})\nProgramme: ${doc.prog}\nFile: ${kind}${doc.sub && doc.kind !== 'book' ? ` - ${doc.sub}` : ''}\nLink: ${doc.url}`
       : '') +

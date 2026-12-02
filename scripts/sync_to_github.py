@@ -96,6 +96,7 @@ FORBIDDEN_ROOT_NAMES = {
     "icon.svg",
     "icon-192.png",
     "icon-512.png",
+    "icon-maskable-512.png",
     "style.css",
     "script.js",
     "sitemap-courses.xml",

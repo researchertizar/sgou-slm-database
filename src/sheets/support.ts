@@ -15,9 +15,9 @@ const SUPPORT_TIERS: [number, string, boolean?][] = [
 export function buildUpiUri(amount: number | null): string {
   const base = `upi://pay?pa=${UPI_ID}&pn=Ahayas`;
   if (amount != null && Number.isFinite(amount) && amount >= 1) {
-    return `${base}&am=${Math.round(amount)}&cu=INR&tn=${encodeURIComponent('SGOU Study support')}`;
+    return `${base}&am=${Math.round(amount)}&cu=INR&tn=${encodeURIComponent('SGOU Scholar support')}`;
   }
-  return `${base}&cu=INR&tn=${encodeURIComponent('SGOU Study support')}`;
+  return `${base}&cu=INR&tn=${encodeURIComponent('SGOU Scholar support')}`;
 }
 
 type QrInstance = {
@@ -88,7 +88,7 @@ export function openSupportSheet(
       <div class="modal-head">
         <div class="modal-head-l">
           <div class="modal-ico heart">${icon('heart', 's')}</div>
-          <div><h2>Support SGOU Academic</h2><p>${subtitle}</p></div>
+          <div><h2>Support SGOU Scholar</h2><p>${subtitle}</p></div>
         </div>
         <button class="circle-btn" id="supCloseBtn" aria-label="Close">${icon('x', 's')}</button>
       </div>
@@ -118,7 +118,7 @@ export function openSupportSheet(
           <span>Scan UPI QR</span>
           <div style="display:flex;gap:6px">
             <button class="circle-btn sm" id="shareQrBtn" type="button" aria-label="Share UPI QR" title="Share QR">${icon('share', 's')}</button>
-            <button class="circle-btn sm" id="saveQrBtn" type="button" aria-label="Save QR PNG" title="Save QR PNG">${icon('dl', 's')}</button>
+            <button class="circle-btn sm" id="saveQrBtn" type="button" aria-label="Save QR PNG" title="Save QR PNG">${icon('save', 's')}</button>
             <button class="circle-btn sm" id="copyUpiBtn" type="button" aria-label="Copy UPI ID" title="Copy UPI ID">${icon('copy', 's')}</button>
           </div>
         </div>
@@ -130,7 +130,7 @@ export function openSupportSheet(
         <a class="btn block" id="upiPayLink" href="${uri}">${icon('heart', 's')}<span id="upiPayLabel">${amount ? `Support \u20b9${amount}` : 'Open UPI App'}</span></a>
       </div>`;
 
-    const sh = openSheet(html, keep, 'Support SGOU Academic');
+    const sh = openSheet(html, keep, 'Support SGOU Scholar');
     const currentUri = () => buildUpiUri(amount);
 
     sh.querySelector('#supCloseBtn')?.addEventListener('click', () => closeSheet());
@@ -194,7 +194,7 @@ export function openSupportSheet(
       if (!blob) return showSnack('QR not ready yet');
       const file = new File([blob], 'sgou-upi-qr.png', { type: 'image/png' });
       if (navigator.canShare?.({ files: [file] })) {
-        await navigator.share({ title: 'Support SGOU Academic', files: [file] }).catch(() => {});
+        await navigator.share({ title: 'Support SGOU Scholar', files: [file] }).catch(() => {});
       } else {
         void copyToClipboard(UPI_ID, 'UPI ID copied');
       }

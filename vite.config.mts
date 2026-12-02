@@ -14,7 +14,8 @@ const STATIC_FILES = [
   'llms-full.txt',
   '4a8f9c1d2e3b4a5f60718293a4b5c6d7.txt',
   'js/config.js',
-  'js/qrcode.min.js'
+  'js/qrcode.min.js',
+  'js/theme-init.js'
 ];
 
 function readBuildVersion(rootDir: string): string {

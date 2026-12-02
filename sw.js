@@ -1,5 +1,5 @@
 // ============================================================================
-// SGOU Study — Progressive Web App Service Worker
+// SGOU Scholar — Progressive Web App Service Worker
 // Single source version injected at build time: __SGOU_APP_VERSION__
 // ============================================================================
 
@@ -13,9 +13,10 @@ const SHELL = Array.from(
     '/',
     '/index.html',
     '/manifest.json',
-    '/assets/icons/icon-192.png?v=20260904_10',
+    '/assets/icons/icon-192.png?v=20261202_02',
     '/js/config.js',
     '/js/qrcode.min.js',
+    '/js/theme-init.js',
     '/pdfjs/pdf.min.js',
     '/pdfjs/pdf.worker.min.js',
     '/data/manifest.json',

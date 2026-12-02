@@ -30,7 +30,7 @@ import { createStore } from './state/store';
 import { recordZeroSearch, trackEvent } from './telemetry/analytics';
 import type { CatalogueIndex, Doc, Level, WindowClass } from './types/catalogue';
 import { closeSheet, isSheetOpen, setDialogWindowClassGetter } from './ui/dialog';
-import { ICON_SPRITE, icon } from './ui/icons';
+import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
 import { applyTheme, computeWindowClass, renderNavItems, showSnack } from './ui/shell';
 
 declare const __APP_VERSION__: string;
@@ -43,7 +43,9 @@ interface DeferredPromptEvent extends Event {
 
 function bootstrap(): void {
   const store = createStore();
-  applyTheme(store.getTheme());
+  const initQ = new URLSearchParams(location.search);
+  const urlTheme = initQ.get('theme');
+  applyTheme(urlTheme === 'light' || urlTheme === 'dark' ? urlTheme : store.getTheme());
 
   let index: CatalogueIndex | null = null;
   let version = APP_VERSION;
@@ -77,8 +79,8 @@ function bootstrap(): void {
       <div class="main-col">
         <header class="desk-top">
           <a href="/" data-nav="/" class="brand">
-            <span class="brand-mark">S</span>
-            <span class="brand-title">SGOU Academic</span>
+            <span class="brand-mark">${brandMarkSvg()}</span>
+            <span class="brand-title">SGOU Scholar</span>
           </a>
           <nav class="desk-nav" id="deskNav" aria-label="Primary navigation"></nav>
           <div class="desk-search-wrap">
@@ -98,13 +100,13 @@ function bootstrap(): void {
 
         <header class="mob-top">
           <a href="/" data-nav="/" class="brand">
-            <span class="brand-mark">S</span>
-            <span class="brand-title">SGOU Academic</span>
+            <span class="brand-mark">${brandMarkSvg()}</span>
+            <span class="brand-title">SGOU Scholar</span>
           </a>
           <div class="mob-top-actions">
             <button class="circle-btn heart" data-act="support" aria-label="Support">${icon('heart', 's')}</button>
             <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>
-            <button class="circle-btn" data-nav="/me" aria-label="More and Settings">${icon('dots', 's')}</button>
+            <button class="circle-btn" data-nav="/me" aria-label="More and Settings">${icon('tune', 's')}</button>
           </div>
         </header>
 
@@ -118,9 +120,9 @@ function bootstrap(): void {
       <aside class="install-banner" id="installBanner" role="region" aria-label="Install App" hidden>
         <div class="install-inner">
           <div class="install-brand-pill">
-            <span class="install-app-icon"><img src="/assets/icons/icon-192.png?v=20260904_10" alt="SGOU" width="34" height="34"></span>
+            <span class="install-app-icon"><img src="/assets/icons/icon-192.png?v=20261202_02" alt="SGOU Scholar" width="34" height="34"></span>
             <span class="install-text-group">
-              <b class="install-title">SGOU Academic App</b>
+              <b class="install-title">SGOU Scholar App</b>
               <small class="install-subtitle">Offline study access</small>
             </span>
           </div>
@@ -177,7 +179,7 @@ function bootstrap(): void {
       <a href="/me" data-nav="/me" data-tab="me">More</a>`;
     navBottom.innerHTML = renderNavItems('home', false);
     navRail.innerHTML = `
-      <a href="/" data-nav="/" class="brand-mark" style="margin-bottom:8px">S</a>
+      <a href="/" data-nav="/" class="brand-mark" style="margin-bottom:8px" aria-label="SGOU Scholar Home">${brandMarkSvg()}</a>
       ${renderNavItems('home', true)}
       <div class="rail-spacer"></div>
       <button class="circle-btn" data-act="support" aria-label="Support" style="color:var(--sg-heart)">${icon('heart', 's')}</button>
@@ -230,7 +232,7 @@ function bootstrap(): void {
   window.addEventListener('appinstalled', () => {
     deferredInstall = null;
     installedRuntime = true;
-    showSnack('SGOU Academic installed');
+    showSnack('SGOU Scholar installed');
     render(true);
   });
 
@@ -249,7 +251,7 @@ function bootstrap(): void {
 
   const handleInstallAction = async () => {
     if (isAppInstalled()) {
-      showSnack('SGOU Academic is already installed on this device');
+      showSnack('SGOU Scholar is already installed on this device');
       return;
     }
     if (deferredInstall) {
@@ -260,7 +262,7 @@ function bootstrap(): void {
         const choice = await promptEvt.userChoice;
         if (choice?.outcome === 'accepted') {
           installedRuntime = true;
-          showSnack('Installing SGOU Academic...');
+          showSnack('Installing SGOU Scholar...');
         }
       } catch {
         openInstallHelpSheet();
@@ -397,9 +399,20 @@ function bootstrap(): void {
       case 'setup':
         el.innerHTML = renderOnboarding(index, obState);
         break;
-      case 'home':
-        el.innerHTML = renderHome({ index, store, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
+      case 'home': {
+        const ogMode = new URLSearchParams(location.search).get('og') === '1';
+        const ogProgIdx = index.byProgId.get('bca')?.index ?? index.byProgId.get('ba-english')?.index ?? 0;
+        const homeStore =
+          ogMode && store.getMine() === null
+            ? {
+                ...store,
+                getMine: () => ogProgIdx,
+                getStars: () => (store.getStars().length ? store.getStars() : [ogProgIdx])
+              }
+            : store;
+        el.innerHTML = renderHome({ index, store: homeStore, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
         break;
+      }
       case 'browse':
         el.innerHTML = renderBrowse(store, route.level ?? '');
         break;
@@ -485,7 +498,8 @@ function bootstrap(): void {
     appRoot.dataset.wsc = wsc;
     document.documentElement.dataset.wsc = wsc;
 
-    const needsSetup = store.getMine() === null && !store.get('skip', false);
+    const ogMode = new URLSearchParams(location.search).get('og') === '1';
+    const needsSetup = !ogMode && store.getMine() === null && !store.get('skip', false);
     const parsed = parseUrl(new URL(location.href), needsSetup);
     if (parsed.name === 'search' && parsed.assignmentRemovedNotice) {
       showSnack('Assignments were removed due to unreliable university updates.');

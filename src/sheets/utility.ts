@@ -56,14 +56,14 @@ export function openDocActionsSheet(params: {
         <div><h2>${escHtml(doc.name)}</h2><p>${escHtml(`${doc.code ? `${doc.code} \u00b7 ` : ''}${kindLabel}${doc.session ? ` \u00b7 ${doc.session}` : ''}`)}</p></div>
       </div>
       <div style="display:flex;align-items:center;gap:6px">
-        <button class="circle-btn sm" id="daShare" aria-label="Share document link" title="Share link">${icon('share', 's')}</button>
-        <button class="circle-btn sm" id="daCite" aria-label="Copy citation" title="Copy APA citation">${icon('quote', 's')}</button>
-        <a class="circle-btn sm" href="${escHtml(doc.url)}" target="_blank" rel="noopener" aria-label="Open original link" title="Original URL">${icon('web', 's')}</a>
+        <a class="circle-btn sm" href="${escHtml(doc.url)}" target="_blank" rel="noopener" aria-label="Open original link" title="Open original URL">${icon('web', 's')}</a>
         <button class="circle-btn" id="daClose" aria-label="Close">${icon('x', 's')}</button>
       </div>
     </div>
     <div style="display:grid;gap:8px">
-      <button class="prog-row" id="daDl"><span class="prog-mono">${icon('dl', 's')}</span><span class="prog-main"><span><b>${isDl ? 'Manage Offline Copy' : 'Download PDF'}</b><small>Save offline in Library</small></span></span></button>
+      <button class="prog-row" id="daDl"><span class="prog-mono">${icon(isDl ? 'ok' : 'dl', 's')}</span><span class="prog-main"><span><b>${isDl ? 'Manage Offline Copy' : 'Download PDF'}</b><small>Save offline in Library</small></span></span></button>
+      <button class="prog-row" id="daShare"><span class="prog-mono">${icon('share', 's')}</span><span class="prog-main"><span><b>Share Link</b><small>Copy or send document URL</small></span></span></button>
+      <button class="prog-row" id="daCite"><span class="prog-mono">${icon('quote', 's')}</span><span class="prog-main"><span><b>Copy Citation</b><small>APA reference format</small></span></span></button>
       <button class="prog-row" id="daReport"><span class="prog-mono" style="background:var(--sg-error-c);color:var(--sg-error)">${icon('flag', 's')}</span><span class="prog-main"><span><b>Report Problem</b><small>Wrong file or blank PDF</small></span></span></button>
     </div>`;
 

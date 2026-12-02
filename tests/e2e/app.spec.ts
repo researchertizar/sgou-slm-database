@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-test.describe('SGOU Study v2 Adaptive PWA', () => {
+test.describe('SGOU Scholar v2 Adaptive PWA', () => {
   test('Mobile (390px): 3-step onboarding -> home -> search -> subject -> dialog Esc & axe WCAG AA', async ({ page }) => {
     test.setTimeout(60000);
     await page.setViewportSize({ width: 390, height: 844 });

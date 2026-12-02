@@ -1,10 +1,10 @@
 @echo off
 setlocal
-title SGOU Academic v2 - Production Sync
+title SGOU Scholar v2 - Production Sync
 color 0A
 
 echo ================================================================
-echo  SGOU Academic v2 — 1-Click Production Sync
+echo  SGOU Scholar v2 — 1-Click Production Sync
 echo  Target: D:\Github\sgou-slm-database
 echo ================================================================
 echo.

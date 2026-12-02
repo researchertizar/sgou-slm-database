@@ -24,7 +24,7 @@ export function renderMe(index: CatalogueIndex, store: AppStore, version: string
 
   const installRow =
     installState === 'installed'
-      ? moreRow('ok', 'App Installed <span class="badge ok" style="margin-left:6px">Installed</span>', 'SGOU Academic is installed on this device', 'data-act="install"', 'background:var(--sg-ok-c);color:var(--sg-ok)')
+      ? moreRow('ok', 'App Installed <span class="badge ok" style="margin-left:6px">Installed</span>', 'SGOU Scholar is installed on this device', 'data-act="install"', 'background:var(--sg-ok-c);color:var(--sg-ok)')
       : installState === 'prompt'
         ? moreRow('phone', 'Install App', 'One-tap install for offline study', 'data-act="install"', 'background:var(--sg-primary-c);color:var(--sg-primary)')
         : moreRow('phone', 'Install App', 'Add to home screen for offline use', 'data-act="install"');
@@ -50,7 +50,7 @@ export function renderMe(index: CatalogueIndex, store: AppStore, version: string
 
       <div class="me-group-title">Community</div>
       <div class="card-grid">
-        ${moreRow('heart', 'Support SGOU Academic', 'Voluntary UPI contribution &amp; Study Pass', 'data-act="support"', 'background:var(--sg-heart-c);color:var(--sg-heart)')}
+        ${moreRow('heart', 'Support SGOU Scholar', 'Voluntary UPI contribution &amp; Study Pass', 'data-act="support"', 'background:var(--sg-heart-c);color:var(--sg-heart)')}
         ${moreRow('org', 'Partner With Us', 'Colleges, tuitions &amp; institutional placements', 'data-act="partner"')}
         ${moreRow('flag', 'Report a Problem', 'Flag broken, missing, or mismatched PDFs', 'data-act="helpr"', 'background:var(--sg-error-c);color:var(--sg-error)')}
       </div>

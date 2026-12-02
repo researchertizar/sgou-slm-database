@@ -1,4 +1,4 @@
-/* SGOU Academic v2 — Design Tokens (Forest Emerald + Alabaster Surface)
+/* SGOU Scholar v2 — Design Tokens (Forest Emerald + Alabaster Surface)
    Verified >= 4.5:1 contrast across Light and Dark modes. */
 :root {
   color-scheme: light;
@@ -14,7 +14,7 @@
   /* text */
   --sg-ink: #16211C;
   --sg-ink-2: #415048;
-  --sg-ink-3: #63736A;
+  --sg-ink-3: #586960;
 
   /* brand */
   --sg-primary: #0A6B56;
@@ -39,6 +39,7 @@
   --sg-ok-c: #D1FAE5;
   --sg-line: #E2E9E4;
   --sg-line-strong: #CDD8D0;
+  --sg-line-control: #778B7F;
 
   /* glass */
   --sg-glass: rgb(246 248 245 / 0.88);
@@ -65,12 +66,53 @@
   --sg-t-label: 0.8125rem;
   --sg-t-caption: 0.75rem;
 
-  /* spacing & radii */
+  /* Layer 1: Primitive Spacing Scale (4px / 8px Grid) */
+  --sg-sp-1: 4px;
+  --sg-sp-2: 8px;
+  --sg-sp-3: 12px;
+  --sg-sp-4: 16px;
+  --sg-sp-5: 20px;
+  --sg-sp-6: 24px;
+  --sg-sp-7: 28px;
+  --sg-sp-8: 32px;
+  --sg-sp-10: 40px;
+  --sg-sp-12: 48px;
+
+  /* Layer 2: Semantic Hierarchy Rhythm (Compact defaults; stepped up via [data-wsc]) */
+  --sg-gutter: var(--sg-sp-4);
+  --sg-pad-row: 11px 14px;
+  --sg-pad-tile: 12px 14px;
+  --sg-pad-card: var(--sg-sp-4);
+  --sg-pad-hero: 22px 20px;
+  --sg-gap-meta: 6px;
+  --sg-gap-list: var(--sg-sp-2);
+  --sg-gap-grid: var(--sg-sp-3);
+  --sg-sec-before: var(--sg-sp-6);
+  --sg-sec-after: var(--sg-sp-3);
+
+  /* Consolidated 4-Step Radius Scale (+ full pill) */
   --sg-r-sm: 10px;
   --sg-r-md: 14px;
-  --sg-r-lg: 18px;
-  --sg-r-xl: 22px;
+  --sg-r-lg: 20px;
+  --sg-r-xl: 24px;
   --sg-r-full: 999px;
+
+  /* Tactile Motion Timing & Easing */
+  --sg-dur-press: 95ms;
+  --sg-dur-hover: 160ms;
+  --sg-dur-card: 200ms;
+  --sg-dur-surface: 260ms;
+  --sg-ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --sg-ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Z-Index Depth Layers */
+  --sg-z-header: 20;
+  --sg-z-install: 25;
+  --sg-z-reader: 30;
+  --sg-z-selpill: 35;
+  --sg-z-float: 45;
+  --sg-z-modal: 50;
+  --sg-z-snack: 70;
 
   /* shadows */
   --sg-e1: 0 1px 2px rgb(17 36 26 / 0.04);
@@ -87,6 +129,26 @@
   --sg-safe-b: env(safe-area-inset-bottom, 0px);
   --sg-safe-l: env(safe-area-inset-left, 0px);
   --sg-safe-r: env(safe-area-inset-right, 0px);
+}
+
+[data-wsc="medium"] {
+  --sg-gutter: var(--sg-sp-5);
+  --sg-pad-card: var(--sg-sp-5);
+  --sg-pad-hero: 24px;
+  --sg-gap-list: 10px;
+  --sg-gap-grid: var(--sg-sp-4);
+  --sg-sec-before: var(--sg-sp-7);
+}
+
+[data-wsc="expanded"] {
+  --sg-gutter: var(--sg-sp-7);
+  --sg-pad-row: 12px 16px;
+  --sg-pad-tile: 14px 16px;
+  --sg-pad-card: var(--sg-sp-5);
+  --sg-pad-hero: 28px;
+  --sg-gap-list: 10px;
+  --sg-gap-grid: var(--sg-sp-5);
+  --sg-sec-before: var(--sg-sp-8);
 }
 
 @media (pointer: fine) {
@@ -127,6 +189,7 @@
     --sg-ok-c: #12392B;
     --sg-line: #283A31;
     --sg-line-strong: #395044;
+    --sg-line-control: #647C70;
     --sg-glass: rgb(10 16 14 / 0.88);
     --sg-glass-nav: rgb(19 29 25 / 0.94);
     --sg-e1: 0 1px 3px rgb(0 0 0 / 0.34);
@@ -166,6 +229,7 @@
   --sg-ok-c: #12392B;
   --sg-line: #283A31;
   --sg-line-strong: #395044;
+  --sg-line-control: #647C70;
   --sg-glass: rgb(10 16 14 / 0.88);
   --sg-glass-nav: rgb(19 29 25 / 0.94);
   --sg-e1: 0 1px 3px rgb(0 0 0 / 0.34);

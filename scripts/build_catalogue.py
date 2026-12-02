@@ -235,7 +235,7 @@ def build_catalogue(repo_root: str, write_output: bool = True, version: str | No
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Build SGOU Study unified catalogue JSON.")
+    parser = argparse.ArgumentParser(description="Build SGOU Scholar unified catalogue JSON.")
     parser.add_argument("--verify", action="store_true", help="Validate without writing files.")
     parser.add_argument("--version", default=None, help="Explicit version string for manifest.json.")
     args = parser.parse_args()

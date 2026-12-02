@@ -43,7 +43,7 @@ def generate_sitemaps():
                              attrib={"xmlns:image": "http://www.google.com/schemas/sitemap-image/1.1"})
 
     main_urls = [
-        {"loc": f"{BASE_URL}/", "priority": "1.0", "changefreq": "daily", "title": "SGOU Study — Textbooks & Question Papers"},
+        {"loc": f"{BASE_URL}/", "priority": "1.0", "changefreq": "daily", "title": "SGOU Scholar — Textbooks & Question Papers"},
         {"loc": f"{BASE_URL}/browse", "priority": "0.95", "changefreq": "weekly", "title": "Browse SGOU Programmes"},
         {"loc": f"{BASE_URL}/search/book", "priority": "0.9", "changefreq": "daily", "title": "SGOU Self-Learning Material (SLM) Textbooks"},
         {"loc": f"{BASE_URL}/search/paper", "priority": "0.9", "changefreq": "daily", "title": "SGOU Previous Year Exam Question Papers (PYQ)"},

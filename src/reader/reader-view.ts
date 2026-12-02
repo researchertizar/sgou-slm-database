@@ -77,7 +77,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
           <button class="zc tap" id="rZoomChip" aria-label="Toggle fit width">100%</button>
           <button class="ib" id="rZoomIn" aria-label="Zoom in">${icon('plus')}</button>
         </span>
-        <button class="ib" id="rComfort" aria-label="Reading colours">${icon('aa')}</button>
+        <button class="ib" id="rComfort" aria-label="Reading colours">${icon('palette')}</button>
         <button class="ai" id="rAiBtn" aria-label="Study Companion AI">${icon('spark')}<span class="ai-lbl">Ask AI</span></button>
       </div>
       <button class="exitfs" id="rExitFs" hidden>Exit full screen</button>
