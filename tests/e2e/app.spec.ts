@@ -234,4 +234,15 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await page.keyboard.press('Escape');
     await expect(dlg).toHaveCount(0);
   });
+
+  test('Legacy /view?code=... route resolves to subject and preserves v1 user state', async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem('sgou-theme-v2', 'dark');
+      localStorage.setItem('sgou-pinned-progs', JSON.stringify(['B.A. Arabic']));
+    });
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/view?code=B21EG01LC');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(page.getByRole('heading', { name: /Reading and Writing English/i })).toBeVisible();
+  });
 });

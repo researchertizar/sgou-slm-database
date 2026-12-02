@@ -1492,7 +1492,9 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
     reqUrl.pathname === '/view' || reqUrl.pathname.startsWith('/view/') ||
     reqUrl.pathname === '/course' || reqUrl.pathname.startsWith('/course/') ||
     reqUrl.pathname === '/programme' || reqUrl.pathname.startsWith('/programme/') ||
+    reqUrl.pathname === '/view.html' || reqUrl.pathname === '/reader.html' ||
     reqUrl.pathname === '/reader' || reqUrl.pathname.startsWith('/reader/') ||
+    reqUrl.pathname === '/programme' || reqUrl.pathname.startsWith('/programme/') ||
     reqUrl.pathname === '/browse' || reqUrl.pathname === '/search' || reqUrl.pathname.startsWith('/search/') ||
     reqUrl.pathname === '/library' || reqUrl.pathname === '/me' || reqUrl.pathname.startsWith('/me/') ||
     reqUrl.pathname === '/setup'

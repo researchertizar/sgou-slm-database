@@ -27,6 +27,7 @@ import {
   openUpdatesSheet
 } from './sheets/utility';
 import { createPwaUpdateController } from './pwa/updates';
+import { migrateLegacyV1State } from './state/migration';
 import { createStore } from './state/store';
 import { recordZeroSearch, trackEvent } from './telemetry/analytics';
 import type { CatalogueIndex, Doc, Level, WindowClass } from './types/catalogue';
@@ -551,38 +552,49 @@ function bootstrap(): void {
 
     if (parsed.name === 'reader') {
       if (parsed.spec) {
-        openDocReader(parsed.spec);
+        openDocReader(parsed.spec, parsed.page);
       } else if (parsed.url) {
-        const adHoc: Doc = {
-          spec: 'adhoc',
-          kind: 'book',
-          title: parsed.title || 'Document',
-          sub: 'SGOU Document',
-          session: '',
-          url: parsed.url,
-          bad: '',
-          code: '',
-          name: parsed.title || 'Document',
-          prog: 'SGOU',
-          lv: 'UG',
-          sem: 1,
-          fname: parsed.title || 'SGOU Document'
-        };
-        activeReader?.close();
-        activeReader = launchReader({
-          docs: [adHoc],
-          index: 0,
-          initialPage: 1,
-          store,
-          isDesktop: () => wsc === 'expanded',
-          onMoreActions: () => openDocActionsSheet({ store, doc: adHoc, onDownload: () => {}, onReport: () => openReportSheet(store, adHoc) }),
-          onReportDoc: () => openReportSheet(store, adHoc),
-          onOpenAi: (d, pg, sel, pt, dockEl) => openAiCompanion({ store, doc: d, page: pg, selectedText: sel, pageText: pt, dockEl, onUnlockSupport: () => openSupportSheet(store, 25, trackEvent, 'ai') }),
-          onClose: () => {
-            activeReader = null;
-            navigate({ name: 'home' }, true);
+        let matched: Doc | undefined;
+        if (index) {
+          for (const s of index.subjects) {
+            matched = index.docsOf(s).find((d) => d.url === parsed.url);
+            if (matched) break;
           }
-        });
+        }
+        if (matched) {
+          openDocReader(matched.spec, parsed.page);
+        } else {
+          const adHoc: Doc = {
+            spec: 'adhoc',
+            kind: 'book',
+            title: parsed.title || 'Document',
+            sub: 'SGOU Document',
+            session: '',
+            url: parsed.url,
+            bad: '',
+            code: '',
+            name: parsed.title || 'Document',
+            prog: 'SGOU',
+            lv: 'UG',
+            sem: 1,
+            fname: parsed.title || 'SGOU Document'
+          };
+          activeReader?.close();
+          activeReader = launchReader({
+            docs: [adHoc],
+            index: 0,
+            initialPage: parsed.page ?? 1,
+            store,
+            isDesktop: () => wsc === 'expanded',
+            onMoreActions: () => openDocActionsSheet({ store, doc: adHoc, onDownload: () => {}, onReport: () => openReportSheet(store, adHoc) }),
+            onReportDoc: () => openReportSheet(store, adHoc),
+            onOpenAi: (d, pg, sel, pt, dockEl) => openAiCompanion({ store, doc: d, page: pg, selectedText: sel, pageText: pt, dockEl, onUnlockSupport: () => openSupportSheet(store, 25, trackEvent, 'ai') }),
+            onClose: () => {
+              activeReader = null;
+              navigate({ name: 'home' }, true);
+            }
+          });
+        }
       }
     }
   };
@@ -926,6 +938,10 @@ function bootstrap(): void {
     .then(({ index: loaded, manifest }) => {
       index = loaded;
       if (manifest?.version) version = manifest.version;
+      migrateLegacyV1State(store, loaded);
+      if (urlTheme !== 'light' && urlTheme !== 'dark') {
+        applyTheme(store.getTheme());
+      }
       const mine = store.getMine();
       if (mine != null && !loaded.programmes[mine]) store.setMine(null);
       render(true);

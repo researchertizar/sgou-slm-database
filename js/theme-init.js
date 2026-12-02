@@ -10,7 +10,7 @@
       return;
     }
     var raw = localStorage.getItem('sgou-st-theme');
-    var theme = raw ? JSON.parse(raw) : 'system';
+    var theme = raw ? JSON.parse(raw) : (localStorage.getItem('sgou-theme-v2') || 'system');
     if (theme === 'light' || theme === 'dark') {
       document.documentElement.setAttribute('data-theme', theme);
     }
