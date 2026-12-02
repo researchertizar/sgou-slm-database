@@ -3,8 +3,8 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/dashboard", "destination": "/admin/dashboard.html" },
-    { "source": "/admin", "destination": "/admin/dashboard.html" },
+    { "source": "/dashboard", "destination": "/admin/dashboard" },
+    { "source": "/admin", "destination": "/admin/dashboard" },
     { "source": "/sgou_slm_data.json", "destination": "/data/sgou_slm_data.json" },
     { "source": "/sgou_questions_cleaned.json", "destination": "/data/sgou_questions_cleaned.json" },
     { "source": "/pyq_overrides.json", "destination": "/data/pyq_overrides.json" },
@@ -18,10 +18,10 @@
     { "source": "/icon-192.png", "destination": "/assets/icons/icon-192.png" },
     { "source": "/icon-512.png", "destination": "/assets/icons/icon-512.png" },
     { "source": "/icon-maskable-512.png", "destination": "/assets/icons/icon-maskable-512.png" },
-    { "source": "/view.html", "destination": "/index.html" },
-    { "source": "/reader.html", "destination": "/index.html" },
+    { "source": "/view.html", "destination": "/" },
+    { "source": "/reader.html", "destination": "/" },
     { "source": "/api/:path*", "destination": "https://sgou-pdf-proxy.researcher-tizar.workers.dev/api/:path*" },
-    { "source": "/((?!admin|dashboard|api|data|assets|pdfjs|sitemaps|.*\\.).*)", "destination": "/index.html" }
+    { "source": "/((?!admin|dashboard|api|data|assets|pdfjs|sitemaps|.*\\.).*)", "destination": "/" }
   ],
   "headers": [
     {
