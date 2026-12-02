@@ -36,8 +36,11 @@ function wireDrag(dlg: HTMLDialogElement): void {
   const sheetEl = dlg.querySelector('.sheet') as HTMLElement | null;
   if (!sheetEl) return;
 
+  let startX = 0;
   let startY = 0;
-  let dragging = false;
+  let tracking = false;
+  let engaged = false;
+  let startedOnGrab = false;
   let pointerId: number | null = null;
   const pts: [number, number][] = [];
 
@@ -50,26 +53,39 @@ function wireDrag(dlg: HTMLDialogElement): void {
     if (currentGetWsc() !== 'compact') return;
     const target = e.target as HTMLElement | null;
     if (!target || !target.closest('[data-grab], .sheet')) return;
-    if (target.closest('input, textarea, select, button, a, label')) return;
-    if (sheetEl.scrollTop > 0 && !target.closest('[data-grab]')) return;
+    if (target.closest('input, textarea, select, button, a, label, summary, [role="button"], [role="radio"]')) return;
+    startedOnGrab = Boolean(target.closest('[data-grab]'));
+    if (sheetEl.scrollTop > 0 && !startedOnGrab) return;
 
-    dragging = true;
+    tracking = true;
+    engaged = false;
     pointerId = e.pointerId;
+    startX = e.clientX;
     startY = e.clientY;
     pts.length = 0;
     pts.push([e.timeStamp, e.clientY]);
-    sheetEl.classList.add('dragging');
   });
 
   dlg.addEventListener('pointermove', (e) => {
-    if (!dragging || e.pointerId !== pointerId) return;
+    if (!tracking || e.pointerId !== pointerId) return;
+    const dx = e.clientX - startX;
     const dy = e.clientY - startY;
-    if (Math.abs(dy) < 4 && !sheetEl.style.transform) return;
-    try {
-      sheetEl.setPointerCapture(e.pointerId);
-    } catch {
-      // ignore
+
+    if (!engaged) {
+      if (dy <= 8 || dy <= Math.abs(dx)) return;
+      if (sheetEl.scrollTop > 0 && !startedOnGrab) {
+        tracking = false;
+        return;
+      }
+      engaged = true;
+      sheetEl.classList.add('dragging');
+      try {
+        sheetEl.setPointerCapture(e.pointerId);
+      } catch {
+        // ignore
+      }
     }
+
     pts.push([e.timeStamp, e.clientY]);
     if (pts.length > 6) pts.shift();
     sheetEl.style.transform = `translateY(${dy > 0 ? dy : rubberBand(dy)}px)`;
@@ -78,25 +94,29 @@ function wireDrag(dlg: HTMLDialogElement): void {
   });
 
   const endDrag = (e: PointerEvent) => {
-    if (!dragging || e.pointerId !== pointerId) return;
-    dragging = false;
+    if (!tracking || e.pointerId !== pointerId) return;
+    tracking = false;
+    pointerId = null;
+    if (!engaged) return;
+    engaged = false;
     sheetEl.classList.remove('dragging');
     const match = sheetEl.style.transform.match(/translateY\(([-\d.]+)px\)/);
     const curY = match ? Number(match[1]) : 0;
     const first = pts[0];
     const last = pts[pts.length - 1];
-    const velocity = first && last && last[0] > first[0] ? ((last[1] - first[1]) / (last[0] - first[0])) * 1000 : 0;
+    const dt = first && last ? last[0] - first[0] : 0;
+    const velocity = dt >= 16 ? ((last![1] - first![1]) / dt) * 1000 : 0;
     const projected = curY + velocity * 0.25;
     const h = sheetEl.offsetHeight || 400;
     const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-    if (projected > h * 0.42 && typeof sheetEl.animate === 'function') {
+    if (curY > 48 && projected > h * 0.42 && typeof sheetEl.animate === 'function') {
       const anim = sheetEl.animate(
         [{ transform: `translateY(${curY}px)` }, { transform: `translateY(${h}px)` }],
         { duration: reduced ? 1 : 200, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)', fill: 'forwards' }
       );
       anim.onfinish = () => closeSheet();
-    } else if (projected > h * 0.42) {
+    } else if (curY > 48 && projected > h * 0.42) {
       closeSheet();
     } else {
       sheetEl.style.transform = '';
@@ -104,7 +124,7 @@ function wireDrag(dlg: HTMLDialogElement): void {
       if (curY && !reduced && typeof sheetEl.animate === 'function') {
         sheetEl.animate(
           [{ transform: `translateY(${curY}px)` }, { transform: 'translateY(0)' }],
-          { duration: 320, easing: 'cubic-bezier(0.2, 0.9, 0.3, 1.15)' }
+          { duration: 260, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' }
         );
       }
     }
@@ -119,6 +139,7 @@ export function openSheet(html: string, keepExisting = false, label = 'Panel'): 
   const existing = document.getElementById('sgDialog') as HTMLDialogElement | null;
   if (existing && keepExisting) {
     const inner = existing.querySelector('.sheet') as HTMLElement;
+    inner.classList.remove('entering');
     inner.innerHTML = `<div class="grab" data-grab></div>${html}`;
     return inner;
   }
@@ -130,7 +151,11 @@ export function openSheet(html: string, keepExisting = false, label = 'Panel'): 
   dlg.id = 'sgDialog';
   dlg.className = 'scrim';
   dlg.setAttribute('aria-label', label);
-  dlg.innerHTML = `<div class="sheet"><div class="grab" data-grab></div>${html}</div>`;
+  dlg.innerHTML = `<div class="sheet entering"><div class="grab" data-grab></div>${html}</div>`;
+  const sheetEl = dlg.querySelector('.sheet') as HTMLElement;
+  const finishEnter = () => sheetEl.classList.remove('entering');
+  sheetEl.addEventListener('animationend', finishEnter, { once: true });
+  window.setTimeout(finishEnter, 320);
 
   // Safari fallback: closedby is not supported in all WebKit releases
   dlg.addEventListener('click', (e) => {

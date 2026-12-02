@@ -245,4 +245,26 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await expect(page.getByRole('heading', { name: /Reading and Writing English/i })).toBeVisible();
   });
+
+  test('Mobile sheet stays stable on press/click and bottom navbar remains visible in viewport after reload', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/me');
+    await page.reload();
+    const nav = page.locator('#navBottom');
+    await expect(nav).toBeVisible();
+    const navBox = await nav.boundingBox();
+    expect(navBox).not.toBeNull();
+    expect((navBox?.y ?? 0) + (navBox?.height ?? 0)).toBeLessThanOrEqual(845);
+
+    await page.locator('.prog-row[data-act="support"]').click();
+    const sheet = page.locator('#sgDialog .sheet');
+    await expect(sheet).toBeVisible();
+    await page.waitForTimeout(340);
+    await sheet.locator('.qr-card').click();
+    await expect(sheet).not.toHaveClass(/entering/);
+    await expect(sheet).not.toHaveClass(/dragging/);
+    expect(await sheet.evaluate((el) => getComputedStyle(el).opacity)).toBe('1');
+    await page.keyboard.press('Escape');
+    await expect(page.locator('#sgDialog')).toHaveCount(0);
+  });
 });
