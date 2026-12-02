@@ -6,22 +6,29 @@
 const APP_VERSION = '__SGOU_APP_VERSION__';
 const CACHE = `sgou-shell-${APP_VERSION}`;
 const OFFLINE_DOCS = 'sgou-offline-docs';
+const BUILD_ASSETS = __SGOU_BUILD_ASSETS__;
 
-const SHELL = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/assets/icons/icon-192.png?v=20260904_10',
-  '/js/config.js',
-  '/js/qrcode.min.js',
-  '/pdfjs/pdf.min.js',
-  '/pdfjs/pdf.worker.min.js',
-  '/data/manifest.json'
-];
+const SHELL = Array.from(
+  new Set([
+    '/',
+    '/index.html',
+    '/manifest.json',
+    '/assets/icons/icon-192.png?v=20260904_10',
+    '/js/config.js',
+    '/js/qrcode.min.js',
+    '/pdfjs/pdf.min.js',
+    '/pdfjs/pdf.worker.min.js',
+    '/data/manifest.json',
+    ...BUILD_ASSETS
+  ])
+);
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting())
+    caches
+      .open(CACHE)
+      .then((cache) => Promise.all(SHELL.map((assetUrl) => cache.add(assetUrl).catch(() => undefined))))
+      .then(() => self.skipWaiting())
   );
 });
 
@@ -60,14 +67,19 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       caches.open(OFFLINE_DOCS).then(async (cache) => {
         const hit = await cache.match(req.url);
-        return hit || fetch(req);
+        if (hit) return hit;
+        try {
+          return await fetch(req);
+        } catch {
+          return new Response('Offline', { status: 503, statusText: 'Offline' });
+        }
       })
     );
     return;
   }
 
-  // Always check network first for manifest.json
-  if (url.pathname === '/manifest.json') {
+  // Always check network first for manifest.json (root or Vite-hashed)
+  if (url.pathname === '/manifest.json' || (url.pathname.startsWith('/assets/manifest-') && url.pathname.endsWith('.json'))) {
     event.respondWith(
       fetch(req, { cache: 'no-cache' }).catch(async () => (await caches.match(req)) || new Response('Offline', { status: 503 }))
     );
@@ -104,20 +116,22 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-first for static app shell & assets
+  // Cache-first for static app shell & assets with safe offline fallback
   if (url.origin === self.location.origin) {
     event.respondWith(
-      caches.match(req).then(
-        (cached) =>
-          cached ||
-          fetch(req).then((resp) => {
-            if (resp.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/pdfjs/'))) {
-              const copy = resp.clone();
-              void caches.open(CACHE).then((c) => c.put(req, copy));
-            }
-            return resp;
-          })
-      )
+      caches.match(req).then(async (cached) => {
+        if (cached) return cached;
+        try {
+          const resp = await fetch(req);
+          if (resp.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/pdfjs/'))) {
+            const copy = resp.clone();
+            void caches.open(CACHE).then((c) => c.put(req, copy));
+          }
+          return resp;
+        } catch {
+          return new Response('Offline', { status: 503, statusText: 'Offline' });
+        }
+      })
     );
   }
 });

@@ -6,6 +6,7 @@ import { renderSubject } from '../../src/screens/subject';
 import { renderSearch } from '../../src/screens/search';
 import { renderProgramme } from '../../src/screens/browse';
 import { renderMe } from '../../src/screens/me';
+import { RAIL_NAV_ITEMS } from '../../src/ui/shell';
 import type { RawProgramme } from '../../src/types/catalogue';
 
 const FIXTURE: RawProgramme[] = [
@@ -39,9 +40,15 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('M.A. English');
     expect(html).toContain('Chaucer to the Elizabethan Age');
     expect(html).toContain('/course/M21EG01DC?prog=ma-english');
-    expect(html).toContain('1 programmes \u00b7 2 textbooks &amp; 3 question papers.');
+    expect(html).toContain('2 subjects \u00b7 2 semesters \u00b7 Official SLM &amp; PYQs.');
+    expect(html).toContain('mob-hide-pinned');
     expect(html).not.toContain('No PYQs');
     expect(html.toLowerCase()).not.toContain('assignment');
+  });
+
+  it('Tablet navigation rail uses Programmes label consistently', () => {
+    const browseItem = RAIL_NAV_ITEMS.find(([id]) => id === 'browse');
+    expect(browseItem?.[2]).toBe('Programmes');
   });
 
   it('Subject screen groups papers newest-first, flags mismatches, and omits assignments', () => {

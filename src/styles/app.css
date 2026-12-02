@@ -115,6 +115,7 @@ p, .sub, .s { text-wrap: pretty; }
 
 .desk-only { display: none !important; }
 #appRoot[data-wsc="expanded"] .desk-only { display: flex !important; }
+#appRoot[data-wsc="compact"] .mob-hide-pinned { display: none; }
 
 .brand { display: flex; align-items: center; gap: 10px; flex: none; }
 .brand-mark {
@@ -1069,6 +1070,17 @@ label.lb { display: flex; justify-content: space-between; font-size: 12px; font-
   display: flex; align-items: center; gap: 11px; padding: 11px 13px; margin-top: 10px;
   border-radius: 11px; background: var(--sg-surface-2); border: 1px solid var(--sg-line);
 }
+.dl-opts {
+  margin-top: 12px; padding: 9px 12px;
+  border-radius: 11px; border: 1px solid var(--sg-line); background: var(--sg-hover);
+}
+.dl-opts summary {
+  cursor: pointer; list-style: none; font-size: 12.5px; font-weight: 700; color: var(--sg-primary);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.dl-opts summary::after { content: "\25BC"; font-size: 10px; opacity: 0.7; transition: transform 150ms; }
+.dl-opts[open] summary::after { transform: rotate(180deg); }
+.dl-opts summary::-webkit-details-marker { display: none; }
 .modal-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--sg-line); }
 
 /* Floating Download Progress Card */

@@ -1,7 +1,9 @@
-# Ignore backend compute functions — Vercel builds 100% pure static frontend
+# Ignore backend compute functions and local docs — Vercel builds 100% pure static frontend
 api/
 cloudflare-worker/
+docs/
 scratch/
 tests/
+test-results/
 *.cmd
 sync_to_github.*

@@ -29,7 +29,7 @@ export function renderHome({ index, store }: HomeRenderParams): string {
       <div class="feature-banner">
         <div class="feature-eyebrow">${LEVEL_INFO[prog.l].full}</div>
         <h1 class="feature-title">${escHtml(prog.s)}</h1>
-        <p class="feature-sub">${c.programmes} programmes \u00b7 ${c.books.toLocaleString()} textbooks &amp; ${c.papers.toLocaleString()} question papers.</p>
+        <p class="feature-sub">${prog.courses.length} subjects \u00b7 ${prog.semNums.length} semesters \u00b7 Official SLM &amp; PYQs.</p>
         <div class="feature-actions">
           <button class="btn-white" data-nav="/programme/${encodeURIComponent(prog.id)}">Open Programme \u2192</button>
           <button class="btn-glass" data-act="switch">Switch</button>
@@ -97,12 +97,14 @@ export function renderHome({ index, store }: HomeRenderParams): string {
   }
 
   const progsPreview = `
-    <div class="sec-head">
-      <h2>Programmes</h2>
-      <button class="text-link" data-nav="/browse">View all</button>
-    </div>
-    <div class="card-grid">
-      ${index.programmes.slice(0, 4).map((p) => programmeRow(p, store)).join('')}
+    <div class="${prog ? 'mob-hide-pinned' : ''}">
+      <div class="sec-head">
+        <h2>Programmes</h2>
+        <button class="text-link" data-nav="/browse">View all</button>
+      </div>
+      <div class="card-grid">
+        ${index.programmes.slice(0, 4).map((p) => programmeRow(p, store)).join('')}
+      </div>
     </div>`;
 
   return `

@@ -182,4 +182,29 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     await page.evaluate(() => window.dispatchEvent(new Event('online')));
     await expect(page.locator('#offbar')).toBeHidden();
   });
+
+  test('Service Worker precaches bundle and serves offline reload with zero sw.js errors', async ({ context, page }) => {
+    const swErrors: string[] = [];
+    page.on('pageerror', (err) => swErrors.push(err.message));
+    page.on('console', (msg) => {
+      if (msg.type() === 'error' && msg.text().includes('sw.js')) swErrors.push(msg.text());
+    });
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/browse');
+    await page.waitForFunction(async () => {
+      if (!('serviceWorker' in navigator)) return false;
+      const reg = await navigator.serviceWorker.ready;
+      return Boolean(reg.active);
+    });
+
+    // Reload once under SW control so all shell + built assets populate cache
+    await page.reload();
+    await expect(page.locator('#navBottom')).toBeVisible();
+
+    await context.setOffline(true);
+    await page.reload();
+    await expect(page.getByRole('heading', { name: 'Programmes' })).toBeVisible();
+    expect(swErrors).toEqual([]);
+  });
 });

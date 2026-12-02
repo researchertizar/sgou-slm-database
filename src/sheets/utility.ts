@@ -134,31 +134,34 @@ export function openDownloadSheet(params: {
     `<div class="modal-head">
        <div class="modal-head-l">
          <div class="modal-ico">${icon('dl', 's')}</div>
-         <div><h2>Download Course Material</h2><p>Customized naming &amp; destination</p></div>
+         <div><h2>Download PDF</h2><p>Save offline in Library \u00b7 Also exports a copy</p></div>
        </div>
        <button class="circle-btn" id="dlModalClose" aria-label="Close">${icon('x', 's')}</button>
      </div>
      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
        <span class="badge soft mono">${escHtml(doc.code || doc.lv)}</span>
        <span class="badge ${doc.kind === 'book' ? 'slm' : 'pyq'}">${doc.kind === 'book' ? 'SLM' : 'PYQ'}</span>
-       <span style="font-size:13px;font-weight:700">${escHtml(doc.name)}</span>
+       <span style="font-size:13.5px;font-weight:700">${escHtml(doc.name)}</span>
      </div>
-     <label class="lb" for="fn">File Name <span>Editable before saving</span></label>
-     <div class="fname-wrap">
-       <input id="fn" value="${escHtml(doc.fname)}" maxlength="120" autocomplete="off">
-       <span class="fname-ext">.pdf</span>
-     </div>
-     <div class="dest-banner">
-       <div class="modal-ico">${icon('dl', 's')}</div>
-       <div style="flex:1;min-width:0">
-         <b style="display:block;font-size:12.5px">Destination</b>
-         <small class="sub">Offline App Storage + Device Downloads</small>
+     <details class="dl-opts">
+       <summary>Rename file or choose folder</summary>
+       <label class="lb" for="fn">File Name <span>Editable before saving</span></label>
+       <div class="fname-wrap">
+         <input id="fn" value="${escHtml(doc.fname)}" maxlength="120" autocomplete="off">
+         <span class="fname-ext">.pdf</span>
        </div>
-       <button class="text-link" id="dlWhere">Help</button>
-     </div>
+       <div class="dest-banner">
+         <div class="modal-ico">${icon('dl', 's')}</div>
+         <div style="flex:1;min-width:0">
+           <b style="display:block;font-size:12.5px">Destination</b>
+           <small class="sub">Offline App Storage + Device Downloads</small>
+         </div>
+         <button class="text-link" id="dlWhere">Help</button>
+       </div>
+     </details>
      <div class="modal-foot">
        <button class="btn out" id="dlFolderBtn">Choose Folder</button>
-       <button class="btn" id="dlGo">${icon('dl', 's')}Download PDF</button>
+       <button class="btn" id="dlGo" style="flex:1">${icon('dl', 's')}Download PDF</button>
      </div>`,
     false,
     'Download Course Material'
@@ -353,17 +356,16 @@ export function openSwitchProgrammeSheet(params: {
   index: CatalogueIndex;
   store: AppStore;
   onSelectMine: (pi: number) => void;
-  onSetup: () => void;
   onBrowse: () => void;
 }): void {
-  const { index, store, onSelectMine, onSetup, onBrowse } = params;
+  const { index, store, onSelectMine, onBrowse } = params;
   const mine = store.getMine();
   const list = store.getStars().slice();
   if (mine != null && !list.includes(mine)) list.unshift(mine);
 
   const sh = openSheet(
     `<div class="modal-head">
-       <div class="modal-head-l"><div><h2>Pinned Programme</h2><p>Pick what Home highlights first</p></div></div>
+       <div class="modal-head-l"><div><h2>Switch Programme</h2><p>Quick switch between starred programmes</p></div></div>
        <button class="circle-btn" id="swClose" aria-label="Close">${icon('x', 's')}</button>
      </div>
      <div role="radiogroup">${list.map((pi) => {
@@ -372,8 +374,7 @@ export function openSwitchProgrammeSheet(params: {
        return `<button class="rope" role="radio" aria-checked="${mine === pi}" data-setmine="${pi}"><span class="rad"></span><span style="flex:1"><b>${escHtml(p.s)}</b> <span class="sub">${LEVEL_INFO[p.l].label}</span></span></button>`;
      }).join('')}</div>
      <div class="modal-foot">
-       <button class="btn out sm" id="swBrowse">Directory</button>
-       <button class="btn tonal sm" id="swSetup">Setup Wizard</button>
+       <button class="btn tonal block" id="swBrowse">Browse All Programmes</button>
      </div>`,
     false,
     'Pinned Programme'
@@ -386,10 +387,6 @@ export function openSwitchProgrammeSheet(params: {
       onSelectMine(pi);
     })
   );
-  sh.querySelector('#swSetup')?.addEventListener('click', () => {
-    closeSheet();
-    onSetup();
-  });
   sh.querySelector('#swBrowse')?.addEventListener('click', () => {
     closeSheet();
     onBrowse();

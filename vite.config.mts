@@ -1,8 +1,10 @@
 import { defineConfig, type Plugin } from 'vite';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
 const STATIC_DIRS = ['data', 'assets', 'pdfjs', 'sitemaps', 'admin'];
+const SKIP_FILES = new Set(['telemetry.db', '.wrangler', 'pyq_audit_report.json']);
 const STATIC_FILES = [
   'manifest.json',
   'robots.txt',
@@ -30,7 +32,7 @@ function copyDirRecursive(src: string, dest: string): void {
   if (!fs.existsSync(src)) return;
   fs.mkdirSync(dest, { recursive: true });
   for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
-    if (entry.name === 'telemetry.db' || entry.name === '.wrangler') continue;
+    if (SKIP_FILES.has(entry.name)) continue;
     const s = path.join(src, entry.name);
     const d = path.join(dest, entry.name);
     if (entry.isDirectory()) {
@@ -65,7 +67,30 @@ function sgouStaticBundlePlugin(version: string): Plugin {
       }
       const swSrc = path.join(rootDir, 'sw.js');
       if (fs.existsSync(swSrc)) {
-        const swContent = fs.readFileSync(swSrc, 'utf8').replace(/__SGOU_APP_VERSION__/g, version);
+        const buildAssets = new Set<string>();
+        const hash = crypto.createHash('sha256');
+        const distHtmlPath = path.join(targetRoot, 'index.html');
+        if (fs.existsSync(distHtmlPath)) {
+          const distHtml = fs.readFileSync(distHtmlPath, 'utf8');
+          hash.update(distHtml);
+          for (const match of distHtml.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)) {
+            if (match[1]) buildAssets.add(match[1]);
+          }
+        }
+        const distAssetsDir = path.join(targetRoot, 'assets');
+        if (fs.existsSync(distAssetsDir)) {
+          for (const entry of fs.readdirSync(distAssetsDir, { withFileTypes: true })) {
+            if (entry.isFile()) {
+              buildAssets.add(`/assets/${entry.name}`);
+              hash.update(fs.readFileSync(path.join(distAssetsDir, entry.name)));
+            }
+          }
+        }
+        const swVersion = `${version}-${hash.digest('hex').slice(0, 8)}`;
+        const swContent = fs
+          .readFileSync(swSrc, 'utf8')
+          .replace(/__SGOU_APP_VERSION__/g, swVersion)
+          .replace(/__SGOU_BUILD_ASSETS__/g, JSON.stringify(Array.from(buildAssets)));
         fs.writeFileSync(path.join(targetRoot, 'sw.js'), swContent, 'utf8');
       }
     }

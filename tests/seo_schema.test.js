@@ -66,3 +66,29 @@ test('Zero-Emoji Compliance and Build-Injected Service Worker', () => {
     assert.ok(!emojiRegex.test(content), `${path.basename(file)} must contain zero emojis`);
   }
 });
+
+
+test('Service Worker: Safe Fetch Fallbacks & Vite Asset Precaching', () => {
+  const swContent = fs.readFileSync(path.join(ROOT_DIR, 'sw.js'), 'utf8');
+  assert.ok(swContent.includes('__SGOU_BUILD_ASSETS__'), 'sw.js must expose build asset precache hook');
+  const bareStaticSection = swContent.slice(swContent.indexOf('// Cache-first for static app shell & assets'));
+  assert.match(bareStaticSection, /(?:\.catch\(|catch\s*(?:\([^)]*\))?\s*\{)/, 'Static asset fetch(req) fallback must catch network errors cleanly');
+  const cdnSection = swContent.slice(
+    swContent.indexOf("url.hostname === 'd198y4z1gpgoxg.cloudfront.net'"),
+    swContent.indexOf("// Always check network first for manifest.json")
+  );
+  assert.match(cdnSection, /(?:\.catch\(|catch\s*(?:\([^)]*\))?\s*\{)/, 'CloudFront PDF fetch(req) must catch offline errors cleanly');
+
+  const distSwPath = path.join(ROOT_DIR, 'dist', 'sw.js');
+  const distHtmlPath = path.join(ROOT_DIR, 'dist', 'index.html');
+  if (fs.existsSync(distSwPath) && fs.existsSync(distHtmlPath)) {
+    const distSw = fs.readFileSync(distSwPath, 'utf8');
+    const distHtml = fs.readFileSync(distHtmlPath, 'utf8');
+    assert.ok(!distSw.includes('__SGOU_APP_VERSION__'), 'dist/sw.js must resolve version placeholder');
+    const assetMatches = [...distHtml.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map((m) => m[1]);
+    assert.ok(assetMatches.length > 0, 'dist/index.html must reference built /assets/* files');
+    for (const assetPath of assetMatches) {
+      assert.ok(distSw.includes(assetPath), `dist/sw.js must precache Vite asset ${assetPath}`);
+    }
+  }
+});

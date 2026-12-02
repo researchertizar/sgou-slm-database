@@ -711,11 +711,14 @@ function bootstrap(): void {
         showSnack(`${index.programmes[pi]?.s ?? ''} pinned to Home`);
         render(true);
       } else if (act === 'switch') {
+        if (store.getStars().length < 2) {
+          navigate({ name: 'browse' });
+          return;
+        }
         openSwitchProgrammeSheet({
           index,
           store,
           onSelectMine: (pi) => { store.setMine(pi); showSnack(`${index?.programmes[pi]?.s ?? ''} pinned to Home`); render(true); },
-          onSetup: () => navigate({ name: 'setup' }),
           onBrowse: () => navigate({ name: 'browse' })
         });
       } else if (act === 'save') {

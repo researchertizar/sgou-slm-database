@@ -75,7 +75,7 @@ export const MOBILE_NAV_ITEMS: [tab: 'home' | 'browse' | 'search' | 'library', i
 
 export const RAIL_NAV_ITEMS: [tab: 'home' | 'browse' | 'search' | 'library' | 'me', icon: IconName, label: string, path: string][] = [
   ['home', 'home', 'Home', '/'],
-  ['browse', 'grid', 'Courses', '/browse'],
+  ['browse', 'grid', 'Programmes', '/browse'],
   ['search', 'search', 'Search', '/search'],
   ['library', 'mark', 'Library', '/library'],
   ['me', 'user', 'More', '/me']
