@@ -1,12 +1,11 @@
+import { getWorkerBase } from '../data/client';
+
 const UID_KEY = 'sgou_telemetry_uid';
 const VISITS_KEY = 'sgou_telemetry_visits';
 
 function resolveTelemetryEndpoint(): string {
-  const proxy = (window as unknown as { SGOU_CONFIG?: { PDF_PROXY_URL?: string } }).SGOU_CONFIG?.PDF_PROXY_URL;
-  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
-    return '/api/telemetry';
-  }
-  return proxy ? `${proxy.replace(/\/+$/, '')}/api/telemetry` : '/api/telemetry';
+  const base = getWorkerBase();
+  return base ? `${base}/api/telemetry` : '/api/telemetry';
 }
 
 function getOrCreateUid(): { uid: string; isReturning: number; visitCount: number } {
@@ -48,13 +47,15 @@ function flushEvents(events: { t: string; ts: number; url: string; d: Record<str
       events
     });
 
-    if (navigator.sendBeacon) {
+    const isSameOrigin = endpoint.startsWith('/') || endpoint.startsWith(location.origin);
+    if (isSameOrigin && navigator.sendBeacon) {
       const ok = navigator.sendBeacon(endpoint, new Blob([payload], { type: 'application/json' }));
       if (ok) return;
     }
     void fetch(endpoint, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      credentials: isSameOrigin ? 'same-origin' : 'omit',
+      headers: { 'Content-Type': isSameOrigin ? 'application/json' : 'text/plain;charset=UTF-8' },
       keepalive: true,
       body: payload
     }).catch(() => {});

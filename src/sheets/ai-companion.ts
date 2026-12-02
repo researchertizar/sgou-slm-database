@@ -1,4 +1,4 @@
-import { escHtml } from '../data/client';
+import { escHtml, getWorkerBase } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { AiMode, Doc } from '../types/catalogue';
 import { openSheet, closeSheet } from '../ui/dialog';
@@ -33,8 +33,7 @@ export async function computeAiCacheKey(courseCode: string, pageNum: number, mod
 }
 
 function apiBase(): string {
-  const proxy = (window as unknown as { SGOU_CONFIG?: { PDF_PROXY_URL?: string } }).SGOU_CONFIG?.PDF_PROXY_URL;
-  return location.hostname === 'localhost' || location.hostname === '127.0.0.1' ? '' : (proxy ?? '').replace(/\/+$/, '');
+  return getWorkerBase();
 }
 
 /** Safely format plain Markdown from Gemini/Worker response into clean HTML. */
@@ -119,47 +118,58 @@ export function openAiCompanion(params: AiCompanionParams): void {
       ? `<button class="circle-btn" id="aiDockClose" aria-label="Close study companion">${icon('x', 's')}</button>`
       : '';
 
-    const html = `
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-        <b style="font-family:var(--sg-serif);font-size:18px;font-weight:400">Study Companion</b>
-        <span style="display:flex;align-items:center;gap:6px">
-          <span class="badge ok">${supporter?.passkey ? 'Study Pass' : `${q.remaining}/${q.limit} free`}</span>
-          ${headerAction}
-        </span>
-      </div>
-      <p class="sub" style="margin:6px 0 8px">${selectedText ? `Excerpt: \u201c${escHtml(selectedText.slice(0, 80))}${selectedText.length > 80 ? '\u2026' : ''}\u201d` : `${escHtml(doc.name)} \u00b7 Page ${page}`}</p>
-      <div class="pills" role="group" aria-label="Study companion modes">
-        ${(Object.keys(MODE_LABELS) as AiMode[]).map((m) => `<button class="fc" data-aim="${m}" aria-pressed="${mode === m}">${MODE_LABELS[m]}</button>`).join('')}
-      </div>
-      ${
-        !hasAccess && !answer && !busy
-          ? `<div class="card" style="margin-top:10px">
-               <b>Daily free limit reached</b>
-               <p class="sub" style="margin:4px 0 12px">Unlock 30-day Study Pass via UPI or upload your payment screenshot.</p>
-               <button class="btn block" id="aiUnlockBtn">Unlock Study Pass \u00b7 \u20b925</button>
-               <label class="btn out block" style="margin-top:8px" for="aiRcp">Verify Payment Screenshot</label>
-               <input id="aiRcp" type="file" accept="image/*" hidden>
-               <p class="sub" id="aiRcn" style="font-size:12px;margin-top:8px"></p>
-             </div>`
-          : busy
-            ? '<div class="shim"></div><div class="shim" style="width:85%"></div><div class="shim" style="width:60%"></div>'
-            : errorMsg
-              ? `<div class="warn-box">${icon('warn', 's')}<span>${escHtml(errorMsg)}</span></div><button class="btn tonal block" style="margin-top:10px" id="aiAskBtn">Try again</button>`
-              : answer
-                ? `<div class="ai-out" lang="${mode === 'malayalam' ? 'ml' : 'en'}">${renderAiMarkup(answer)}</div>${hasAccess ? '<button class="btn out sm block" style="margin-top:10px" id="aiAskBtn">Regenerate</button>' : ''}`
-                : `<button class="btn block" style="margin-top:12px" id="aiAskBtn">${icon('spark', 's')}Explain ${selectedText ? 'Excerpt' : `Page ${page}`}</button>`
-      }`;
+    const bodyHtml = `
+      <div class="${dockEl ? 'ai-dock-body' : 'ai-sheet-body'}">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+          <b style="font-family:var(--sg-serif);font-size:19px;font-weight:400">Study Companion</b>
+          <span style="display:flex;align-items:center;gap:6px">
+            <span class="badge ok">${supporter?.passkey ? 'Study Pass' : `${q.remaining}/${q.limit} free`}</span>
+            ${headerAction}
+          </span>
+        </div>
+        <p class="sub" style="margin:6px 0 10px">${selectedText ? `Excerpt: \u201c${escHtml(selectedText.slice(0, 80))}${selectedText.length > 80 ? '\u2026' : ''}\u201d` : `${escHtml(doc.name)} \u00b7 Page ${page}`}</p>
+        <div class="pills" role="group" aria-label="Study companion modes">
+          ${(Object.keys(MODE_LABELS) as AiMode[]).map((m) => `<button class="fc" data-aim="${m}" aria-pressed="${mode === m}">${MODE_LABELS[m]}</button>`).join('')}
+        </div>
+        <div style="margin-top:12px">
+        ${
+          !hasAccess && !answer && !busy
+            ? `<div class="card">
+                 <b>Daily free limit reached</b>
+                 <p class="sub" style="margin:4px 0 12px">Unlock 30-day Study Pass via UPI or upload receipt.</p>
+                 <button class="btn block" id="aiUnlockBtn">Unlock Study Pass \u00b7 \u20b925</button>
+                 <label class="btn out block" style="margin-top:8px" for="aiRcp">Verify Payment Screenshot</label>
+                 <input id="aiRcp" type="file" accept="image/*" hidden>
+                 <p class="sub" id="aiRcn" style="font-size:12px;margin-top:8px"></p>
+                 <details class="dl-opts" style="margin-top:10px">
+                   <summary>Already have a Study Passkey?</summary>
+                   <div style="display:flex;gap:8px;margin-top:8px">
+                     <input id="aiPassInp" class="field mono" placeholder="SGOU-XXXX" style="text-transform:uppercase">
+                     <button class="btn sm" id="aiPassGo">Restore</button>
+                   </div>
+                 </details>
+               </div>`
+            : busy
+              ? '<div class="shim"></div><div class="shim" style="width:85%"></div><div class="shim" style="width:60%"></div>'
+              : errorMsg
+                ? `<div class="warn-box">${icon('warn', 's')}<span>${escHtml(errorMsg)}</span></div><button class="btn tonal block" style="margin-top:10px" id="aiAskBtn">Try again</button>`
+                : answer
+                  ? `<div class="ai-out" lang="${mode === 'malayalam' ? 'ml' : 'en'}">${renderAiMarkup(answer)}</div>${hasAccess ? '<button class="btn out sm block" style="margin-top:10px" id="aiAskBtn">Regenerate</button>' : ''}`
+                  : `<button class="btn block" id="aiAskBtn">${icon('spark', 's')}Explain ${selectedText ? 'Excerpt' : `Page ${page}`}</button>`
+        }
+        </div>
+      </div>`;
 
     let host: HTMLElement;
     if (dockEl) {
       dockEl.hidden = false;
-      dockEl.innerHTML = html;
+      dockEl.innerHTML = bodyHtml;
       host = dockEl;
       host.querySelector('#aiDockClose')?.addEventListener('click', () => {
         dockEl.hidden = true;
       });
     } else {
-      host = openSheet(html, keepSheet, 'Study Companion');
+      host = openSheet(bodyHtml, keepSheet, 'Study Companion');
     }
 
     host.querySelectorAll('[data-aim]').forEach((btn) => {
@@ -175,6 +185,30 @@ export function openAiCompanion(params: AiCompanionParams): void {
     host.querySelector('#aiUnlockBtn')?.addEventListener('click', () => {
       if (!dockEl) closeSheet();
       onUnlockSupport();
+    });
+
+    host.querySelector('#aiPassGo')?.addEventListener('click', async () => {
+      const code = (host.querySelector('#aiPassInp') as HTMLInputElement | null)?.value.trim().toUpperCase();
+      const msgEl = host.querySelector('#aiRcn');
+      if (!code || !msgEl) return;
+      msgEl.textContent = 'Checking Passkey\u2026';
+      try {
+        const resp = await fetch(`${apiBase()}/api/support/restore-passkey`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ passkey: code })
+        });
+        const data = (await resp.json().catch(() => ({}))) as { success?: boolean; plan_type?: string; error?: string };
+        if (resp.ok && data.success) {
+          store.setSupporterPlan({ tier: data.plan_type || 'pass', passkey: code });
+          showSnack('Study Pass restored');
+          renderIntoTarget(true);
+        } else {
+          msgEl.textContent = data.error || 'Passkey not found or expired.';
+        }
+      } catch {
+        msgEl.textContent = 'Unable to reach verification server.';
+      }
     });
 
     host.querySelector('#aiRcp')?.addEventListener('change', async (e) => {

@@ -235,9 +235,11 @@ p, .sub, .s { text-wrap: pretty; }
   flex: none;
   transition: background 150ms, color 150ms;
 }
+.circle-btn.sm { width: 30px; height: 30px; }
 .circle-btn:hover, .ib:hover { background: var(--sg-hover); color: var(--sg-ink); }
 .ib.ghost { background: transparent; border-color: transparent; }
 .ib[aria-pressed="true"] { color: var(--sg-primary); }
+.ib[aria-pressed="true"] .ic { fill: currentColor; }
 
 /* Mobile Frosted Top Bar (<600px, root screens) */
 .mob-top {
@@ -316,7 +318,7 @@ p, .sub, .s { text-wrap: pretty; }
 .pane { flex: 1; min-width: 0; position: relative; overflow: hidden; }
 #paneDetail { display: none; }
 
-.screen {
+.screen, .screen-exit {
   position: absolute;
   inset: 0;
   overflow-y: auto;
@@ -324,12 +326,15 @@ p, .sub, .s { text-wrap: pretty; }
   background: var(--sg-bg);
   overscroll-behavior: contain;
 }
-.screen.push { animation: sgPush 220ms cubic-bezier(0.2, 0.8, 0.2, 1); }
-.screen.pop  { animation: sgPop 200ms cubic-bezier(0.2, 0.8, 0.2, 1); }
-.screen.fade { animation: sgFade 160ms ease-out; }
-@keyframes sgPush { from { transform: translateX(24px); opacity: 0; } }
-@keyframes sgPop  { from { transform: translateX(-18px); opacity: 0; } }
-@keyframes sgFade { from { opacity: 0; } }
+.screen { z-index: 2; will-change: transform, opacity; }
+.screen-exit { z-index: 1; pointer-events: none; animation: sgLeave 180ms ease-out forwards; }
+.screen.push { animation: sgPush 200ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.screen.pop  { animation: sgPop 180ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.screen.fade { animation: sgFade 140ms ease-out; }
+@keyframes sgPush { from { transform: translateX(18px); opacity: 0.92; } }
+@keyframes sgPop  { from { transform: translateX(-14px); opacity: 0.92; } }
+@keyframes sgFade { from { opacity: 0.65; } }
+@keyframes sgLeave { to { opacity: 0; } }
 @keyframes sgUp   { from { transform: translateY(32px); opacity: 0; } }
 @keyframes sgShim { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 
@@ -518,9 +523,6 @@ p, .sub, .s { text-wrap: pretty; }
 
 /* Quick Material Tiles */
 .quick-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-@media (max-width: 420px) {
-  .quick-grid { grid-template-columns: minmax(0, 1fr); }
-}
 .quick-tile {
   background: var(--sg-card);
   border: 1px solid var(--sg-line);
@@ -530,9 +532,14 @@ p, .sub, .s { text-wrap: pretty; }
   box-shadow: var(--sg-e2);
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 11px;
   min-width: 0;
   transition: border-color 150ms, transform 120ms;
+}
+@media (max-width: 420px) {
+  .quick-tile { padding: 11px; gap: 9px; border-radius: 13px; }
+  .quick-tile .q-ico { width: 34px; height: 34px; border-radius: 10px; }
+  .quick-tile b { font-size: 13px; }
 }
 .quick-tile > span:last-child { min-width: 0; }
 .quick-tile:hover { border-color: var(--sg-line-strong); transform: translateY(-1px); }
@@ -542,14 +549,22 @@ p, .sub, .s { text-wrap: pretty; }
 .quick-tile b { display: block; font-size: 13.5px; font-weight: 700; line-height: 1.25; }
 .quick-tile small { display: block; font-size: 11.5px; color: var(--sg-ink-3); margin-top: 2px; }
 
-/* Desktop Home 2-column Bento */
-.desk-home-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+/* Desktop Home 2-column Bento + Mobile Top Browse Slot */
+.desk-home-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
 .desk-home-grid > * { min-width: 0; }
+.home-browse-slot .sec-head { margin-top: 0; }
 .desk-home-side { min-width: 0; }
 #appRoot[data-wsc="expanded"] .desk-home-grid {
   grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.9fr);
+  grid-template-rows: auto auto 1fr;
+  column-gap: 20px;
+  row-gap: 0;
   align-items: start;
 }
+#appRoot[data-wsc="expanded"] .home-hero-slot { grid-column: 1; grid-row: 1; }
+#appRoot[data-wsc="expanded"] .home-sem-slot { grid-column: 1; grid-row: 2 / span 2; }
+#appRoot[data-wsc="expanded"] .home-browse-slot { grid-column: 2; grid-row: 1; margin-bottom: 18px; }
+#appRoot[data-wsc="expanded"] .home-side-slot { grid-column: 2; grid-row: 2 / span 2; }
 #appRoot[data-wsc="expanded"] .desk-home-side .card-grid { grid-template-columns: minmax(0, 1fr); }
 
 /* Floating Legacy-Style Glass PWA Install Capsule */
@@ -697,6 +712,8 @@ body:has(#sgReader) .install-banner { display: none !important; }
 .prog-main small { display: block; font-size: 11.5px; color: var(--sg-ink-3); margin-top: 2px; }
 .star-btn { width: 34px; height: 34px; border-radius: 50%; flex: none; display: grid; place-items: center; color: var(--sg-ink-3); }
 .star-btn[aria-pressed="true"] { color: #D97706; background: var(--sg-warn-c); }
+.star-btn[aria-pressed="true"] .ic { fill: currentColor; stroke: currentColor; }
+:root[data-theme="dark"] .star-btn[aria-pressed="true"] { color: #FBBF24; }
 
 .resume-card {
   background: var(--sg-card);
@@ -1147,9 +1164,24 @@ label.lb { display: flex; justify-content: space-between; font-size: 12px; font-
 .rtools .grp2 { display: flex; align-items: center; gap: 4px; }
 .rtools .zc { min-width: 52px; height: 34px; border-radius: 17px; font-family: var(--sg-mono); font-size: 12px; font-weight: 600; text-align: center; color: var(--sg-reader-ink); }
 .rtools .ai { height: 36px; padding: 0 14px; border-radius: 18px; background: #0A6B56; color: #FFFFFF; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; font-size: 13px; border: 1px solid #1B8A72; }
+#appRoot[data-wsc="compact"] ~ .reader .rtools .ai,
+.reader:has(.ai-lbl) .rtools .ai { min-width: 36px; }
+@media (max-width: 599px) {
+  .rtools .ai { width: 38px; padding: 0; justify-content: center; border-radius: 50%; }
+  .rtools .ai .ai-lbl { display: none; }
+}
+.ai-sheet-body { min-height: 44dvh; display: flex; flex-direction: column; }
+.rerr-card {
+  max-width: 340px; margin: 42px auto; padding: 22px 20px; border-radius: 18px;
+  background: #131D19; border: 1px solid #2A3D34; color: #EDF3EF; text-align: center;
+  box-shadow: var(--sg-e3);
+}
+.rerr-card b { display: block; font-size: 15.5px; margin-bottom: 6px; }
+.rerr-card p { margin: 0 0 16px; font-size: 13px; color: #A6B8AE; line-height: 1.45; }
+.rerr-acts { display: flex; align-items: center; justify-content: center; gap: 8px; }
 .rai-dock { display: none; }
 [data-wsc="expanded"] .rai-dock:not([hidden]) {
-  display: flex; flex-direction: column; width: var(--sg-ai-panel); flex: none;
+  display: flex; flex-direction: column; width: 380px; flex: none;
   background: var(--sg-surface); color: var(--sg-ink); border-left: 1px solid var(--sg-line);
   padding: 16px; overflow-y: auto;
 }

@@ -1,7 +1,17 @@
+import { getWorkerBase } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { Doc } from '../types/catalogue';
 
 export const OFFLINE_CACHE_NAME = 'sgou-offline-docs';
+
+export interface SaveFileWritable {
+  write(data: Blob): Promise<void>;
+  close(): Promise<void>;
+}
+
+export interface SaveFileHandle {
+  createWritable(): Promise<SaveFileWritable>;
+}
 
 export function hasEnoughStorage(
   estimate: { quota?: number; usage?: number } | null | undefined,
@@ -14,15 +24,48 @@ export function hasEnoughStorage(
   return free > requiredBytes + 1_048_576; // keep 1 MB headroom
 }
 
-function resolveDownloadUrl(rawUrl: string): string {
-  const proxy = (window as unknown as { SGOU_CONFIG?: { PDF_PROXY_URL?: string } }).SGOU_CONFIG?.PDF_PROXY_URL;
-  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
-    return `/api/download?url=${encodeURIComponent(rawUrl)}`;
-  }
+export function resolveDownloadUrl(rawUrl: string): string {
+  const proxy = getWorkerBase();
   if (proxy) {
     return `${proxy}?url=${encodeURIComponent(rawUrl)}`;
   }
+  if (typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    return `/api/download?url=${encodeURIComponent(rawUrl)}`;
+  }
   return rawUrl;
+}
+
+/** Verify leading bytes start with `%PDF` so HTML/SPA fallback pages are never saved as PDFs. */
+export function isPdfMagicHeader(bytes: Uint8Array): boolean {
+  if (bytes.length < 4) return false;
+  let i = 0;
+  if (bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf) i = 3;
+  while (i < bytes.length && i < 16 && (bytes[i] === 0x20 || bytes[i] === 0x09 || bytes[i] === 0x0a || bytes[i] === 0x0d)) {
+    i++;
+  }
+  return bytes[i] === 0x25 && bytes[i + 1] === 0x50 && bytes[i + 2] === 0x44 && bytes[i + 3] === 0x46;
+}
+
+async function fetchValidPdfResponse(docUrl: string, signal: AbortSignal): Promise<Response> {
+  const candidates = Array.from(new Set([resolveDownloadUrl(docUrl), docUrl]));
+  let lastStatus = 0;
+  for (const candidate of candidates) {
+    try {
+      const resp = await fetch(candidate, { signal });
+      if (!resp.ok) {
+        lastStatus = resp.status;
+        continue;
+      }
+      const ctype = (resp.headers.get('content-type') || '').toLowerCase();
+      if (ctype.includes('text/html')) {
+        continue;
+      }
+      return resp;
+    } catch (err) {
+      if (signal.aborted) throw err;
+    }
+  }
+  throw new Error(lastStatus ? `Download failed (${lastStatus})` : 'Could not fetch PDF from server.');
 }
 
 export async function downloadForOffline(params: {
@@ -30,9 +73,10 @@ export async function downloadForOffline(params: {
   fname: string;
   store: AppStore;
   signal: AbortSignal;
+  fileHandle?: SaveFileHandle | null;
   onProgress: (loadedBytes: number, totalBytes: number) => void;
-}): Promise<{ sizeBytes: number }> {
-  const { doc, fname, store, signal, onProgress } = params;
+}): Promise<{ sizeBytes: number; savedToPickedFile: boolean }> {
+  const { doc, fname, store, signal, fileHandle, onProgress } = params;
 
   if (navigator.storage?.persist) {
     try {
@@ -42,13 +86,7 @@ export async function downloadForOffline(params: {
     }
   }
 
-  let resp = await fetch(resolveDownloadUrl(doc.url), { signal });
-  if (!resp.ok) {
-    resp = await fetch(doc.url, { signal });
-  }
-  if (!resp.ok) {
-    throw new Error(`Download failed (${resp.status})`);
-  }
+  const resp = await fetchValidPdfResponse(doc.url, signal);
 
   const contentLen = Number(resp.headers.get('content-length') || 0);
   if (navigator.storage?.estimate && contentLen > 0) {
@@ -67,6 +105,9 @@ export async function downloadForOffline(params: {
       const { done, value } = await reader.read();
       if (done) break;
       if (value) {
+        if (chunks.length === 0 && !isPdfMagicHeader(value)) {
+          throw new Error('Invalid PDF response received from server.');
+        }
         chunks.push(value);
         loaded += value.byteLength;
         onProgress(loaded, contentLen);
@@ -74,9 +115,16 @@ export async function downloadForOffline(params: {
     }
   } else {
     const buf = new Uint8Array(await resp.arrayBuffer());
+    if (!isPdfMagicHeader(buf)) {
+      throw new Error('Invalid PDF response received from server.');
+    }
     chunks.push(buf);
     loaded = buf.byteLength;
     onProgress(loaded, loaded);
+  }
+
+  if (!loaded || (chunks[0] && !isPdfMagicHeader(chunks[0]))) {
+    throw new Error('Empty or invalid PDF file.');
   }
 
   const blob = new Blob(chunks as BlobPart[], { type: 'application/pdf' });
@@ -113,21 +161,28 @@ export async function downloadForOffline(params: {
   });
   store.setDownloads(existing);
 
-  // Trigger optional browser save-as export alongside in-app offline storage
-  try {
-    const blobUrl = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = blobUrl;
-    a.download = `${fname}.pdf`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    window.setTimeout(() => URL.revokeObjectURL(blobUrl), 4000);
-  } catch {
-    // in-app offline storage succeeded even if browser blocks auto-download
+  let savedToPickedFile = false;
+  if (fileHandle) {
+    const writable = await fileHandle.createWritable();
+    await writable.write(blob);
+    await writable.close();
+    savedToPickedFile = true;
+  } else {
+    try {
+      const blobUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = blobUrl;
+      a.download = `${fname}.pdf`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      window.setTimeout(() => URL.revokeObjectURL(blobUrl), 4000);
+    } catch {
+      // in-app offline storage succeeded even if browser blocks auto-download
+    }
   }
 
-  return { sizeBytes };
+  return { sizeBytes, savedToPickedFile };
 }
 
 export async function removeOfflineDownload(store: AppStore, url: string): Promise<void> {

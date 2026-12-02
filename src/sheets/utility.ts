@@ -1,5 +1,5 @@
-import { escHtml, formatApa, formatMla, LEVEL_INFO, safeFilename } from '../data/client';
-import { downloadForOffline, removeOfflineDownload } from '../offline/downloads';
+import { escHtml, formatApa, LEVEL_INFO, safeFilename } from '../data/client';
+import { downloadForOffline, removeOfflineDownload, type SaveFileHandle } from '../offline/downloads';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Doc, ThemeMode } from '../types/catalogue';
 import { closeSheet, openSheet } from '../ui/dialog';
@@ -53,18 +53,18 @@ export function openDocActionsSheet(params: {
     <div class="modal-head">
       <div class="modal-head-l">
         <div class="modal-ico">${icon(doc.kind, 's')}</div>
-        <div><h2>${escHtml(doc.name)}</h2><p>${escHtml(`${kindLabel}${doc.session ? ` \u00b7 ${doc.session}` : ''}`)}</p></div>
+        <div><h2>${escHtml(doc.name)}</h2><p>${escHtml(`${doc.code ? `${doc.code} \u00b7 ` : ''}${kindLabel}${doc.session ? ` \u00b7 ${doc.session}` : ''}`)}</p></div>
       </div>
-      <button class="circle-btn" id="daClose" aria-label="Close">${icon('x', 's')}</button>
+      <div style="display:flex;align-items:center;gap:6px">
+        <button class="circle-btn sm" id="daShare" aria-label="Share document link" title="Share link">${icon('share', 's')}</button>
+        <button class="circle-btn sm" id="daCite" aria-label="Copy citation" title="Copy APA citation">${icon('quote', 's')}</button>
+        <a class="circle-btn sm" href="${escHtml(doc.url)}" target="_blank" rel="noopener" aria-label="Open original link" title="Original URL">${icon('web', 's')}</a>
+        <button class="circle-btn" id="daClose" aria-label="Close">${icon('x', 's')}</button>
+      </div>
     </div>
-    <p class="sub" style="margin-bottom:10px">${escHtml(`${doc.code ? `${doc.code} \u00b7 ` : ''}${doc.prog} \u00b7 ${LEVEL_INFO[doc.lv].label} \u00b7 Semester ${doc.sem}`)}</p>
     <div style="display:grid;gap:8px">
-      <button class="prog-row" id="daDl"><span class="prog-mono">${icon('dl', 's')}</span><span class="prog-main"><span><b>${isDl ? 'Manage Offline Download' : 'Download PDF'}</b><small>Save for offline reading</small></span></span></button>
-      <a class="prog-row" href="${escHtml(doc.url)}" target="_blank" rel="noopener"><span class="prog-mono">${icon('web', 's')}</span><span class="prog-main"><span><b>Open PDF in Browser</b><small>Direct link</small></span></span></a>
-      <button class="prog-row" id="daShare"><span class="prog-mono">${icon('share', 's')}</span><span class="prog-main"><span><b>Share Link</b><small>Copy or share document URL</small></span></span></button>
-      <button class="prog-row" id="daApa"><span class="prog-mono">${icon('quote', 's')}</span><span class="prog-main"><span><b>Copy Citation (APA)</b><small>Formatted academic citation</small></span></span></button>
-      <button class="prog-row" id="daMla"><span class="prog-mono">${icon('quote', 's')}</span><span class="prog-main"><span><b>Copy Citation (MLA)</b><small>Formatted academic citation</small></span></span></button>
-      <button class="prog-row" id="daReport"><span class="prog-mono" style="background:var(--sg-error-c);color:var(--sg-error)">${icon('flag', 's')}</span><span class="prog-main"><span><b>Report Problem</b><small>Wrong file, blank PDF, wrong date</small></span></span></button>
+      <button class="prog-row" id="daDl"><span class="prog-mono">${icon('dl', 's')}</span><span class="prog-main"><span><b>${isDl ? 'Manage Offline Copy' : 'Download PDF'}</b><small>Save offline in Library</small></span></span></button>
+      <button class="prog-row" id="daReport"><span class="prog-mono" style="background:var(--sg-error-c);color:var(--sg-error)">${icon('flag', 's')}</span><span class="prog-main"><span><b>Report Problem</b><small>Wrong file or blank PDF</small></span></span></button>
     </div>`;
 
   const sh = openSheet(html, false, 'File actions');
@@ -78,12 +78,8 @@ export function openDocActionsSheet(params: {
     }
     closeSheet();
   });
-  sh.querySelector('#daApa')?.addEventListener('click', () => {
-    void copyToClipboard(formatApa(doc), 'APA citation copied');
-    closeSheet();
-  });
-  sh.querySelector('#daMla')?.addEventListener('click', () => {
-    void copyToClipboard(formatMla(doc), 'MLA citation copied');
+  sh.querySelector('#daCite')?.addEventListener('click', () => {
+    void copyToClipboard(formatApa(doc), 'Citation copied');
     closeSheet();
   });
   sh.querySelector('#daReport')?.addEventListener('click', onReport);
@@ -170,9 +166,29 @@ export function openDownloadSheet(params: {
   sh.querySelector('#dlModalClose')?.addEventListener('click', () => closeSheet());
   sh.querySelector('#dlWhere')?.addEventListener('click', () => openStorageHelpSheet());
 
-  const runDownload = async () => {
-    const fnInput = sh.querySelector('#fn') as HTMLInputElement;
-    const fname = safeFilename(fnInput.value) || doc.fname;
+  const runDownload = async (pickFolder = false) => {
+    const fnInput = sh.querySelector('#fn') as HTMLInputElement | null;
+    const fname = safeFilename(fnInput?.value || '') || doc.fname;
+    let fileHandle: SaveFileHandle | null = null;
+    if (pickFolder) {
+      const picker = (window as unknown as {
+        showSaveFilePicker?: (opts: Record<string, unknown>) => Promise<SaveFileHandle>;
+      }).showSaveFilePicker;
+      if (picker) {
+        try {
+          fileHandle = await picker({
+            suggestedName: `${fname}.pdf`,
+            types: [{ description: 'PDF Document', accept: { 'application/pdf': ['.pdf'] } }]
+          });
+        } catch (err) {
+          if (err instanceof DOMException && err.name === 'AbortError') return;
+          fileHandle = null;
+        }
+      } else {
+        showSnack('Folder picker unsupported here — saving to Downloads');
+      }
+    }
+
     const abortCtrl = new AbortController();
 
     closeSheet();
@@ -188,11 +204,12 @@ export function openDownloadSheet(params: {
     });
 
     try {
-      const { sizeBytes } = await downloadForOffline({
+      const { sizeBytes, savedToPickedFile } = await downloadForOffline({
         doc,
         fname,
         store,
         signal: abortCtrl.signal,
+        fileHandle,
         onProgress: (loaded, total) => {
           const mb = (loaded / (1024 * 1024)).toFixed(1);
           const pct = total > 0 ? Math.min(99, Math.round((loaded / total) * 100)) : 60;
@@ -219,7 +236,7 @@ export function openDownloadSheet(params: {
       });
       window.setTimeout(clearFloatingProgressCard, 1200);
       onAfterChange();
-      showSnack(`${fname}.pdf saved offline`);
+      showSnack(savedToPickedFile ? `${fname}.pdf saved to selected folder` : `${fname}.pdf saved offline`);
 
       if (store.canShowSupportNudge()) {
         store.markSupportNudgeShown();
@@ -232,8 +249,8 @@ export function openDownloadSheet(params: {
     }
   };
 
-  sh.querySelector('#dlGo')?.addEventListener('click', () => void runDownload());
-  sh.querySelector('#dlFolderBtn')?.addEventListener('click', () => void runDownload());
+  sh.querySelector('#dlGo')?.addEventListener('click', () => void runDownload(false));
+  sh.querySelector('#dlFolderBtn')?.addEventListener('click', () => void runDownload(true));
 }
 
 export function openStorageHelpSheet(tab: 'ios' | 'and' | 'pc' = 'ios', keep = false): void {

@@ -98,7 +98,7 @@ export function renderHome({ index, store }: HomeRenderParams): string {
 
   const progsPreview = `
     <div class="${prog ? 'mob-hide-pinned' : ''}">
-      <div class="sec-head">
+      <div class="sec-head"${!showCr ? ' style="margin-top:0"' : ''}>
         <h2>Programmes</h2>
         <button class="text-link" data-nav="/browse">View all</button>
       </div>
@@ -121,12 +121,14 @@ export function renderHome({ index, store }: HomeRenderParams): string {
       </div>
 
       <div class="desk-home-grid">
-        <div>
+        <div class="home-hero-slot">
           ${featureHero}
-          ${pinnedSection}
         </div>
-        <div class="desk-home-side">
+        <div class="home-browse-slot">
           ${quickTiles}
+        </div>
+        ${pinnedSection ? `<div class="home-sem-slot">${pinnedSection}</div>` : ''}
+        <div class="home-side-slot desk-home-side">
           ${jumpCard}
           ${progsPreview}
         </div>

@@ -1,4 +1,5 @@
-import { OFFLINE_CACHE_NAME } from '../offline/downloads';
+import { getWorkerBase } from '../data/client';
+import { isPdfMagicHeader, OFFLINE_CACHE_NAME } from '../offline/downloads';
 
 export const MIN_SCALE = 0.35;
 export const MAX_SCALE = 3.5;
@@ -19,14 +20,15 @@ export function getOptimalRasterScale(
 }
 
 export function buildPdfSourceCandidates(rawUrl: string, proxyBase?: string): string[] {
-  const candidates: string[] = [rawUrl];
+  const candidates: string[] = [];
   const base = (proxyBase ?? '').replace(/\/+$/, '');
   if (base) {
     candidates.push(`${base}?url=${encodeURIComponent(rawUrl)}&inline=1`);
   } else if (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
     candidates.push(`/api/download?url=${encodeURIComponent(rawUrl)}&inline=1`);
   }
-  return candidates;
+  candidates.push(rawUrl);
+  return Array.from(new Set(candidates));
 }
 
 interface PdfPageProxyLike {
@@ -103,7 +105,12 @@ export async function mountPdfDocument(params: {
       const match = (await cache.match(url)) || (await cache.match(decodeURIComponent(url)));
       if (match) {
         onStatus('Opening offline copy\u2026');
-        offlineBytes = new Uint8Array(await match.arrayBuffer());
+        const bytes = new Uint8Array(await match.arrayBuffer());
+        if (isPdfMagicHeader(bytes)) {
+          offlineBytes = bytes;
+        } else {
+          await cache.delete(url).catch(() => {});
+        }
       }
     } catch {
       // fall through to network
@@ -114,8 +121,7 @@ export async function mountPdfDocument(params: {
   if (offlineBytes) {
     pdfDoc = await pdfjsLib.getDocument({ data: offlineBytes }).promise;
   } else {
-    const proxyBase = (window as unknown as { SGOU_CONFIG?: { PDF_PROXY_URL?: string } }).SGOU_CONFIG?.PDF_PROXY_URL;
-    const candidates = buildPdfSourceCandidates(url, proxyBase);
+    const candidates = buildPdfSourceCandidates(url, getWorkerBase());
     let lastErr: unknown;
     for (let i = 0; i < candidates.length; i++) {
       try {

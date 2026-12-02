@@ -42,6 +42,7 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('/course/M21EG01DC?prog=ma-english');
     expect(html).toContain('2 subjects \u00b7 2 semesters \u00b7 Official SLM &amp; PYQs.');
     expect(html).toContain('mob-hide-pinned');
+    expect(html).toContain('home-browse-slot');
     expect(html).not.toContain('No PYQs');
     expect(html.toLowerCase()).not.toContain('assignment');
   });

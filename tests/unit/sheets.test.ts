@@ -24,11 +24,16 @@ const SAMPLE_DOC: Doc = {
 };
 
 describe('Support, report, partner, and AI helpers', () => {
-  it('builds valid UPI payment deep link', () => {
+  it('builds valid fixed and open-amount UPI payment deep links', () => {
     const uri = buildUpiUri(50);
     expect(uri).toContain('upi://pay?pa=ahayas.info@oksbi');
     expect(uri).toContain('am=50');
     expect(uri).toContain('cu=INR');
+
+    const openUri = buildUpiUri(null);
+    expect(openUri).toContain('upi://pay?pa=ahayas.info@oksbi');
+    expect(openUri).not.toContain('am=');
+    expect(openUri).toContain('cu=INR');
   });
 
   it('generates zero-emoji report text and partner WhatsApp link', () => {

@@ -375,6 +375,12 @@ export function searchSubjects(index: CatalogueIndex, rawQuery: string): Subject
   return hits;
 }
 
+/** Resolve configured Cloudflare Worker base URL for API, AI, Support, Telemetry, and PDF proxy. */
+export function getWorkerBase(): string {
+  const proxy = (globalThis as unknown as { SGOU_CONFIG?: { PDF_PROXY_URL?: string } }).SGOU_CONFIG?.PDF_PROXY_URL;
+  return (proxy ?? '').replace(/\/+$/, '');
+}
+
 export async function loadCatalogue(): Promise<{ index: CatalogueIndex; manifest: CatalogueManifest | null }> {
   const [dataResp, manResp] = await Promise.all([
     fetch('/data/data.json'),

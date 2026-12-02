@@ -25,12 +25,7 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
 
   let papersHtml = '';
   if (!subject.papers.length) {
-    papersHtml = `<div class="subj-card">${emptyState(
-      'paper',
-      'No past papers listed',
-      `No question papers matched for ${subject.code} in Semester ${subject.sem}.`,
-      16
-    )}</div>`;
+    papersHtml = `<div class="doc-row" style="opacity:.82">${icon('paper', 's')}<span class="sub">No past question papers listed for Semester ${subject.sem}.</span></div>`;
   } else {
     const seenSessions = new Set<string>();
     subject.papers.forEach((paper, idx) => {
@@ -71,9 +66,9 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
               ${bookDl ? '<span class="badge ok">Offline</span>' : ''}
             </div>
             <p style="margin:0 0 12px;font-weight:700;font-size:14px">Official SLM PDF</p>
-            <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <button class="btn" style="flex:1" data-read="${escHtml(bookDoc.spec)}">${icon('book', 's')}Read Textbook</button>
-              <button class="btn out" data-dl="${escHtml(bookDoc.spec)}">${bookDl ? 'Offline' : 'Download'}</button>
+            <div style="display:flex;gap:8px;flex-wrap:nowrap">
+              <button class="btn" style="flex:1" data-read="${escHtml(bookDoc.spec)}">${icon('book', 's')}Read</button>
+              <button class="btn out" data-dl="${escHtml(bookDoc.spec)}">${icon(bookDl ? 'ok' : 'dl', 's')}${bookDl ? 'Offline' : 'Download'}</button>
             </div>
           </div>
         </div>

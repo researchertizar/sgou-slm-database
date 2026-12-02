@@ -1,4 +1,4 @@
-import { escHtml, formatApa, extractYear } from '../data/client';
+import { escHtml } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { ComfortMode, Doc } from '../types/catalogue';
 import { openSheet, closeSheet } from '../ui/dialog';
@@ -78,14 +78,13 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
           <button class="ib" id="rZoomIn" aria-label="Zoom in">${icon('plus')}</button>
         </span>
         <button class="ib" id="rComfort" aria-label="Reading colours">${icon('aa')}</button>
-        <button class="ai" id="rAiBtn">${icon('spark')}Ask AI</button>
+        <button class="ai" id="rAiBtn" aria-label="Study Companion AI">${icon('spark')}<span class="ai-lbl">Ask AI</span></button>
       </div>
       <button class="exitfs" id="rExitFs" hidden>Exit full screen</button>
       <div class="selpill" id="rSelPill" hidden>
-        <button data-sel="copy">${icon('copy')}Copy</button>
-        <button data-sel="cite">${icon('quote')}Cite</button>
-        <button data-sel="web">${icon('web')}Search</button>
-        <button data-sel="ai">${icon('spark')}Explain</button>
+        <button data-sel="copy" aria-label="Copy text">${icon('copy', 's')}<span>Copy</span></button>
+        <button data-sel="web" aria-label="Search web">${icon('web', 's')}<span>Search</span></button>
+        <button data-sel="ai" aria-label="Explain with AI">${icon('spark', 's')}<span>Explain</span></button>
       </div>`;
 
     wireChromeEvents(doc);
@@ -144,7 +143,20 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
       statusEl.hidden = true;
     } catch (err) {
       statusEl.hidden = false;
-      statusEl.innerHTML = `<div class="card" style="max-width:440px;margin:32px auto;color:var(--sg-ink);text-align:left"><b>Could not open this PDF</b><p class="sub" style="margin:6px 0 12px">${escHtml(err instanceof Error ? err.message : 'Network error')}</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm" id="rRetry">Retry</button><a class="btn sm out" href="${escHtml(doc.url)}" target="_blank" rel="noopener">Open in browser</a><button class="btn sm out" id="rErrReport">Report</button></div></div>`;
+      const reason = err instanceof Error && err.message && !/invalid pdf/i.test(err.message)
+        ? err.message
+        : 'Unable to stream PDF — check connection or retry.';
+      statusEl.innerHTML = `
+        <div class="rerr-card">
+          <div class="modal-ico err" style="margin:0 auto 10px">${icon('warn', 's')}</div>
+          <b>Could not load PDF</b>
+          <p>${escHtml(reason)}</p>
+          <div class="rerr-acts">
+            <button class="btn sm" id="rRetry">${icon('sync', 's')}Retry</button>
+            <button class="circle-btn sm" id="rErrReport" aria-label="Report PDF issue" title="Report issue">${icon('flag', 's')}</button>
+            <a class="circle-btn sm" href="${escHtml(doc.url)}" target="_blank" rel="noopener" aria-label="Open original PDF URL" title="Open link">${icon('web', 's')}</a>
+          </div>
+        </div>`;
       statusEl.querySelector('#rRetry')?.addEventListener('click', () => void loadActiveDoc(doc));
       statusEl.querySelector('#rErrReport')?.addEventListener('click', () => onReportDoc(doc));
     }
@@ -250,7 +262,6 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
       btn.addEventListener('click', () => {
         const action = (btn as HTMLElement).dataset.sel;
         if (action === 'copy') void copyToClipboard(selectedText, 'Copied');
-        else if (action === 'cite') void copyToClipboard(`\u201c${selectedText}\u201d (SGOU, ${extractYear(doc)})\n${formatApa(doc)}`, 'Quote and citation copied');
         else if (action === 'web') window.open(`https://www.google.com/search?q=${encodeURIComponent(selectedText)}`, '_blank', 'noopener');
         else if (action === 'ai') void triggerAi(selectedText);
       });

@@ -1,4 +1,4 @@
-import { escHtml } from '../data/client';
+import { escHtml, getWorkerBase } from '../data/client';
 import type { AppStore } from '../state/store';
 import { closeSheet, openSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
@@ -12,13 +12,12 @@ const SUPPORT_TIERS: [number, string, boolean?][] = [
   [100, 'Hero']
 ];
 
-function apiBase(): string {
-  const proxy = (window as unknown as { SGOU_CONFIG?: { PDF_PROXY_URL?: string } }).SGOU_CONFIG?.PDF_PROXY_URL;
-  return location.hostname === 'localhost' || location.hostname === '127.0.0.1' ? '' : (proxy ?? '').replace(/\/+$/, '');
-}
-
-export function buildUpiUri(amount: number): string {
-  return `upi://pay?pa=${UPI_ID}&pn=Ahayas&am=${Math.max(1, Math.round(amount))}&cu=INR&tn=${encodeURIComponent('SGOU Study support')}`;
+export function buildUpiUri(amount: number | null): string {
+  const base = `upi://pay?pa=${UPI_ID}&pn=Ahayas`;
+  if (amount != null && Number.isFinite(amount) && amount >= 1) {
+    return `${base}&am=${Math.round(amount)}&cu=INR&tn=${encodeURIComponent('SGOU Study support')}`;
+  }
+  return `${base}&cu=INR&tn=${encodeURIComponent('SGOU Study support')}`;
 }
 
 type QrInstance = {
@@ -73,30 +72,26 @@ export function openSupportSheet(
   onTrack?: (evt: string, meta?: Record<string, unknown>) => void,
   context: 'home' | 'download' | 'ai' = 'home'
 ): void {
-  let amount = Math.max(1, Math.round(initialAmount));
+  let amount: number | null = Math.max(1, Math.round(initialAmount));
   let customMode = false;
-  let passMode = false;
-  let passStatus = '';
 
   const paint = (keep: boolean) => {
     const uri = buildUpiUri(amount);
     const qr = createQrInstance(uri);
     const svg = qr ? qr.createSvgTag(4, 0) : '';
-    const intro =
+    const subtitle =
       context === 'download'
-        ? 'Your PDF is saved! Voluntary support keeps cloud servers &amp; syllabus updates free for SGOU students.'
-        : 'Maintained independently by <b>Ahayas</b> as a free student utility. Voluntary contributions fund servers &amp; AI Study Pass.';
+        ? 'PDF saved offline \u00b7 Voluntary support keeps servers free'
+        : 'Independent student resource \u00b7 Voluntary UPI support';
 
     const html = `
       <div class="modal-head">
         <div class="modal-head-l">
           <div class="modal-ico heart">${icon('heart', 's')}</div>
-          <div><h2>Support SGOU Database</h2><p>Free &amp; ad-free student utility</p></div>
+          <div><h2>Support SGOU Academic</h2><p>${subtitle}</p></div>
         </div>
         <button class="circle-btn" id="supCloseBtn" aria-label="Close">${icon('x', 's')}</button>
       </div>
-
-      <div class="sup-intro">${intro}</div>
 
       <div class="amt" role="radiogroup" aria-label="Contribution amount">
         ${SUPPORT_TIERS.map(
@@ -111,78 +106,91 @@ export function openSupportSheet(
         </button>
       </div>
 
-      ${customMode ? `<label class="lb" for="cam">Custom Amount (\u20b9)</label><input id="cam" class="field" type="number" inputmode="numeric" min="1" value="${amount}">` : ''}
+      ${
+        customMode
+          ? `<label class="lb" for="cam">Custom Amount (\u20b9) <span>Or leave blank to enter in UPI app</span></label>
+             <input id="cam" class="field" type="number" inputmode="numeric" min="1" placeholder="Enter in UPI app" value="${amount ?? ''}">`
+          : ''
+      }
 
       <div class="qr-card">
         <div class="qr-card-top">
           <span>Scan UPI QR</span>
           <div style="display:flex;gap:6px">
-            <button class="btn out sm" id="shareQrBtn" style="height:28px;padding:0 10px;font-size:11.5px">${icon('share', 's')}Share</button>
-            <button class="btn out sm" id="saveQrBtn" style="height:28px;padding:0 10px;font-size:11.5px">${icon('dl', 's')}Save PNG</button>
-            <button class="btn out sm" id="copyUpiBtn" style="height:28px;padding:0 10px;font-size:11.5px">Copy ID</button>
+            <button class="circle-btn sm" id="shareQrBtn" type="button" aria-label="Share UPI QR" title="Share QR">${icon('share', 's')}</button>
+            <button class="circle-btn sm" id="saveQrBtn" type="button" aria-label="Save QR PNG" title="Save QR PNG">${icon('dl', 's')}</button>
+            <button class="circle-btn sm" id="copyUpiBtn" type="button" aria-label="Copy UPI ID" title="Copy UPI ID">${icon('copy', 's')}</button>
           </div>
         </div>
-        <div class="qr" aria-label="UPI QR code">${svg || '<span class="sub">Preparing QR\u2026</span>'}</div>
+        <div class="qr" id="supQrBox" aria-label="UPI QR code">${svg || '<span class="sub">Preparing QR\u2026</span>'}</div>
         <span class="mono" style="font-size:12px;color:var(--sg-ink-3)">${UPI_ID}</span>
       </div>
 
-      ${passMode ? `
-        <div style="margin-top:10px;padding:12px;border-radius:12px;background:var(--sg-surface-2)">
-          <label class="lb" for="supPassInp" style="margin-top:0">Restore Study Passkey</label>
-          <div style="display:flex;gap:8px">
-            <input id="supPassInp" class="field mono" placeholder="SGOU-XXXX" style="text-transform:uppercase">
-            <button class="btn" id="supPassGo">Verify</button>
-          </div>
-          ${passStatus ? `<p class="sub" style="margin-top:6px">${escHtml(passStatus)}</p>` : ''}
-        </div>` : ''}
-
       <div class="modal-foot">
-        <button class="btn out sm" id="supPassToggle">Passkey Restore</button>
-        <a class="btn" id="upiPayLink" href="${uri}">${icon('heart', 's')}Support \u20b9${amount}</a>
+        <a class="btn block" id="upiPayLink" href="${uri}">${icon('heart', 's')}<span id="upiPayLabel">${amount ? `Support \u20b9${amount}` : 'Open UPI App'}</span></a>
       </div>`;
 
-    const sh = openSheet(html, keep, 'Support SGOU Database');
+    const sh = openSheet(html, keep, 'Support SGOU Academic');
+    const currentUri = () => buildUpiUri(amount);
+
     sh.querySelector('#supCloseBtn')?.addEventListener('click', () => closeSheet());
     sh.querySelectorAll('[data-amt]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const val = (btn as HTMLElement).dataset.amt;
         if (val === 'custom') {
           customMode = true;
+          amount = 99;
         } else {
           customMode = false;
           amount = Number(val) || 25;
         }
         store.markSupportNudgeShown();
         paint(true);
+        if (val === 'custom') {
+          const cam = getQrInput();
+          cam?.focus();
+          cam?.select();
+        }
       });
     });
-    sh.querySelector('#cam')?.addEventListener('change', (e) => {
-      const val = Math.round(Number((e.target as HTMLInputElement).value));
-      if (val > 0) {
-        amount = val;
-        paint(true);
+
+    const getQrInput = () => sh.querySelector('#cam') as HTMLInputElement | null;
+    getQrInput()?.addEventListener('input', (e) => {
+      const raw = (e.target as HTMLInputElement).value.trim();
+      const parsed = raw ? Math.round(Number(raw)) : NaN;
+      amount = Number.isFinite(parsed) && parsed >= 1 ? parsed : null;
+      const nextUri = currentUri();
+      const nextQr = createQrInstance(nextUri);
+      const qrBox = sh.querySelector('#supQrBox');
+      if (qrBox && nextQr) {
+        qrBox.innerHTML = nextQr.createSvgTag(4, 0);
       }
+      const payLink = sh.querySelector('#upiPayLink') as HTMLAnchorElement | null;
+      const payLabel = sh.querySelector('#upiPayLabel');
+      if (payLink) payLink.href = nextUri;
+      if (payLabel) payLabel.textContent = amount ? `Support \u20b9${amount}` : 'Open UPI App';
     });
+
     sh.querySelector('#upiPayLink')?.addEventListener('click', () => {
-      onTrack?.('support_upi_tap', { amount });
+      onTrack?.('support_upi_tap', { amount: amount ?? 0 });
     });
     sh.querySelector('#copyUpiBtn')?.addEventListener('click', () => {
-      onTrack?.('support_upi_copy', { amount });
-      void copyToClipboard(UPI_ID, 'UPI ID copied');
+      onTrack?.('support_upi_copy', { amount: amount ?? 0 });
+      void copyToClipboard(UPI_ID, `UPI ID copied: ${UPI_ID}`);
     });
     sh.querySelector('#saveQrBtn')?.addEventListener('click', async () => {
-      const blob = await qrCanvasBlob(uri);
+      const blob = await qrCanvasBlob(currentUri());
       if (!blob) return showSnack('QR not ready yet');
       const u = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = u;
-      a.download = `sgou-support-${amount}.png`;
+      a.download = `sgou-support-${amount ?? 'any'}.png`;
       a.click();
       setTimeout(() => URL.revokeObjectURL(u), 2000);
       showSnack('QR saved to device for Gallery scan');
     });
     sh.querySelector('#shareQrBtn')?.addEventListener('click', async () => {
-      const blob = await qrCanvasBlob(uri);
+      const blob = await qrCanvasBlob(currentUri());
       if (!blob) return showSnack('QR not ready yet');
       const file = new File([blob], 'sgou-upi-qr.png', { type: 'image/png' });
       if (navigator.canShare?.({ files: [file] })) {
@@ -191,38 +199,9 @@ export function openSupportSheet(
         void copyToClipboard(UPI_ID, 'UPI ID copied');
       }
     });
-    sh.querySelector('#supPassToggle')?.addEventListener('click', () => {
-      passMode = !passMode;
-      passStatus = '';
-      paint(true);
-    });
-    sh.querySelector('#supPassGo')?.addEventListener('click', async () => {
-      const code = (sh.querySelector('#supPassInp') as HTMLInputElement | null)?.value.trim().toUpperCase();
-      if (!code) return;
-      passStatus = 'Checking Passkey\u2026';
-      paint(true);
-      try {
-        const resp = await fetch(`${apiBase()}/api/support/restore-passkey`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ passkey: code })
-        });
-        const data = (await resp.json().catch(() => ({}))) as { success?: boolean; plan_type?: string; expires_at?: string; error?: string };
-        if (resp.ok && data.success) {
-          store.setSupporterPlan({ tier: data.plan_type || 'pass', passkey: code });
-          closeSheet();
-          showSnack('Study Pass restored!');
-        } else {
-          passStatus = data.error || 'Passkey not found or expired.';
-          paint(true);
-        }
-      } catch {
-        passStatus = 'Unable to reach verification server.';
-        paint(true);
-      }
-    });
   };
 
   paint(false);
-  onTrack?.('support_modal_open', { amount, context });
+  onTrack?.('support_modal_open', { amount: amount ?? 0, context });
+  void getWorkerBase;
 }

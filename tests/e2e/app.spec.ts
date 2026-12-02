@@ -34,6 +34,16 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     const mobHomeOverflow = await page.locator('.screen').evaluate((el) => el.scrollWidth > el.clientWidth);
     expect(mobHomeOverflow).toBe(false);
 
+    // Browse materials renders side-by-side 2-column grid right below Hero on Mobile
+    const tileBoxes = await page.locator('.home-browse-slot .quick-tile').evaluateAll((els) =>
+      els.map((e) => {
+        const r = e.getBoundingClientRect();
+        return { top: Math.round(r.top), left: Math.round(r.left) };
+      })
+    );
+    expect(tileBoxes.length).toBe(2);
+    expect(Math.abs((tileBoxes[0]?.top ?? 0) - (tileBoxes[1]?.top ?? 99))).toBeLessThanOrEqual(4);
+
     // Selecting Sem 5 keeps the selected pill focused & visible inside viewport
     await page.locator('.chips [data-hsem="5"]').click();
     const sem5Box = await page.locator('.chips [data-hsem="5"]').boundingBox();
@@ -63,12 +73,17 @@ test.describe('SGOU Study v2 Adaptive PWA', () => {
     await expect(page.locator('.desk-top [data-act="keys"]')).toBeHidden();
     await expect(page.locator('.prog-row[data-act="keys"]')).toBeHidden();
 
-    // Support UPI modal (5 chips + Best badge) & Esc dismissal
-    await page.getByRole('button', { name: /Support SGOU Academic/i }).click();
+    // Support UPI modal (5 chips + Best badge, custom default 99 + live input update) & Esc dismissal
+    await page.getByRole('button', { name: /Support/i }).first().click();
     const dlg = page.locator('dialog#sgDialog');
     await expect(dlg).toBeVisible();
     await expect(dlg.locator('[data-amt]')).toHaveCount(5);
     await expect(dlg).toContainText('Best');
+    await dlg.locator('[data-amt="custom"]').click();
+    await expect(dlg.locator('#cam')).toHaveValue('99');
+    await expect(dlg.locator('#upiPayLink')).toHaveAttribute('href', /am=99/);
+    await dlg.locator('#cam').fill('150');
+    await expect(dlg.locator('#upiPayLink')).toHaveAttribute('href', /am=150/);
     await page.keyboard.press('Escape');
     await expect(dlg).toHaveCount(0);
 

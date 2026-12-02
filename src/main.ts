@@ -148,6 +148,57 @@ function bootstrap(): void {
     installBanner.hidden = isAppInstalled() || store.get('installHide', false) || !deferredInstall;
   };
 
+  const paneSwap = (pane: HTMLElement, nextEl: HTMLElement, animate: boolean) => {
+    const prevList = Array.from(pane.children) as HTMLElement[];
+    prevList.forEach((p) => {
+      if (p.classList.contains('screen-exit')) p.remove();
+    });
+    const outgoing = Array.from(pane.children) as HTMLElement[];
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (animate && outgoing.length && !reduced) {
+      outgoing.forEach((prev) => {
+        prev.className = 'screen-exit';
+        prev.setAttribute('aria-hidden', 'true');
+        prev.style.pointerEvents = 'none';
+        window.setTimeout(() => prev.remove(), 220);
+      });
+      pane.appendChild(nextEl);
+    } else {
+      pane.replaceChildren(nextEl);
+    }
+  };
+
+  const deskNavEl = deskNav;
+  const initChromeBars = () => {
+    deskNavEl.innerHTML = `
+      <a href="/" data-nav="/" data-tab="home">Home</a>
+      <a href="/browse" data-nav="/browse" data-tab="browse">Programmes</a>
+      <a href="/library" data-nav="/library" data-tab="library">Library <span class="nav-pill-cnt" id="deskLibCnt">0</span></a>
+      <a href="/me" data-nav="/me" data-tab="me">More</a>`;
+    navBottom.innerHTML = renderNavItems('home', false);
+    navRail.innerHTML = `
+      <a href="/" data-nav="/" class="brand-mark" style="margin-bottom:8px">S</a>
+      ${renderNavItems('home', true)}
+      <div class="rail-spacer"></div>
+      <button class="circle-btn" data-act="support" aria-label="Support" style="color:var(--sg-heart)">${icon('heart', 's')}</button>
+      <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>`;
+  };
+  initChromeBars();
+
+  const syncNavChrome = (activeTab: string, libCount: number) => {
+    const expectedHref =
+      activeTab === 'browse' ? '/browse' : activeTab === 'search' ? '/search' : activeTab === 'library' ? '/library' : activeTab === 'me' ? '/me' : '/';
+    [deskNavEl, navBottom, navRail].forEach((navRoot) => {
+      navRoot.querySelectorAll<HTMLAnchorElement>('a[data-nav]').forEach((link) => {
+        const match = link.dataset.nav === expectedHref;
+        if (match) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+      });
+    });
+    const cntEl = document.getElementById('deskLibCnt');
+    if (cntEl) cntEl.textContent = String(libCount);
+  };
+
   const syncOnline = () => {
     const on = navigator.onLine !== false;
     offbar.hidden = on;
@@ -387,7 +438,7 @@ function bootstrap(): void {
         break;
     }
 
-    pane.replaceChildren(el);
+    paneSwap(panePrimary, el, Boolean(anim));
     pane.dataset.k = nextKey;
 
     if (route.name === 'browse') bindBrowse(el, index, store, route.level ?? '');
@@ -460,7 +511,7 @@ function bootstrap(): void {
       const dPrev = routeDepth(curRoute);
       const dNext = routeDepth(parsed);
       anim = dNext > dPrev ? 'push' : dNext < dPrev ? 'pop' : 'fade';
-    } else if (!curRoute || (!force && curRoute.name !== parsed.name)) {
+    } else if (curRoute && !force && curRoute.name !== parsed.name) {
       anim = 'fade';
     }
 
@@ -473,20 +524,7 @@ function bootstrap(): void {
 
     const activeTab = tabForRoute(parsed, tabForRoute(lastListRoute));
     const libCount = store.getSaved().length + store.getDownloads().length;
-
-    deskNav.innerHTML = `
-      <a href="/" data-nav="/"${activeTab === 'home' ? ' aria-current="page"' : ''}>Home</a>
-      <a href="/browse" data-nav="/browse"${activeTab === 'browse' ? ' aria-current="page"' : ''}>Programmes</a>
-      <a href="/library" data-nav="/library"${activeTab === 'library' ? ' aria-current="page"' : ''}>Library <span class="nav-pill-cnt">${libCount}</span></a>
-      <a href="/me" data-nav="/me"${activeTab === 'me' ? ' aria-current="page"' : ''}>More</a>`;
-
-    navBottom.innerHTML = renderNavItems(activeTab, false);
-    navRail.innerHTML = `
-      <a href="/" data-nav="/" class="brand-mark" style="margin-bottom:8px">S</a>
-      ${renderNavItems(activeTab, true)}
-      <div class="rail-spacer"></div>
-      <button class="circle-btn" data-act="support" aria-label="Support" style="color:var(--sg-heart)">${icon('heart', 's')}</button>
-      <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>`;
+    syncNavChrome(activeTab, libCount);
 
     curRoute = parsed;
     syncInstallBanner();
