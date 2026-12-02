@@ -70,22 +70,33 @@ function sgouStaticBundlePlugin(version: string): Plugin {
       if (fs.existsSync(swSrc)) {
         const buildAssets = new Set<string>();
         const hash = crypto.createHash('sha256');
-        const distHtmlPath = path.join(targetRoot, 'index.html');
-        if (fs.existsSync(distHtmlPath)) {
-          const distHtml = fs.readFileSync(distHtmlPath, 'utf8');
-          hash.update(distHtml);
-          for (const match of distHtml.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)) {
-            if (match[1]) buildAssets.add(match[1]);
-          }
-        }
         const distAssetsDir = path.join(targetRoot, 'assets');
         if (fs.existsSync(distAssetsDir)) {
           for (const entry of fs.readdirSync(distAssetsDir, { withFileTypes: true })) {
+            if (entry.isFile() && /^manifest-.*\.json$/.test(entry.name)) {
+              fs.unlinkSync(path.join(distAssetsDir, entry.name));
+              continue;
+            }
             if (entry.isFile()) {
               buildAssets.add(`/assets/${entry.name}`);
               hash.update(fs.readFileSync(path.join(distAssetsDir, entry.name)));
             }
           }
+        }
+        const distHtmlPath = path.join(targetRoot, 'index.html');
+        if (fs.existsSync(distHtmlPath)) {
+          const distHtml = fs
+            .readFileSync(distHtmlPath, 'utf8')
+            .replace(/href="\/assets\/manifest-[^"]+\.json"/g, 'href="/manifest.json?v=20261202_04"');
+          fs.writeFileSync(distHtmlPath, distHtml, 'utf8');
+          hash.update(distHtml);
+          for (const match of distHtml.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)) {
+            if (match[1]) buildAssets.add(match[1]);
+          }
+        }
+        const distManifestPath = path.join(targetRoot, 'manifest.json');
+        if (fs.existsSync(distManifestPath)) {
+          hash.update(fs.readFileSync(distManifestPath));
         }
         const swVersion = `${version}-${hash.digest('hex').slice(0, 8)}`;
         const swContent = fs

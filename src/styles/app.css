@@ -451,11 +451,24 @@ p, .sub, .s { text-wrap: pretty; }
 .feature-banner {
   background: linear-gradient(135deg, #0B6E58 0%, #074C3D 100%);
   color: #FFFFFF;
+  border: 1px solid rgb(255 255 255 / 0.14);
   border-radius: var(--sg-r-lg);
   padding: var(--sg-pad-hero);
   position: relative;
   overflow: hidden;
   box-shadow: 0 12px 28px rgb(10 107 86 / 0.22);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .feature-banner {
+    background: linear-gradient(135deg, #0E7A60 0%, #074435 100%);
+    border-color: rgb(110 231 183 / 0.26);
+    box-shadow: 0 14px 32px rgb(0 0 0 / 0.45);
+  }
+}
+:root[data-theme="dark"] .feature-banner {
+  background: linear-gradient(135deg, #0E7A60 0%, #074435 100%);
+  border-color: rgb(110 231 183 / 0.26);
+  box-shadow: 0 14px 32px rgb(0 0 0 / 0.45);
 }
 .feature-banner::after {
   content: "";
@@ -1019,6 +1032,7 @@ dialog.scrim:not([open]) { display: none; }
   overflow-y: auto;
   overscroll-behavior: contain;
   background: var(--sg-surface);
+  border-top: 1px solid var(--sg-line-strong);
   border-radius: var(--sg-r-xl) var(--sg-r-xl) 0 0;
   padding: var(--sg-sp-3) var(--sg-sp-5) calc(var(--sg-sp-5) + var(--sg-safe-b));
   box-shadow: var(--sg-e3);
@@ -1138,6 +1152,7 @@ label.lb { display: flex; justify-content: space-between; font-size: 12px; font-
 .snack {
   position: fixed; left: 12px; right: 12px; bottom: 16px; z-index: var(--sg-z-snack);
   background: var(--sg-snack-bg); color: var(--sg-snack-ink);
+  border: 1px solid var(--sg-line-strong);
   border-radius: var(--sg-r-md); padding: 12px 16px; font-size: 13px; font-weight: 600;
   max-width: 420px; margin: 0 auto; box-shadow: var(--sg-e2);
 }
