@@ -7,8 +7,11 @@ process.env.SGOU_ADMIN_SECRET = 'test_telemetry_secret_suite_2026';
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const http = require('http');
+
+process.env.SGOU_TELEMETRY_DB = path.join(os.tmpdir(), `sgou_test_telemetry_${process.pid}_${Date.now()}.db`);
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
@@ -320,7 +323,68 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     });
     assert.strictEqual(perfRes.status, 200, 'GET reader_perf with Bearer header should return 200');
     assert.ok(perfRes.data.reader_perf && 'first_page_p50_ms' in perfRes.data.reader_perf, 'reader_perf should include metrics');
+
+    // 12. Test POST action=reset_telemetry (requires confirmation, resets all counters to zero)
+    const badReset = await new Promise((resolve, reject) => {
+      const body = JSON.stringify({ confirm: 'NOPE' });
+      const req = http.request({
+        hostname: 'localhost',
+        port,
+        path: '/api/analytics/query?action=reset_telemetry',
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/json',
+          'Content-Length': Buffer.byteLength(body)
+        }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      });
+      req.on('error', reject);
+      req.write(body);
+      req.end();
+    });
+    assert.strictEqual(badReset.status, 400, 'reset_telemetry without confirmation must return 400');
+
+    const goodReset = await new Promise((resolve, reject) => {
+      const body = JSON.stringify({ confirm: 'RESET_ALL_TELEMETRY' });
+      const req = http.request({
+        hostname: 'localhost',
+        port,
+        path: '/api/analytics/query?action=reset_telemetry',
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/json',
+          'Content-Length': Buffer.byteLength(body)
+        }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      });
+      req.on('error', reject);
+      req.write(body);
+      req.end();
+    });
+    assert.strictEqual(goodReset.status, 200, 'reset_telemetry with valid confirmation should return 200');
+    assert.strictEqual(goodReset.data.ok, true, 'reset_telemetry should return ok: true');
+
+    const afterOv = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=overview`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(afterOv.data.overview.total_sessions, 0, 'After reset, total_sessions must be 0');
+    assert.strictEqual(afterOv.data.overview.zero_searches_count, 0, 'After reset, zero_searches_count must be 0');
   } finally {
     await new Promise(resolve => devServer.close(resolve));
+    try { fs.unlinkSync(process.env.SGOU_TELEMETRY_DB); } catch (_) {}
   }
 });

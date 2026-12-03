@@ -11,6 +11,9 @@
     let currentPeriod = 'today';
     let activeTab = 'tabPulse';
     let activeFeedbackKind = 'all';
+    let activeFeedbackStatus = 'all';
+    let pollIntervalMs = 30000;
+    let pollTimer = null;
 
     let lastOverviewData = {};
     let lastDeviceData = [];
@@ -18,28 +21,38 @@
     let lastRageClicks = [];
     let lastRecentEvents = [];
     let lastFeedbackItems = [];
+    let lastFeedbackSummary = {};
     let lastPerfErrors = [];
     let lastLatencyMs = 0;
     let cacheHits = 0;
     let cacheTotal = 0;
     let lastTriggerEl = null;
 
-    const QUERY_CACHE_TTL_MS = 20000;
+    const QUERY_CACHE_TTL_MS = 15000;
     const queryClientCache = new Map();
-    const POLL_INTERVAL_MS = 30000;
-    let pollTimer = null;
 
-    // DOM refs
+    // Header & Auth elements
     const dataSourceContainer = document.getElementById('dataSourceContainer');
     const authStatusBadge = document.getElementById('authStatusBadge');
     const lastUpdatedTimestamp = document.getElementById('lastUpdatedTimestamp');
     const adminTokenInput = document.getElementById('adminTokenInput');
     const saveTokenBtn = document.getElementById('saveTokenBtn');
+    const clearTokenBtn = document.getElementById('clearTokenBtn');
     const themeToggleBtn = document.getElementById('themeToggleBtn');
     const refreshBtn = document.getElementById('refreshBtn');
+    const resetDataBtn = document.getElementById('resetDataBtn');
+
+    const exportDropdown = document.getElementById('exportDropdown');
+    const exportBtn = document.getElementById('exportBtn');
+
+    const selectAutoPulse = document.getElementById('selectAutoPulse');
+    const btnRunDiagnostics = document.getElementById('btnRunDiagnostics');
+    const cleanSlateBanner = document.getElementById('cleanSlateBanner');
+    const btnDismissSlate = document.getElementById('btnDismissSlate');
 
     const healthEdgeLatency = document.getElementById('healthEdgeLatency');
     const healthCacheEfficiency = document.getElementById('healthCacheEfficiency');
+    const healthD1Database = document.getElementById('healthD1Database');
     const rtActive5m = document.getElementById('rtActive5m');
     const rtActive30m = document.getElementById('rtActive30m');
     const rtLiveUsers = document.getElementById('rtLiveUsers');
@@ -54,15 +67,14 @@
     const cockpitToast = document.getElementById('cockpitToast');
     const toastMsg = document.getElementById('toastMsg');
 
-    // Theme init
-    const savedTheme = localStorage.getItem('sgou_admin_theme') || localStorage.getItem('sgou_theme') || 'dark';
+    // Theme
+    const savedTheme = localStorage.getItem('sgou_admin_theme') || 'dark';
     document.documentElement.setAttribute('data-theme', savedTheme === 'light' ? 'light' : 'dark');
     themeToggleBtn?.addEventListener('click', () => {
-      const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-      const next = cur === 'light' ? 'dark' : 'light';
+      const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
       document.documentElement.setAttribute('data-theme', next);
       localStorage.setItem('sgou_admin_theme', next);
-      showToast('Theme switched to ' + next + ' mode');
+      showToast('Theme switched to ' + next);
     });
 
     if (adminTokenInput && currentToken) {
@@ -79,6 +91,38 @@
       })[m]);
     }
 
+    function setElText(id, val) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = String(val);
+    }
+
+    function formatDuration(sec) {
+      const s = Math.max(0, Math.round(Number(sec) || 0));
+      if (s < 60) return s + 's';
+      const m = Math.floor(s / 60);
+      const rem = s % 60;
+      return rem ? m + 'm ' + rem + 's' : m + 'm';
+    }
+
+    function parseUtcDate(str) {
+      if (!str) return null;
+      const iso = str.includes('T') ? str : str.replace(' ', 'T') + 'Z';
+      const d = new Date(iso);
+      return Number.isNaN(d.getTime()) ? new Date(str) : d;
+    }
+
+    function formatEventTime(str) {
+      const d = parseUtcDate(str);
+      if (!d || Number.isNaN(d.getTime())) return String(str || '—');
+      return d.toLocaleString('en-IN', {
+        month: 'short',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+      });
+    }
+
     function showToast(msg) {
       if (!cockpitToast || !toastMsg) return;
       toastMsg.textContent = msg;
@@ -88,16 +132,13 @@
     }
 
     function getApiBase() {
-      if (isLocalHost && activeDataSource === 'local') {
-        return window.location.origin;
-      }
-      return WORKER_URL;
+      return (isLocalHost && activeDataSource === 'local') ? window.location.origin : WORKER_URL;
     }
 
     function renderDataSourceToggle() {
       if (!dataSourceContainer || !isLocalHost) return;
       dataSourceContainer.innerHTML =
-        '<div class="datasource-group">' +
+        '<div class="datasource-group" role="group" aria-label="Telemetry backend">' +
           '<button type="button" class="ds-btn ' + (activeDataSource === 'local' ? 'active' : '') + '" data-ds="local">Local SQLite</button>' +
           '<button type="button" class="ds-btn ' + (activeDataSource === 'remote' ? 'active' : '') + '" data-ds="remote">Cloudflare D1</button>' +
         '</div>';
@@ -114,18 +155,24 @@
 
     function updateHealthDiagnostics() {
       if (healthEdgeLatency) {
-        healthEdgeLatency.textContent = lastLatencyMs > 0 ? lastLatencyMs + ' ms' : 'Measured on sync';
+        healthEdgeLatency.textContent = lastLatencyMs > 0 ? 'API Latency: ' + lastLatencyMs + ' ms' : 'API Latency: —';
       }
       if (healthCacheEfficiency) {
         const pct = cacheTotal > 0 ? Math.round((cacheHits / cacheTotal) * 100) : 0;
-        healthCacheEfficiency.textContent = cacheTotal > 0 ? pct + '% (' + cacheHits + '/' + cacheTotal + ')' : '0% (cold)';
+        healthCacheEfficiency.textContent = cacheTotal > 0 ? 'Query Cache: ' + pct + '% (' + cacheHits + '/' + cacheTotal + ')' : 'Query Cache: 0%';
+      }
+      if (healthD1Database) {
+        const ov = lastOverviewData?.overview || {};
+        const totalEvts = ov.total_events ?? 0;
+        const label = (isLocalHost && activeDataSource === 'local') ? 'SQLite' : 'Cloudflare D1';
+        healthD1Database.textContent = label + ': ' + totalEvts + ' events';
       }
     }
 
     async function fetchApi(action, extraParams = '', opts = {}) {
       if (!currentToken) {
         if (authStatusBadge) {
-          authStatusBadge.innerHTML = '<span class="badge badge-warning">Enter Admin Secret Token to authenticate</span>';
+          authStatusBadge.innerHTML = '<span class="badge badge-warning">Enter Admin Secret Token to connect</span>';
         }
         throw new Error('Missing admin secret token');
       }
@@ -157,37 +204,30 @@
       lastLatencyMs = Math.max(1, Math.round(performance.now() - t0));
 
       if (res.status === 401) {
-        if (authStatusBadge) {
-          authStatusBadge.innerHTML = '<span class="badge badge-danger">[401] Unauthorized — Check Admin Token</span>';
-        }
+        if (authStatusBadge) authStatusBadge.innerHTML = '<span class="badge badge-danger">[401] Unauthorized — Check Token</span>';
         throw new Error('HTTP 401 Unauthorized');
       }
       if (res.status === 429) {
-        if (authStatusBadge) {
-          authStatusBadge.innerHTML = '<span class="badge badge-danger">[429] Rate Limited</span>';
-        }
+        if (authStatusBadge) authStatusBadge.innerHTML = '<span class="badge badge-danger">[429] Rate Limited</span>';
         throw new Error('HTTP 429 Rate Limited');
       }
-      if (res.status === 500) {
+      if (res.status >= 500) {
         const errData = await res.json().catch(() => ({}));
-        const msg = errData.error || 'Server error';
-        if (authStatusBadge) {
-          authStatusBadge.innerHTML = '<span class="badge badge-danger">[500] ' + escapeHtml(msg) + '</span>';
-        }
+        const msg = errData.error || ('HTTP ' + res.status);
+        if (authStatusBadge) authStatusBadge.innerHTML = '<span class="badge badge-danger">[' + res.status + '] ' + escapeHtml(msg) + '</span>';
         throw new Error(msg);
       }
-      if (res.status === 400) {
-        const errData = await res.json().catch(() => ({}));
-        return { error: errData.error || 'HTTP 400', fallback: true };
+
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        throw new Error(data.error || ('HTTP ' + res.status));
       }
-      if (!res.ok) throw new Error('HTTP ' + res.status);
 
       if (authStatusBadge) {
-        const sourceLabel = (isLocalHost && activeDataSource === 'local') ? 'Local SQLite (.db)' : 'Cloudflare D1 Edge';
-        authStatusBadge.innerHTML = '<span class="badge badge-success">[OK] Online (' + sourceLabel + ')</span>';
+        const sourceLabel = (isLocalHost && activeDataSource === 'local') ? 'Local SQLite' : 'Cloudflare D1 Edge';
+        authStatusBadge.innerHTML = '<span class="badge badge-success">Connected · ' + sourceLabel + '</span>';
       }
 
-      const data = await res.json();
       if (!skipCache) {
         queryClientCache.set(cacheKey, { ts: Date.now(), data });
       }
@@ -195,7 +235,7 @@
       return data;
     }
 
-    function openDrilldown(title, subtitle, bodyHtml, metaText = 'SGOU Intelligence Telemetry') {
+    function openDrilldown(title, subtitle, bodyHtml, metaText = 'SGOU Intelligence Cockpit · v2.0.1') {
       if (!drilldownModal) return;
       lastTriggerEl = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       if (drilldownTitle) drilldownTitle.textContent = title;
@@ -217,47 +257,66 @@
     drilldownModal?.addEventListener('click', e => {
       if (e.target === drilldownModal) closeDrilldown();
     });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && drilldownModal?.classList.contains('open')) {
-        closeDrilldown();
-      }
-    });
 
-    function parseUtcDate(str) {
-      if (!str) return null;
-      const iso = str.includes('T') ? str : str.replace(' ', 'T') + 'Z';
-      const d = new Date(iso);
-      return Number.isNaN(d.getTime()) ? new Date(str) : d;
-    }
-
-    function formatEventTime(str) {
-      const d = parseUtcDate(str);
-      if (!d || Number.isNaN(d.getTime())) return String(str || '—');
-      return d.toLocaleString('en-IN', {
-        month: 'short',
-        day: 'numeric',
-        hour: '2-digit',
-        minute: '2-digit',
-        second: '2-digit'
-      });
-    }
-
-    function setElText(id, val) {
-      const el = document.getElementById(id);
-      if (el) el.textContent = String(val);
-    }
-
+    // Overview + Realtime + Deltas
     function renderOverview(data) {
       lastOverviewData = data || {};
       const ov = data?.overview || {};
       setElText('kpiLiveSessions', ov.live_sessions ?? 0);
       setElText('kpiLiveUsersCard', ov.live_users ?? ov.live_sessions ?? 0);
       setElText('kpiActiveSessions', ov.active_sessions ?? 0);
-      setElText('kpiReturningUsers', ov.returning_users ?? 0);
+      setElText('kpiTotalEventsCount', ov.total_events ?? 0);
+
+      const retRate = ov.returning_rate_pct ?? (ov.total_users > 0 ? Math.round(((ov.returning_users || 0) / ov.total_users) * 100) : 0);
+      setElText('kpiReturningUsers', retRate + '%');
+      setElText('kpiReturningCount', ov.returning_users ?? 0);
+      setElText('kpiTotalUsers', ov.total_users ?? 0);
+
       setElText('kpiTotalSessions', ov.total_sessions ?? 0);
+      setElText('kpiPeriodSessions', ov.today_sessions ?? 0);
       setElText('kpiZeroSearches', ov.zero_searches_count ?? 0);
-      setElText('kpiAvgDwell', (ov.avg_dwell_seconds ?? 0) + 's');
+      setElText('kpiAvgDwell', formatDuration(ov.avg_dwell_seconds ?? 0));
+      setElText('kpiReadsSummary', ov.total_reads ?? 0);
+      setElText('kpiDownloadsSummary', ov.total_downloads ?? 0);
+
+      // Tab counts
+      setElText('tabZeroCount', ov.zero_searches_count ?? 0);
+      setElText('tabRageCount', ov.rage_clicks_count ?? 0);
+      const fbEl = document.getElementById('tabFeedbackCount');
+      if (fbEl) {
+        const unread = ov.feedback_unread ?? 0;
+        fbEl.textContent = String(unread);
+        fbEl.classList.toggle('alert', unread > 0);
+      }
+      const errEl = document.getElementById('tabErrorCount');
+      if (errEl) {
+        const errs = ov.friction_index?.errors ?? 0;
+        errEl.textContent = String(errs);
+        errEl.classList.toggle('alert', errs > 0);
+      }
+
+      if (cleanSlateBanner && !sessionStorage.getItem('sgou_slate_dismissed')) {
+        cleanSlateBanner.style.display = (ov.total_sessions === 0 && ov.total_events === 0) ? 'flex' : 'none';
+      }
+
+      // Environment badges
+      const envWrap = document.getElementById('environmentStatsContainer');
+      if (envWrap) {
+        const sess = Math.max(1, ov.total_sessions || 0);
+        const pwaPct = ov.total_sessions ? Math.round(((ov.pwa_sessions || 0) / sess) * 100) : 0;
+        envWrap.innerHTML =
+          '<span class="badge badge-info">PWA Standalone: ' + (ov.pwa_sessions || 0) + ' (' + pwaPct + '%)</span>' +
+          '<span class="badge">Dark Theme: ' + (ov.dark_theme_sessions || 0) + '</span>' +
+          '<span class="badge">Light Theme: ' + (ov.light_theme_sessions || 0) + '</span>';
+      }
+
+      // Update download savings KPIs even before switching tabs
+      const dls = ov.total_downloads || 0;
+      setElText('cockpitTotalDownloadsCount', dls);
+      setElText('cockpitTotalSavingsInr', '₹' + (dls * 280).toLocaleString('en-IN'));
+
       renderFrictionIndex(ov);
+      updateHealthDiagnostics();
     }
 
     function renderRealtime(data) {
@@ -274,8 +333,8 @@
       const map = [
         ['deltaTotalSessions', metrics.sessions],
         ['deltaZeroSearches', metrics.searches],
-        ['deltaRageClicks', metrics.rage_clicks],
-        ['deltaDownloads', metrics.downloads]
+        ['deltaDownloads', metrics.downloads],
+        ['deltaActive', metrics.sessions]
       ];
       map.forEach(([id, item]) => {
         const el = document.getElementById(id);
@@ -291,7 +350,7 @@
       if (!wrap) return;
       const daily = tsData?.timeseries?.daily || [];
       if (!daily.length) {
-        wrap.innerHTML = '<p style="color:var(--ink-muted); text-align:center; padding:2rem 0;">No daily session series yet.</p>';
+        wrap.innerHTML = '<p class="panel-sub" style="padding:1.5rem 0;">No daily session series recorded yet.</p>';
         return;
       }
       const maxVal = Math.max(...daily.map(d => Number(d.sessions) || 0), 1);
@@ -310,10 +369,10 @@
         : '';
 
       wrap.innerHTML =
-        '<svg viewBox="0 0 ' + w + ' ' + h + '" style="width:100%; height:170px; overflow:visible;">' +
+        '<svg viewBox="0 0 ' + w + ' ' + h + '" style="width:100%; height:165px; overflow:visible;">' +
           (area ? '<polygon points="' + area + '" fill="var(--accent-soft)" />' : '') +
-          (pts.length > 1 ? '<polyline fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="' + poly + '" />' : '') +
-          pts.map(p => '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="4" fill="var(--brass, var(--accent))"><title>' + escapeHtml(p.label) + ': ' + p.val + '</title></circle>').join('') +
+          (pts.length > 1 ? '<polyline fill="none" stroke="var(--accent-ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="' + poly + '" />' : '') +
+          pts.map(p => '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="4.2" fill="var(--brass)"><title>' + escapeHtml(p.label) + ': ' + p.val + '</title></circle>').join('') +
         '</svg>' +
         '<div style="display:flex; justify-content:space-between; font-size:0.72rem; color:var(--ink-muted); font-family:var(--font-mono);">' +
           '<span>' + escapeHtml(daily[0].date_label) + '</span>' +
@@ -322,64 +381,10 @@
         '</div>';
     }
 
-    function renderDeviceDonut(devData) {
-      const wrap = document.getElementById('deviceDonutWrap');
-      if (!wrap) return;
-      const devices = devData?.devices || [];
-      lastDeviceData = devices;
-      const total = devices.reduce((s, d) => s + (Number(d.count) || 0), 0);
-      if (!total) {
-        wrap.innerHTML = '<p style="color:var(--ink-muted);">No hardware telemetry yet.</p>';
-        return;
-      }
-      const colors = ['var(--accent)', 'var(--info)', 'var(--warning)', 'var(--success)'];
-      let offset = 0;
-      const r = 42;
-      const circ = 2 * Math.PI * r;
-      const circles = devices.map((d, i) => {
-        const val = Number(d.count) || 0;
-        const dash = (val / total) * circ;
-        const c = '<circle cx="55" cy="55" r="' + r + '" fill="transparent" stroke="' + colors[i % colors.length] + '" stroke-width="14" stroke-dasharray="' + dash.toFixed(1) + ' ' + circ.toFixed(1) + '" stroke-dashoffset="-' + offset.toFixed(1) + '" />';
-        offset += dash;
-        return c;
-      }).join('');
-
-      const legend = devices.map((d, i) => {
-        const pct = Math.round(((Number(d.count) || 0) / total) * 100);
-        return '<div style="display:flex; align-items:center; justify-content:space-between; gap:1rem; font-size:0.78rem;">' +
-          '<span style="display:flex; align-items:center; gap:6px;"><span style="width:9px;height:9px;border-radius:50%;background:' + colors[i % colors.length] + ';"></span>' + escapeHtml(d.device_type || 'unknown') + '</span>' +
-          '<strong style="font-family:var(--font-mono);">' + pct + '% (' + (d.count || 0) + ')</strong>' +
-        '</div>';
-      }).join('');
-
-      wrap.innerHTML =
-        '<svg width="110" height="110" viewBox="0 0 110 110" style="transform:rotate(-90deg); flex-shrink:0;">' + circles + '</svg>' +
-        '<div style="display:flex; flex-direction:column; gap:0.45rem; flex:1;">' + legend + '</div>';
-    }
-
-    function renderFunnel(fnData) {
-      const wrap = document.getElementById('funnelContainer');
-      if (!wrap) return;
-      const f = fnData?.funnel || {};
-      const steps = [
-        { label: '1. App Landing Sessions', count: f.landing || 0, pct: 100, note: 'All unique entry sessions' },
-        { label: '2. Syllabus Search Engaged', count: f.searched || 0, pct: f.pct_searched || 0, note: (f.step_1_to_2_drop || 0) + '% drop from landing' },
-        { label: '3. Subject & Material Open', count: f.inspected || 0, pct: f.pct_inspected || 0, note: (f.step_2_to_3_drop || 0) + '% step drop' },
-        { label: '4. PDF Read / Offline Save', count: f.completed || 0, pct: f.pct_completed || 0, note: (f.overall_conversion || 0) + '% end-to-end conversion' }
-      ];
-      wrap.innerHTML = steps.map(s =>
-        '<div class="funnel-step">' +
-          '<div class="bar-info"><strong>' + escapeHtml(s.label) + '</strong><span style="font-family:var(--font-mono);">' + s.count + ' (' + s.pct + '%)</span></div>' +
-          '<div class="bar-track" style="margin-top:0.35rem;"><div class="bar-fill" style="width:' + Math.min(100, Math.max(2, s.pct)) + '%;"></div></div>' +
-          '<div style="font-size:0.72rem; color:var(--ink-muted); margin-top:0.25rem;">' + escapeHtml(s.note) + '</div>' +
-        '</div>'
-      ).join('');
-    }
-
-    function renderHourlyStudyHeatmap(ts) {
+    function renderHourlyStudyHeatmap(tsData) {
       const wrap = document.getElementById('hourlyStudyHeatmapContainer');
       if (!wrap) return;
-      const hourlyPoints = ts?.timeseries?.hourly || ts?.hourly || [];
+      const hourlyPoints = tsData?.timeseries?.hourly || tsData?.hourly || [];
       const hours = Array.from({ length: 24 }, (_, i) => {
         const prefix = String(i).padStart(2, '0') + ':';
         const found = hourlyPoints.find(p => p.hour === i || (p.hour_label && String(p.hour_label).startsWith(prefix)));
@@ -389,229 +394,80 @@
       const peakHour = hours.reduce((best, h) => h.count > best.count ? h : best, hours[0]);
 
       wrap.innerHTML =
-        '<div style="display:grid; grid-template-columns:repeat(24, 1fr); gap:3px; align-items:flex-end; height:120px; padding-bottom:1.5rem; position:relative;">' +
+        '<div style="display:grid; grid-template-columns:repeat(24, 1fr); gap:3px; align-items:flex-end; height:128px; padding-bottom:1.4rem; position:relative;">' +
           hours.map(h => {
             const heightPct = h.count > 0 ? Math.max(12, Math.round((h.count / max) * 100)) : 6;
             const isPeak = h.hour >= 20 && h.hour <= 23;
-            const barColor = h.count > 0 ? (isPeak ? 'var(--accent)' : 'var(--info)') : 'var(--surface-elevated)';
+            const barColor = h.count > 0 ? (isPeak ? 'var(--brass)' : 'var(--accent-ink)') : 'var(--surface-elevated)';
             const label = h.hour === 0 ? '12A' : (h.hour === 12 ? '12P' : (h.hour > 12 ? (h.hour - 12) + 'P' : h.hour + 'A'));
             return '<div style="display:flex; flex-direction:column; align-items:center; height:100%; justify-content:flex-end;" title="' + label + ': ' + h.count + ' sessions">' +
               '<div style="width:100%; height:' + heightPct + '%; background:' + barColor + '; border-radius:3px 3px 0 0; min-height:4px;"></div>' +
-              '<span style="position:absolute; bottom:0; font-size:0.6rem; color:var(--ink-muted); font-family:var(--font-mono);">' + (h.hour % 3 === 0 ? label : '') + '</span>' +
+              '<span style="position:absolute; bottom:0; font-size:0.6rem; color:var(--ink-muted); font-family:var(--font-mono);">' + (h.hour % 4 === 0 ? label : '') + '</span>' +
             '</div>';
           }).join('') +
         '</div>' +
-        '<div style="display:flex; justify-content:space-between; font-size:0.72rem; color:var(--ink-muted); border-top:1px solid var(--border); padding-top:0.4rem;">' +
-          '<span>Night Study Window: <strong>8:00 PM - 11:59 PM</strong></span>' +
-          '<span>Recorded Peak: <strong>' + peakHour.hour + ':00 (' + peakHour.count + ')</strong></span>' +
+        '<div style="display:flex; justify-content:space-between; font-size:0.72rem; color:var(--ink-muted); border-top:1px solid var(--border); padding-top:0.45rem;">' +
+          '<span>Evening Window: 8 PM–11 PM</span>' +
+          '<span>Peak: <strong>' + peakHour.hour + ':00 (' + peakHour.count + ')</strong></span>' +
         '</div>';
     }
 
-    function renderDegreeMarketShare(leaderboard) {
-      const wrap = document.getElementById('degreeMarketShareContainer');
+    function renderDeviceDonut(devData) {
+      const wrap = document.getElementById('deviceDonutWrap');
       if (!wrap) return;
-      const rows = Array.isArray(leaderboard) ? leaderboard : [];
-      const tiers = { FYUG: 0, UG: 0, PG: 0 };
-      rows.forEach(r => {
-        const p = String(r.programme || '').toUpperCase();
-        const cnt = Number(r.session_count) || 0;
-        if (/\b(FYUG|4YR|HONOURS)\b/.test(p) || p.includes('FYUG')) tiers.FYUG += cnt;
-        else if (/^(MA|MSC|MCOM|MCA|MBA)/.test(p) || p.includes('PG')) tiers.PG += cnt;
-        else tiers.UG += cnt;
-      });
-      const total = tiers.FYUG + tiers.UG + tiers.PG;
+      const devices = devData?.devices || [];
+      const networks = devData?.networks || [];
+      lastDeviceData = devices;
+      const total = devices.reduce((s, d) => s + (Number(d.count) || 0), 0);
       if (!total) {
-        wrap.innerHTML = '<p style="color:var(--ink-muted); font-size:0.8rem;">No programme-tagged sessions recorded yet for tier breakdown.</p>';
+        wrap.innerHTML = '<p class="panel-sub">No device hardware metrics logged yet.</p>';
         return;
       }
-      const items = [
-        { name: 'FYUG (4-Year Honours)', count: tiers.FYUG, color: 'var(--accent)' },
-        { name: 'UG (BA / BSc / BCom / BCA / BBA)', count: tiers.UG, color: 'var(--info)' },
-        { name: 'PG (MA / MSc / MCom)', count: tiers.PG, color: 'var(--warning)' }
-      ];
-      wrap.innerHTML = items.map(it => {
-        const pct = Math.round((it.count / total) * 100);
-        return '<div class="bar-row">' +
-          '<div class="bar-info"><span>' + escapeHtml(it.name) + '</span><strong style="font-family:var(--font-mono);">' + pct + '% (' + it.count + ')</strong></div>' +
-          '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%; background:' + it.color + ';"></div></div>' +
+      const colors = ['var(--brass)', 'var(--accent-ink)', 'var(--info)', 'var(--warning)'];
+      let offset = 0;
+      const r = 40;
+      const circ = 2 * Math.PI * r;
+      const circles = devices.map((d, i) => {
+        const val = Number(d.count) || 0;
+        const dash = (val / total) * circ;
+        const c = '<circle cx="52" cy="52" r="' + r + '" fill="transparent" stroke="' + colors[i % colors.length] + '" stroke-width="14" stroke-dasharray="' + dash.toFixed(1) + ' ' + circ.toFixed(1) + '" stroke-dashoffset="-' + offset.toFixed(1) + '" />';
+        offset += dash;
+        return c;
+      }).join('');
+
+      const netSummary = networks.slice(0, 3).map(n => (n.network_type || 'unknown') + ': ' + n.count).join(' · ');
+      const legend = devices.map((d, i) => {
+        const pct = Math.round(((Number(d.count) || 0) / total) * 100);
+        return '<div style="display:flex; align-items:center; justify-content:space-between; gap:1rem; font-size:0.78rem;">' +
+          '<span style="display:flex; align-items:center; gap:6px;"><span style="width:9px;height:9px;border-radius:50%;background:' + colors[i % colors.length] + ';"></span>' + escapeHtml(d.device_type || 'unknown') + '</span>' +
+          '<strong style="font-family:var(--font-mono);">' + pct + '% (' + (d.count || 0) + ')</strong>' +
         '</div>';
       }).join('');
+
+      wrap.innerHTML =
+        '<svg width="104" height="104" viewBox="0 0 104 104" style="transform:rotate(-90deg); flex-shrink:0;">' + circles + '</svg>' +
+        '<div style="display:flex; flex-direction:column; gap:0.45rem; flex:1;">' + legend +
+          (netSummary ? '<div class="panel-sub" style="margin-top:0.25rem;">Networks: ' + escapeHtml(netSummary) + '</div>' : '') +
+        '</div>';
     }
 
-    function renderMonetization(monData) {
-      const m = monData?.monetization || {};
-      setElText('kpiModalImpressions', m.impressions ?? 0);
-      setElText('kpiConversionRate', (m.conversion_rate ?? 0) + '%');
-      setElText('kpiGrossIntent', 'Rs. ' + (m.gross_intent_inr ?? 0));
-
-      const chipWrap = document.getElementById('chipDistributionContainer');
-      if (chipWrap) {
-        const chips = m.chip_breakdown || {};
-        const total = Object.values(chips).reduce((s, n) => s + (Number(n) || 0), 0) || 1;
-        chipWrap.innerHTML = Object.entries(chips).map(([amt, cnt]) => {
-          const pct = Math.round(((Number(cnt) || 0) / total) * 100);
-          return '<div class="bar-row">' +
-            '<div class="bar-info"><span>Rs. ' + escapeHtml(amt) + '</span><span style="font-family:var(--font-mono);">' + (cnt || 0) + ' (' + pct + '%)</span></div>' +
-            '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%;"></div></div>' +
-          '</div>';
-        }).join('') || '<p style="color:var(--ink-muted);">No chip events yet.</p>';
-      }
-
-      const chanWrap = document.getElementById('channelDistributionContainer');
-      if (chanWrap) {
-        const ch = m.channel_breakdown || {};
-        const rows = [
-          ['UPI App Deep-Link Taps', ch.upi_tap || 0],
-          ['VPA Copy Taps', ch.vpa_copy || 0],
-          ['QR Card Downloads', ch.qr_download || 0],
-          ['QR Reveals', ch.qr_view || 0]
-        ];
-        const max = Math.max(...rows.map(r => r[1]), 1);
-        chanWrap.innerHTML = rows.map(([label, val]) =>
-          '<div class="bar-row">' +
-            '<div class="bar-info"><span>' + escapeHtml(label) + '</span><strong style="font-family:var(--font-mono);">' + val + '</strong></div>' +
-            '<div class="bar-track"><div class="bar-fill" style="width:' + Math.round((val / max) * 100) + '%; background:var(--info);"></div></div>' +
-          '</div>'
-        ).join('');
-      }
-    }
-
-    function renderProgrammeSponsorship(lbData) {
-      const body = document.getElementById('programmeSponsorshipTableBody');
-      if (!body) return;
-      const rows = lbData?.leaderboard || [];
-      renderDegreeMarketShare(rows);
-      if (!rows.length) {
-        body.innerHTML = '<tr><td colspan="6" style="color:var(--ink-muted);">No programme demand recorded yet.</td></tr>';
-        return;
-      }
-      body.innerHTML = rows.map(r => {
-        const sessions = Number(r.session_count) || 0;
-        const dwellHrs = (((Number(r.avg_dwell_sec) || 0) * sessions) / 3600).toFixed(1);
-        const dl = Number(r.download_count) || 0;
-        const valInr = Math.round(sessions * 18 + dl * 25);
-        return '<tr>' +
-          '<td><code>' + escapeHtml(r.programme) + '</code></td>' +
-          '<td>' + escapeHtml(r.programme) + '</td>' +
-          '<td>' + sessions + '</td>' +
-          '<td>' + dwellHrs + ' h</td>' +
-          '<td>' + dl + '</td>' +
-          '<td><strong>Rs. ' + valInr.toLocaleString('en-IN') + '</strong></td>' +
-        '</tr>';
-      }).join('');
-    }
-
-    function renderUiAttention(attData) {
-      const tbody = document.getElementById('uiAttentionTableBody');
-      const ign = document.getElementById('ignoredElementsContainer');
-      const ui = attData?.ui_attention || {};
-      const tops = ui.top_clicked_elements || [];
-      if (tbody) {
-        tbody.innerHTML = tops.length ? tops.map(el =>
-          '<tr>' +
-            '<td><strong>' + escapeHtml(el.text || el.selector) + '</strong><br><code style="font-size:0.7rem;color:var(--ink-muted);">' + escapeHtml(el.selector) + '</code></td>' +
-            '<td><span class="badge">' + escapeHtml(el.zone || 'content') + '</span></td>' +
-            '<td style="font-family:var(--font-mono);">' + (el.clicks || 0) + '</td>' +
-            '<td style="font-family:var(--font-mono);">' + (el.avg_x_pct ?? 50) + '%, ' + (el.avg_y_pct ?? 50) + '%</td>' +
-          '</tr>'
-        ).join('') : '<tr><td colspan="4" style="color:var(--ink-muted);">No click attention captured yet.</td></tr>';
-      }
-      if (ign) {
-        const lows = ui.low_engagement_elements || [];
-        const deads = ui.dead_clicks_sample || [];
-        const cards = [];
-        if (deads.length) {
-          cards.push('<div class="panel" style="padding:0.75rem;"><span class="badge badge-warning">Dead Clicks (' + deads.length + ')</span><p style="font-size:0.78rem; margin-top:0.4rem;">Latest inert target: <code>' + escapeHtml(deads[0].element) + '</code> ("' + escapeHtml(deads[0].text) + '")</p></div>');
-        }
-        lows.slice(0, 3).forEach(el => {
-          cards.push('<div class="panel" style="padding:0.75rem;"><strong>' + escapeHtml(el.text || el.selector) + '</strong><p style="font-size:0.75rem; color:var(--ink-muted);">Only ' + el.clicks + ' click(s) in zone <code>' + escapeHtml(el.zone) + '</code></p></div>');
-        });
-        ign.innerHTML = cards.join('') || '<p style="color:var(--ink-muted); font-size:0.8rem;">No dead clicks or ignored hotspots detected.</p>';
-      }
-    }
-
-    function renderMonetizationHeuristics(heurData) {
-      const wrap = document.getElementById('monetizationHeuristicsContainer');
+    function renderFunnel(fnData) {
+      const wrap = document.getElementById('funnelContainer');
       if (!wrap) return;
-      const items = heurData?.ui_heuristics || [];
-      wrap.innerHTML = items.length ? items.map(h =>
-        '<div class="possibility-card">' +
-          '<div style="display:flex; justify-content:space-between; align-items:center;"><span class="badge badge-accent">' + escapeHtml(h.target || h.impact || 'Heuristic') + '</span></div>' +
-          '<strong>' + escapeHtml(h.headline || '') + '</strong>' +
-          '<p style="font-size:0.78rem; color:var(--ink-muted);">' + escapeHtml(h.evidence || '') + '</p>' +
-          '<p style="font-size:0.78rem;"><strong>Next:</strong> ' + escapeHtml(h.recommendation || '') + '</p>' +
+      const f = fnData?.funnel || {};
+      const steps = [
+        { label: '1. App Landing Sessions', count: f.landing || 0, pct: 100, note: 'All unique entry sessions' },
+        { label: '2. Syllabus Search Engaged', count: f.searched || 0, pct: f.pct_searched || 0, note: (f.step_1_to_2_drop || 0) + '% drop from landing' },
+        { label: '3. Subject / Material Opened', count: f.inspected || 0, pct: f.pct_inspected || 0, note: (f.step_2_to_3_drop || 0) + '% step drop' },
+        { label: '4. PDF Read or Saved Offline', count: f.completed || 0, pct: f.pct_completed || 0, note: (f.overall_conversion || 0) + '% end-to-end conversion' }
+      ];
+      wrap.innerHTML = steps.map(s =>
+        '<div class="funnel-step">' +
+          '<div class="bar-info"><strong>' + escapeHtml(s.label) + '</strong><span style="font-family:var(--font-mono);">' + s.count + ' (' + s.pct + '%)</span></div>' +
+          '<div class="bar-track" style="margin-top:0.35rem;"><div class="bar-fill" style="width:' + Math.min(100, Math.max(s.count > 0 ? 4 : 0, s.pct)) + '%;"></div></div>' +
+          '<div class="panel-sub" style="margin-top:0.25rem;">' + escapeHtml(s.note) + '</div>' +
         '</div>'
-      ).join('') : '<p style="color:var(--ink-muted);">No heuristic notes generated yet.</p>';
-    }
-
-    function renderSearchClustering(clusterData) {
-      const wrap = document.getElementById('searchClusterContainer');
-      if (!wrap) return;
-      const clusters = clusterData?.clustering?.clusters || {};
-      const entries = Object.entries(clusters);
-      wrap.innerHTML = entries.length ? entries.map(([key, c]) =>
-        '<div class="possibility-card">' +
-          '<div style="display:flex; justify-content:space-between;"><strong>' + escapeHtml(key.replace(/_/g, ' ').toUpperCase()) + '</strong><span class="badge badge-warning">' + (c.total_hits || 0) + ' hits</span></div>' +
-          '<p style="font-size:0.78rem; color:var(--ink-muted);">' + (c.count || 0) + ' unique unmet queries</p>' +
-          '<p style="font-size:0.76rem;">' + escapeHtml(c.recommendation || '') + '</p>' +
-        '</div>'
-      ).join('') : '<p style="color:var(--ink-muted);">No search clusters available.</p>';
-    }
-
-    function renderZeroSearches(rows) {
-      lastZeroSearches = Array.isArray(rows) ? rows : [];
-      const filterVal = (document.getElementById('zeroSearchFilter')?.value || '').trim().toLowerCase();
-      const body = document.getElementById('zeroSearchTableBody');
-      if (!body) return;
-      const filtered = filterVal
-        ? lastZeroSearches.filter(r => String(r.query || '').toLowerCase().includes(filterVal) || String(r.category || '').toLowerCase().includes(filterVal))
-        : lastZeroSearches;
-      body.innerHTML = filtered.length ? filtered.map(r =>
-        '<tr>' +
-          '<td><strong>' + escapeHtml(r.query) + '</strong></td>' +
-          '<td><span class="badge">' + escapeHtml(r.category || 'All') + '</span></td>' +
-          '<td style="font-family:var(--font-mono);">' + (r.hit_count || 1) + '</td>' +
-          '<td>' + escapeHtml(formatEventTime(r.last_searched)) + '</td>' +
-        '</tr>'
-      ).join('') : '<tr><td colspan="4" style="color:var(--ink-muted);">No matching unmet searches.</td></tr>';
-    }
-
-    function renderFrictionIndex(ov) {
-      const fi = ov?.friction_index || {};
-      const badge = document.getElementById('frictionScoreBadge');
-      const wrap = document.getElementById('frictionSummaryContainer');
-      if (badge) {
-        const status = fi.status || 'LOW';
-        badge.textContent = 'Score: ' + (fi.score ?? 0) + ' (' + status + ')';
-        badge.className = 'badge ' + (status === 'ELEVATED' ? 'badge-danger' : (status === 'MODERATE' ? 'badge-warning' : 'badge-success'));
-      }
-      if (wrap) {
-        wrap.innerHTML =
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">Rage Clicks (x3.0)</div><div style="font-size:1.4rem;font-weight:800;color:var(--danger);">' + (fi.rages || 0) + '</div></div>' +
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">Dead Clicks (x1.5)</div><div style="font-size:1.4rem;font-weight:800;color:var(--warning);">' + (fi.deads || 0) + '</div></div>' +
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">JS / Runtime Errors (x5.0)</div><div style="font-size:1.4rem;font-weight:800;color:var(--info);">' + (fi.errors || 0) + '</div></div>';
-      }
-    }
-
-    function renderRageClicks(rows) {
-      lastRageClicks = Array.isArray(rows) ? rows : [];
-      const q = (document.getElementById('rageClickFilter')?.value || '').trim().toLowerCase();
-      const body = document.getElementById('rageClickTableBody');
-      if (!body) return;
-      const filtered = q
-        ? lastRageClicks.filter(r =>
-            String(r.element_selector || '').toLowerCase().includes(q) ||
-            String(r.text_sample || '').toLowerCase().includes(q)
-          )
-        : lastRageClicks;
-      body.innerHTML = filtered.length ? filtered.map(r =>
-        '<tr>' +
-          '<td><code>' + escapeHtml(r.element_selector || 'unknown') + '</code></td>' +
-          '<td>' + escapeHtml(r.text_sample || '—') + '</td>' +
-          '<td style="font-family:var(--font-mono);">' + (r.rage_count || 1) + '</td>' +
-          '<td>' + escapeHtml(formatEventTime(r.last_rage)) + '</td>' +
-        '</tr>'
-      ).join('') : '<tr><td colspan="4" style="color:var(--ink-muted);">No rage taps matching filter.</td></tr>';
+      ).join('');
     }
 
     function renderGeo(geoRows) {
@@ -624,9 +480,9 @@
         const pct = Math.round(((Number(r.count) || 0) / max) * 100);
         return '<div class="bar-row">' +
           '<div class="bar-info"><span>' + escapeHtml(label) + '</span><strong style="font-family:var(--font-mono);">' + (r.count || 0) + '</strong></div>' +
-          '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%;"></div></div>' +
+          '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%; background:var(--info);"></div></div>' +
         '</div>';
-      }).join('') : '<p style="color:var(--ink-muted);">No geo telemetry available yet.</p>';
+      }).join('') : '<p class="panel-sub">No geographic session data yet.</p>';
     }
 
     function renderHeatMatrix(rows) {
@@ -648,12 +504,225 @@
           '<tr><td><strong>' + d + '</strong></td>' +
           blocks.map(b => {
             const c = map.get(di + '|' + b) || 0;
-            const alpha = c > 0 ? Math.max(0.18, c / max).toFixed(2) : '0.04';
+            const alpha = c > 0 ? Math.max(0.18, Math.min(0.85, c / max)).toFixed(2) : '0.04';
             return '<td style="text-align:center; font-family:var(--font-mono); background:rgba(14, 86, 72, ' + alpha + ');">' + c + '</td>';
           }).join('') +
           '</tr>'
         ).join('') +
         '</tbody></table>';
+    }
+
+    function renderSearchClustering(clusterData) {
+      const wrap = document.getElementById('searchClusterContainer');
+      if (!wrap) return;
+      const clusters = clusterData?.clustering?.clusters || {};
+      const entries = Object.entries(clusters);
+      wrap.innerHTML = entries.length ? entries.map(([key, c]) =>
+        '<div class="possibility-card">' +
+          '<div style="display:flex; justify-content:space-between; align-items:center;"><strong>' + escapeHtml(key.replace(/_/g, ' ').toUpperCase()) + '</strong><span class="badge badge-brass">' + (c.total_hits || 0) + ' hits</span></div>' +
+          '<p class="panel-sub">' + (c.count || 0) + ' unique unmet queries</p>' +
+          '<p style="font-size:0.76rem;">' + escapeHtml(c.recommendation || '') + '</p>' +
+        '</div>'
+      ).join('') : '<p class="panel-sub">No unmet query clusters recorded.</p>';
+    }
+
+    function renderZeroSearches(rows) {
+      lastZeroSearches = Array.isArray(rows) ? rows : [];
+      const q = (document.getElementById('zeroSearchFilter')?.value || '').trim().toLowerCase();
+      const body = document.getElementById('zeroSearchTableBody');
+      if (!body) return;
+      const filtered = q
+        ? lastZeroSearches.filter(r => String(r.query || '').toLowerCase().includes(q) || String(r.category || '').toLowerCase().includes(q))
+        : lastZeroSearches;
+      body.innerHTML = filtered.length ? filtered.map(r =>
+        '<tr>' +
+          '<td><strong>' + escapeHtml(r.query) + '</strong></td>' +
+          '<td><span class="badge">' + escapeHtml(r.category || 'ALL') + '</span></td>' +
+          '<td style="font-family:var(--font-mono);">' + (r.hit_count || 1) + '</td>' +
+          '<td style="white-space:nowrap;">' + escapeHtml(formatEventTime(r.last_searched)) + '</td>' +
+        '</tr>'
+      ).join('') : '<tr><td colspan="4" class="panel-sub">No matching unmet searches.</td></tr>';
+    }
+
+    function renderDegreeMarketShare(leaderboard) {
+      const wrap = document.getElementById('degreeMarketShareContainer');
+      if (!wrap) return;
+      const rows = Array.isArray(leaderboard) ? leaderboard : [];
+      const tiers = { FYUG: 0, UG: 0, PG: 0 };
+      rows.forEach(r => {
+        const p = String(r.programme || '').toUpperCase();
+        const cnt = Number(r.session_count) || 0;
+        if (/\b(FYUG|4YR|HONOURS)\b/.test(p) || p.includes('FYUG')) tiers.FYUG += cnt;
+        else if (/^(MA|M\.A|MSC|M\.SC|MCOM|M\.COM|MCA|MBA)/.test(p) || p.includes('PG')) tiers.PG += cnt;
+        else tiers.UG += cnt;
+      });
+      const total = tiers.FYUG + tiers.UG + tiers.PG;
+      if (!total) {
+        wrap.innerHTML = '<p class="panel-sub">No programme-tagged traffic yet.</p>';
+        return;
+      }
+      const items = [
+        { name: 'FYUG (4-Year Honours)', count: tiers.FYUG, color: 'var(--brass)' },
+        { name: 'UG (BA / BSc / BCom / BCA / BBA)', count: tiers.UG, color: 'var(--accent-ink)' },
+        { name: 'PG (MA / MSc / MCom)', count: tiers.PG, color: 'var(--info)' }
+      ];
+      wrap.innerHTML = items.map(it => {
+        const pct = Math.round((it.count / total) * 100);
+        return '<div class="bar-row">' +
+          '<div class="bar-info"><span>' + escapeHtml(it.name) + '</span><strong style="font-family:var(--font-mono);">' + pct + '% (' + it.count + ')</strong></div>' +
+          '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%; background:' + it.color + ';"></div></div>' +
+        '</div>';
+      }).join('');
+    }
+
+    function renderProgrammeSponsorship(lbData) {
+      const body = document.getElementById('programmeSponsorshipTableBody');
+      if (!body) return;
+      const rows = lbData?.leaderboard || [];
+      renderDegreeMarketShare(rows);
+      if (!rows.length) {
+        body.innerHTML = '<tr><td colspan="6" class="panel-sub">No programme demand recorded yet.</td></tr>';
+        return;
+      }
+      body.innerHTML = rows.map(r => {
+        const sessions = Number(r.session_count) || 0;
+        const dwellHrs = (((Number(r.avg_dwell_sec) || 0) * sessions) / 3600).toFixed(1);
+        const dl = Number(r.download_count) || 0;
+        const valInr = Math.round(sessions * 18 + dl * 25);
+        return '<tr>' +
+          '<td><strong>' + escapeHtml(r.programme) + '</strong></td>' +
+          '<td><code>' + escapeHtml(r.programme) + '</code></td>' +
+          '<td>' + sessions + '</td>' +
+          '<td>' + dwellHrs + ' h</td>' +
+          '<td>' + dl + '</td>' +
+          '<td><strong>₹' + valInr.toLocaleString('en-IN') + '</strong></td>' +
+        '</tr>';
+      }).join('');
+    }
+
+    function renderPerfTab(perfData) {
+      const p = perfData?.reader_perf || {};
+      const metricsWrap = document.getElementById('perfMetricsContainer');
+      if (metricsWrap) {
+        const vitals = p.vitals || {};
+        metricsWrap.innerHTML =
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">First-Page p50 / p95</span><span class="badge badge-info">PDF.js</span></div><div class="kpi-value">' + (p.first_page_p50_ms || 0) + ' / ' + (p.first_page_p95_ms || 0) + ' ms</div><div class="kpi-hint">' + (p.loads || 0) + ' document loads</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Zoom / In-PDF Search</span><span class="badge badge-brass">Reader UX</span></div><div class="kpi-value">' + (p.zoom_events || 0) + ' / ' + (p.pdf_searches || 0) + '</div><div class="kpi-hint">Focused zoom &amp; Ctrl+F usage</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Avg LCP / FCP</span><span class="badge badge-success">Web Vitals</span></div><div class="kpi-value">' + (vitals.lcp_ms || 0) + ' / ' + (vitals.fcp_ms || 0) + ' ms</div><div class="kpi-hint">Paint &amp; largest content timings</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Avg Layout Shift (CLS)</span><span class="badge">Stability</span></div><div class="kpi-value">' + (vitals.cls ?? 0) + '</div><div class="kpi-hint">Target &lt; 0.10</div></div>';
+      }
+
+      const srcWrap = document.getElementById('perfSourcesContainer');
+      if (srcWrap) {
+        const sources = p.sources || {};
+        const total = Object.values(sources).reduce((s, n) => s + (Number(n) || 0), 0) || 1;
+        srcWrap.innerHTML = Object.entries(sources).map(([k, v]) => {
+          const pct = Math.round(((Number(v) || 0) / total) * 100);
+          return '<div class="bar-row">' +
+            '<div class="bar-info"><span>Transport: <strong>' + escapeHtml(k) + '</strong></span><span style="font-family:var(--font-mono);">' + (v || 0) + ' (' + pct + '%)</span></div>' +
+            '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%;"></div></div>' +
+          '</div>';
+        }).join('');
+      }
+
+      const errBody = document.getElementById('perfErrorsTableBody');
+      if (errBody) {
+        const errs = p.errors || [];
+        lastPerfErrors = errs;
+        if (!errs.length) {
+          errBody.innerHTML = '<tr><td colspan="4" class="panel-sub">Zero runtime or reader errors recorded.</td></tr>';
+          return;
+        }
+        errBody.innerHTML = errs.map((er, idx) =>
+          '<tr data-err-idx="' + idx + '">' +
+            '<td style="white-space:nowrap;">' + escapeHtml(formatEventTime(er.created_at)) + '</td>' +
+            '<td><span class="badge badge-danger">' + escapeHtml(er.event_type) + '</span></td>' +
+            '<td><code>' + escapeHtml(er.page_url || '/') + '</code></td>' +
+            '<td>' + escapeHtml(er.details?.message || er.details?.msg || er.details?.reason || er.details_json || 'Unknown error') + '</td>' +
+          '</tr>'
+        ).join('');
+        errBody.querySelectorAll('[data-err-idx]').forEach(row => {
+          row.addEventListener('click', () => {
+            const er = lastPerfErrors[Number(row.getAttribute('data-err-idx'))];
+            if (!er) return;
+            openDrilldown(
+              'Error Detail · ' + er.event_type,
+              (er.page_url || '/') + ' · ' + formatEventTime(er.created_at),
+              '<pre style="background:var(--surface-elevated); padding:0.85rem; border-radius:8px; overflow:auto; max-height:340px; font-family:var(--font-mono); font-size:0.75rem;">' +
+                escapeHtml(JSON.stringify(er.details || er, null, 2)) +
+              '</pre>'
+            );
+          });
+        });
+      }
+    }
+
+    function renderFrictionIndex(ov) {
+      const fi = ov?.friction_index || {};
+      const badge = document.getElementById('frictionScoreBadge');
+      const wrap = document.getElementById('frictionSummaryContainer');
+      if (badge) {
+        const status = fi.status || 'LOW';
+        badge.textContent = 'Score: ' + (fi.score ?? 0) + ' (' + status + ')';
+        badge.className = 'badge ' + (status === 'ELEVATED' ? 'badge-danger' : (status === 'MODERATE' ? 'badge-warning' : 'badge-success'));
+      }
+      if (wrap) {
+        wrap.innerHTML =
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Rage Clicks (×3)</span></div><div class="kpi-value" style="color:var(--danger);">' + (fi.rages || 0) + '</div><div class="kpi-hint">Repeated rapid frustration taps</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Dead Clicks (×1.5)</span></div><div class="kpi-value" style="color:var(--warning);">' + (fi.deads || 0) + '</div><div class="kpi-hint">Clicks on inert non-buttons</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">JS &amp; PDF Errors (×5)</span></div><div class="kpi-value" style="color:var(--info);">' + (fi.errors || 0) + '</div><div class="kpi-hint">Runtime exceptions &amp; load errors</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Composite Score</span></div><div class="kpi-value">' + (fi.score ?? 0) + '</div><div class="kpi-hint">Weighted per session</div></div>';
+      }
+    }
+
+    function renderRageClicks(rows) {
+      lastRageClicks = Array.isArray(rows) ? rows : [];
+      const q = (document.getElementById('rageClickFilter')?.value || '').trim().toLowerCase();
+      const body = document.getElementById('rageClickTableBody');
+      if (!body) return;
+      const filtered = q
+        ? lastRageClicks.filter(r =>
+            String(r.element_selector || '').toLowerCase().includes(q) ||
+            String(r.text_sample || '').toLowerCase().includes(q)
+          )
+        : lastRageClicks;
+      body.innerHTML = filtered.length ? filtered.map(r =>
+        '<tr>' +
+          '<td><code>' + escapeHtml(r.element_selector || 'unknown') + '</code></td>' +
+          '<td>' + escapeHtml(r.text_sample || '—') + '</td>' +
+          '<td style="font-family:var(--font-mono);">' + (r.rage_count || 1) + '</td>' +
+          '<td style="white-space:nowrap;">' + escapeHtml(formatEventTime(r.last_rage)) + '</td>' +
+        '</tr>'
+      ).join('') : '<tr><td colspan="4" class="panel-sub">No rage clicks recorded.</td></tr>';
+    }
+
+    function renderUiAttention(attData) {
+      const tbody = document.getElementById('uiAttentionTableBody');
+      const ign = document.getElementById('ignoredElementsContainer');
+      const ui = attData?.ui_attention || {};
+      const tops = ui.top_clicked_elements || [];
+      if (tbody) {
+        tbody.innerHTML = tops.length ? tops.map(el =>
+          '<tr>' +
+            '<td><strong>' + escapeHtml(el.text || el.selector) + '</strong><br><code style="font-size:0.7rem;color:var(--ink-muted);">' + escapeHtml(el.selector) + '</code></td>' +
+            '<td><span class="badge">' + escapeHtml(el.zone || 'content') + '</span></td>' +
+            '<td style="font-family:var(--font-mono);">' + (el.clicks || 0) + '</td>' +
+            '<td style="font-family:var(--font-mono);">' + (el.avg_x_pct ?? 50) + '%, ' + (el.avg_y_pct ?? 50) + '%</td>' +
+          '</tr>'
+        ).join('') : '<tr><td colspan="4" class="panel-sub">No UI click attention recorded yet.</td></tr>';
+      }
+      if (ign) {
+        const lows = ui.ignored_elements || ui.low_engagement_elements || [];
+        const deads = ui.dead_clicks || ui.dead_clicks_sample || [];
+        const cards = [];
+        deads.slice(0, 4).forEach(dc => {
+          cards.push('<div class="possibility-card"><span class="badge badge-warning">Dead Click · ' + escapeHtml(dc.zone || 'content') + '</span><strong>' + escapeHtml(dc.element || 'element') + '</strong><p class="panel-sub">"' + escapeHtml(dc.text || '—') + '" at ' + (dc.x_pct ?? 50) + '%, ' + (dc.y_pct ?? 50) + '%</p></div>');
+        });
+        lows.slice(0, 4).forEach(el => {
+          cards.push('<div class="possibility-card"><span class="badge">Low Engagement</span><strong>' + escapeHtml(el.label || el.element) + '</strong><p class="panel-sub">' + escapeHtml(el.reason || '') + '</p><p style="font-size:0.76rem;">' + escapeHtml(el.recommendation || '') + '</p></div>');
+        });
+        ign.innerHTML = cards.join('') || '<p class="panel-sub">No dead clicks or ignored UI targets detected.</p>';
+      }
     }
 
     function renderPossibilities(items) {
@@ -662,12 +731,12 @@
       const list = Array.isArray(items) ? items : [];
       wrap.innerHTML = list.length ? list.map((p, idx) =>
         '<div class="possibility-card" data-poss-idx="' + idx + '">' +
-          '<div style="display:flex; justify-content:space-between; align-items:center;"><span class="badge ' + (p.severity === 'HIGH' ? 'badge-danger' : 'badge-warning') + '">' + escapeHtml(p.severity || 'INFO') + '</span><span style="font-size:0.72rem;color:var(--ink-muted);">' + escapeHtml(p.category || '') + '</span></div>' +
+          '<div style="display:flex; justify-content:space-between; align-items:center;"><span class="badge ' + (p.severity === 'HIGH' ? 'badge-danger' : 'badge-warning') + '">' + escapeHtml(p.severity || 'INFO') + '</span><span class="panel-sub">' + escapeHtml(p.category || '') + '</span></div>' +
           '<strong>' + escapeHtml(p.target || 'System') + '</strong>' +
-          '<p style="font-size:0.78rem; color:var(--ink-muted);">' + escapeHtml(p.evidence || '') + '</p>' +
-          '<p style="font-size:0.78rem;">' + escapeHtml(p.recommendation || '') + '</p>' +
+          '<p class="panel-sub">' + escapeHtml(p.evidence || '') + '</p>' +
+          '<p style="font-size:0.77rem;">' + escapeHtml(p.recommendation || '') + '</p>' +
         '</div>'
-      ).join('') : '<p style="color:var(--ink-muted);">No pending heuristic recommendations right now.</p>';
+      ).join('') : '<p class="panel-sub">No active heuristic recommendations yet.</p>';
       wrap.querySelectorAll('[data-poss-idx]').forEach(card => {
         card.addEventListener('click', () => {
           const item = list[Number(card.getAttribute('data-poss-idx'))];
@@ -683,73 +752,46 @@
       });
     }
 
-    function renderRecentEvents(events) {
-      lastRecentEvents = Array.isArray(events) ? events : [];
-      const wrap = document.getElementById('activityFeed');
-      if (!wrap) return;
-      const q = (document.getElementById('eventsFilterInput')?.value || '').trim().toLowerCase();
-      const filtered = q
-        ? lastRecentEvents.filter(e =>
-            String(e.event_type || '').toLowerCase().includes(q) ||
-            String(e.page_url || '').toLowerCase().includes(q) ||
-            String(e.selector || '').toLowerCase().includes(q) ||
-            String(e.text_snippet || '').toLowerCase().includes(q) ||
-            String(e.details_json || '').toLowerCase().includes(q)
-          )
-        : lastRecentEvents;
-
-      if (!filtered.length) {
-        wrap.innerHTML = '<div style="color:var(--ink-muted); padding:1rem;">No telemetry events matching filter.</div>';
-        return;
-      }
-
-      wrap.innerHTML =
-        '<table class="data-table"><thead><tr><th>Time</th><th>Event</th><th>Page / Context</th><th>Details</th></tr></thead><tbody>' +
-        filtered.slice(0, 120).map(e =>
-          '<tr>' +
-            '<td style="white-space:nowrap; font-size:0.74rem;">' + escapeHtml(formatEventTime(e.created_at)) + '</td>' +
-            '<td><span class="badge">' + escapeHtml(e.event_type) + '</span></td>' +
-            '<td><code>' + escapeHtml(e.page_url || '/') + '</code>' + (e.selector ? ' <small style="color:var(--ink-muted);">' + escapeHtml(e.selector) + '</small>' : '') + '</td>' +
-            '<td style="max-width:340px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-family:var(--font-mono); font-size:0.72rem;">' + escapeHtml(e.details_json || e.text_snippet || '—') + '</td>' +
-          '</tr>'
-        ).join('') +
-        '</tbody></table>';
-    }
-
     function renderFeedbackTab(fbData) {
       const fb = fbData?.feedback || {};
-      const sum = fb.summary || {};
-      const items = fb.items || [];
-      lastFeedbackItems = items;
+      const sum = fb.summary || lastFeedbackSummary || {};
+      lastFeedbackSummary = sum;
+      const allItems = fb.items || [];
+      lastFeedbackItems = allItems;
+
+      const items = activeFeedbackStatus === 'all'
+        ? allItems
+        : allItems.filter(it => (it.status || 'new') === activeFeedbackStatus);
 
       const sumWrap = document.getElementById('feedbackSummaryContainer');
       if (sumWrap) {
         sumWrap.innerHTML =
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">Total Submissions</div><div style="font-size:1.4rem;font-weight:800;">' + (sum.total || 0) + '</div></div>' +
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">Unread (New)</div><div style="font-size:1.4rem;font-weight:800;color:var(--warning);">' + (sum.unread_count || 0) + '</div></div>' +
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">App Feedback</div><div style="font-size:1.4rem;font-weight:800;color:var(--info);">' + (sum.app_feedback || 0) + '</div></div>' +
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">Document Issues</div><div style="font-size:1.4rem;font-weight:800;color:var(--danger);">' + (sum.doc_issues || 0) + '</div></div>';
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Total Feedback</span></div><div class="kpi-value">' + (sum.total || 0) + '</div><div class="kpi-hint">All categories</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Unread (New)</span></div><div class="kpi-value" style="color:var(--warning);">' + (sum.unread_count || 0) + '</div><div class="kpi-hint">Needs triage</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">App Feedback</span></div><div class="kpi-value" style="color:var(--info);">' + (sum.app_feedback || 0) + '</div><div class="kpi-hint">UX &amp; feature requests</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Document Issues</span></div><div class="kpi-value" style="color:var(--danger);">' + (sum.doc_issues || 0) + '</div><div class="kpi-hint">Broken / mismatched PDFs</div></div>';
       }
 
       const tbody = document.getElementById('feedbackTableBody');
       if (!tbody) return;
       if (!items.length) {
-        tbody.innerHTML = '<tr><td colspan="6" style="color:var(--ink-muted);">No feedback submissions yet.</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="6" class="panel-sub">No matching feedback submissions.</td></tr>';
         return;
       }
 
-      tbody.innerHTML = items.map((item, idx) => {
+      tbody.innerHTML = items.map(item => {
+        const realIdx = allItems.indexOf(item);
         const badgeCls = item.status === 'fixed' ? 'badge-success' : (item.status === 'reviewed' ? 'badge-info' : 'badge-warning');
         return '<tr>' +
-          '<td style="white-space:nowrap; font-size:0.74rem;">' + escapeHtml(formatEventTime(item.created_at)) + '</td>' +
-          '<td><span class="badge">' + escapeHtml(item.kind) + '</span><br><small style="color:var(--ink-muted);">' + escapeHtml(item.category || 'general') + (item.sentiment ? ' · ' + escapeHtml(item.sentiment) : '') + '</small></td>' +
-          '<td>' + escapeHtml(item.message) + (item.doc_title ? '<br><small style="color:var(--ink-muted);">Doc: ' + escapeHtml(item.doc_title) + ' (' + escapeHtml(item.doc_spec || '') + ')</small>' : '') + '</td>' +
+          '<td style="white-space:nowrap;">' + escapeHtml(formatEventTime(item.created_at)) + '</td>' +
+          '<td><span class="badge">' + escapeHtml(item.kind) + '</span><br><small class="panel-sub">' + escapeHtml(item.category || 'general') + (item.sentiment ? ' · ' + escapeHtml(item.sentiment) : '') + '</small></td>' +
+          '<td>' + escapeHtml(item.message) + (item.doc_title ? '<br><small class="panel-sub">Doc: ' + escapeHtml(item.doc_title) + ' (' + escapeHtml(item.doc_spec || '') + ')</small>' : '') + '</td>' +
           '<td>' + escapeHtml(item.contact || '—') + '</td>' +
           '<td><span class="badge ' + badgeCls + '">' + escapeHtml(item.status || 'new') + '</span></td>' +
           '<td style="white-space:nowrap; display:flex; gap:4px; flex-wrap:wrap;">' +
-            '<button type="button" class="btn" data-fb-diag="' + idx + '">Diagnostics</button>' +
-            '<button type="button" class="btn" data-fb-status="reviewed" data-fb-id="' + item.id + '">Review</button>' +
-            '<button type="button" class="btn btn-accent" data-fb-status="fixed" data-fb-id="' + item.id + '">Fixed</button>' +
+            '<button type="button" class="btn btn-sm" data-fb-diag="' + realIdx + '">Diagnostics</button>' +
+            (item.status !== 'reviewed' ? '<button type="button" class="btn btn-sm" data-fb-status="reviewed" data-fb-id="' + item.id + '">Review</button>' : '') +
+            (item.status !== 'fixed' ? '<button type="button" class="btn btn-sm btn-accent" data-fb-status="fixed" data-fb-id="' + item.id + '">Fixed</button>' : '') +
           '</td>' +
         '</tr>';
       }).join('');
@@ -777,7 +819,7 @@
             await fetchApi('feedback_status', '', { method: 'POST', body: { id, status }, skipCache: true });
             showToast('Feedback #' + id + ' marked ' + status);
             queryClientCache.clear();
-            loadTabData('tabFeedback');
+            await loadTabData('tabFeedback');
           } catch (err) {
             showToast('Update failed: ' + err.message);
           }
@@ -785,113 +827,197 @@
       });
     }
 
-    function renderPerfTab(perfData) {
-      const p = perfData?.reader_perf || {};
-      const metricsWrap = document.getElementById('perfMetricsContainer');
-      if (metricsWrap) {
-        const vitals = p.vitals || {};
-        metricsWrap.innerHTML =
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">PDF First-Page p50 / p95</div><div style="font-size:1.3rem;font-weight:800;">' + (p.first_page_p50_ms || 0) + ' / ' + (p.first_page_p95_ms || 0) + ' ms</div></div>' +
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">Reader Loads / Zooms / Searches</div><div style="font-size:1.3rem;font-weight:800;">' + (p.loads || 0) + ' / ' + (p.zoom_events || 0) + ' / ' + (p.pdf_searches || 0) + '</div></div>' +
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">Avg LCP / FCP</div><div style="font-size:1.3rem;font-weight:800;">' + (vitals.lcp_ms || 0) + ' / ' + (vitals.fcp_ms || 0) + ' ms</div></div>' +
-          '<div class="panel" style="padding:0.85rem;"><div style="font-size:0.74rem;color:var(--ink-muted);">Cumulative Layout Shift (CLS)</div><div style="font-size:1.3rem;font-weight:800;">' + (vitals.cls ?? 0) + '</div></div>';
-      }
+    function renderMonetization(monData, partnerData) {
+      const m = monData?.monetization || {};
+      const ov = lastOverviewData?.overview || {};
+      const dls = ov.total_downloads || 0;
+      setElText('cockpitTotalDownloadsCount', dls);
+      setElText('cockpitTotalSavingsInr', '₹' + (dls * 280).toLocaleString('en-IN'));
 
-      const srcWrap = document.getElementById('perfSourcesContainer');
-      if (srcWrap) {
-        const sources = p.sources || {};
-        const total = Object.values(sources).reduce((s, n) => s + (Number(n) || 0), 0) || 1;
-        srcWrap.innerHTML = Object.entries(sources).map(([k, v]) => {
-          const pct = Math.round(((Number(v) || 0) / total) * 100);
+      setElText('kpiModalImpressions', m.impressions ?? 0);
+      setElText('kpiConversionRate', (m.conversion_rate ?? 0) + '%');
+      setElText('badgeConversionRate', (m.conversion_rate ?? 0) + '%');
+      setElText('kpiTotalIntents', m.total_intents ?? 0);
+      setElText('kpiGrossIntent', '₹' + (m.gross_intent_inr ?? 0));
+      setElText('kpiAvgDwellPay', formatDuration(m.avg_dwell_pay_seconds ?? 0));
+      setElText('kpiDwellPaySec', formatDuration(m.avg_dwell_pay_seconds ?? 0));
+      setElText('kpiDwellBounceSec', formatDuration(m.avg_dwell_bounce_seconds ?? 0));
+
+      const chipWrap = document.getElementById('chipDistributionContainer');
+      if (chipWrap) {
+        const chips = m.chip_breakdown || {};
+        const total = Object.values(chips).reduce((s, n) => s + (Number(n) || 0), 0) || 1;
+        chipWrap.innerHTML = Object.entries(chips).map(([amt, cnt]) => {
+          const pct = Math.round(((Number(cnt) || 0) / total) * 100);
           return '<div class="bar-row">' +
-            '<div class="bar-info"><span>Source: <strong>' + escapeHtml(k) + '</strong></span><span style="font-family:var(--font-mono);">' + (v || 0) + ' (' + pct + '%)</span></div>' +
-            '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%;"></div></div>' +
+            '<div class="bar-info"><span>₹' + escapeHtml(amt) + '</span><span style="font-family:var(--font-mono);">' + (cnt || 0) + ' (' + pct + '%)</span></div>' +
+            '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%; background:var(--brass);"></div></div>' +
           '</div>';
-        }).join('');
+        }).join('') || '<p class="panel-sub">No support chip selections yet.</p>';
       }
 
-      const errBody = document.getElementById('perfErrorsTableBody');
-      if (errBody) {
-        const errs = p.errors || [];
-        lastPerfErrors = errs;
-        if (!errs.length) {
-          errBody.innerHTML = '<tr><td colspan="4" style="color:var(--ink-muted);">Zero runtime or reader errors recorded.</td></tr>';
-          return;
-        }
-        errBody.innerHTML = errs.map((er, idx) =>
-          '<tr data-err-idx="' + idx + '" style="cursor:pointer;">' +
-            '<td style="white-space:nowrap; font-size:0.74rem;">' + escapeHtml(formatEventTime(er.created_at)) + '</td>' +
-            '<td><span class="badge badge-danger">' + escapeHtml(er.event_type) + '</span></td>' +
-            '<td><code>' + escapeHtml(er.page_url || '/') + '</code></td>' +
-            '<td>' + escapeHtml(er.details?.msg || er.details?.reason || er.details_json || 'Unknown error') + '</td>' +
-          '</tr>'
+      const chanWrap = document.getElementById('channelDistributionContainer');
+      if (chanWrap) {
+        const ch = m.channel_breakdown || {};
+        const dm = m.dismissal_breakdown || {};
+        const rows = [
+          ['UPI App Deep-Link Taps', ch.upi_tap || 0],
+          ['UPI VPA Copies', ch.vpa_copy || 0],
+          ['QR Downloads', ch.qr_download || 0],
+          ['Dismissals (Close)', dm.close_btn || 0]
+        ];
+        const max = Math.max(...rows.map(r => r[1]), 1);
+        chanWrap.innerHTML = rows.map(([label, val]) =>
+          '<div class="bar-row">' +
+            '<div class="bar-info"><span>' + escapeHtml(label) + '</span><strong style="font-family:var(--font-mono);">' + val + '</strong></div>' +
+            '<div class="bar-track"><div class="bar-fill" style="width:' + Math.round((val / max) * 100) + '%; background:var(--info);"></div></div>' +
+          '</div>'
         ).join('');
-        errBody.querySelectorAll('[data-err-idx]').forEach(row => {
-          row.addEventListener('click', () => {
-            const er = lastPerfErrors[Number(row.getAttribute('data-err-idx'))];
-            if (!er) return;
-            openDrilldown(
-              'Error Detail: ' + er.event_type,
-              (er.page_url || '/') + ' · ' + formatEventTime(er.created_at),
-              '<pre style="background:var(--surface-elevated); padding:0.85rem; border-radius:8px; overflow:auto; max-height:360px; font-family:var(--font-mono); font-size:0.75rem;">' +
-                escapeHtml(JSON.stringify(er.details || er, null, 2)) +
-              '</pre>'
-            );
-          });
-        });
       }
+
+      const partnerBody = document.getElementById('partnerInquiriesBody');
+      if (partnerBody) {
+        const leads = partnerData?.inquiries || [];
+        partnerBody.innerHTML = leads.length ? leads.map(l =>
+          '<tr>' +
+            '<td><strong>' + escapeHtml(l.brand_name || '—') + '</strong></td>' +
+            '<td>' + escapeHtml(l.category || '—') + '</td>' +
+            '<td>' + escapeHtml(l.district || '—') + '</td>' +
+            '<td><span class="badge">' + escapeHtml(l.contact || '—') + '</span></td>' +
+            '<td style="white-space:nowrap;">' + escapeHtml(formatEventTime(l.created_at)) + '</td>' +
+          '</tr>'
+        ).join('') : '<tr><td colspan="5" class="panel-sub">No partner inquiries logged.</td></tr>';
+      }
+    }
+
+    function renderMonetizationHeuristics(heurData) {
+      const wrap = document.getElementById('monetizationHeuristicsContainer');
+      if (!wrap) return;
+      const items = heurData?.ui_heuristics || [];
+      wrap.innerHTML = items.length ? items.map(h =>
+        '<div class="possibility-card">' +
+          '<span class="badge badge-accent">' + escapeHtml(h.target || h.impact || 'Insight') + '</span>' +
+          '<strong>' + escapeHtml(h.headline || '') + '</strong>' +
+          '<p class="panel-sub">' + escapeHtml(h.evidence || '') + '</p>' +
+          '<p style="font-size:0.76rem;">' + escapeHtml(h.recommendation || '') + '</p>' +
+        '</div>'
+      ).join('') : '<p class="panel-sub">No heuristic notes yet.</p>';
+    }
+
+    function renderRecentEvents(events) {
+      lastRecentEvents = Array.isArray(events) ? events : [];
+      const wrap = document.getElementById('activityFeed');
+      if (!wrap) return;
+      const q = (document.getElementById('eventsFilterInput')?.value || '').trim().toLowerCase();
+      const typeSel = (document.getElementById('eventsTypeFilter')?.value || 'all').toLowerCase();
+
+      const filtered = lastRecentEvents.filter(e => {
+        if (typeSel !== 'all') {
+          const et = String(e.event_type || '').toLowerCase();
+          if (typeSel === 'js_error') {
+            if (!['js_error', 'promise_rejection', 'reader_error'].includes(et)) return false;
+          } else if (et !== typeSel) {
+            return false;
+          }
+        }
+        if (!q) return true;
+        return (
+          String(e.event_type || '').toLowerCase().includes(q) ||
+          String(e.page_url || '').toLowerCase().includes(q) ||
+          String(e.selector || '').toLowerCase().includes(q) ||
+          String(e.text_snippet || '').toLowerCase().includes(q) ||
+          String(e.details_json || '').toLowerCase().includes(q)
+        );
+      });
+
+      if (!filtered.length) {
+        wrap.innerHTML = '<div class="panel-sub" style="padding:0.75rem 0;">No telemetry events matching filter.</div>';
+        return;
+      }
+
+      wrap.innerHTML =
+        '<table class="data-table"><thead><tr><th>Time</th><th>Event</th><th>Page / Target</th><th>Details</th></tr></thead><tbody>' +
+        filtered.slice(0, 100).map(e => {
+          const idx = lastRecentEvents.indexOf(e);
+          return '<tr data-evt-idx="' + idx + '">' +
+            '<td style="white-space:nowrap;">' + escapeHtml(formatEventTime(e.created_at)) + '</td>' +
+            '<td><span class="badge">' + escapeHtml(e.event_type) + '</span></td>' +
+            '<td><code>' + escapeHtml(e.page_url || '/') + '</code>' + (e.selector ? ' <small class="panel-sub">' + escapeHtml(e.selector) + '</small>' : '') + '</td>' +
+            '<td style="max-width:360px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-family:var(--font-mono); font-size:0.72rem;">' + escapeHtml(e.details_json || e.text_snippet || '—') + '</td>' +
+          '</tr>';
+        }).join('') +
+        '</tbody></table>';
+
+      wrap.querySelectorAll('[data-evt-idx]').forEach(row => {
+        row.addEventListener('click', () => {
+          const evt = lastRecentEvents[Number(row.getAttribute('data-evt-idx'))];
+          if (!evt) return;
+          let details = evt.details_json || '{}';
+          try { details = JSON.stringify(JSON.parse(details), null, 2); } catch (_) {}
+          openDrilldown(
+            'Event · ' + evt.event_type,
+            (evt.page_url || '/') + ' · ' + formatEventTime(evt.created_at),
+            '<p style="margin-bottom:0.5rem;"><strong>Session:</strong> <code>' + escapeHtml(evt.session_id) + '</code></p>' +
+            (evt.selector ? '<p style="margin-bottom:0.5rem;"><strong>Target:</strong> <code>' + escapeHtml(evt.selector) + '</code></p>' : '') +
+            '<pre style="background:var(--surface-elevated); padding:0.85rem; border-radius:8px; overflow:auto; max-height:320px; font-family:var(--font-mono); font-size:0.75rem;">' + escapeHtml(details) + '</pre>'
+          );
+        });
+      });
     }
 
     async function loadTabData(tabId) {
       const tf = '&timeframe=' + encodeURIComponent(currentPeriod) + '&period=' + encodeURIComponent(currentPeriod);
       try {
         if (tabId === 'tabPulse') {
-          const [ts, dev, fn, lb] = await Promise.all([
+          const [ts, dev, fn, geo, hm] = await Promise.all([
             fetchApi('timeseries', tf),
             fetchApi('devices', tf),
             fetchApi('funnel', tf),
-            fetchApi('programme_leaderboard')
+            fetchApi('geo', tf),
+            fetchApi('heatmatrix', tf)
           ]);
           renderTimeSeriesChart(ts);
           renderHourlyStudyHeatmap(ts);
           renderDeviceDonut(dev);
           renderFunnel(fn);
-          renderDegreeMarketShare(lb?.leaderboard || []);
-        } else if (tabId === 'tabMonetization') {
-          const [mon, lb, att, heur] = await Promise.all([
-            fetchApi('monetization'),
-            fetchApi('programme_leaderboard'),
-            fetchApi('ui_attention'),
-            fetchApi('ui_heuristics')
-          ]);
-          renderMonetization(mon);
-          renderProgrammeSponsorship(lb);
-          renderUiAttention(att);
-          renderMonetizationHeuristics(heur);
+          renderGeo(geo?.geo || []);
+          renderHeatMatrix(hm?.heatmatrix || []);
         } else if (tabId === 'tabSearches') {
-          const [zs, cl] = await Promise.all([fetchApi('zero_searches'), fetchApi('search_clustering')]);
+          const [zs, cl, lb] = await Promise.all([
+            fetchApi('zero_searches', tf),
+            fetchApi('search_clustering', tf),
+            fetchApi('programme_leaderboard', tf)
+          ]);
           renderSearchClustering(cl);
           renderZeroSearches(zs?.zero_searches || []);
-        } else if (tabId === 'tabFriction') {
-          const fr = await fetchApi('frictions');
-          renderFrictionIndex(lastOverviewData?.overview || {});
-          renderRageClicks(fr?.rage_clicks || []);
-        } else if (tabId === 'tabFeedback') {
-          const fb = await fetchApi('feedback', '&kind=' + encodeURIComponent(activeFeedbackKind), { skipCache: true });
-          renderFeedbackTab(fb);
+          renderProgrammeSponsorship(lb);
         } else if (tabId === 'tabPerf') {
           const pf = await fetchApi('reader_perf', tf);
           renderPerfTab(pf);
-        } else if (tabId === 'tabGeo') {
-          const [geo, hm] = await Promise.all([fetchApi('geo', tf), fetchApi('heatmatrix', tf)]);
-          renderGeo(geo?.geo || []);
-          renderHeatMatrix(hm?.heatmatrix || []);
-        } else if (tabId === 'tabRadar') {
-          const ps = await fetchApi('possibilities');
+        } else if (tabId === 'tabFriction') {
+          const [fr, att, ps] = await Promise.all([
+            fetchApi('frictions', tf),
+            fetchApi('ui_attention', tf),
+            fetchApi('possibilities')
+          ]);
+          renderFrictionIndex(lastOverviewData?.overview || {});
+          renderRageClicks(fr?.rage_clicks || []);
+          renderUiAttention(att);
           renderPossibilities(ps?.possibilities || []);
+        } else if (tabId === 'tabFeedback') {
+          const fb = await fetchApi('feedback', '&kind=' + encodeURIComponent(activeFeedbackKind), { skipCache: true });
+          renderFeedbackTab(fb);
+        } else if (tabId === 'tabMonetization') {
+          const [mon, leads, heur] = await Promise.all([
+            fetchApi('monetization', tf),
+            fetchApi('partner_inquiries'),
+            fetchApi('ui_heuristics')
+          ]);
+          renderMonetization(mon, leads);
+          renderMonetizationHeuristics(heur);
         } else if (tabId === 'tabEvents') {
           const ev = await fetchApi('recent_events', tf);
-          renderRecentEvents(ev?.events || []);
+          renderRecentEvents(ev?.recent_events || ev?.events || []);
         }
       } catch (err) {
         console.warn('[Dashboard Tab Error]', tabId, err);
@@ -905,14 +1031,14 @@
         const [ov, rt, comp] = await Promise.all([
           fetchApi('overview', tf),
           fetchApi('realtime', '', { skipCache: true }),
-          fetchApi('comparison', '&period=' + encodeURIComponent(currentPeriod === 'all' ? '30d' : currentPeriod))
+          fetchApi('comparison', '&period=' + encodeURIComponent(currentPeriod))
         ]);
         renderOverview(ov);
         renderRealtime(rt);
         renderDeltas(comp);
         await loadTabData(activeTab);
         if (lastUpdatedTimestamp) {
-          lastUpdatedTimestamp.textContent = 'Updated ' + new Date().toLocaleTimeString('en-IN');
+          lastUpdatedTimestamp.textContent = 'Synced ' + new Date().toLocaleTimeString('en-IN');
         }
       } catch (err) {
         console.warn('[Dashboard Sync Error]', err);
@@ -922,14 +1048,12 @@
     async function runExport(format, filename, actionType) {
       try {
         const url = getApiBase() + '/api/analytics/query?action=export&format=' + encodeURIComponent(format);
-        const res = await fetch(url, {
-          headers: { 'Authorization': 'Bearer ' + currentToken }
-        });
+        const res = await fetch(url, { headers: { 'Authorization': 'Bearer ' + currentToken } });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const text = await res.text();
         if (actionType === 'copy') {
           await navigator.clipboard.writeText(text);
-          showToast('AI Optimization Brief copied to clipboard');
+          showToast('Optimization brief copied to clipboard');
           return;
         }
         const blob = new Blob([text], { type: format === 'json' ? 'application/json' : 'text/plain;charset=utf-8' });
@@ -947,20 +1071,92 @@
       }
     }
 
-    // Event bindings
+    // Export dropdown accessible toggle
+    exportBtn?.addEventListener('click', e => {
+      e.stopPropagation();
+      const isOpen = exportDropdown?.classList.toggle('open');
+      exportBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    document.addEventListener('click', e => {
+      if (exportDropdown && !exportDropdown.contains(e.target)) {
+        exportDropdown.classList.remove('open');
+        exportBtn?.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Reset Data Flow
+    resetDataBtn?.addEventListener('click', () => {
+      const targetName = (isLocalHost && activeDataSource === 'local') ? 'Local SQLite Database' : 'Cloudflare D1 Edge Database';
+      openDrilldown(
+        'Reset All Telemetry & Analytics Data',
+        'Permanent wipe of ' + targetName + ' to start fresh from zero',
+        '<div style="display:flex; flex-direction:column; gap:0.85rem;">' +
+          '<p>This clears all recorded sessions, users, interaction events, zero-search queries, rage clicks, reading dwell logs, feedback entries, and support claims in <strong>' + escapeHtml(targetName) + '</strong>.</p>' +
+          '<label for="resetConfirmInput" style="font-size:0.78rem; font-weight:700;">Type <code>RESET</code> below to confirm:</label>' +
+          '<input type="text" id="resetConfirmInput" class="auth-input" placeholder="RESET" autocomplete="off">' +
+          '<button type="button" class="btn btn-danger-outline" id="confirmResetExecBtn" disabled>Erase All Analytics &amp; Start From Zero</button>' +
+        '</div>'
+      );
+      const inp = document.getElementById('resetConfirmInput');
+      const execBtn = document.getElementById('confirmResetExecBtn');
+      inp?.addEventListener('input', () => {
+        if (execBtn) execBtn.disabled = inp.value.trim().toUpperCase() !== 'RESET';
+      });
+      execBtn?.addEventListener('click', async () => {
+        if (!execBtn || execBtn.disabled) return;
+        execBtn.disabled = true;
+        execBtn.textContent = 'Clearing…';
+        try {
+          await fetchApi('reset_telemetry', '', {
+            method: 'POST',
+            body: { confirm: 'RESET_ALL_TELEMETRY' },
+            skipCache: true
+          });
+          sessionStorage.removeItem('sgou_slate_dismissed');
+          queryClientCache.clear();
+          closeDrilldown();
+          showToast('All telemetry & analytics cleared cleanly');
+          await loadAllData(true);
+        } catch (err) {
+          showToast('Reset failed: ' + err.message);
+          execBtn.disabled = false;
+          execBtn.textContent = 'Erase All Analytics & Start From Zero';
+        }
+      });
+    });
+
+    // Token & Refresh controls
     saveTokenBtn?.addEventListener('click', () => {
       currentToken = (adminTokenInput?.value || '').trim();
       localStorage.setItem('sgou_admin_token', currentToken);
       loadAllData(true);
+    });
+    clearTokenBtn?.addEventListener('click', () => {
+      currentToken = '';
+      localStorage.removeItem('sgou_admin_token');
+      sessionStorage.removeItem('sgou_admin_token');
+      if (adminTokenInput) adminTokenInput.value = '';
+      queryClientCache.clear();
+      if (authStatusBadge) authStatusBadge.innerHTML = '<span class="badge badge-warning">Signed out — Enter token to connect</span>';
+      showToast('Admin token cleared');
     });
     adminTokenInput?.addEventListener('keydown', e => {
       if (e.key === 'Enter') saveTokenBtn?.click();
     });
     refreshBtn?.addEventListener('click', () => {
       loadAllData(true);
-      showToast('Telemetry refreshed');
+      showToast('Telemetry synced');
+    });
+    btnRunDiagnostics?.addEventListener('click', () => {
+      loadAllData(true);
+      showToast('Live sync check complete');
+    });
+    btnDismissSlate?.addEventListener('click', () => {
+      sessionStorage.setItem('sgou_slate_dismissed', '1');
+      if (cleanSlateBanner) cleanSlateBanner.style.display = 'none';
     });
 
+    // Period controls
     document.querySelectorAll('.ds-btn[data-period]').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.ds-btn[data-period]').forEach(b => b.classList.remove('active'));
@@ -970,6 +1166,7 @@
       });
     });
 
+    // Tab navigation
     document.querySelectorAll('.p-tab[data-tab]').forEach(tabBtn => {
       tabBtn.addEventListener('click', () => {
         document.querySelectorAll('.p-tab[data-tab]').forEach(b => {
@@ -985,6 +1182,7 @@
       });
     });
 
+    // Filters
     document.querySelectorAll('[data-fb-kind]').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('[data-fb-kind]').forEach(b => b.classList.remove('active'));
@@ -993,41 +1191,72 @@
         loadTabData('tabFeedback');
       });
     });
+    document.querySelectorAll('[data-fb-filter-status]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-fb-filter-status]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFeedbackStatus = btn.getAttribute('data-fb-filter-status') || 'all';
+        renderFeedbackTab({ feedback: { summary: lastFeedbackSummary, items: lastFeedbackItems } });
+        loadTabData('tabFeedback');
+      });
+    });
 
     document.getElementById('zeroSearchFilter')?.addEventListener('input', () => renderZeroSearches(lastZeroSearches));
     document.getElementById('rageClickFilter')?.addEventListener('input', () => renderRageClicks(lastRageClicks));
     document.getElementById('eventsFilterInput')?.addEventListener('input', () => renderRecentEvents(lastRecentEvents));
+    document.getElementById('eventsTypeFilter')?.addEventListener('change', () => renderRecentEvents(lastRecentEvents));
 
-    document.getElementById('btnExportJson')?.addEventListener('click', () => runExport('json', 'sgou-analytics.json', 'download'));
-    document.getElementById('btnExportCsv')?.addEventListener('click', () => runExport('csv', 'sgou-analytics.csv', 'download'));
-    document.getElementById('btnCopyAiPrompt')?.addEventListener('click', () => runExport('ai_prompt', 'sgou-ai-brief.md', 'copy'));
-    document.getElementById('btnDownloadAiPrompt')?.addEventListener('click', () => runExport('ai_prompt', 'sgou-ai-brief.md', 'download'));
+    // Export actions
+    document.getElementById('btnExportJson')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('json', 'sgou-analytics.json', 'download'); });
+    document.getElementById('btnExportCsv')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('csv', 'sgou-analytics.csv', 'download'); });
+    document.getElementById('btnCopyAiPrompt')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('ai_prompt', 'sgou-ai-brief.md', 'copy'); });
+    document.getElementById('btnDownloadAiPrompt')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('ai_prompt', 'sgou-ai-brief.md', 'download'); });
 
+    // KPI drilldowns
     document.getElementById('cardTotalSessions')?.addEventListener('click', () => {
       const ov = lastOverviewData?.overview || {};
       const devHtml = (lastDeviceData || []).map(d => '<li><strong>' + escapeHtml(d.device_type) + ':</strong> ' + (d.count || 0) + ' sessions</li>').join('');
       openDrilldown(
-        'Total Student Sessions — Breakdown',
-        'Session distribution and device mix',
-        '<p><strong>Total:</strong> ' + (ov.total_sessions || 0) + ' · <strong>Today:</strong> ' + (ov.today_sessions || 0) + '</p>' +
-        '<ul style="padding-left:1.2rem; margin-top:0.75rem; line-height:1.7;">' + (devHtml || '<li>No device breakdown recorded</li>') + '</ul>'
+        'Session Inventory & Platform Breakdown',
+        'Active timeframe: ' + currentPeriod,
+        '<p><strong>Total Sessions:</strong> ' + (ov.total_sessions || 0) + ' · <strong>Today:</strong> ' + (ov.today_sessions || 0) + ' · <strong>Reads:</strong> ' + (ov.total_reads || 0) + ' · <strong>Saves:</strong> ' + (ov.total_downloads || 0) + '</p>' +
+        '<ul style="padding-left:1.2rem; margin-top:0.75rem; line-height:1.7;">' + (devHtml || '<li>No device metrics recorded yet.</li>') + '</ul>'
       );
     });
     document.getElementById('cardZeroSearches')?.addEventListener('click', () => {
       document.querySelector('.p-tab[data-tab="tabSearches"]')?.click();
     });
 
-    // Polling lifecycle (paused when hidden)
+    // Global Esc
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (exportDropdown?.classList.contains('open')) {
+          exportDropdown.classList.remove('open');
+          exportBtn?.setAttribute('aria-expanded', 'false');
+        }
+        if (drilldownModal?.classList.contains('open')) {
+          closeDrilldown();
+        }
+      }
+    });
+
+    // Auto-pulse polling
     function startPolling() {
       if (pollTimer) clearInterval(pollTimer);
+      if (pollIntervalMs <= 0) return;
       pollTimer = setInterval(() => {
         if (!document.hidden && currentToken) {
           fetchApi('realtime', '', { skipCache: true }).then(renderRealtime).catch(() => {});
         }
-      }, POLL_INTERVAL_MS);
+      }, pollIntervalMs);
     }
+    selectAutoPulse?.addEventListener('change', () => {
+      pollIntervalMs = parseInt(selectAutoPulse.value, 10) || 0;
+      startPolling();
+      showToast(pollIntervalMs > 0 ? 'Auto-Pulse: ' + (pollIntervalMs / 1000) + 's' : 'Auto-Pulse paused');
+    });
     document.addEventListener('visibilitychange', () => {
-      if (!document.hidden && currentToken) {
+      if (!document.hidden && currentToken && pollIntervalMs > 0) {
         fetchApi('realtime', '', { skipCache: true }).then(renderRealtime).catch(() => {});
       }
     });
