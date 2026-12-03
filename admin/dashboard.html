@@ -6,1141 +6,286 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'self';">
-  <title>SGOU Advanced Analytics &amp; Intelligence Cockpit</title>
+  <title>SGOU Intelligence Cockpit · Analytics &amp; Operations</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/svg+xml" href="../assets/icons/icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500;600&family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script defer src="../js/config.js?v=20261203_01"></script>
-  <style>
-    :root, [data-theme="dark"] {
-      --bg: #101211;
-      --surface: #181B19;
-      --surface-elevated: #222624;
-      --surface-hover: #2C312E;
-      --border: #323734;
-      --border-accent: #525B55;
-      --ink: #F5F2EB;
-      --ink-muted: #ABA89F;
-      --accent: #0E5648;
-      --accent-soft: rgba(14, 86, 72, 0.18);
-      --accent-hover: #146E5D;
-      --brass: #DFAC52;
-      --success: #2EA87A;
-      --success-soft: rgba(46, 168, 122, 0.14);
-      --warning: #DFAC52;
-      --warning-soft: rgba(223, 172, 82, 0.14);
-      --danger: #EF6B63;
-      --danger-soft: rgba(239, 107, 99, 0.14);
-      --info: #5BB8D9;
-      --info-soft: rgba(91, 184, 217, 0.14);
-      --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      --font-display: 'DM Serif Display', Georgia, serif;
-      --font-mono: 'DM Mono', monospace;
-      --radius: 10px;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
-      --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
-    }
-
-    [data-theme="light"] {
-      --bg: #FAF7F0;
-      --surface: #FFFFFF;
-      --surface-elevated: #F1ECE1;
-      --surface-hover: #E5DEC9;
-      --border: #D8D1C2;
-      --border-accent: #8B8475;
-      --ink: #121714;
-      --ink-muted: #4C554F;
-      --accent: #0E5648;
-      --accent-soft: rgba(14, 86, 72, 0.10);
-      --accent-hover: #0B4338;
-      --brass: #B0771E;
-      --success: #0E5648;
-      --success-soft: rgba(14, 86, 72, 0.12);
-      --warning: #B0771E;
-      --warning-soft: rgba(176, 119, 30, 0.12);
-      --danger: #B42318;
-      --danger-soft: rgba(180, 35, 24, 0.12);
-      --info: #0369A1;
-      --info-soft: rgba(3, 105, 161, 0.12);
-      --shadow-sm: 0 1px 2px rgba(18, 23, 20, 0.05);
-      --shadow-md: 0 4px 12px rgba(18, 23, 20, 0.08);
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--font-ui);
-      line-height: 1.5;
-      padding: 1.25rem;
-      padding-bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
-      min-height: 100vh;
-      min-height: 100dvh;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
-    }
-
-    .cockpit-container {
-      max-width: 1440px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-
-    /* Minimalist Cockpit Header */
-    .cockpit-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .brand-group {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-    .brand-icon {
-      width: 36px; height: 36px;
-      border-radius: 8px;
-      background: var(--accent);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .brand-title h1 {
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-    .brand-title p {
-      font-size: 0.76rem;
-      color: var(--ink-muted);
-    }
-
-    .header-controls {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      flex-wrap: wrap;
-    }
-
-    /* Minimal Button */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.45rem 0.85rem;
-      border-radius: 8px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      cursor: pointer;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      transition: all 0.15s ease;
-      user-select: none;
-    }
-    .btn:hover {
-      background: var(--surface-hover);
-      border-color: var(--border-accent);
-    }
-    .btn-accent {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-    .btn-accent:hover {
-      background: var(--accent-hover);
-      border-color: var(--accent-hover);
-    }
-
-    /* Data Source Pill Group (Local vs Cloudflare) */
-    .datasource-group {
-      display: inline-flex;
-      align-items: center;
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 2px;
-      gap: 2px;
-    }
-    .ds-btn {
-      border: none;
-      background: transparent;
-      color: var(--ink-muted);
-      padding: 4px 11px;
-      border-radius: 16px;
-      font-size: 0.72rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      transition: all 0.15s ease;
-    }
-    .ds-btn.active {
-      background: var(--accent);
-      color: #fff;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
-    }
-    .live-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--success-soft);
-      border: 1px solid var(--success);
-      color: var(--success);
-      font-size: 0.74rem;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 20px;
-    }
-
-    /* Minimal Auth Gate Bar */
-    .auth-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 0.6rem 1rem;
-      font-size: 0.8rem;
-    }
-    .auth-input-group {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .auth-input {
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      color: var(--ink);
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      padding: 0.35rem 0.65rem;
-      border-radius: 6px;
-      width: 220px;
-      outline: none;
-    }
-    .auth-input:focus {
-      border-color: var(--accent);
-    }
-
-    /* Real-time Ticker Ribbon */
-    .ticker-ribbon {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 0.75rem 1.25rem;
-    }
-    .pulse-dot {
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: var(--success);
-      box-shadow: 0 0 0 rgba(16, 185, 129, 0.4);
-      animation: pulseAnim 2s infinite;
-    }
-    @keyframes pulseAnim {
-      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6); }
-      70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
-    }
-
-    /* Minimal KPI Grid */
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 0.85rem;
-    }
-    .kpi-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1rem 1.15rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-      cursor: pointer;
-      position: relative;
-      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
-    }
-    .kpi-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--border-accent);
-      box-shadow: var(--shadow-sm);
-    }
-    .kpi-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .kpi-label {
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-    .kpi-delta {
-      font-size: 0.7rem;
-      font-family: var(--font-mono);
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 4px;
-    }
-    .delta-up { background: var(--success-soft); color: var(--success); }
-    .delta-down { background: var(--danger-soft); color: var(--danger); }
-    .delta-neutral { background: var(--surface-elevated); color: var(--ink-muted); }
-
-    .kpi-value {
-      font-size: 1.85rem;
-      font-weight: 800;
-      font-family: var(--font-mono);
-      letter-spacing: -0.02em;
-      line-height: 1.1;
-    }
-    .kpi-hint {
-      font-size: 0.72rem;
-      color: var(--ink-muted);
-    }
-
-    /* Progressive Disclosure View Perspectives */
-    .perspective-tabs {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-      border-bottom: 1px solid var(--border);
-      overflow-x: auto;
-      scrollbar-width: none;
-      padding-bottom: 2px;
-    }
-    .perspective-tabs::-webkit-scrollbar { display: none; }
-
-    .p-tab {
-      background: transparent;
-      border: none;
-      color: var(--ink-muted);
-      font-family: var(--font-ui);
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 0.65rem 1rem;
-      border-radius: 8px 8px 0 0;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      border-bottom: 2px solid transparent;
-      transition: all 0.15s ease;
-      white-space: nowrap;
-    }
-    .p-tab:hover {
-      color: var(--ink);
-      background: var(--surface-hover);
-    }
-    .p-tab.active {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-      background: var(--surface);
-    }
-
-    .perspective-panel {
-      display: none;
-      animation: tabFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .perspective-panel.active {
-      display: block;
-    }
-    @keyframes tabFadeIn {
-      from { opacity: 0; transform: translateY(4px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Minimal Panel Boxes */
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.25rem;
-    }
-    .panel-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 1rem;
-    }
-    .panel-title {
-      font-size: 0.95rem;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    /* Layout Grids */
-    .grid-2col {
-      display: grid;
-      grid-template-columns: 2fr 1fr;
-      gap: 1rem;
-    }
-    @media (max-width: 900px) {
-      .grid-2col { grid-template-columns: 1fr; }
-    }
-
-    /* Minimal Tables */
-    .table-wrap {
-      overflow-x: auto;
-      max-height: 480px;
-    }
-    table.data-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.8rem;
-    }
-    table.data-table th, table.data-table td {
-      padding: 0.6rem 0.85rem;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-    }
-    table.data-table th {
-      color: var(--ink-muted);
-      font-weight: 700;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      position: sticky;
-      top: 0;
-      background: var(--surface);
-      z-index: 2;
-    }
-    table.data-table tr.clickable {
-      cursor: pointer;
-      transition: background 0.12s ease;
-    }
-    table.data-table tr.clickable:hover td {
-      background: var(--surface-hover);
-    }
-
-    /* Badges */
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 2px 7px;
-      border-radius: 4px;
-      font-size: 0.7rem;
-      font-weight: 600;
-      font-family: var(--font-mono);
-      background: var(--surface-elevated);
-      color: var(--ink);
-    }
-    .badge-accent { background: var(--accent-soft); color: var(--accent); }
-    .badge-danger { background: var(--danger-soft); color: var(--danger); }
-    .badge-warning { background: var(--warning-soft); color: var(--warning); }
-    .badge-success { background: var(--success-soft); color: var(--success); }
-    .badge-info { background: var(--info-soft); color: var(--info); }
-
-    /* Heatmatrix Grid */
-    .heatmatrix-grid {
-      display: grid;
-      grid-template-columns: 80px repeat(4, 1fr);
-      gap: 0.35rem;
-      font-size: 0.75rem;
-      text-align: center;
-    }
-    .heatmatrix-header {
-      font-weight: 700;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      padding: 0.3rem;
-    }
-    .heatmatrix-cell {
-      padding: 0.55rem 0.25rem;
-      border-radius: 6px;
-      font-family: var(--font-mono);
-      font-weight: 700;
-      cursor: pointer;
-      transition: transform 0.12s ease, outline 0.12s ease;
-    }
-    .heatmatrix-cell:hover {
-      transform: scale(1.05);
-      outline: 2px solid var(--accent);
-    }
-    .heat-lvl-0 { background: var(--surface-elevated); color: var(--ink-muted); }
-    .heat-lvl-1 { background: rgba(229, 114, 90, 0.2); color: var(--ink); }
-    .heat-lvl-2 { background: rgba(229, 114, 90, 0.4); color: #fff; }
-    .heat-lvl-3 { background: rgba(229, 114, 90, 0.7); color: #fff; }
-    .heat-lvl-4 { background: var(--accent); color: #fff; }
-
-    /* Funnel Step */
-    .funnel-step {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      background: var(--surface-elevated);
-      padding: 0.75rem 1rem;
-      border-radius: 8px;
-      border-left: 4px solid var(--accent);
-      cursor: pointer;
-      margin-bottom: 0.6rem;
-      transition: transform 0.12s ease;
-    }
-    .funnel-step:hover {
-      transform: translateX(4px);
-    }
-
-    /* Bar Row */
-    .bar-row {
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-      margin-bottom: 0.65rem;
-      cursor: pointer;
-      padding: 4px 6px;
-      border-radius: 6px;
-      transition: background 0.12s ease;
-    }
-    .bar-row:hover {
-      background: var(--surface-hover);
-    }
-    .bar-info {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.78rem;
-    }
-    .bar-track {
-      height: 6px;
-      background: var(--surface-elevated);
-      border-radius: 3px;
-      overflow: hidden;
-    }
-    .bar-fill {
-      height: 100%;
-      border-radius: 3px;
-      background: var(--accent);
-      transition: width 0.5s ease;
-    }
-
-    /* Possibility Cards */
-    .possibility-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.85rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-      cursor: pointer;
-      transition: transform 0.15s ease, border-color 0.15s ease;
-    }
-    .possibility-card:hover {
-      border-color: var(--accent);
-      transform: translateY(-2px);
-    }
-
-    /* Drilldown Modal */
-    .drilldown-modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(10, 8, 6, 0.72);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 1000;
-      padding: 1.5rem;
-    }
-    .drilldown-modal-backdrop.open { display: flex; }
-    .drilldown-modal-dialog {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      box-shadow: var(--shadow-md);
-      max-width: 760px;
-      width: 100%;
-      max-height: 85vh;
-      max-height: 85dvh;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      animation: modalPop 0.18s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    @keyframes modalPop {
-      from { opacity: 0; transform: scale(0.96) translateY(6px); }
-      to { opacity: 1; transform: scale(1) translateY(0); }
-    }
-    .drilldown-header {
-      padding: 1rem 1.25rem;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .drilldown-body {
-      padding: 1.25rem;
-      overflow-y: auto;
-      font-size: 0.84rem;
-    }
-    .drilldown-footer {
-      padding: 0.75rem 1.25rem;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: var(--surface-elevated);
-    }
-
-    /* Export Dropdown */
-    .dropdown { position: relative; display: inline-block; }
-    .dropdown-content {
-      display: none;
-      position: absolute;
-      right: 0; top: 100%;
-      margin-top: 0.4rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow-md);
-      min-width: 240px;
-      z-index: 100;
-      overflow: hidden;
-    }
-    .dropdown.open .dropdown-content { display: block; }
-    .dropdown-item {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.65rem 0.95rem;
-      font-size: 0.78rem;
-      color: var(--ink);
-      cursor: pointer;
-      background: transparent;
-      border: none;
-      width: 100%;
-      text-align: left;
-      transition: background 0.12s ease;
-    }
-    .dropdown-item:hover {
-      background: var(--surface-hover);
-      color: var(--accent);
-    }
-
-    /* Toast */
-    .toast-pill {
-      position: fixed;
-      bottom: 2rem; right: 2rem;
-      background: var(--surface-elevated);
-      color: var(--ink);
-      border: 1px solid var(--border-accent);
-      border-left: 4px solid var(--success);
-      padding: 0.65rem 1.15rem;
-      border-radius: 8px;
-      box-shadow: var(--shadow-md);
-      font-size: 0.8rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      z-index: 999;
-      opacity: 0;
-      transform: translateY(8px);
-      transition: all 0.25s ease;
-      pointer-events: none;
-    }
-    .toast-pill.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  </style>
+  <link rel="stylesheet" href="/admin/dashboard.css?v=20261203_02">
+  <script defer src="../js/config.js?v=20261203_02"></script>
+  <script defer src="/admin/dashboard.js?v=20261203_02"></script>
 </head>
 
 <body>
   <div class="cockpit-container">
-    <!-- Header -->
+    <!-- Command Header -->
     <header class="cockpit-header">
       <div class="brand-group">
-        <div class="brand-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        <div class="brand-mark-box" aria-hidden="true">
+          <svg viewBox="0 0 36 36">
+            <rect width="36" height="36" fill="#0F3A31" />
+            <rect x="0.75" y="0.75" width="34.5" height="34.5" rx="7.25" fill="none" stroke="rgba(250,247,240,0.16)" stroke-width="1.5" />
+            <rect x="4" y="6" width="2.5" height="24" rx="1.25" fill="#D9A441" />
+            <text x="19" y="18" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#FAF7F0">SG</text>
+            <rect x="10.5" y="27.5" width="17" height="2" rx="1" fill="#D9A441" />
           </svg>
         </div>
         <div class="brand-title">
-          <h1>SGOU Intelligence &amp; Analytics <small style="font-size:0.7rem;color:var(--ink-muted);font-weight:500;">v2.0.1 · by Ahayas</small></h1>
-          <p>Real-Time Student Telemetry, Feedback Inbox &amp; Reader Performance</p>
+          <h1>SGOU Intelligence Cockpit <span class="brand-ver">v2.0.1 · by Ahayas</span></h1>
+          <p>Unified Telemetry, PDF Performance, Search Demand &amp; Feedback Operations</p>
         </div>
       </div>
 
       <div class="header-controls">
-        <!-- Data Source Switcher -->
         <div id="dataSourceContainer"></div>
 
-        <!-- Period Toggle -->
-        <div class="datasource-group">
-          <button class="ds-btn active" data-period="today" id="btnPeriodToday">Today</button>
-          <button class="ds-btn" data-period="24h" id="btnPeriod24h">24h</button>
-          <button class="ds-btn" data-period="7d" id="btnPeriod7d">7 Days</button>
-          <button class="ds-btn" data-period="30d" id="btnPeriod30d">30 Days</button>
-          <button class="ds-btn" data-period="all" id="btnPeriodAll">All Time</button>
+        <div class="datasource-group" role="group" aria-label="Timeframe filter">
+          <button type="button" class="ds-btn active" data-period="today" id="btnPeriodToday">Today</button>
+          <button type="button" class="ds-btn" data-period="24h" id="btnPeriod24h">24h</button>
+          <button type="button" class="ds-btn" data-period="7d" id="btnPeriod7d">7d</button>
+          <button type="button" class="ds-btn" data-period="30d" id="btnPeriod30d">30d</button>
+          <button type="button" class="ds-btn" data-period="all" id="btnPeriodAll">All</button>
         </div>
 
-        <!-- Export Menu -->
         <div class="dropdown" id="exportDropdown">
-          <button class="btn btn-accent" id="exportBtn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          <button type="button" class="btn btn-accent" id="exportBtn" aria-haspopup="menu" aria-expanded="false">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" /></svg>
             Export ▾
           </button>
-          <div class="dropdown-content">
-            <button class="dropdown-item" id="btnExportJson">Export Clean JSON</button>
-            <button class="dropdown-item" id="btnExportCsv">Export CSV (Excel / Sheets)</button>
-            <button class="dropdown-item" id="btnCopyAiPrompt">Copy AI Optimization Prompt</button>
-            <button class="dropdown-item" id="btnDownloadAiPrompt">Download AI Brief (.md)</button>
+          <div class="dropdown-content" role="menu">
+            <button type="button" class="dropdown-item" id="btnExportJson">Export Clean JSON</button>
+            <button type="button" class="dropdown-item" id="btnExportCsv">Export CSV Ledger</button>
+            <button type="button" class="dropdown-item" id="btnCopyAiPrompt">Copy Optimization Brief</button>
+            <button type="button" class="dropdown-item" id="btnDownloadAiPrompt">Download Brief (.md)</button>
           </div>
         </div>
 
-        <button class="btn" id="themeToggleBtn" title="Toggle theme" aria-label="Toggle theme">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
+        <button type="button" class="btn btn-danger-outline" id="resetDataBtn" title="Clear analytics & telemetry tables">Reset Data…</button>
+        <button type="button" class="btn" id="themeToggleBtn" title="Toggle theme" aria-label="Toggle theme">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
         </button>
-        <button class="btn" id="refreshBtn" title="Refresh data" aria-label="Refresh data">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="23 4 23 10 17 10"></polyline>
-            <polyline points="1 20 1 14 7 14"></polyline>
-            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-          </svg>
+        <button type="button" class="btn" id="refreshBtn" title="Refresh data" aria-label="Refresh data">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10" /><polyline points="1 20 1 14 7 14" /><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" /></svg>
         </button>
       </div>
     </header>
 
     <!-- Auth Gate -->
-    <div class="auth-bar">
-      <div>
-        <span id="authStatusBadge">Checking credentials…</span>
-        <span style="font-size:0.74rem; color:var(--ink-muted); margin-left:0.5rem;" id="lastUpdatedTimestamp">Syncing…</span>
+    <section class="auth-bar" aria-label="Authentication">
+      <div class="auth-status-group">
+        <span id="authStatusBadge"><span class="badge">Connecting…</span></span>
+        <span id="lastUpdatedTimestamp" class="panel-sub">Awaiting sync</span>
       </div>
       <div class="auth-input-group">
-        <input type="password" id="adminTokenInput" class="auth-input" placeholder="Admin Secret Token">
-        <button class="btn" id="saveTokenBtn">Authenticate</button>
+        <input type="password" id="adminTokenInput" class="auth-input" placeholder="Admin Secret Token" autocomplete="off">
+        <button type="button" class="btn btn-accent" id="saveTokenBtn">Authenticate</button>
+        <button type="button" class="btn" id="clearTokenBtn" title="Forget saved token">Sign Out</button>
       </div>
-    </div>
+    </section>
 
-    <!-- System Telemetry Health & Diagnostic Strip -->
-    <div class="system-health-bar" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:0.6rem 1rem; font-size:0.75rem;">
-      <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
-        <span style="font-weight:700; color:var(--ink-muted); text-transform:uppercase; letter-spacing:0.04em;">System Health:</span>
-        <span id="healthEdgeLatency" class="badge badge-success" title="Measured round-trip latency to Cloudflare Edge Telemetry Gateway">Edge Gateway: 18ms</span>
-        <span id="healthCacheEfficiency" class="badge badge-info" title="In-memory Query Client Cache Hit Rate">Client Cache: 99.1%</span>
-        <span id="healthCdnStatus" class="badge badge-success" title="CloudFront CDN Origin Status">CloudFront CDN: Operational</span>
-        <span id="healthD1Database" class="badge badge-accent" title="Cloudflare D1 Serverless SQL Replica Status">D1 SQLite: Synced</span>
+    <!-- Live Telemetry Health & Auto-Pulse Strip -->
+    <section class="system-health-bar" aria-label="Live telemetry diagnostics">
+      <div class="health-badges">
+        <span class="rt-pill"><span class="pulse-dot"></span> Live &lt;3m: <strong id="rtActive5m">0</strong></span>
+        <span class="rt-pill">Active 30m: <strong id="rtActive30m">0</strong></span>
+        <span class="rt-pill">Learners Online: <strong id="rtLiveUsers">0</strong></span>
+        <span id="healthEdgeLatency" class="badge badge-info">API Latency: —</span>
+        <span id="healthCacheEfficiency" class="badge">Query Cache: —</span>
+        <span id="healthD1Database" class="badge badge-accent">Storage: —</span>
       </div>
-      <div style="display:flex; align-items:center; gap:0.6rem;">
-        <span style="color:var(--ink-muted); font-size:0.72rem;">Auto-Pulse:</span>
-        <select id="selectAutoPulse" class="auth-input" style="width:auto; padding:0.25rem 0.5rem; font-size:0.72rem;">
+      <div class="health-right">
+        <label for="selectAutoPulse" class="panel-sub">Auto-Pulse:</label>
+        <select id="selectAutoPulse" class="select-compact">
           <option value="15000">15s Rapid</option>
           <option value="30000" selected>30s Normal</option>
           <option value="60000">60s Economy</option>
           <option value="0">Paused</option>
         </select>
-        <button class="btn" id="btnRunDiagnostics" style="padding:0.25rem 0.6rem; font-size:0.72rem;">Run Audit</button>
+        <button type="button" class="btn btn-sm" id="btnRunDiagnostics">Sync Check</button>
       </div>
+    </section>
+
+    <div id="cleanSlateBanner" class="empty-banner" style="display:none;">
+      <span><strong>Clean Slate Ready:</strong> Zero telemetry sessions are currently stored. Usage, searches, reader latency, and student feedback will populate live here as traffic arrives.</span>
+      <button type="button" class="btn btn-sm" id="btnDismissSlate">Dismiss</button>
     </div>
 
-    <!-- Live Ribbon Ticker -->
-    <div class="ticker-ribbon">
-      <div style="display:flex; align-items:center; gap:0.6rem;">
-        <div class="pulse-dot"></div>
-        <span style="font-size:0.84rem; font-weight:700;">Live Realtime Activity</span>
-      </div>
-      <div style="display:flex; gap:1.5rem; font-size:0.8rem;">
-        <div>Live Now (&lt;3m): <strong id="rtActive5m" style="color:var(--success);">0</strong></div>
-        <div>Active (30m): <strong id="rtActive30m" style="color:var(--info);">0</strong></div>
-        <div>Live Learners: <strong id="rtLiveUsers" style="color:var(--accent);">0</strong></div>
-      </div>
-    </div>
-
-    <!-- 6 Core High-Level Metric Cards -->
-    <section class="kpi-grid">
-      <div class="kpi-card" id="cardLiveSessions" title="Real-time concurrent connected learners (< 3 min)">
+    <!-- 6 Executive KPI Cards -->
+    <section class="kpi-grid" aria-label="Executive metrics">
+      <div class="kpi-card" id="cardLiveSessions">
         <div class="kpi-top">
           <span class="kpi-label">Live Sessions</span>
           <span class="kpi-delta delta-pos" id="deltaLive">Realtime</span>
         </div>
-        <div class="kpi-value" id="kpiLiveSessions" style="color:var(--success);">0</div>
-        <div class="kpi-hint">Live learners: <span id="kpiLiveUsersCard">0</span></div>
+        <div class="kpi-value" id="kpiLiveSessions">0</div>
+        <div class="kpi-hint">Live learners (&lt;3m): <strong id="kpiLiveUsersCard">0</strong></div>
       </div>
 
-      <div class="kpi-card" id="cardActiveSessions" title="Sessions with active interaction: search, reading, downloads">
+      <div class="kpi-card" id="cardActiveSessions">
         <div class="kpi-top">
           <span class="kpi-label">Active Sessions</span>
-          <span class="kpi-delta delta-neutral" id="deltaActive">—</span>
+          <span class="kpi-delta" id="deltaActive">—</span>
         </div>
-        <div class="kpi-value" id="kpiActiveSessions" style="color:var(--info);">0</div>
-        <div class="kpi-hint">Engaged student interactions</div>
+        <div class="kpi-value" id="kpiActiveSessions">0</div>
+        <div class="kpi-hint">Events logged: <strong id="kpiTotalEventsCount">0</strong></div>
       </div>
 
-      <div class="kpi-card" id="cardReturningUsers" title="Learners returning across multiple visits">
+      <div class="kpi-card" id="cardReturningUsers">
         <div class="kpi-top">
-          <span class="kpi-label">Returning Learners</span>
-          <span class="kpi-delta delta-pos" id="deltaReturning">—</span>
+          <span class="kpi-label">Returning Rate</span>
+          <span class="kpi-delta" id="deltaReturning">—</span>
         </div>
-        <div class="kpi-value" id="kpiReturningUsers" style="color:var(--accent);">0%</div>
-        <div class="kpi-hint"><span id="kpiReturningCount">0</span> of <span id="kpiTotalUsers">0</span> total learners</div>
+        <div class="kpi-value" id="kpiReturningUsers">0%</div>
+        <div class="kpi-hint"><span id="kpiReturningCount">0</span> of <span id="kpiTotalUsers">0</span> learners</div>
       </div>
 
-      <div class="kpi-card" id="cardTotalSessions" title="Click to inspect session breakdown">
+      <div class="kpi-card clickable" id="cardTotalSessions" title="Inspect device & session inventory">
         <div class="kpi-top">
           <span class="kpi-label">Total Sessions</span>
-          <span class="kpi-delta delta-neutral" id="deltaSessions">—</span>
+          <span class="kpi-delta" id="deltaTotalSessions">—</span>
         </div>
         <div class="kpi-value" id="kpiTotalSessions">0</div>
-        <div class="kpi-hint">Today: <span id="kpiPeriodSessions">0</span> sessions</div>
+        <div class="kpi-hint">Today: <strong id="kpiPeriodSessions">0</strong> · Click to inspect</div>
       </div>
 
-      <div class="kpi-card" id="cardZeroSearches" title="Click to view unmet syllabus searches">
+      <div class="kpi-card clickable" id="cardZeroSearches" title="Open Unmet Demand & Searches">
         <div class="kpi-top">
           <span class="kpi-label">Unmet Searches</span>
-          <span class="kpi-delta delta-neutral" id="deltaZeroSearches">—</span>
+          <span class="kpi-delta" id="deltaZeroSearches">—</span>
         </div>
-        <div class="kpi-value" id="kpiZeroSearches" style="color:var(--warning);">0</div>
-        <div class="kpi-hint">Zero-result query signals</div>
+        <div class="kpi-value" id="kpiZeroSearches">0</div>
+        <div class="kpi-hint">Zero-result query ledger</div>
       </div>
 
-      <div class="kpi-card" id="cardAvgDwell" title="Click to view textbook reading times">
+      <div class="kpi-card" id="cardAvgDwell">
         <div class="kpi-top">
           <span class="kpi-label">Avg. Study Dwell</span>
-          <span class="kpi-delta delta-neutral" id="deltaDwell">—</span>
+          <span class="kpi-delta" id="deltaDownloads">—</span>
         </div>
-        <div class="kpi-value" id="kpiAvgDwell" style="color:var(--info);">0m</div>
-        <div class="kpi-hint">In-app canvas textbook reading</div>
+        <div class="kpi-value" id="kpiAvgDwell">0s</div>
+        <div class="kpi-hint"><span id="kpiReadsSummary">0</span> opens · <span id="kpiDownloadsSummary">0</span> saves</div>
       </div>
     </section>
 
-    <!-- Progressive Disclosure Navigation Tabs -->
-    <nav class="perspective-tabs" role="tablist">
-      <button class="p-tab active" data-tab="tabPulse" role="tab" aria-selected="true">
-        Pulse &amp; Traffic
+    <!-- 7 Cohesive Domain Perspectives -->
+    <nav class="perspective-tabs" role="tablist" aria-label="Dashboard sections">
+      <button type="button" class="p-tab active" data-tab="tabPulse" role="tab" aria-selected="true">
+        Overview &amp; Geo
       </button>
-      <button class="p-tab" data-tab="tabMonetization" role="tab" aria-selected="false">
-        Monetization &amp; UX Cockpit
+      <button type="button" class="p-tab" data-tab="tabSearches" role="tab" aria-selected="false">
+        Demand &amp; Courses <span class="tab-count" id="tabZeroCount">0</span>
       </button>
-      <button class="p-tab" data-tab="tabSearches" role="tab" aria-selected="false">
-        Unmet Demand (<span id="tabZeroCount">0</span>)
+      <button type="button" class="p-tab" data-tab="tabPerf" role="tab" aria-selected="false">
+        Reader Perf &amp; Vitals <span class="tab-count" id="tabErrorCount">0</span>
       </button>
-      <button class="p-tab" data-tab="tabFriction" role="tab" aria-selected="false">
-        UI Friction (<span id="tabRageCount">0</span>)
+      <button type="button" class="p-tab" data-tab="tabFriction" role="tab" aria-selected="false">
+        UX Friction &amp; Radar <span class="tab-count" id="tabRageCount">0</span>
       </button>
-      <button class="p-tab" data-tab="tabGeo" role="tab" aria-selected="false">
-        Regional Demand
+      <button type="button" class="p-tab" data-tab="tabFeedback" role="tab" aria-selected="false">
+        Feedback Inbox <span class="tab-count" id="tabFeedbackCount">0</span>
       </button>
-      <button class="p-tab" data-tab="tabRadar" role="tab" aria-selected="false">
-        Optimization Radar
+      <button type="button" class="p-tab" data-tab="tabMonetization" role="tab" aria-selected="false">
+        Support &amp; Sponsors
       </button>
-      <button class="p-tab" data-tab="tabFeedback" role="tab" aria-selected="false">
-        Feedback Inbox
-      </button>
-      <button class="p-tab" data-tab="tabPerf" role="tab" aria-selected="false">
-        Reader Perf &amp; Errors
-      </button>
-      <button class="p-tab" data-tab="tabEvents" role="tab" aria-selected="false">
+      <button type="button" class="p-tab" data-tab="tabEvents" role="tab" aria-selected="false">
         Live Event Stream
       </button>
     </nav>
 
-    <!-- Perspective: Monetization & UX Cockpit -->
-    <div class="perspective-panel" id="tabMonetization">
-      <!-- Community Savings & Photocopy Cost Contrast Engine -->
-      <div class="panel" style="margin-bottom:1rem; border-left:4px solid var(--accent); background:linear-gradient(135deg, rgba(184,67,47,0.04), rgba(35,80,144,0.03));">
-        <div class="panel-header">
-          <div>
-            <h2 class="panel-title" style="font-size:1.05rem;">Student Community Value &amp; Photocopy Savings Contrast</h2>
-            <p style="font-size:0.75rem; color:var(--ink-muted); margin-top:2px;">
-              Empirical cost-savings realized by SGOU distance learners versus physical xerox/photocopy center printing (~₹280/course textbook).
-            </p>
-          </div>
-          <span class="badge badge-accent">Psychological Reciprocity</span>
-        </div>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:1rem; margin-top:0.5rem;">
-          <div class="panel" style="padding:0.9rem; background:var(--surface);">
-            <div style="font-size:0.73rem; color:var(--ink-muted);">Total Student Savings Delivered</div>
-            <div style="font-size:1.65rem; font-weight:800; color:var(--accent);" id="cockpitTotalSavingsInr">₹0</div>
-            <div style="font-size:0.71rem; color:var(--ink-muted); margin-top:3px;">
-              Direct xerox printing expenses spared across <strong id="cockpitTotalDownloadsCount">0</strong> downloads
-            </div>
-          </div>
-          <div class="panel" style="padding:0.9rem; background:var(--surface);">
-            <div style="font-size:0.73rem; color:var(--ink-muted);">Avg. Savings Per Course</div>
-            <div style="font-size:1.65rem; font-weight:800; color:var(--info);">~₹280</div>
-            <div style="font-size:0.71rem; color:var(--ink-muted); margin-top:3px;">
-              Based on Kerala DTP rate: 140 pages @ ₹2/page double-sided
-            </div>
-          </div>
-          <div class="panel" style="padding:0.9rem; background:var(--surface);">
-            <div style="font-size:0.73rem; color:var(--ink-muted);">Student Patron Reciprocity Rate</div>
-            <div style="font-size:1.65rem; font-weight:800; color:var(--success);" id="cockpitReciprocityRate">0%</div>
-            <div style="font-size:0.71rem; color:var(--ink-muted); margin-top:3px;">
-              Ratio of students contributing (₹15 Chai / ₹25 Booster)
-            </div>
-          </div>
-          <div class="panel" style="padding:0.9rem; background:var(--surface);">
-            <div style="font-size:0.73rem; color:var(--ink-muted);">B2B &amp; Sponsor Ad Exposure Value</div>
-            <div style="font-size:1.65rem; font-weight:800; color:var(--warning);" id="cockpitAdValuationInr">₹0</div>
-            <div style="font-size:0.71rem; color:var(--ink-muted); margin-top:3px;">
-              Calculated monthly commercial reach value
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 4 Monetization KPI Cards -->
-      <section class="kpi-grid" style="margin-bottom:1rem;">
-        <div class="kpi-card" id="cardModalImpressions" title="Total times Support Modal was displayed to students">
-          <div class="kpi-top">
-            <span class="kpi-label">Modal Impressions</span>
-            <span class="badge badge-accent">Triggers</span>
-          </div>
-          <div class="kpi-value" id="kpiModalImpressions" style="color:var(--accent);">0</div>
-          <div class="kpi-hint">Post-download, reader, catalog triggers</div>
-        </div>
-
-        <div class="kpi-card" id="cardConversionRate" title="Percentage of modal impressions converted to payment intent">
-          <div class="kpi-top">
-            <span class="kpi-label">Intent Conversion</span>
-            <span class="badge badge-success" id="badgeConversionRate">0%</span>
-          </div>
-          <div class="kpi-value" id="kpiConversionRate" style="color:var(--success);">0%</div>
-          <div class="kpi-hint"><span id="kpiTotalIntents">0</span> total payment actions</div>
-        </div>
-
-        <div class="kpi-card" id="cardGrossIntent" title="Total gross contribution value initiated via UPI">
-          <div class="kpi-top">
-            <span class="kpi-label">Gross Intent Value</span>
-            <span class="badge badge-info">₹ INR</span>
-          </div>
-          <div class="kpi-value" id="kpiGrossIntent" style="color:var(--info);">₹0</div>
-          <div class="kpi-hint">Voluntary student contributions</div>
-        </div>
-
-        <div class="kpi-card" id="cardAvgDwellPay" title="Average seconds spent in modal before initiating payment vs bounce">
-          <div class="kpi-top">
-            <span class="kpi-label">Decision Dwell</span>
-            <span class="badge">Velocity</span>
-          </div>
-          <div class="kpi-value" id="kpiAvgDwellPay">0s</div>
-          <div class="kpi-hint">Pay: <span id="kpiDwellPaySec">0s</span> | Bounce: <span id="kpiDwellBounceSec">0s</span></div>
-        </div>
-      </section>
-
-      <!-- Row 1: Amount Chip Matrix & Payment Channels -->
-      <div class="grid-2col" style="margin-bottom:1rem;">
-        <div class="panel">
-          <div class="panel-header">
-            <h2 class="panel-title">Contribution Pricing &amp; Chip Distribution</h2>
-            <span class="badge badge-accent">Psychology</span>
-          </div>
-          <p style="font-size:0.75rem; color:var(--ink-muted); margin-bottom:0.75rem;">
-            Distribution of contribution amounts selected by students across ₹15 (Chai), ₹25 (Server/Popular), ₹50 (Hero), ₹100 (Patron), and Custom Any ₹.
-          </p>
-          <div id="chipDistributionContainer">
-            <!-- Dynamic chip bars inserted by JS -->
-          </div>
-        </div>
-
-        <div class="panel">
-          <div class="panel-header">
-            <h2 class="panel-title">Payment Method &amp; Triggers</h2>
-            <span class="badge">Channels</span>
-          </div>
-          <div id="channelDistributionContainer" style="display:flex; flex-direction:column; gap:0.6rem;">
-            <!-- Dynamic channel bars -->
-          </div>
-        </div>
-      </div>
-
-      <!-- Row 2: SGOU Programme Traffic & B2B Sponsorship Valuation -->
-      <div class="panel" style="margin-bottom:1rem;">
-        <div class="panel-header">
-          <div>
-            <h2 class="panel-title">SGOU Academic Programme Traffic &amp; Sponsorship Valuation</h2>
-            <p style="font-size:0.75rem; color:var(--ink-muted); margin-top:2px;">
-              Audience density and calculated monthly B2B sponsorship value per academic department based on student reading hours and syllabus downloads.
-            </p>
-          </div>
-          <span class="badge badge-success">B2B Commercialization</span>
-        </div>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Programme Code</th>
-                <th>Academic Programme</th>
-                <th>Active Learners</th>
-                <th>Reading Hours</th>
-                <th>Downloads</th>
-                <th>Monthly Sponsorship Valuation</th>
-              </tr>
-            </thead>
-            <tbody id="programmeSponsorshipTableBody">
-              <tr><td colspan="6">Loading programme readership &amp; valuation ledger…</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- Row 3: UI Attention, Focus & Ignored Elements Matrix -->
-      <div class="grid-2col" style="margin-bottom:1rem;">
-        <div class="panel">
-          <div class="panel-header">
-            <h2 class="panel-title">UI Attention &amp; Click Hotspots</h2>
-            <span class="badge badge-info">Position (X/Y) &amp; Zone</span>
-          </div>
-          <p style="font-size:0.75rem; color:var(--ink-muted); margin-bottom:0.75rem;">
-            Ranked by interaction density with normalized viewport coordinates (% from left, % from top).
-          </p>
-          <div class="table-wrap" style="max-height:300px;">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>Element / Label</th>
-                  <th>Zone</th>
-                  <th>Clicks</th>
-                  <th>Viewport Pos</th>
-                </tr>
-              </thead>
-              <tbody id="uiAttentionTableBody">
-                <tr><td colspan="4">Loading interaction hotspots…</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="panel">
-          <div class="panel-header">
-            <h2 class="panel-title">Ignored Elements &amp; Layout Friction</h2>
-            <span class="badge badge-warning">Optimization Signals</span>
-          </div>
-          <div id="ignoredElementsContainer" style="display:flex; flex-direction:column; gap:0.6rem;">
-            <!-- Dynamic ignored cards -->
-          </div>
-        </div>
-      </div>
-
-      <!-- Row 4: Algorithmic Structural & UX Recommendations -->
-      <div class="panel">
-        <div class="panel-header">
-          <div>
-            <h2 class="panel-title">Structural &amp; UI Optimization Radar</h2>
-            <p style="font-size:0.75rem; color:var(--ink-muted); margin-top:2px;">
-              Actionable diagnostic intelligence answering: which buttons perform best, what users focus on, and what UI changes will increase conversion.
-            </p>
-          </div>
-          <span class="badge badge-accent">Live Telemetry Heuristics</span>
-        </div>
-        <div id="monetizationHeuristicsContainer" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:0.85rem; margin-top:0.75rem;">
-          <!-- Dynamic heuristics cards -->
-        </div>
-      </div>
-    </div>
-
-    <!-- Perspective 1: Pulse & Traffic (Default Clean View) -->
+    <!-- 1. Overview, Traffic & Regional Geo -->
     <div class="perspective-panel active" id="tabPulse">
+      <div class="grid-2col wide-left">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Daily Traffic Ingestion Curve</h2>
+              <p class="panel-sub">Unique sessions across the last 14 active days</p>
+            </div>
+            <span class="badge badge-accent">14-Day Curve</span>
+          </div>
+          <div id="timeSeriesChartContainer"><p class="panel-sub">Awaiting data…</p></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">24-Hour Study Window</h2>
+              <p class="panel-sub">Hourly distribution today (8 PM–11 PM highlighted)</p>
+            </div>
+            <span class="badge badge-brass">Hourly</span>
+          </div>
+          <div id="hourlyStudyHeatmapContainer"><p class="panel-sub">Awaiting data…</p></div>
+        </div>
+      </div>
+
       <div class="grid-2col">
         <div class="panel">
           <div class="panel-header">
-            <h2 class="panel-title">Traffic Ingestion Curve</h2>
-            <span class="badge badge-accent">Daily Horizon</span>
-          </div>
-          <div id="timeSeriesChartContainer" style="min-height:180px;">
-            <p style="color:var(--ink-muted); text-align:center; padding:2rem 0;">Loading traffic curve…</p>
-          </div>
-        </div>
-
-        <div class="panel">
-          <div class="panel-header">
-            <h2 class="panel-title">Device Form Factor</h2>
-            <span class="badge">Hardware</span>
-          </div>
-          <div id="deviceDonutWrap" style="display:flex; align-items:center; justify-content:center; gap:1.5rem; min-height:180px;">
-            <p style="color:var(--ink-muted);">Loading devices…</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel" style="margin-top:1rem;">
-        <div class="panel-header">
-          <h2 class="panel-title">Student Conversion &amp; Traversal Funnel</h2>
-          <span class="badge badge-info">Zero-Friction Ingress</span>
-        </div>
-        <div id="funnelContainer">Loading traversal funnel…</div>
-      </div>
-
-      <!-- Advanced Hourly Learner Activity & Degree Market Share -->
-      <div class="grid-2col" style="margin-top:1rem;">
-        <div class="panel">
-          <div class="panel-header">
             <div>
-              <h2 class="panel-title">24-Hour Study Intensity Curve</h2>
-              <p style="font-size:0.74rem; color:var(--ink-muted);">Hourly breakdown of active textbook reads, searches, and exam prep</p>
+              <h2 class="panel-title">Student Conversion Funnel</h2>
+              <p class="panel-sub">Landing → Search → Subject Inspection → PDF Read / Save</p>
             </div>
-            <span class="badge badge-accent">Peak: 8 PM - 11 PM</span>
+            <span class="badge badge-info">End-to-End</span>
           </div>
-          <div id="hourlyStudyHeatmapContainer" style="padding-top:0.5rem;">
-            <!-- Rendered dynamically by JS -->
-          </div>
+          <div id="funnelContainer"><p class="panel-sub">Loading funnel…</p></div>
         </div>
 
         <div class="panel">
           <div class="panel-header">
             <div>
-              <h2 class="panel-title">Programme Degree Market Share</h2>
-              <p style="font-size:0.74rem; color:var(--ink-muted);">Engagement ratio across FYUG, UG, and PG tiers</p>
+              <h2 class="panel-title">Device, PWA &amp; Environment Mix</h2>
+              <p class="panel-sub">Form factor, installed PWA rate, and dark/light preference</p>
             </div>
-            <span class="badge badge-info">Curriculum Tier</span>
+            <span class="badge">Hardware &amp; UI</span>
           </div>
-          <div id="degreeMarketShareContainer" style="display:flex; flex-direction:column; gap:0.75rem; padding-top:0.5rem;">
-            <!-- Rendered dynamically by JS -->
+          <div id="deviceDonutWrap" style="display:flex; align-items:center; gap:1.25rem; min-height:140px;"></div>
+          <div id="environmentStatsContainer" style="margin-top:0.85rem; padding-top:0.75rem; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:0.5rem;"></div>
+        </div>
+      </div>
+
+      <div class="grid-2col">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Regional Reach (Geo)</h2>
+              <p class="panel-sub">Sessions grouped by Cloudflare edge region &amp; city</p>
+            </div>
+            <span class="badge badge-info">Kerala &amp; Edge Geo</span>
           </div>
+          <div id="geoBars"><p class="panel-sub">No geo data yet.</p></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Weekly Study Cohort Heatmap</h2>
+              <p class="panel-sub">Sessions across day of week and time block</p>
+            </div>
+            <span class="badge">7×4 Cohort</span>
+          </div>
+          <div id="heatmatrixContainer"><p class="panel-sub">No cohort data yet.</p></div>
         </div>
       </div>
     </div>
 
-    <!-- Perspective 2: Unmet Searches (Progressively Disclosed) -->
+    <!-- 2. Demand, Unmet Searches & Academic Programmes -->
     <div class="perspective-panel" id="tabSearches">
-      <!-- Syllabus Gap Clusters & Topic Intelligence -->
-      <div class="panel" style="margin-bottom:1rem;">
+      <div class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">Syllabus Gap Clusters &amp; Topic Intelligence</h2>
-          <span class="badge badge-accent">NLP Search Clustering</span>
+          <div>
+            <h2 class="panel-title">Syllabus Gap Clusters</h2>
+            <p class="panel-sub">Zero-result queries grouped by course code, semester, and topic</p>
+          </div>
+          <span class="badge badge-brass">Query Clustering</span>
         </div>
-        <div id="searchClusterContainer" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.85rem;">
-          <p style="color:var(--ink-muted); padding:0.5rem 0;">Analyzing query clusters…</p>
-        </div>
+        <div id="searchClusterContainer" class="possibility-grid"></div>
       </div>
 
       <div class="panel">
         <div class="panel-header">
           <h2 class="panel-title">Unmet Student Searches (Zero Results)</h2>
-          <input type="text" id="zeroSearchFilter" class="auth-input" placeholder="Filter query strings in real time…">
+          <input type="text" id="zeroSearchFilter" class="auth-input" placeholder="Filter queries or categories…">
         </div>
         <div class="table-wrap">
           <table class="data-table">
@@ -1153,148 +298,75 @@
               </tr>
             </thead>
             <tbody id="zeroSearchTableBody">
-              <tr><td colspan="4">Loading query ledger…</td></tr>
+              <tr><td colspan="4" class="panel-sub">No unmet searches recorded.</td></tr>
             </tbody>
           </table>
         </div>
       </div>
-    </div>
 
-    <!-- Perspective 3: UI Friction & Rage (Progressively Disclosed) -->
-    <div class="perspective-panel" id="tabFriction">
-      <!-- Composite Friction Index Summary -->
-      <div class="panel" style="margin-bottom:1rem;">
-        <div class="panel-header">
-          <h2 class="panel-title">UX Stability &amp; Mathematical Friction Index</h2>
-          <span class="badge badge-danger" id="frictionScoreBadge">Score: 0.0 (LOW)</span>
-        </div>
-        <div id="frictionSummaryContainer" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:0.85rem;">
-          <p style="color:var(--ink-muted); padding:0.5rem 0;">Computing composite friction score…</p>
-        </div>
-      </div>
-
-      <div class="panel">
-        <div class="panel-header">
-          <h2 class="panel-title">UI Friction &amp; Rage Taps Radar</h2>
-          <input type="text" id="rageClickFilter" class="auth-input" placeholder="Filter friction elements in real time…" style="max-width:280px;">
-          <span class="badge badge-danger">Interaction Bottlenecks</span>
-        </div>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Element Selector</th>
-                <th>Inner Text Snippet</th>
-                <th>Rage Count</th>
-                <th>Last Occurrence</th>
-              </tr>
-            </thead>
-            <tbody id="rageClickTableBody">
-              <tr><td colspan="4">Loading friction radar…</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-
-    <!-- Perspective 4: Kerala Geo & Study Cohorts (Progressively Disclosed) -->
-    <div class="perspective-panel" id="tabGeo">
-      <div class="grid-2col">
+      <div class="grid-2col wide-left">
         <div class="panel">
           <div class="panel-header">
-            <h2 class="panel-title">Kerala District Distribution</h2>
-            <span class="badge badge-info">Edge TCP Geo</span>
+            <div>
+              <h2 class="panel-title">Programme Readership &amp; Demand Leaderboard</h2>
+              <p class="panel-sub">Traffic, reading hours, and offline downloads per SGOU programme</p>
+            </div>
+            <span class="badge badge-success">Curriculum Demand</span>
           </div>
-          <div id="geoBars">Loading geographic distribution…</div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Programme</th>
+                  <th>Code / Ref</th>
+                  <th>Learners</th>
+                  <th>Read Hours</th>
+                  <th>Downloads</th>
+                  <th>Est. Monthly Value</th>
+                </tr>
+              </thead>
+              <tbody id="programmeSponsorshipTableBody">
+                <tr><td colspan="6" class="panel-sub">No programme interactions yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
         <div class="panel">
           <div class="panel-header">
-            <h2 class="panel-title">Study Cohort Heatmap</h2>
-            <span class="badge">Peak Study Hours</span>
+            <div>
+              <h2 class="panel-title">Degree Tier Share</h2>
+              <p class="panel-sub">FYUG Honours vs UG vs PG readership share</p>
+            </div>
+            <span class="badge badge-info">Tier Split</span>
           </div>
-          <div id="heatmatrixContainer">Loading study hours matrix…</div>
+          <div id="degreeMarketShareContainer"></div>
         </div>
       </div>
     </div>
 
-    <!-- Perspective 5: AI Optimization Radar (Progressively Disclosed) -->
-    <div class="perspective-panel" id="tabRadar">
-      <div class="panel">
-        <div class="panel-header">
-          <h2 class="panel-title">Automated AI Possibility Matrix</h2>
-          <span class="badge badge-accent">Heuristic Engine</span>
-        </div>
-        <div class="possibilities-container" id="possibilitiesContainer" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:0.85rem;">
-          <p style="color:var(--ink-muted); padding:1rem;">Evaluating telemetry ledger for UI/UX optimization possibilities…</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Perspective 6: Live Event Log (Progressively Disclosed) -->
-    <div class="perspective-panel" id="tabEvents">
-      <div class="panel">
-        <div class="panel-header">
-          <h2 class="panel-title">Live Chronological Event Stream</h2>
-          <input type="text" id="eventsFilterInput" class="auth-input" placeholder="Filter events in real time…" style="max-width:280px;">
-          <span class="badge badge-accent">Real-Time</span>
-        </div>
-        <div class="table-wrap" id="activityFeed">
-          <div style="color:var(--ink-muted); padding:1rem;">Loading interaction feed…</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Perspective 7: Feedback Inbox -->
-    <div class="perspective-panel" id="tabFeedback">
-      <div id="feedbackSummaryContainer" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:0.85rem; margin-bottom:1rem;">
-        <p style="color:var(--ink-muted);">Loading feedback ledger…</p>
-      </div>
-      <div class="panel">
-        <div class="panel-header">
-          <h2 class="panel-title">Student Feedback &amp; Document Issue Inbox</h2>
-          <div class="datasource-group">
-            <button type="button" class="ds-btn active" data-fb-kind="all">All</button>
-            <button type="button" class="ds-btn" data-fb-kind="feedback">App Feedback</button>
-            <button type="button" class="ds-btn" data-fb-kind="doc_issue">Doc Issues</button>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Time</th>
-                <th>Category</th>
-                <th>Message &amp; Document</th>
-                <th>Contact</th>
-                <th>Status</th>
-                <th>Actions</th>
-              </tr>
-            </thead>
-            <tbody id="feedbackTableBody">
-              <tr><td colspan="6" style="color:var(--ink-muted);">Open Feedback Inbox to sync submissions…</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-
-    <!-- Perspective 8: Reader Perf & Errors -->
+    <!-- 3. Reader Performance, Core Web Vitals & Errors -->
     <div class="perspective-panel" id="tabPerf">
-      <div id="perfMetricsContainer" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.85rem; margin-bottom:1rem;">
-        <p style="color:var(--ink-muted);">Loading PDF reader telemetry &amp; Web Vitals…</p>
-      </div>
-      <div class="panel" style="margin-bottom:1rem;">
-        <div class="panel-header">
-          <h2 class="panel-title">PDF Transport Source Breakdown</h2>
-          <span class="badge badge-info">Offline vs Proxy vs Direct</span>
-        </div>
-        <div id="perfSourcesContainer" style="display:flex; flex-direction:column; gap:0.65rem;"></div>
-      </div>
+      <div id="perfMetricsContainer" class="kpi-grid cols-4"></div>
+
       <div class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">Captured Reader &amp; Runtime Errors</h2>
-          <span class="badge badge-danger">Diagnostics Log</span>
+          <div>
+            <h2 class="panel-title">PDF Transport Source Breakdown</h2>
+            <p class="panel-sub">Offline Cache vs Edge Proxy vs Direct CloudFront reads</p>
+          </div>
+          <span class="badge badge-info">Transport</span>
+        </div>
+        <div id="perfSourcesContainer"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Captured Reader &amp; Runtime Errors</h2>
+            <p class="panel-sub">Click any row to inspect the full diagnostic payload &amp; stack</p>
+          </div>
+          <span class="badge badge-danger">Error Log</span>
         </div>
         <div class="table-wrap">
           <table class="data-table">
@@ -1303,44 +375,280 @@
                 <th>Time</th>
                 <th>Type</th>
                 <th>Route / URL</th>
-                <th>Summary</th>
+                <th>Message</th>
               </tr>
             </thead>
             <tbody id="perfErrorsTableBody">
-              <tr><td colspan="4" style="color:var(--ink-muted);">Open Reader Perf tab to inspect error logs…</td></tr>
+              <tr><td colspan="4" class="panel-sub">Zero runtime or reader errors recorded.</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- Detail Drill-Down Modal -->
-  <div class="drilldown-modal-backdrop" id="drilldownModal" role="dialog" aria-modal="true" aria-labelledby="drilldownTitle">
-    <div class="drilldown-modal-dialog">
-      <div class="drilldown-header">
-        <div>
-          <h3 id="drilldownTitle" style="font-size:1.05rem; font-weight:700;">Deep Signal Breakdown</h3>
-          <p id="drilldownSubtitle" style="font-size:0.76rem; color:var(--ink-muted);">Detailed session telemetry</p>
+    <!-- 4. UX Friction, Attention Hotspots & Heuristic Radar -->
+    <div class="perspective-panel" id="tabFriction">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Composite UX Stability &amp; Friction Index</h2>
+            <p class="panel-sub">Weighted penalty index across rage taps (×3), dead clicks (×1.5), and errors (×5)</p>
+          </div>
+          <span class="badge badge-success" id="frictionScoreBadge">Score: 0 (LOW)</span>
         </div>
-        <button class="btn" id="drilldownCloseBtn" style="padding:4px 9px; font-weight:700;" aria-label="Close modal">&times;</button>
+        <div id="frictionSummaryContainer" class="kpi-grid cols-4"></div>
       </div>
-      <div class="drilldown-body" id="drilldownBody">
-        <!-- Content inserted dynamically -->
+
+      <div class="grid-2col">
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Rage Taps Radar</h2>
+            <input type="text" id="rageClickFilter" class="auth-input" placeholder="Filter selectors or text…">
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Selector</th>
+                  <th>Element Text</th>
+                  <th>Hits</th>
+                  <th>Last Seen</th>
+                </tr>
+              </thead>
+              <tbody id="rageClickTableBody">
+                <tr><td colspan="4" class="panel-sub">No rage clicks logged.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">UI Attention Hotspots</h2>
+            <span class="badge badge-info">Zone &amp; Viewport %</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Element</th>
+                  <th>Zone</th>
+                  <th>Clicks</th>
+                  <th>Viewport (X,Y)</th>
+                </tr>
+              </thead>
+              <tbody id="uiAttentionTableBody">
+                <tr><td colspan="4" class="panel-sub">No interaction hotspots logged.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
       </div>
-      <div class="drilldown-footer">
-        <span id="drilldownMeta" style="font-size:0.74rem; color:var(--ink-muted);">SGOU Intelligence Telemetry</span>
-        <button class="btn btn-accent" id="drilldownDoneBtn">Done</button>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Dead Clicks &amp; Low-Engagement Elements</h2>
+            <p class="panel-sub">Inert areas students clicked or UI controls rarely reached</p>
+          </div>
+          <span class="badge badge-warning">Attention Signals</span>
+        </div>
+        <div id="ignoredElementsContainer" class="possibility-grid"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Heuristic Optimization Radar</h2>
+            <p class="panel-sub">Automated diagnostic recommendations prioritized by impact</p>
+          </div>
+          <span class="badge badge-brass">Actionable</span>
+        </div>
+        <div class="possibility-grid" id="possibilitiesContainer"></div>
+      </div>
+    </div>
+
+    <!-- 5. Feedback Inbox & Triage -->
+    <div class="perspective-panel" id="tabFeedback">
+      <div id="feedbackSummaryContainer" class="kpi-grid cols-4"></div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Student Feedback &amp; Document Issue Inbox</h2>
+            <p class="panel-sub">Categorized reports with device, route, and recent error snapshots</p>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <div class="datasource-group" role="group" aria-label="Filter feedback type">
+              <button type="button" class="ds-btn active" data-fb-kind="all">All</button>
+              <button type="button" class="ds-btn" data-fb-kind="feedback">App Feedback</button>
+              <button type="button" class="ds-btn" data-fb-kind="doc_issue">Doc Issues</button>
+            </div>
+            <div class="datasource-group" role="group" aria-label="Filter status">
+              <button type="button" class="ds-btn active" data-fb-filter-status="all">All Status</button>
+              <button type="button" class="ds-btn" data-fb-filter-status="new">New</button>
+              <button type="button" class="ds-btn" data-fb-filter-status="reviewed">Reviewed</button>
+              <button type="button" class="ds-btn" data-fb-filter-status="fixed">Fixed</button>
+            </div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Kind &amp; Category</th>
+                <th>Message &amp; Document</th>
+                <th>Contact</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="feedbackTableBody">
+              <tr><td colspan="6" class="panel-sub">No feedback submissions yet.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Support, Savings & B2B Inquiries -->
+    <div class="perspective-panel" id="tabMonetization">
+      <div class="kpi-grid cols-4">
+        <div class="kpi-card">
+          <div class="kpi-top"><span class="kpi-label">Print Savings Delivered</span><span class="badge badge-brass">₹280 / PDF</span></div>
+          <div class="kpi-value" id="cockpitTotalSavingsInr">₹0</div>
+          <div class="kpi-hint"><strong id="cockpitTotalDownloadsCount">0</strong> offline PDF saves</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top"><span class="kpi-label">Modal Impressions</span><span class="badge badge-accent">Support</span></div>
+          <div class="kpi-value" id="kpiModalImpressions">0</div>
+          <div class="kpi-hint">Voluntary support opens</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top"><span class="kpi-label">Intent Conversion</span><span class="badge badge-success" id="badgeConversionRate">0%</span></div>
+          <div class="kpi-value" id="kpiConversionRate">0%</div>
+          <div class="kpi-hint"><strong id="kpiTotalIntents">0</strong> UPI / QR / VPA actions</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top"><span class="kpi-label">Gross Intent Value</span><span class="badge badge-info">₹ INR</span></div>
+          <div class="kpi-value" id="kpiGrossIntent">₹0</div>
+          <div class="kpi-hint">Pay dwell: <strong id="kpiAvgDwellPay">0s</strong> (<span id="kpiDwellPaySec">0s</span> / bounce <span id="kpiDwellBounceSec">0s</span>)</div>
+        </div>
+      </div>
+
+      <div class="grid-2col">
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Contribution Tier Distribution</h2>
+            <span class="badge badge-brass">Selected Chips</span>
+          </div>
+          <div id="chipDistributionContainer"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <h2 class="panel-title">Payment &amp; Action Channels</h2>
+            <span class="badge">UPI vs Copy vs QR</span>
+          </div>
+          <div id="channelDistributionContainer"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Partner &amp; B2B Sponsor Inquiries</h2>
+            <p class="panel-sub">Submissions from institutional and coaching centre partners</p>
+          </div>
+          <span class="badge badge-accent">Leads</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Organization</th>
+                <th>Category / Tier</th>
+                <th>District</th>
+                <th>Channel</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="partnerInquiriesBody">
+              <tr><td colspan="5" class="panel-sub">No partner inquiries logged.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Telemetry &amp; Growth Heuristics</h2>
+          <span class="badge badge-accent">Live Insights</span>
+        </div>
+        <div id="monetizationHeuristicsContainer" class="possibility-grid"></div>
+      </div>
+    </div>
+
+    <!-- 7. Live Event Stream -->
+    <div class="perspective-panel" id="tabEvents">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Live Chronological Telemetry Stream</h2>
+            <p class="panel-sub">Latest 100 captured events · click any row to inspect JSON details</p>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+            <select id="eventsTypeFilter" class="select-compact" aria-label="Filter event type">
+              <option value="all">All Event Types</option>
+              <option value="app_boot">app_boot</option>
+              <option value="route_view">route_view</option>
+              <option value="search">search</option>
+              <option value="zero_search">zero_search</option>
+              <option value="reader_open">reader_open</option>
+              <option value="reader_load">reader_load</option>
+              <option value="reader_pdf_search">reader_pdf_search</option>
+              <option value="document_download">document_download</option>
+              <option value="feedback_submit">feedback_submit</option>
+              <option value="ui_click">ui_click</option>
+              <option value="rage_click">rage_click</option>
+              <option value="dead_click">dead_click</option>
+              <option value="js_error">js_error / reader_error</option>
+              <option value="web_vital">web_vital</option>
+            </select>
+            <input type="text" id="eventsFilterInput" class="auth-input" placeholder="Search path, selector, payload…">
+          </div>
+        </div>
+        <div class="table-wrap" id="activityFeed">
+          <div class="panel-sub">No telemetry events recorded yet.</div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- Toast Notification -->
-  <div class="toast-pill" id="cockpitToast">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-    <span id="toastMsg">Action completed successfully</span>
+  <!-- Drill-Down & Confirmation Modal -->
+  <div class="drilldown-modal-backdrop" id="drilldownModal" role="dialog" aria-modal="true" aria-labelledby="drilldownTitle">
+    <div class="drilldown-modal-dialog">
+      <div class="drilldown-header">
+        <div>
+          <h3 id="drilldownTitle" style="font-size:1rem; font-weight:700;">Signal Breakdown</h3>
+          <p id="drilldownSubtitle" class="panel-sub">Telemetry inspection</p>
+        </div>
+        <button type="button" class="btn btn-sm" id="drilldownCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="drilldown-body" id="drilldownBody"></div>
+      <div class="drilldown-footer">
+        <span id="drilldownMeta" class="panel-sub">SGOU Intelligence Cockpit · v2.0.1</span>
+        <button type="button" class="btn btn-accent" id="drilldownDoneBtn">Done</button>
+      </div>
+    </div>
   </div>
 
-  <script defer src="/admin/dashboard.js?v=20261203_01"></script>
+  <!-- Toast -->
+  <div class="toast-pill" id="cockpitToast" role="status" aria-live="polite">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--brass)" stroke-width="2.5"><polyline points="20 6 9 17 4 12" /></svg>
+    <span id="toastMsg">Action completed</span>
+  </div>
 </body>
+
 </html>

@@ -59,11 +59,15 @@ describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
     const dashJs = fs.readFileSync(path.join(ROOT, 'admin/dashboard.js'), 'utf8');
     expect(dashHtml).toContain("script-src 'self'");
     expect(dashHtml).not.toMatch(/script-src[^;]*'unsafe-inline'/);
+    expect(dashHtml).toContain('/admin/dashboard.css');
     expect(dashHtml).toContain('/admin/dashboard.js');
     expect(dashHtml).toContain('id="tabFeedback"');
     expect(dashHtml).toContain('id="tabPerf"');
+    expect(dashHtml).toContain('id="resetDataBtn"');
     expect(dashJs).toContain("'Authorization': 'Bearer ' + currentToken");
+    expect(dashJs).toContain('reset_telemetry');
     expect(dashJs).not.toContain("'&token='");
+    expect(fs.existsSync(path.join(ROOT, 'cloudflare-worker/reset.sql'))).toBe(true);
   });
 
   it('routes 404 fallback, #c0-1 anchor, reader page param, and per-doc progress map', () => {

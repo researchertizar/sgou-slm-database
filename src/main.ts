@@ -74,7 +74,6 @@ function bootstrap(): void {
   document.documentElement.dataset.wsc = wsc;
 
   const openSupport = (amount = 25, context: 'home' | 'download' | 'ai' = 'home') => {
-    trackEvent('support_open', { context, amount });
     void loadSupportMod().then(({ openSupportSheet }) => openSupportSheet(store, amount, trackEvent, context));
   };
   const openReport = (doc: Doc | null) => {
@@ -420,7 +419,13 @@ function bootstrap(): void {
         }
       });
     });
-    trackEvent('reader_open', { spec: targetSpec, title: docs[startIdx]?.name });
+    trackEvent('reader_open', {
+      spec: targetSpec,
+      title: docs[startIdx]?.name,
+      prog: docs[startIdx]?.prog || '',
+      code: docs[startIdx]?.code || '',
+      kind: docs[startIdx]?.kind || ''
+    });
   };
 
   let browseFilterQuery = '';
@@ -470,6 +475,7 @@ function bootstrap(): void {
           el.innerHTML = renderNotFoundScreen(`/programme/${route.progId}`);
         } else {
           el.innerHTML = renderProgramme({ index, store, prog, sem: route.sem });
+          trackEvent('programme_open', { prog: prog.s, prog_id: prog.id, sem: route.sem || 0 });
         }
         break;
       }
@@ -480,7 +486,11 @@ function bootstrap(): void {
         } else {
           const backPath = toPath(lastListRoute);
           el.innerHTML = renderSubject({ index, store, subject: subj, backPath });
-          trackEvent('subject_open', { code: subj.code, prog: index.programmes[subj.pi]?.id || '' });
+          trackEvent('subject_open', {
+            code: subj.code,
+            prog: index.programmes[subj.pi]?.s || '',
+            prog_id: index.programmes[subj.pi]?.id || ''
+          });
         }
         break;
       }

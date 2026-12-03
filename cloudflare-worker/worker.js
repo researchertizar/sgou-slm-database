@@ -374,16 +374,20 @@ export default {
 
           const dbBatch = [sessionStmt];
 
-          // Upsert into persistent user ledger only when requested (milestone or first session flush)
-          const shouldSyncUser = payload.sync_user === 1 || events.some(e => e.t === 'document_download' || e.t === 'reader_page_dwell');
+          // Upsert into persistent user ledger on boot, milestones, reads, and downloads
+          const hasDownloads = events.filter(e => e.t === 'document_download' || e.t === 'reader_download').length;
+          const hasReads = events.filter(e => e.t === 'reader_open').length;
+          const shouldSyncUser = payload.sync_user === 1 || events.some(e => e.t === 'app_boot' || e.t === 'document_download' || e.t === 'reader_open' || e.t === 'reader_page_dwell');
           if (uid && shouldSyncUser) {
             dbBatch.push(env.DB.prepare(`
               INSERT INTO telemetry_users (
-                user_id, first_seen, last_seen, total_sessions, country, region, city, device_type
-              ) VALUES (?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP, ?, ?, ?, ?, ?)
+                user_id, first_seen, last_seen, total_sessions, total_downloads, total_reads, country, region, city, device_type
+              ) VALUES (?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP, ?, ?, ?, ?, ?, ?, ?)
               ON CONFLICT(user_id) DO UPDATE SET
                 last_seen = CURRENT_TIMESTAMP,
                 total_sessions = MAX(telemetry_users.total_sessions, excluded.total_sessions),
+                total_downloads = telemetry_users.total_downloads + excluded.total_downloads,
+                total_reads = telemetry_users.total_reads + excluded.total_reads,
                 country = COALESCE(excluded.country, telemetry_users.country),
                 region = COALESCE(excluded.region, telemetry_users.region),
                 city = COALESCE(excluded.city, telemetry_users.city),
@@ -391,6 +395,8 @@ export default {
             `).bind(
               uid,
               visit_count,
+              hasDownloads,
+              hasReads,
               cf.country || 'IN',
               cf.region || 'Unknown',
               cf.city || 'Unknown',
@@ -617,21 +623,34 @@ export default {
           const tf = urlObj.searchParams.get('timeframe') || urlObj.searchParams.get('period') || 'all';
           const sessCond = getTimeFilter(tf, 'start_time');
           const evtCond = getTimeFilter(tf, 'created_at');
+          const zeroCond = getTimeFilter(tf, 'last_searched');
+          const rageCond = getTimeFilter(tf, 'last_rage');
 
           const sessionsCount = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE ${sessCond}`).first('total');
           const todayCount = await env.DB.prepare("SELECT COUNT(DISTINCT session_id) as today FROM telemetry_sessions WHERE start_time >= date('now', 'start of day')").first('today');
           const liveSessions = await env.DB.prepare("SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE last_active >= datetime('now', '-3 minutes')").first('total');
+          const liveUsers = await env.DB.prepare("SELECT COUNT(DISTINCT user_id) as total FROM telemetry_sessions WHERE last_active >= datetime('now', '-3 minutes') AND user_id IS NOT NULL AND user_id != ''").first('total');
           const activeSessions = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE is_active = 1 AND ${sessCond}`).first('total');
           const totalUsers = await env.DB.prepare(`SELECT COUNT(DISTINCT user_id) as total FROM telemetry_sessions WHERE user_id IS NOT NULL AND user_id != '' AND ${sessCond}`).first('total');
-          const returningUsers = await env.DB.prepare(`SELECT COUNT(DISTINCT user_id) as total FROM telemetry_sessions WHERE (is_returning = 1 OR visit_count > 1) AND ${sessCond}`).first('total');
-          const zeroCount = await env.DB.prepare('SELECT COUNT(*) as total FROM zero_search_ledger').first('total');
-          const rageCount = await env.DB.prepare('SELECT SUM(rage_count) as total FROM rage_click_ledger').first('total');
-          const avgDwell = await env.DB.prepare('SELECT AVG(dwell_seconds) as avg FROM reading_dwell_ledger WHERE dwell_seconds BETWEEN 2 AND 1800').first('avg');
+          const returningUsers = await env.DB.prepare(`SELECT COUNT(DISTINCT user_id) as total FROM telemetry_sessions WHERE user_id IS NOT NULL AND user_id != '' AND (is_returning = 1 OR visit_count > 1) AND ${sessCond}`).first('total');
+          const zeroCount = await env.DB.prepare(`SELECT COUNT(*) as total FROM zero_search_ledger WHERE ${zeroCond}`).first('total');
+          const rageCount = await env.DB.prepare(`SELECT COALESCE(SUM(rage_count), 0) as total FROM rage_click_ledger WHERE ${rageCond}`).first('total');
+          const avgDwell = await env.DB.prepare(`SELECT AVG(dwell_seconds) as avg FROM reading_dwell_ledger WHERE dwell_seconds BETWEEN 2 AND 1800 AND ${evtCond}`).first('avg');
+          const totalDownloads = await env.DB.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type IN ('document_download', 'reader_download') AND ${evtCond}`).first('total');
+          const totalReads = await env.DB.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type = 'reader_open' AND ${evtCond}`).first('total');
+          const pwaSessions = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE is_pwa = 1 AND ${sessCond}`).first('total');
+          const darkTheme = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE theme = 'dark' AND ${sessCond}`).first('total');
+          const lightTheme = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE theme = 'light' AND ${sessCond}`).first('total');
+          const totalEvents = await env.DB.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE ${evtCond}`).first('total');
+          const fbUnread = await env.DB.prepare("SELECT COUNT(*) as total FROM feedback_ledger WHERE status = 'new'").first('total');
 
           const totalSess = sessionsCount || 0;
+          const totalUsr = totalUsers || 0;
+          const retUsr = returningUsers || 0;
+          const returningRatePct = totalUsr > 0 ? Math.round((retUsr / totalUsr) * 100) : 0;
           const rages = (await env.DB.prepare(`SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'rage_click' AND ${evtCond}`).first('c')) || (rageCount || 0);
           const deads = (await env.DB.prepare(`SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'dead_click' AND ${evtCond}`).first('c')) || 0;
-          const errors = (await env.DB.prepare(`SELECT COUNT(*) as c FROM telemetry_events WHERE event_type IN ('js_error', 'promise_rejection') AND ${evtCond}`).first('c')) || 0;
+          const errors = (await env.DB.prepare(`SELECT COUNT(*) as c FROM telemetry_events WHERE event_type IN ('reader_error', 'js_error', 'promise_rejection') AND ${evtCond}`).first('c')) || 0;
           const frictionScore = totalSess > 0
             ? Math.round((((rages * 3) + (deads * 1.5) + (errors * 5)) / totalSess) * 10) / 10
             : 0;
@@ -642,15 +661,25 @@ export default {
 
           return new Response(JSON.stringify({
             overview: {
-              total_sessions: sessionsCount || 0,
+              total_sessions: totalSess,
               today_sessions: todayCount || 0,
               live_sessions: liveSessions || 0,
+              live_users: liveUsers || 0,
               active_sessions: activeSessions || 0,
-              total_users: totalUsers || 0,
-              returning_users: returningUsers || 0,
+              total_users: totalUsr,
+              returning_users: retUsr,
+              returning_rate_pct: returningRatePct,
               zero_searches_count: zeroCount || 0,
               rage_clicks_count: rageCount || 0,
               avg_dwell_seconds: Math.round(avgDwell || 0),
+              total_downloads: totalDownloads || 0,
+              total_reads: totalReads || 0,
+              pwa_sessions: pwaSessions || 0,
+              dark_theme_sessions: darkTheme || 0,
+              light_theme_sessions: lightTheme || 0,
+              total_events: totalEvents || 0,
+              feedback_unread: fbUnread || 0,
+              server_time_iso: new Date().toISOString(),
               friction_index: {
                 score: frictionScore,
                 status: frictionStatus,
@@ -766,9 +795,12 @@ export default {
         }
 
         if (action === 'geo') {
+          const tf = urlObj.searchParams.get('timeframe') || urlObj.searchParams.get('period') || 'all';
+          const sessCond = getTimeFilter(tf, 'start_time');
           const { results } = await env.DB.prepare(`
             SELECT region, city, COUNT(*) as count
             FROM telemetry_sessions
+            WHERE ${sessCond}
             GROUP BY region, city
             ORDER BY count DESC
             LIMIT 15
@@ -777,34 +809,44 @@ export default {
         }
 
         if (action === 'zero_searches') {
+          const tf = urlObj.searchParams.get('timeframe') || urlObj.searchParams.get('period') || 'all';
+          const zeroCond = getTimeFilter(tf, 'last_searched');
           const { results } = await env.DB.prepare(`
             SELECT query, category, hit_count, last_searched
             FROM zero_search_ledger
+            WHERE ${zeroCond}
             ORDER BY hit_count DESC
-            LIMIT 30
+            LIMIT 50
           `).all();
           return new Response(JSON.stringify({ zero_searches: results }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
         }
 
         if (action === 'frictions') {
+          const tf = urlObj.searchParams.get('timeframe') || urlObj.searchParams.get('period') || 'all';
+          const rageCond = getTimeFilter(tf, 'last_rage');
           const { results } = await env.DB.prepare(`
             SELECT element_selector, text_sample, rage_count, last_rage
             FROM rage_click_ledger
+            WHERE ${rageCond}
             ORDER BY rage_count DESC
-            LIMIT 25
+            LIMIT 30
           `).all();
           return new Response(JSON.stringify({ rage_clicks: results }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
         }
 
         if (action === 'devices') {
+          const tf = urlObj.searchParams.get('timeframe') || urlObj.searchParams.get('period') || 'all';
+          const sessCond = getTimeFilter(tf, 'start_time');
           const devices = await env.DB.prepare(`
             SELECT device_type, COUNT(*) as count
             FROM telemetry_sessions
+            WHERE ${sessCond}
             GROUP BY device_type
           `).all();
           const networks = await env.DB.prepare(`
             SELECT network_type, COUNT(*) as count
             FROM telemetry_sessions
+            WHERE ${sessCond}
             GROUP BY network_type
           `).all();
           return new Response(JSON.stringify({ devices: devices.results, networks: networks.results }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
@@ -849,17 +891,27 @@ export default {
         }
 
         if (action === 'comparison') {
-          const period = urlObj.searchParams.get('period') || 'today';
+          const period = (urlObj.searchParams.get('period') || 'today').toLowerCase();
           let curFilter = "start_time >= date('now', 'start of day')";
           let prevFilter = "start_time >= date('now', '-1 day', 'start of day') AND start_time < date('now', 'start of day')";
           let curEventFilter = "created_at >= date('now', 'start of day')";
           let prevEventFilter = "created_at >= date('now', '-1 day', 'start of day') AND created_at < date('now', 'start of day')";
 
-          if (period === '7d') {
+          if (period === '24h') {
+            curFilter = "start_time >= datetime('now', '-24 hours')";
+            prevFilter = "start_time >= datetime('now', '-48 hours') AND start_time < datetime('now', '-24 hours')";
+            curEventFilter = "created_at >= datetime('now', '-24 hours')";
+            prevEventFilter = "created_at >= datetime('now', '-48 hours') AND created_at < datetime('now', '-24 hours')";
+          } else if (period === '7d') {
             curFilter = "start_time >= date('now', '-7 days')";
             prevFilter = "start_time >= date('now', '-14 days') AND start_time < date('now', '-7 days')";
             curEventFilter = "created_at >= date('now', '-7 days')";
             prevEventFilter = "created_at >= date('now', '-14 days') AND created_at < date('now', '-7 days')";
+          } else if (period === '30d' || period === 'all') {
+            curFilter = "start_time >= date('now', '-30 days')";
+            prevFilter = "start_time >= date('now', '-60 days') AND start_time < date('now', '-30 days')";
+            curEventFilter = "created_at >= date('now', '-30 days')";
+            prevEventFilter = "created_at >= date('now', '-60 days') AND created_at < date('now', '-30 days')";
           }
 
           const curSessions = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE ${curFilter}`).first('total') || 0;
@@ -1032,26 +1084,31 @@ export default {
         }
 
         if (action === 'recent_events') {
+          const tf = urlObj.searchParams.get('timeframe') || urlObj.searchParams.get('period') || 'all';
+          const evtCond = getTimeFilter(tf, 'created_at');
           const { results } = await env.DB.prepare(`
             SELECT id, session_id, event_type, page_url, selector, text_snippet, details_json,
                    COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', created_at), strftime('%Y-%m-%dT%H:%M:%SZ', 'now')) AS created_at
             FROM telemetry_events
+            WHERE ${evtCond}
             ORDER BY id DESC
-            LIMIT 50
+            LIMIT 100
           `).all();
           return new Response(JSON.stringify({ recent_events: results }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
         }
 
         if (action === 'programme_leaderboard') {
+          const tf = urlObj.searchParams.get('timeframe') || urlObj.searchParams.get('period') || 'all';
+          const evtCond = getTimeFilter(tf, 'created_at');
           const { results } = await env.DB.prepare(`
             SELECT 
-              COALESCE(json_extract(details_json, '$.prog'), 'General Academic Demand') as programme,
+              COALESCE(NULLIF(json_extract(details_json, '$.prog'), ''), NULLIF(json_extract(details_json, '$.code'), ''), 'General Academic') as programme,
               COUNT(DISTINCT session_id) as session_count,
               COUNT(CASE WHEN event_type IN ('document_download', 'reader_download') THEN 1 END) as download_count,
               COUNT(CASE WHEN event_type IN ('search', 'search_focused') THEN 1 END) as search_count,
-              ROUND(AVG(CASE WHEN event_type = 'reader_page_dwell' THEN cast(json_extract(details_json, '$.dwell_sec') as real) END), 1) as avg_dwell_sec
+              ROUND(AVG(CASE WHEN event_type = 'reader_page_dwell' THEN cast(COALESCE(json_extract(details_json, '$.dwell_seconds'), json_extract(details_json, '$.dwell_sec')) as real) END), 1) as avg_dwell_sec
             FROM telemetry_events
-            WHERE details_json LIKE '%prog%'
+            WHERE ${evtCond} AND (json_extract(details_json, '$.prog') IS NOT NULL OR json_extract(details_json, '$.code') IS NOT NULL)
             GROUP BY programme
             ORDER BY session_count DESC
             LIMIT 15
@@ -1086,10 +1143,10 @@ export default {
         if (action === 'partner_inquiries') {
           const { results } = await env.DB.prepare(`
             SELECT 
-              json_extract(details_json, '$.brand_name') as brand_name,
-              json_extract(details_json, '$.category') as category,
+              COALESCE(json_extract(details_json, '$.org'), json_extract(details_json, '$.brand_name')) as brand_name,
+              COALESCE(json_extract(details_json, '$.tier'), json_extract(details_json, '$.category')) as category,
               json_extract(details_json, '$.district') as district,
-              json_extract(details_json, '$.contact') as contact,
+              COALESCE(json_extract(details_json, '$.channel'), json_extract(details_json, '$.contact')) as contact,
               json_extract(details_json, '$.notes') as notes,
               COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', created_at), strftime('%Y-%m-%dT%H:%M:%SZ', 'now')) AS created_at
             FROM telemetry_events
@@ -1396,6 +1453,32 @@ export default {
           ];
 
           return new Response(JSON.stringify({ ui_heuristics: diagnostics }), {
+            status: 200,
+            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          });
+        }
+
+        if (action === 'reset_telemetry' && request.method === 'POST') {
+          const body = await request.json().catch(() => ({}));
+          if (body.confirm !== 'RESET_ALL_TELEMETRY') {
+            return new Response(JSON.stringify({ error: 'Confirmation required: send { "confirm": "RESET_ALL_TELEMETRY" }' }), {
+              status: 400,
+              headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+            });
+          }
+          const cleared = [
+            'telemetry_events',
+            'telemetry_sessions',
+            'telemetry_users',
+            'zero_search_ledger',
+            'rage_click_ledger',
+            'reading_dwell_ledger',
+            'feedback_ledger',
+            'support_claims',
+            'ai_cache'
+          ];
+          await env.DB.batch(cleared.map(t => env.DB.prepare(`DELETE FROM ${t}`)));
+          return new Response(JSON.stringify({ ok: true, cleared, reset_at: new Date().toISOString() }), {
             status: 200,
             headers: { ...corsHeaders, 'Content-Type': 'application/json' }
           });

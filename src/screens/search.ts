@@ -1,5 +1,6 @@
 import { escHtml, normalizeBatch, parseAcademicQuery, searchSubjects, suggestSearchTerm } from '../data/client';
 import type { AppStore } from '../state/store';
+import { trackEvent } from '../telemetry/analytics';
 import type { CatalogueIndex, Level } from '../types/catalogue';
 import { icon } from '../ui/icons';
 import { topBarHtml } from '../ui/shell';
@@ -35,9 +36,9 @@ export function bindSearch(
     const v = raw.trim();
     if (v.length < 3) return;
     const hits = searchSubjects(index, v);
-    const toks = v.toLowerCase().split(/\s+/);
+    const toks = parseAcademicQuery(v).split(/\s+/).filter(Boolean);
     const progHit = index.programmes.some((p) => {
-      const s = `${p.s} ${p.n}`.toLowerCase();
+      const s = `${p.s} ${p.n} ${p.l}`.toLowerCase();
       return toks.every((t) => s.includes(t));
     });
     if (!hits.length && !progHit) {
@@ -46,6 +47,9 @@ export function bindSearch(
       onZeroSearch?.(v);
     }
   };
+
+  let searchLogTimer: number | undefined;
+  let lastLoggedQ = '';
 
   const draw = () => {
     const q = inp.value.trim();
@@ -110,6 +114,14 @@ export function bindSearch(
     }
     out.innerHTML = html;
     onSelectHighlight();
+
+    window.clearTimeout(searchLogTimer);
+    if (q.length >= 2 && q !== lastLoggedQ) {
+      searchLogTimer = window.setTimeout(() => {
+        lastLoggedQ = q;
+        trackEvent('search', { q: q.slice(0, 80), hits: hits.length + progHits.length });
+      }, 850);
+    }
   };
 
   inp.addEventListener('input', draw);

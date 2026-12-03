@@ -74,6 +74,8 @@ export function openSupportSheet(
 ): void {
   let amount: number | null = Math.max(1, Math.round(initialAmount));
   let customMode = false;
+  const openedAt = Date.now();
+  let engagedPayment = false;
 
   const paint = (keep: boolean) => {
     const uri = buildUpiUri(amount);
@@ -134,7 +136,13 @@ export function openSupportSheet(
     const currentUri = () => buildUpiUri(amount);
 
     sh.querySelector('#supCloseBtn')?.addEventListener('click', () => {
-      onTrack?.('support_modal_dismiss', { context, amount: amount ?? 0 });
+      onTrack?.('support_modal_dismiss', {
+        context,
+        amount: amount ?? 0,
+        reason: 'close_btn',
+        has_engaged_payment: engagedPayment,
+        dwell_ms: Date.now() - openedAt
+      });
       closeSheet();
     });
     sh.querySelectorAll('[data-amt]').forEach((btn) => {
@@ -176,14 +184,17 @@ export function openSupportSheet(
     });
 
     sh.querySelector('#upiPayLink')?.addEventListener('click', () => {
-      onTrack?.('support_upi_click', { amount: amount ?? 0, context });
+      engagedPayment = true;
+      onTrack?.('support_upi_click', { amount: amount ?? 0, context, dwell_ms: Date.now() - openedAt });
     });
     sh.querySelector('#copyUpiBtn')?.addEventListener('click', () => {
-      onTrack?.('support_copy_upi', { amount: amount ?? 0, context });
+      engagedPayment = true;
+      onTrack?.('support_copy_upi', { amount: amount ?? 0, context, dwell_ms: Date.now() - openedAt });
       void copyToClipboard(UPI_ID, `UPI ID copied: ${UPI_ID}`);
     });
     sh.querySelector('#saveQrBtn')?.addEventListener('click', async () => {
-      onTrack?.('support_qr_download', { amount: amount ?? 0, context });
+      engagedPayment = true;
+      onTrack?.('support_qr_download', { amount: amount ?? 0, context, dwell_ms: Date.now() - openedAt });
       const blob = await qrCanvasBlob(currentUri());
       if (!blob) return showSnack('QR not ready yet');
       const u = URL.createObjectURL(blob);
