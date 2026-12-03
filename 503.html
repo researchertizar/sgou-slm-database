@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>503 — Service Temporarily Unavailable | SGOU Scholar</title>
+  <meta name="robots" content="noindex">
+  <script src="/js/theme-init.js"></script>
+  <style>
+    :root { --bg:#FAF7F0; --surface:#FFFFFF; --ink:#171A18; --ink2:#434B45; --line:#CFC7B7; --primary:#0E5648; --onp:#FAF7F0; --brass:#B0771E; --brass-c:#F6ECD8; --brass-ink:#6D470C; }
+    [data-theme="dark"] { --bg:#101211; --surface:#181B19; --ink:#F5F2EB; --ink2:#C9C6BD; --line:#323734; --primary:#F2EEE4; --onp:#101211; --brass:#DFAC52; --brass-c:#2A2315; --brass-ink:#F0C674; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100dvh; display:grid; place-items:center; padding:20px; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; }
+    .card { max-width:440px; width:100%; background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--brass); border-radius:18px; padding:28px 24px; text-align:center; }
+    .code { display:inline-block; font:700 12px/1 ui-monospace,Menlo,monospace; letter-spacing:0.14em; color:var(--brass-ink); background:var(--brass-c); padding:5px 10px; border-radius:999px; margin-bottom:14px; }
+    h1 { font-family:Georgia,'Times New Roman',serif; font-weight:400; font-size:26px; margin:0 0 8px; }
+    p { font-size:14px; line-height:1.5; color:var(--ink2); margin:0 0 20px; }
+    .acts { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+    a, button { display:inline-flex; align-items:center; justify-content:center; min-height:42px; padding:0 16px; border-radius:10px; text-decoration:none; font-size:13.5px; font-weight:700; cursor:pointer; }
+    .pri { background:var(--primary); color:var(--onp); border:0; }
+    .out { border:1px solid var(--line); color:var(--ink); background:transparent; }
+    .foot { margin-top:20px; font-size:11.5px; color:var(--ink2); }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="code">HTTP 503</span>
+    <h1>Service temporarily unavailable</h1>
+    <p>An upstream document or gateway server took too long to respond. You can retry now or study your saved offline PDFs.</p>
+    <div class="acts">
+      <a class="pri" href="">Retry</a>
+      <a class="out" href="/library?tab=dl">Open Offline Library</a>
+      <a class="out" href="/">Home</a>
+    </div>
+    <div class="foot">SGOU Scholar · Built by Ahayas</div>
+  </main>
+</body>
+</html>

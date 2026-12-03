@@ -139,3 +139,23 @@ CREATE TABLE IF NOT EXISTS support_claims (
 CREATE INDEX IF NOT EXISTS idx_claims_user ON support_claims(user_id);
 CREATE INDEX IF NOT EXISTS idx_claims_passkey ON support_claims(passkey);
 CREATE INDEX IF NOT EXISTS idx_claims_expires ON support_claims(expires_at);
+
+-- 8. Unified User Feedback & Document Issue Ledger
+CREATE TABLE IF NOT EXISTS feedback_ledger (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    session_id TEXT,
+    user_id TEXT,
+    kind TEXT NOT NULL DEFAULT 'feedback', -- 'feedback' | 'doc_issue'
+    category TEXT NOT NULL,
+    sentiment TEXT,
+    message TEXT NOT NULL,
+    doc_spec TEXT,
+    doc_title TEXT,
+    contact TEXT,
+    diagnostics_json TEXT,
+    status TEXT NOT NULL DEFAULT 'new', -- 'new' | 'reviewed' | 'fixed'
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_fb_kind ON feedback_ledger(kind);
+CREATE INDEX IF NOT EXISTS idx_fb_status ON feedback_ledger(status);
+CREATE INDEX IF NOT EXISTS idx_fb_created ON feedback_ledger(created_at DESC);

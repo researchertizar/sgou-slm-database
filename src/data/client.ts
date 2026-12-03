@@ -375,7 +375,36 @@ export function searchSubjects(index: CatalogueIndex, rawQuery: string): Subject
   return hits;
 }
 
-/** Resolve configured Cloudflare Worker base URL for API, AI, Support, Telemetry, and PDF proxy. */
+/** Check whether the AI Study Companion feature is enabled via global config. */
+export function isAiCompanionEnabled(): boolean {
+  const cfg = (globalThis as unknown as { SGOU_CONFIG?: { FEATURES?: { AI_COMPANION?: boolean } } }).SGOU_CONFIG;
+  return Boolean(cfg?.FEATURES?.AI_COMPANION);
+}
+
+/** Strict URL whitelist preventing javascript:/data: or arbitrary third-party links in ad-hoc /reader routes. */
+export function isSafePdfUrl(rawUrl: string): boolean {
+  const raw = (rawUrl || '').trim();
+  if (!raw || raw.length > 2048) return false;
+  if (raw.startsWith('/')) return !raw.startsWith('//');
+  try {
+    const u = new URL(raw);
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') return false;
+    const host = u.hostname.toLowerCase();
+    return (
+      host === 'd198y4z1gpgoxg.cloudfront.net' ||
+      host.endsWith('.cloudfront.net') ||
+      host.endsWith('.sgou.ac.in') ||
+      host === 'sgou.ac.in' ||
+      host.endsWith('.workers.dev') ||
+      host === 'localhost' ||
+      host === '127.0.0.1'
+    );
+  } catch {
+    return false;
+  }
+}
+
+/** Resolve configured Cloudflare Worker base URL for PDF proxy streaming. */
 export function getWorkerBase(): string {
   const proxy = (globalThis as unknown as { SGOU_CONFIG?: { PDF_PROXY_URL?: string } }).SGOU_CONFIG?.PDF_PROXY_URL;
   return (proxy ?? '').replace(/\/+$/, '');

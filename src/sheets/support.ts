@@ -96,12 +96,12 @@ export function openSupportSheet(
       <div class="amt" role="radiogroup" aria-label="Contribution amount">
         ${SUPPORT_TIERS.map(
           ([v, label, best]) => `
-            <button data-amt="${v}" aria-pressed="${!customMode && amount === v}">
+            <button data-amt="${v}" role="radio" aria-checked="${!customMode && amount === v}">
               ${best ? '<span class="amt-badge">Best</span>' : ''}
               \u20b9${v}<small>${label}</small>
             </button>`
         ).join('')}
-        <button class="custom" data-amt="custom" aria-pressed="${customMode}">
+        <button class="custom" data-amt="custom" role="radio" aria-checked="${customMode}">
           Any<small>Custom</small>
         </button>
       </div>
@@ -133,7 +133,10 @@ export function openSupportSheet(
     const sh = openSheet(html, keep, 'Support SGOU Scholar');
     const currentUri = () => buildUpiUri(amount);
 
-    sh.querySelector('#supCloseBtn')?.addEventListener('click', () => closeSheet());
+    sh.querySelector('#supCloseBtn')?.addEventListener('click', () => {
+      onTrack?.('support_modal_dismiss', { context, amount: amount ?? 0 });
+      closeSheet();
+    });
     sh.querySelectorAll('[data-amt]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const val = (btn as HTMLElement).dataset.amt;
@@ -144,6 +147,7 @@ export function openSupportSheet(
           customMode = false;
           amount = Number(val) || 25;
         }
+        onTrack?.('support_amount_select', { amount: amount ?? 0, context, custom: customMode });
         store.markSupportNudgeShown();
         paint(true);
         if (val === 'custom') {
@@ -172,13 +176,14 @@ export function openSupportSheet(
     });
 
     sh.querySelector('#upiPayLink')?.addEventListener('click', () => {
-      onTrack?.('support_upi_tap', { amount: amount ?? 0 });
+      onTrack?.('support_upi_click', { amount: amount ?? 0, context });
     });
     sh.querySelector('#copyUpiBtn')?.addEventListener('click', () => {
-      onTrack?.('support_upi_copy', { amount: amount ?? 0 });
+      onTrack?.('support_copy_upi', { amount: amount ?? 0, context });
       void copyToClipboard(UPI_ID, `UPI ID copied: ${UPI_ID}`);
     });
     sh.querySelector('#saveQrBtn')?.addEventListener('click', async () => {
+      onTrack?.('support_qr_download', { amount: amount ?? 0, context });
       const blob = await qrCanvasBlob(currentUri());
       if (!blob) return showSnack('QR not ready yet');
       const u = URL.createObjectURL(blob);

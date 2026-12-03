@@ -141,11 +141,21 @@ export function openSheet(html: string, keepExisting = false, label = 'Panel'): 
     const inner = existing.querySelector('.sheet') as HTMLElement;
     inner.classList.remove('entering');
     inner.innerHTML = `<div class="grab" data-grab></div>${html}`;
+    if (!inner.contains(document.activeElement)) {
+      const heading = inner.querySelector('h2') as HTMLElement | null;
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus({ preventScroll: true });
+      }
+    }
     return inner;
   }
 
+  const prevOpener = sheetOpener && document.body.contains(sheetOpener) ? sheetOpener : null;
+  const active = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  const nextOpener = existing && existing.contains(active) ? prevOpener : active;
   closeSheet(true);
-  sheetOpener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  sheetOpener = nextOpener;
 
   const dlg = document.createElement('dialog');
   dlg.id = 'sgDialog';

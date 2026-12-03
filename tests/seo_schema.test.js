@@ -73,8 +73,11 @@ test('Service Worker: Safe Fetch Fallbacks & Vite Asset Precaching', () => {
   assert.ok(swContent.includes('__SGOU_BUILD_ASSETS__'), 'sw.js must expose build asset precache hook');
   const bareStaticSection = swContent.slice(swContent.indexOf('// Cache-first for static app shell & assets'));
   assert.match(bareStaticSection, /(?:\.catch\(|catch\s*(?:\([^)]*\))?\s*\{)/, 'Static asset fetch(req) fallback must catch network errors cleanly');
+  const cdnStart = swContent.includes("PROXY_HOSTS.has(url.hostname)")
+    ? swContent.indexOf("PROXY_HOSTS.has(url.hostname)")
+    : swContent.indexOf("url.hostname === 'd198y4z1gpgoxg.cloudfront.net'");
   const cdnSection = swContent.slice(
-    swContent.indexOf("url.hostname === 'd198y4z1gpgoxg.cloudfront.net'"),
+    cdnStart,
     swContent.indexOf("// Always check network first for manifest.json")
   );
   assert.match(cdnSection, /(?:\.catch\(|catch\s*(?:\([^)]*\))?\s*\{)/, 'CloudFront PDF fetch(req) must catch offline errors cleanly');

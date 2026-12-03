@@ -1,10 +1,11 @@
 import './styles/tokens.css';
 import './styles/app.css';
 
-import { loadCatalogue } from './data/client';
-import { launchReader, type ActiveReaderHandle } from './reader/reader-view';
+import { isAiCompanionEnabled, isSafePdfUrl, loadCatalogue } from './data/client';
+import type { ActiveReaderHandle } from './reader/reader-view';
 import { parseUrl, routeDepth, routeKey, tabForRoute, toPath, type Route } from './router/routes';
 import { bindBrowse, renderBrowse, renderProgramme } from './screens/browse';
+import { renderNotFoundScreen, renderServiceErrorScreen } from './screens/error';
 import { renderHome } from './screens/home';
 import { renderLibrary } from './screens/library';
 import { renderMe, type InstallState } from './screens/me';
@@ -12,31 +13,24 @@ import { renderOnboarding, type OnboardingState } from './screens/onboarding';
 import { bindMaterialList, bindSearch, renderMaterialList, renderSearch } from './screens/search';
 import { renderEmptyDetail, renderSubject } from './screens/subject';
 import { clearAllOfflineDownloads, removeOfflineDownload } from './offline/downloads';
-import { openAiCompanion } from './sheets/ai-companion';
-import { openPartnerSheet } from './sheets/partner';
-import { openReportSheet } from './sheets/report';
-import { openSupportSheet } from './sheets/support';
-import {
-  openDocActionsSheet,
-  openDownloadSheet,
-  openInstallHelpSheet,
-  openShortcutsSheet,
-  openStorageHelpSheet,
-  openSwitchProgrammeSheet,
-  openThemeSheet,
-  openUpdatesSheet
-} from './sheets/utility';
 import { createPwaUpdateController } from './pwa/updates';
 import { migrateLegacyV1State } from './state/migration';
 import { createStore } from './state/store';
-import { recordZeroSearch, trackEvent } from './telemetry/analytics';
+import { initAnalyticsCollectors, pushDiagnosticError, recordZeroSearch, trackEvent } from './telemetry/analytics';
 import type { CatalogueIndex, Doc, Level, WindowClass } from './types/catalogue';
-import { closeSheet, isSheetOpen, setDialogWindowClassGetter } from './ui/dialog';
+import { closeSheet, isSheetOpen, openSheet, setDialogWindowClassGetter } from './ui/dialog';
 import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
 import { applyTheme, computeWindowClass, dismissUpdateToast, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
 
 declare const __APP_VERSION__: string;
-const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2026.12.01.1';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.0.1';
+
+const loadReaderMod = () => import('./reader/reader-view');
+const loadSupportMod = () => import('./sheets/support');
+const loadPartnerMod = () => import('./sheets/partner');
+const loadReportMod = () => import('./sheets/report');
+const loadUtilityMod = () => import('./sheets/utility');
+const loadAiMod = () => import('./sheets/ai-companion');
 
 interface DeferredPromptEvent extends Event {
   prompt(): Promise<void>;
@@ -79,6 +73,24 @@ function bootstrap(): void {
   setDialogWindowClassGetter(() => wsc);
   document.documentElement.dataset.wsc = wsc;
 
+  const openSupport = (amount = 25, context: 'home' | 'download' | 'ai' = 'home') => {
+    trackEvent('support_open', { context, amount });
+    void loadSupportMod().then(({ openSupportSheet }) => openSupportSheet(store, amount, trackEvent, context));
+  };
+  const openReport = (doc: Doc | null) => {
+    void loadReportMod().then(({ openReportSheet }) => openReportSheet(store, doc));
+  };
+  const openPartner = () => {
+    void loadPartnerMod().then(({ openPartnerSheet }) => openPartnerSheet(store));
+  };
+
+  initAnalyticsCollectors(() => ({
+    appVersion: version,
+    theme: store.getTheme(),
+    wsc,
+    route: location.pathname + location.search
+  }));
+
   const root = document.getElementById('app')!;
   root.innerHTML = `
     ${ICON_SPRITE}
@@ -88,7 +100,10 @@ function bootstrap(): void {
         <header class="desk-top">
           <a href="/" data-nav="/" class="brand">
             <span class="brand-mark">${brandMarkSvg()}</span>
-            <span class="brand-title">SGOU Scholar</span>
+            <span class="brand-text">
+              <span class="brand-title">SGOU Scholar</span>
+              <span class="brand-credit">by Ahayas</span>
+            </span>
           </a>
           <nav class="desk-nav" id="deskNav" aria-label="Primary navigation"></nav>
           <div class="desk-search-wrap">
@@ -109,7 +124,10 @@ function bootstrap(): void {
         <header class="mob-top">
           <a href="/" data-nav="/" class="brand">
             <span class="brand-mark">${brandMarkSvg()}</span>
-            <span class="brand-title">SGOU Scholar</span>
+            <span class="brand-text">
+              <span class="brand-title">SGOU Scholar</span>
+              <span class="brand-credit">by Ahayas</span>
+            </span>
           </a>
           <div class="mob-top-actions">
             <button class="circle-btn heart" data-act="support" aria-label="Support">${icon('heart', 's')}</button>
@@ -128,7 +146,7 @@ function bootstrap(): void {
       <aside class="install-banner" id="installBanner" role="region" aria-label="Install App" hidden>
         <div class="install-inner">
           <div class="install-brand-pill">
-            <span class="install-app-icon"><img src="/assets/icons/icon-192.png?v=20261202_04" alt="SGOU Scholar" width="34" height="34"></span>
+            <span class="install-app-icon"><img src="/assets/icons/icon-192.png?v=20261203_01" alt="SGOU Scholar" width="34" height="34"></span>
             <span class="install-text-group">
               <b class="install-title">SGOU Scholar App</b>
               <small class="install-subtitle">Offline study access</small>
@@ -206,7 +224,10 @@ function bootstrap(): void {
       });
     });
     const cntEl = document.getElementById('deskLibCnt');
-    if (cntEl) cntEl.textContent = String(libCount);
+    if (cntEl) {
+      cntEl.textContent = String(libCount);
+      cntEl.classList.toggle('has-items', libCount > 0);
+    }
   };
 
   const syncOnline = () => {
@@ -273,12 +294,12 @@ function bootstrap(): void {
           showSnack('Installing SGOU Scholar...');
         }
       } catch {
-        openInstallHelpSheet();
+        void loadUtilityMod().then(({ openInstallHelpSheet }) => openInstallHelpSheet());
       }
       render(true);
       return;
     }
-    openInstallHelpSheet();
+    void loadUtilityMod().then(({ openInstallHelpSheet }) => openInstallHelpSheet());
   };
 
   const navigate = (route: Route, replace = false) => {
@@ -337,55 +358,72 @@ function bootstrap(): void {
       docs = [d];
     }
 
-    const cr = store.getContinueReading();
-    const initialPage = pageOverride ?? (cr && cr.spec === spec ? cr.page : 1);
+    const targetSpec = docs[startIdx]?.spec || spec;
+    const initialPage = pageOverride ?? store.getDocPage(targetSpec);
+    if (store.getCrDismissedSpec() === targetSpec) {
+      store.setCrDismissedSpec('');
+    }
 
     activeReader?.close(true);
     if (curRoute?.name !== 'reader' && !history.state?.sgReader) {
       history.pushState({ sgIdx: curHistIdx(), sgPath: location.pathname + location.search, sgReader: true }, '', location.href);
     }
-    activeReader = launchReader({
-      docs,
-      index: startIdx,
-      initialPage,
-      store,
-      isDesktop: () => wsc === 'expanded',
-      onMoreActions: (doc) =>
-        openDocActionsSheet({
-          store,
-          doc,
-          onDownload: () =>
-            openDownloadSheet({
+    void loadReaderMod().then(({ launchReader }) => {
+      activeReader = launchReader({
+        docs,
+        index: startIdx,
+        initialPage,
+        store,
+        isDesktop: () => wsc === 'expanded',
+        onMoreActions: (doc) =>
+          void loadUtilityMod().then(({ openDocActionsSheet, openDownloadSheet }) =>
+            openDocActionsSheet({
               store,
               doc,
-              onOpenDoc: (sp) => openDocReader(sp, 1),
-              onAfterChange: () => render(true),
-              onSupportNudge: () => openSupportSheet(store, 25, trackEvent, 'download')
-            }),
-          onReport: () => openReportSheet(store, doc)
-        }),
-      onReportDoc: (doc) => openReportSheet(store, doc),
-      onOpenAi: (doc, page, selectedText, pageText, dockEl) =>
-        openAiCompanion({
-          store,
-          doc,
-          page,
-          selectedText,
-          pageText,
-          dockEl,
-          onUnlockSupport: () => openSupportSheet(store, 25, trackEvent, 'ai')
-        }),
-      onClose: (silent) => {
-        activeReader = null;
-        if (!silent && history.state?.sgReader) {
-          readerPopBypass = true;
-          history.back();
+              onDownload: () =>
+                openDownloadSheet({
+                  store,
+                  doc,
+                  onOpenDoc: (sp) => openDocReader(sp, 1),
+                  onAfterChange: () => render(true),
+                  onSupportNudge: () => openSupport(25, 'download')
+                }),
+              onReport: () => openReport(doc)
+            })
+          ),
+        onReportDoc: (doc) => openReport(doc),
+        onOpenAi: (doc, page, selectedText, pageText, dockEl) => {
+          if (!isAiCompanionEnabled()) return;
+          void loadAiMod().then(({ openAiCompanion }) =>
+            openAiCompanion({
+              store,
+              doc,
+              page,
+              selectedText,
+              pageText,
+              dockEl,
+              onUnlockSupport: () => openSupport(25, 'ai')
+            })
+          );
+        },
+        onClose: (silent) => {
+          activeReader = null;
+          if (!silent && history.state?.sgReader) {
+            readerPopBypass = true;
+            history.back();
+          }
+          if (!silent && curRoute?.name === 'reader') {
+            navigate(lastListRoute, true);
+            return;
+          }
+          if (curRoute?.name === 'home') render(true);
         }
-        if (curRoute?.name === 'home') render(true);
-      }
+      });
     });
-    trackEvent('reader_open', { spec, title: docs[startIdx]?.name });
+    trackEvent('reader_open', { spec: targetSpec, title: docs[startIdx]?.name });
   };
+
+  let browseFilterQuery = '';
 
   const mountPane = (pane: HTMLElement, route: Route | { name: 'empty' }, anim: string, restoreScroll?: number) => {
     if (!index) return;
@@ -422,23 +460,27 @@ function bootstrap(): void {
         break;
       }
       case 'browse':
-        el.innerHTML = renderBrowse(store, route.level ?? '');
+        el.innerHTML = renderBrowse(store, route.level ?? '', browseFilterQuery);
         break;
       case 'programme': {
         const prog =
           index.byProgId.get(route.progId.toLowerCase()) ??
-          index.programmes[Number(route.progId)] ??
-          index.programmes[0]!;
-        el.innerHTML = renderProgramme({ index, store, prog, sem: route.sem });
+          index.programmes[Number(route.progId)];
+        if (!prog) {
+          el.innerHTML = renderNotFoundScreen(`/programme/${route.progId}`);
+        } else {
+          el.innerHTML = renderProgramme({ index, store, prog, sem: route.sem });
+        }
         break;
       }
       case 'subject': {
         const subj = resolveSubject(route);
         if (!subj) {
-          el.innerHTML = renderEmptyDetail();
+          el.innerHTML = renderNotFoundScreen(`/course/${route.code ?? route.key ?? ''}`);
         } else {
           const backPath = toPath(lastListRoute);
           el.innerHTML = renderSubject({ index, store, subject: subj, backPath });
+          trackEvent('subject_open', { code: subj.code, prog: index.programmes[subj.pi]?.id || '' });
         }
         break;
       }
@@ -457,12 +499,20 @@ function bootstrap(): void {
       case 'reader':
         el.innerHTML = renderHome({ index, store, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
         break;
+      case 'notFound':
+        el.innerHTML = renderNotFoundScreen(route.path);
+        break;
     }
 
     paneSwap(panePrimary, el, Boolean(anim));
     pane.dataset.k = nextKey;
 
-    if (route.name === 'browse') bindBrowse(el, index, store, route.level ?? '');
+    if (route.name === 'browse') {
+      bindBrowse(el, index, store, route.level ?? '');
+      el.querySelector('#bf')?.addEventListener('input', (ev) => {
+        browseFilterQuery = (ev.target as HTMLInputElement).value;
+      });
+    }
     if (route.name === 'search') {
       bindSearch(
         el,
@@ -519,7 +569,7 @@ function bootstrap(): void {
     appRoot.classList.toggle('push-depth', parsed.name === 'programme' || parsed.name === 'subject');
     appRoot.dataset.split = '0';
 
-    if (parsed.name !== 'subject' && !isOnb && parsed.name !== 'reader') {
+    if (parsed.name !== 'subject' && !isOnb && parsed.name !== 'reader' && parsed.name !== 'notFound') {
       lastListRoute = parsed;
     }
     if (parsed.name === 'search') {
@@ -548,6 +598,9 @@ function bootstrap(): void {
     const libCount = store.getSaved().length + store.getDownloads().length;
     syncNavChrome(activeTab, libCount);
 
+    if (curRoute?.name !== parsed.name || force) {
+      trackEvent('route_view', { route: parsed.name, prev: curRoute?.name || 'boot' });
+    }
     curRoute = parsed;
     syncInstallBanner();
 
@@ -564,9 +617,9 @@ function bootstrap(): void {
         }
         if (matched) {
           openDocReader(matched.spec, parsed.page);
-        } else {
+        } else if (isSafePdfUrl(parsed.url)) {
           const adHoc: Doc = {
-            spec: 'adhoc',
+            spec: `adhoc|${parsed.url}`,
             kind: 'book',
             title: parsed.title || 'Document',
             sub: 'SGOU Document',
@@ -580,21 +633,41 @@ function bootstrap(): void {
             sem: 1,
             fname: parsed.title || 'SGOU Document'
           };
-          activeReader?.close();
-          activeReader = launchReader({
-            docs: [adHoc],
-            index: 0,
-            initialPage: parsed.page ?? 1,
-            store,
-            isDesktop: () => wsc === 'expanded',
-            onMoreActions: () => openDocActionsSheet({ store, doc: adHoc, onDownload: () => {}, onReport: () => openReportSheet(store, adHoc) }),
-            onReportDoc: () => openReportSheet(store, adHoc),
-            onOpenAi: (d, pg, sel, pt, dockEl) => openAiCompanion({ store, doc: d, page: pg, selectedText: sel, pageText: pt, dockEl, onUnlockSupport: () => openSupportSheet(store, 25, trackEvent, 'ai') }),
-            onClose: () => {
-              activeReader = null;
-              navigate({ name: 'home' }, true);
-            }
+          activeReader?.close(true);
+          void loadReaderMod().then(({ launchReader }) => {
+            activeReader = launchReader({
+              docs: [adHoc],
+              index: 0,
+              initialPage: parsed.page ?? 1,
+              store,
+              isDesktop: () => wsc === 'expanded',
+              onMoreActions: () =>
+                void loadUtilityMod().then(({ openDocActionsSheet, openDownloadSheet }) =>
+                  openDocActionsSheet({
+                    store,
+                    doc: adHoc,
+                    onDownload: () =>
+                      openDownloadSheet({
+                        store,
+                        doc: adHoc,
+                        onOpenDoc: () => {},
+                        onAfterChange: () => render(true),
+                        onSupportNudge: () => openSupport(25, 'download')
+                      }),
+                    onReport: () => openReport(adHoc)
+                  })
+                ),
+              onReportDoc: () => openReport(adHoc),
+              onOpenAi: () => {},
+              onClose: () => {
+                activeReader = null;
+                navigate(lastListRoute, true);
+              }
+            });
           });
+        } else {
+          showSnack('Blocked untrusted document URL');
+          mountPane(panePrimary, { name: 'notFound', path: location.pathname + location.search }, 'fade');
         }
       }
     }
@@ -653,13 +726,15 @@ function bootstrap(): void {
     if (dlEl) {
       const doc = index.docFromSpec(dlEl.dataset.dl || '');
       if (doc) {
-        openDownloadSheet({
-          store,
-          doc,
-          onOpenDoc: (sp) => openDocReader(sp, 1),
-          onAfterChange: () => render(true),
-          onSupportNudge: () => openSupportSheet(store, 25, trackEvent, 'download')
-        });
+        void loadUtilityMod().then(({ openDownloadSheet }) =>
+          openDownloadSheet({
+            store,
+            doc,
+            onOpenDoc: (sp) => openDocReader(sp, 1),
+            onAfterChange: () => render(true),
+            onSupportNudge: () => openSupport(25, 'download')
+          })
+        );
       }
       return;
     }
@@ -667,7 +742,7 @@ function bootstrap(): void {
     const repEl = target.closest<HTMLElement>('[data-rep-spec]');
     if (repEl) {
       const doc = index.docFromSpec(repEl.dataset.repSpec || '');
-      openReportSheet(store, doc);
+      openReport(doc);
       return;
     }
 
@@ -700,6 +775,8 @@ function bootstrap(): void {
     const obPi = target.closest<HTMLElement>('[data-ob-pi]');
     if (obPi) {
       obState.pi = Number(obPi.dataset.obPi);
+      const validSems = index.programmes[obState.pi]?.semNums ?? [1];
+      if (!validSems.includes(obState.sem)) obState.sem = validSems[0] ?? 1;
       panePrimary.querySelectorAll<HTMLElement>('[data-ob-pi]').forEach((b) => {
         b.setAttribute('aria-checked', String(Number(b.dataset.obPi) === obState.pi));
       });
@@ -782,16 +859,18 @@ function bootstrap(): void {
         showSnack(`${index.programmes[pi]?.s ?? ''} pinned to Home`);
         render(true);
       } else if (act === 'switch') {
-        if (store.getStars().length < 2) {
-          navigate({ name: 'browse' });
-          return;
-        }
-        openSwitchProgrammeSheet({
-          index,
-          store,
-          onSelectMine: (pi) => { store.setMine(pi); showSnack(`${index?.programmes[pi]?.s ?? ''} pinned to Home`); render(true); },
-          onBrowse: () => navigate({ name: 'browse' })
-        });
+        void loadUtilityMod().then(({ openSwitchProgrammeSheet }) =>
+          openSwitchProgrammeSheet({
+            index: index!,
+            store,
+            onSelectMine: (pi) => {
+              store.setMine(pi);
+              showSnack(`${index?.programmes[pi]?.s ?? ''} pinned to Home`);
+              render(true);
+            },
+            onBrowse: () => navigate({ name: 'browse' })
+          })
+        );
       } else if (act === 'save') {
         const key = actEl.dataset.k || '';
         const saved = store.getSaved();
@@ -814,50 +893,62 @@ function bootstrap(): void {
       } else if (act === 'installPrompt' || act === 'install') {
         void handleInstallAction();
       } else if (act === 'storage') {
-        openStorageHelpSheet();
+        void loadUtilityMod().then(({ openStorageHelpSheet }) => openStorageHelpSheet());
       } else if (act === 'theme') {
-        openThemeSheet(store);
+        void loadUtilityMod().then(({ openThemeSheet }) => openThemeSheet(store));
       } else if (act === 'keys') {
-        openShortcutsSheet();
+        void loadUtilityMod().then(({ openShortcutsSheet }) => openShortcutsSheet());
       } else if (act === 'support') {
-        openSupportSheet(store, 25, trackEvent, 'home');
+        openSupport(25, 'home');
       } else if (act === 'partner') {
-        openPartnerSheet(store);
+        openPartner();
       } else if (act === 'helpr') {
-        openReportSheet(store, null);
+        openReport(null);
       } else if (act === 'upd') {
-        openUpdatesSheet({
-          index,
-          version,
-          checkUpdates: () => pwaUpdates.checkForUpdates(),
-          onApplyUpdate: applyAppUpdate,
-          onRefreshCache: async () => {
-            if ('caches' in window) {
-              const keys = await caches.keys();
-              await Promise.all(keys.filter((k) => k !== 'sgou-offline-docs').map((k) => caches.delete(k)));
+        void loadUtilityMod().then(({ openUpdatesSheet }) =>
+          openUpdatesSheet({
+            index: index!,
+            version,
+            checkUpdates: () => pwaUpdates.checkForUpdates(),
+            onApplyUpdate: applyAppUpdate,
+            onRefreshCache: async () => {
+              if ('caches' in window) {
+                const keys = await caches.keys();
+                await Promise.all(keys.filter((k) => k !== 'sgou-offline-docs').map((k) => caches.delete(k)));
+              }
+              location.reload();
             }
-            location.reload();
-          }
-        });
+          })
+        );
       } else if (act === 'chkupd') {
         if (!navigator.onLine) {
           showSnack('Offline \u2014 connect to check for updates');
           return;
         }
-        showSnack('Checking for updates\u2026');
+        showSnack('Checking for app updates\u2026');
         void pwaUpdates.checkForUpdates().then((res) => {
           if (res.status === 'available') {
             showUpdateToast(applyAppUpdate);
             showSnack('New app update ready \u2014 tap Update Now');
-          } else if (res.status === 'error') {
-            showSnack(res.message);
           } else {
-            const dlCount = store.getDownloads().length;
-            showSnack(`All ${dlCount} downloaded files are current`);
+            showSnack(res.message);
           }
         });
       } else if (act === 'dlclear') {
-        void clearAllOfflineDownloads(store).then(() => { showSnack('Downloads cleared'); render(true); });
+        const count = store.getDownloads().length;
+        const sh = openSheet(
+          `<div class="modal-head"><div class="modal-head-l"><div class="modal-ico err">${icon('trash', 's')}</div><div><h2>Clear offline downloads?</h2><p>Removes ${count} cached ${count === 1 ? 'file' : 'files'} from this browser.</p></div></div></div><div class="modal-foot"><button class="btn out" id="dlCnl" style="flex:1">Cancel</button><button class="btn" id="dlCfm" style="flex:1;background:var(--sg-error);color:#FFF">Clear All</button></div>`,
+          false,
+          'Clear downloads'
+        );
+        sh.querySelector('#dlCnl')?.addEventListener('click', () => closeSheet());
+        sh.querySelector('#dlCfm')?.addEventListener('click', () => {
+          closeSheet();
+          void clearAllOfflineDownloads(store).then(() => {
+            showSnack('Offline downloads cleared');
+            render(true);
+          });
+        });
       } else if (act === 'dldel') {
         const dl = store.getDownloads()[Number(actEl.dataset.i)];
         if (dl) void removeOfflineDownload(store, dl.url).then(() => { showSnack('Download deleted'); render(true); });
@@ -869,8 +960,16 @@ function bootstrap(): void {
     const tag = (document.activeElement as HTMLElement | null)?.tagName || '';
     if (e.key === 'Escape') {
       if (isSheetOpen()) { closeSheet(); return; }
+      if (activeReader?.isFindOpen()) { activeReader.closeFind(); return; }
+      if (activeReader?.isSelectionOpen()) { activeReader.clearSelection(); return; }
       if (activeReader?.isFullscreen()) { activeReader.exitFullscreen(); return; }
       if (activeReader) { activeReader.close(); return; }
+      return;
+    }
+
+    if ((e.key === 'f' || e.key === 'F') && (e.ctrlKey || e.metaKey) && activeReader) {
+      e.preventDefault();
+      activeReader.openFind();
       return;
     }
 
@@ -882,12 +981,20 @@ function bootstrap(): void {
       return;
     }
 
-    if (/INPUT|TEXTAREA|SELECT/.test(tag) || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(tag) || e.metaKey || e.ctrlKey || e.altKey || isSheetOpen()) return;
 
     if (activeReader && (e.key === 'j' || e.key === 'J' || e.key === 'ArrowRight')) {
       activeReader.stepPage(1);
     } else if (activeReader && (e.key === 'k' || e.key === 'K' || e.key === 'ArrowLeft')) {
       activeReader.stepPage(-1);
+    } else if (activeReader && (e.key === 'f' || e.key === 'F')) {
+      activeReader.toggleFullscreen();
+    } else if (activeReader && (e.key === '+' || e.key === '=')) {
+      e.preventDefault();
+      activeReader.zoomBy(0.25);
+    } else if (activeReader && e.key === '-') {
+      e.preventDefault();
+      activeReader.zoomBy(-0.25);
     } else if (e.key === '/') {
       e.preventDefault();
       activeReader?.close();
@@ -898,12 +1005,14 @@ function bootstrap(): void {
       const next = darkNow ? 'light' : 'dark';
       store.setTheme(next);
       applyTheme(next);
+      trackEvent('theme_change', { theme: next });
+      if (curRoute?.name === 'me') render(true);
       showSnack(`Theme: ${next}`);
     } else if (e.key === 'd' || e.key === 'D') {
       activeReader?.close();
       navigate({ name: 'library', tab: 'dl' });
     } else if (e.key === '?' && wsc === 'expanded') {
-      openShortcutsSheet();
+      void loadUtilityMod().then(({ openShortcutsSheet }) => openShortcutsSheet());
     }
   });
 
@@ -915,6 +1024,7 @@ function bootstrap(): void {
     if (activeReader) {
       closeSheet(true);
       activeReader.close(true);
+      render(false, false);
       return;
     }
     closeSheet(true);
@@ -930,6 +1040,20 @@ function bootstrap(): void {
       if (index) render(true);
     }
   }).observe(document.documentElement);
+
+  const dismissSplash = () => {
+    const sp = document.getElementById('sgSplash');
+    if (!sp || sp.dataset.done === '1') return;
+    sp.dataset.done = '1';
+    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) {
+      sp.remove();
+      return;
+    }
+    sp.classList.add('leaving');
+    window.setTimeout(() => sp.remove(), 260);
+  };
+  const splashCap = window.setTimeout(dismissSplash, 2800);
 
   pwaUpdates.subscribe((state) => {
     if (state.available && !wasUpdateAvailable) {
@@ -951,10 +1075,17 @@ function bootstrap(): void {
       const mine = store.getMine();
       if (mine != null && !loaded.programmes[mine]) store.setMine(null);
       render(true);
-      trackEvent('app_boot', { wsc, programmes: loaded.counts.programmes });
+      window.clearTimeout(splashCap);
+      requestAnimationFrame(dismissSplash);
+      trackEvent('app_boot', { wsc, programmes: loaded.counts.programmes, version });
     })
-    .catch(() => {
-      panePrimary.innerHTML = `<div class="empty" style="padding-top:96px">${icon('warn')}<b>Could not load the catalogue</b>Check your connection and reload the page.<br><button class="btn sm tonal" style="margin-top:14px" onclick="location.reload()">Retry</button></div>`;
+    .catch((err) => {
+      window.clearTimeout(splashCap);
+      dismissSplash();
+      const msg = err instanceof Error ? err.message : 'Unable to load catalogue';
+      pushDiagnosticError('catalogue_boot', msg);
+      panePrimary.innerHTML = renderServiceErrorScreen(503, msg);
+      panePrimary.querySelector('#retryCatalogBtn')?.addEventListener('click', () => location.reload());
     });
 }
 

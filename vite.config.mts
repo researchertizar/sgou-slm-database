@@ -7,6 +7,9 @@ const STATIC_DIRS = ['data', 'assets', 'pdfjs', 'sitemaps', 'admin'];
 const SKIP_FILES = new Set(['telemetry.db', '.wrangler', 'pyq_audit_report.json']);
 const STATIC_FILES = [
   'manifest.json',
+  '404.html',
+  '503.html',
+  'offline.html',
   'robots.txt',
   'sitemap.xml',
   'opensearch.xml',
@@ -26,7 +29,7 @@ function readBuildVersion(rootDir: string): string {
   } catch {
     // fallback if manifest not generated yet
   }
-  return 'v2026.11.30.1';
+  return 'v2.0.1';
 }
 
 function copyDirRecursive(src: string, dest: string): void {
@@ -83,14 +86,20 @@ function sgouStaticBundlePlugin(version: string): Plugin {
             }
           }
         }
+        const adminDir = path.join(targetRoot, 'admin');
+        if (fs.existsSync(adminDir)) {
+          for (const entry of fs.readdirSync(adminDir, { withFileTypes: true })) {
+            if (entry.isFile()) hash.update(fs.readFileSync(path.join(adminDir, entry.name)));
+          }
+        }
         const distHtmlPath = path.join(targetRoot, 'index.html');
         if (fs.existsSync(distHtmlPath)) {
           const distHtml = fs
             .readFileSync(distHtmlPath, 'utf8')
-            .replace(/href="\/assets\/manifest-[^"]+\.json"/g, 'href="/manifest.json?v=20261202_04"');
+            .replace(/href="\/assets\/manifest-[^"]+\.json"/g, 'href="/manifest.json?v=20261203_01"');
           fs.writeFileSync(distHtmlPath, distHtml, 'utf8');
           hash.update(distHtml);
-          for (const match of distHtml.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)) {
+          for (const match of distHtml.matchAll(/(?:src|href)="(\/assets\/[^"?]+)"/g)) {
             if (match[1]) buildAssets.add(match[1]);
           }
         }

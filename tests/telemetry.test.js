@@ -240,6 +240,86 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     });
     assert.strictEqual(exportAiRes.status, 200, 'Export AI prompt should return 200');
     assert.ok(exportAiRes.data.includes('AI UX Optimization Brief'), 'Export AI prompt should contain markdown header');
+
+    // 11. Test POST /api/feedback, GET action=feedback, POST action=feedback_status, and GET action=reader_perf
+    const fbPayload = JSON.stringify({
+      sid: 'test_session_123',
+      uid: 'test_user_789',
+      kind: 'feedback',
+      category: 'PDF Reader',
+      sentiment: 'helpful',
+      message: 'In-PDF search feels responsive',
+      contact: 'student@example.edu',
+      diagnostics: { app_version: 'v2.0.1', theme: 'dark' }
+    });
+    const fbPost = await new Promise((resolve, reject) => {
+      const req = http.request({
+        hostname: 'localhost',
+        port,
+        path: '/api/feedback',
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(fbPayload) }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      });
+      req.on('error', reject);
+      req.write(fbPayload);
+      req.end();
+    });
+    assert.strictEqual(fbPost.status, 200, 'POST /api/feedback should return 200');
+    assert.strictEqual(fbPost.data.ok, true, 'POST /api/feedback should indicate ok: true');
+
+    const fbListRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=feedback&kind=all`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(fbListRes.status, 200, 'GET feedback with Bearer header should return 200');
+    assert.ok(fbListRes.data.feedback && Array.isArray(fbListRes.data.feedback.items), 'Feedback list should return items array');
+    assert.ok(fbListRes.data.feedback.items.length >= 1, 'Submitted feedback should persist in ledger');
+
+    const firstFbId = fbListRes.data.feedback.items[0].id;
+    const statusBody = JSON.stringify({ id: firstFbId, status: 'reviewed' });
+    const fbStatusRes = await new Promise((resolve, reject) => {
+      const req = http.request({
+        hostname: 'localhost',
+        port,
+        path: '/api/analytics/query?action=feedback_status',
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/json',
+          'Content-Length': Buffer.byteLength(statusBody)
+        }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      });
+      req.on('error', reject);
+      req.write(statusBody);
+      req.end();
+    });
+    assert.strictEqual(fbStatusRes.status, 200, 'POST feedback_status should return 200');
+    assert.strictEqual(fbStatusRes.data.status, 'reviewed', 'Feedback status should update to reviewed');
+
+    const perfRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=reader_perf`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(perfRes.status, 200, 'GET reader_perf with Bearer header should return 200');
+    assert.ok(perfRes.data.reader_perf && 'first_page_p50_ms' in perfRes.data.reader_perf, 'reader_perf should include metrics');
   } finally {
     await new Promise(resolve => devServer.close(resolve));
   }

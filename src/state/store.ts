@@ -17,7 +17,11 @@ export interface UnmetSearch {
 }
 
 export interface LocalReport {
+  kind?: 'feedback' | 'doc_issue';
+  category?: string;
+  sentiment?: string;
   issue: string;
+  note?: string;
   doc: string;
   t: number;
 }
@@ -27,6 +31,8 @@ export interface LocalLead {
   who: string;
   contact: string;
   tier: string;
+  dist?: string;
+  note?: string;
   t: number;
 }
 
@@ -106,6 +112,23 @@ export function createStore() {
     setDownloads: (dl: DownloadRecord[]) => set('dl', dl),
     getContinueReading: () => get<ReadingProgress | null>('cr', null),
     setContinueReading: (cr: ReadingProgress | null) => set('cr', cr),
+    getDocPage: (spec: string): number => {
+      const map = get<Record<string, number>>('progMap', {});
+      const p = map[spec];
+      return typeof p === 'number' && p >= 1 ? p : 1;
+    },
+    setDocPage: (spec: string, page: number): void => {
+      if (!spec || page < 1) return;
+      const map = get<Record<string, number>>('progMap', {});
+      map[spec] = page;
+      const entries = Object.entries(map);
+      if (entries.length > 60) {
+        const trimmed = Object.fromEntries(entries.slice(-50));
+        set('progMap', trimmed);
+      } else {
+        set('progMap', map);
+      }
+    },
     getCrDismissedSpec: () => get<string>('crDismissedSpec', ''),
     setCrDismissedSpec: (spec: string) => set('crDismissedSpec', spec),
     getTheme: () => get<ThemeMode>('theme', 'system'),

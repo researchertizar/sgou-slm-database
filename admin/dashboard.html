@@ -3,37 +3,38 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'self';">
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'self';">
   <title>SGOU Advanced Analytics &amp; Intelligence Cockpit</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/svg+xml" href="../assets/icons/icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500;600&family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script src="../js/config.js?v=20261026_01"></script>
+  <script defer src="../js/config.js?v=20261203_01"></script>
   <style>
     :root, [data-theme="dark"] {
-      --bg: #0e0d0c;
-      --surface: #171513;
-      --surface-elevated: #211d1a;
-      --surface-hover: #2a2521;
-      --border: #2e2924;
-      --border-accent: #4a423a;
-      --ink: #f4efe6;
-      --ink-muted: #b8afa4;
-      --accent: #e5725a;
-      --accent-soft: rgba(229, 114, 90, 0.12);
-      --accent-hover: #f28b75;
-      --success: #10b981;
-      --success-soft: rgba(16, 185, 129, 0.14);
-      --warning: #f59e0b;
-      --warning-soft: rgba(245, 158, 11, 0.14);
-      --danger: #ef4444;
-      --danger-soft: rgba(239, 68, 68, 0.14);
-      --info: #38bdf8;
-      --info-soft: rgba(56, 189, 248, 0.14);
+      --bg: #101211;
+      --surface: #181B19;
+      --surface-elevated: #222624;
+      --surface-hover: #2C312E;
+      --border: #323734;
+      --border-accent: #525B55;
+      --ink: #F5F2EB;
+      --ink-muted: #ABA89F;
+      --accent: #0E5648;
+      --accent-soft: rgba(14, 86, 72, 0.18);
+      --accent-hover: #146E5D;
+      --brass: #DFAC52;
+      --success: #2EA87A;
+      --success-soft: rgba(46, 168, 122, 0.14);
+      --warning: #DFAC52;
+      --warning-soft: rgba(223, 172, 82, 0.14);
+      --danger: #EF6B63;
+      --danger-soft: rgba(239, 107, 99, 0.14);
+      --info: #5BB8D9;
+      --info-soft: rgba(91, 184, 217, 0.14);
       --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       --font-display: 'DM Serif Display', Georgia, serif;
       --font-mono: 'DM Mono', monospace;
@@ -43,27 +44,28 @@
     }
 
     [data-theme="light"] {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --surface-elevated: #f1f5f9;
-      --surface-hover: #e2e8f0;
-      --border: #cbd5e1;
-      --border-accent: #94a3b8;
-      --ink: #0f172a;
-      --ink-muted: #334155;
-      --accent: #b8432f;
-      --accent-soft: rgba(184, 67, 47, 0.08);
-      --accent-hover: #96311e;
-      --success: #059669;
-      --success-soft: rgba(5, 150, 105, 0.12);
-      --warning: #d97706;
-      --warning-soft: rgba(217, 119, 6, 0.12);
-      --danger: #dc2626;
-      --danger-soft: rgba(220, 38, 38, 0.12);
-      --info: #0284c7;
-      --info-soft: rgba(2, 132, 199, 0.12);
-      --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
-      --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+      --bg: #FAF7F0;
+      --surface: #FFFFFF;
+      --surface-elevated: #F1ECE1;
+      --surface-hover: #E5DEC9;
+      --border: #D8D1C2;
+      --border-accent: #8B8475;
+      --ink: #121714;
+      --ink-muted: #4C554F;
+      --accent: #0E5648;
+      --accent-soft: rgba(14, 86, 72, 0.10);
+      --accent-hover: #0B4338;
+      --brass: #B0771E;
+      --success: #0E5648;
+      --success-soft: rgba(14, 86, 72, 0.12);
+      --warning: #B0771E;
+      --warning-soft: rgba(176, 119, 30, 0.12);
+      --danger: #B42318;
+      --danger-soft: rgba(180, 35, 24, 0.12);
+      --info: #0369A1;
+      --info-soft: rgba(3, 105, 161, 0.12);
+      --shadow-sm: 0 1px 2px rgba(18, 23, 20, 0.05);
+      --shadow-md: 0 4px 12px rgba(18, 23, 20, 0.08);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -684,8 +686,8 @@
           </svg>
         </div>
         <div class="brand-title">
-          <h1>SGOU Intelligence &amp; Analytics</h1>
-          <p>Real-Time Student Telemetry, Unmet Demand &amp; UI Friction Radar</p>
+          <h1>SGOU Intelligence &amp; Analytics <small style="font-size:0.7rem;color:var(--ink-muted);font-weight:500;">v2.0.1 · by Ahayas</small></h1>
+          <p>Real-Time Student Telemetry, Feedback Inbox &amp; Reader Performance</p>
         </div>
       </div>
 
@@ -853,6 +855,12 @@
       </button>
       <button class="p-tab" data-tab="tabRadar" role="tab" aria-selected="false">
         Optimization Radar
+      </button>
+      <button class="p-tab" data-tab="tabFeedback" role="tab" aria-selected="false">
+        Feedback Inbox
+      </button>
+      <button class="p-tab" data-tab="tabPerf" role="tab" aria-selected="false">
+        Reader Perf &amp; Errors
       </button>
       <button class="p-tab" data-tab="tabEvents" role="tab" aria-selected="false">
         Live Event Stream
@@ -1236,6 +1244,75 @@
         </div>
       </div>
     </div>
+
+    <!-- Perspective 7: Feedback Inbox -->
+    <div class="perspective-panel" id="tabFeedback">
+      <div id="feedbackSummaryContainer" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:0.85rem; margin-bottom:1rem;">
+        <p style="color:var(--ink-muted);">Loading feedback ledger…</p>
+      </div>
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Student Feedback &amp; Document Issue Inbox</h2>
+          <div class="datasource-group">
+            <button type="button" class="ds-btn active" data-fb-kind="all">All</button>
+            <button type="button" class="ds-btn" data-fb-kind="feedback">App Feedback</button>
+            <button type="button" class="ds-btn" data-fb-kind="doc_issue">Doc Issues</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Category</th>
+                <th>Message &amp; Document</th>
+                <th>Contact</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="feedbackTableBody">
+              <tr><td colspan="6" style="color:var(--ink-muted);">Open Feedback Inbox to sync submissions…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Perspective 8: Reader Perf & Errors -->
+    <div class="perspective-panel" id="tabPerf">
+      <div id="perfMetricsContainer" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:0.85rem; margin-bottom:1rem;">
+        <p style="color:var(--ink-muted);">Loading PDF reader telemetry &amp; Web Vitals…</p>
+      </div>
+      <div class="panel" style="margin-bottom:1rem;">
+        <div class="panel-header">
+          <h2 class="panel-title">PDF Transport Source Breakdown</h2>
+          <span class="badge badge-info">Offline vs Proxy vs Direct</span>
+        </div>
+        <div id="perfSourcesContainer" style="display:flex; flex-direction:column; gap:0.65rem;"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Captured Reader &amp; Runtime Errors</h2>
+          <span class="badge badge-danger">Diagnostics Log</span>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Type</th>
+                <th>Route / URL</th>
+                <th>Summary</th>
+              </tr>
+            </thead>
+            <tbody id="perfErrorsTableBody">
+              <tr><td colspan="4" style="color:var(--ink-muted);">Open Reader Perf tab to inspect error logs…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- Detail Drill-Down Modal -->
@@ -1264,1445 +1341,6 @@
     <span id="toastMsg">Action completed successfully</span>
   </div>
 
-  <script>
-    (function () {
-      const tokenInput = document.getElementById('adminTokenInput');
-      const saveTokenBtn = document.getElementById('saveTokenBtn');
-      const refreshBtn = document.getElementById('refreshBtn');
-      const themeToggleBtn = document.getElementById('themeToggleBtn');
-      const authStatusBadge = document.getElementById('authStatusBadge');
-      const exportDropdown = document.getElementById('exportDropdown');
-      const exportBtn = document.getElementById('exportBtn');
-      const lastUpdatedEl = document.getElementById('lastUpdatedTimestamp');
-      const zeroFilterInput = document.getElementById('zeroSearchFilter');
-
-      // Drilldown Modal
-      const drilldownModal = document.getElementById('drilldownModal');
-      const drilldownTitle = document.getElementById('drilldownTitle');
-      const drilldownSubtitle = document.getElementById('drilldownSubtitle');
-      const drilldownBody = document.getElementById('drilldownBody');
-      const drilldownMeta = document.getElementById('drilldownMeta');
-      const drilldownCloseBtn = document.getElementById('drilldownCloseBtn');
-      const drilldownDoneBtn = document.getElementById('drilldownDoneBtn');
-
-      let currentPeriod = 'today';
-      let zeroSearchCache = [];
-      let rageClickCache = [];
-      let eventsCache = [];
-      let lastOverviewData = {};
-      let lastDeviceData = [];
-
-      const isLocalHost = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-      let activeDataSource = isLocalHost ? (localStorage.getItem('sgou_dashboard_source') || 'local') : 'cloudflare';
-
-      let currentToken = sessionStorage.getItem('sgou_admin_token') || localStorage.getItem('sgou_admin_token') || '';
-      tokenInput.value = currentToken || '';
-
-      // 1. Data Source Switcher Initialization
-      const dsContainer = document.getElementById('dataSourceContainer');
-      if (dsContainer) {
-        if (isLocalHost) {
-          dsContainer.innerHTML = '<div class="datasource-group" title="Select telemetry data source">' +
-            '<button class="ds-btn ' + (activeDataSource === 'local' ? 'active' : '') + '" id="dsLocalBtn">Local SQLite (.db)</button>' +
-            '<button class="ds-btn ' + (activeDataSource === 'cloudflare' ? 'active' : '') + '" id="dsCloudflareBtn">Cloudflare D1 Live</button>' +
-          '</div>';
-
-          document.getElementById('dsLocalBtn')?.addEventListener('click', () => {
-            activeDataSource = 'local';
-            localStorage.setItem('sgou_dashboard_source', 'local');
-            updateDataSourceUI();
-            showToast('Switched to Local SQLite Database (.db)');
-            loadAllData();
-          });
-
-          document.getElementById('dsCloudflareBtn')?.addEventListener('click', () => {
-            activeDataSource = 'cloudflare';
-            localStorage.setItem('sgou_dashboard_source', 'cloudflare');
-            updateDataSourceUI();
-            showToast('Switched to Cloudflare Live Edge Network (D1)');
-            loadAllData();
-          });
-        } else {
-          dsContainer.innerHTML = '<div class="live-badge" title="Connected directly to Cloudflare Serverless D1 Edge Network">' +
-            '<span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:#10b981;"></span>' +
-            'Cloudflare D1 Live' +
-          '</div>';
-        }
-      }
-
-      function updateDataSourceUI() {
-        if (!isLocalHost) return;
-        document.getElementById('dsLocalBtn')?.classList.toggle('active', activeDataSource === 'local');
-        document.getElementById('dsCloudflareBtn')?.classList.toggle('active', activeDataSource === 'cloudflare');
-      }
-
-      function getApiBase() {
-        if (isLocalHost && activeDataSource === 'local') {
-          return '';
-        }
-        const proxyBase = (window.SGOU_CONFIG && window.SGOU_CONFIG.PDF_PROXY_URL)
-          ? window.SGOU_CONFIG.PDF_PROXY_URL
-          : 'https://sgou-pdf-proxy.researcher-tizar.workers.dev';
-        return proxyBase.replace(/\/+$/, '');
-      }
-
-      // Drilldown Modal
-      function openDrilldown(title, subtitle, htmlContent, metaText) {
-        if (!drilldownModal) return;
-        drilldownTitle.textContent = title;
-        drilldownSubtitle.textContent = subtitle;
-        drilldownBody.innerHTML = htmlContent;
-        drilldownMeta.textContent = metaText || ('Source: ' + (activeDataSource === 'local' ? 'Local SQLite (.db)' : 'Cloudflare D1 Live'));
-        drilldownModal.classList.add('open');
-      }
-
-      function closeDrilldown() {
-        if (!drilldownModal) return;
-        drilldownModal.classList.remove('open');
-      }
-
-      drilldownCloseBtn?.addEventListener('click', closeDrilldown);
-      drilldownDoneBtn?.addEventListener('click', closeDrilldown);
-      drilldownModal?.addEventListener('click', (e) => {
-        if (e.target === drilldownModal) closeDrilldown();
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && drilldownModal?.classList.contains('open')) {
-          closeDrilldown();
-        }
-      });
-
-      // Perspective Tabs (Progressive Disclosure)
-      const tabLoaded = {};
-
-      async function loadTabData(tabId, force = false) {
-        if (!currentToken) return;
-        if (tabLoaded[tabId] && !force) return;
-        tabLoaded[tabId] = true;
-
-        if (tabId === 'tabMonetization') {
-          try {
-            const monData = await fetchApi('monetization');
-            renderMonetization(monData.monetization || {});
-
-            const progData = await fetchApi('programme_leaderboard');
-            renderProgrammeSponsorship(progData.leaderboard || []);
-
-            const attData = await fetchApi('ui_attention');
-            renderUiAttention(attData.ui_attention || {});
-
-            const heurData = await fetchApi('ui_heuristics');
-            renderMonetizationHeuristics(heurData.ui_heuristics || []);
-          } catch (e) { console.warn(e); }
-        } else if (tabId === 'tabSearches') {
-          try {
-            const periodParam = '&period=' + encodeURIComponent(currentPeriod) + '&timeframe=' + encodeURIComponent(currentPeriod);
-            const zeroData = await fetchApi('zero_searches', periodParam);
-            zeroSearchCache = zeroData.zero_searches || [];
-            renderZeroSearches(zeroSearchCache);
-
-            const clusterData = await fetchApi('search_clustering', periodParam);
-            const clusters = (clusterData && clusterData.clustering && !clusterData.fallback)
-              ? clusterData.clustering
-              : deriveSearchClusters(zeroSearchCache);
-            renderSearchClustering(clusters);
-          } catch (e) { console.warn(e); }
-        } else if (tabId === 'tabFriction') {
-          try {
-            const periodParam = '&period=' + encodeURIComponent(currentPeriod) + '&timeframe=' + encodeURIComponent(currentPeriod);
-            const rageData = await fetchApi('frictions', periodParam);
-            rageClickCache = rageData.rage_clicks || [];
-            renderRageClicks(rageClickCache);
-
-            const fData = await fetchApi('friction_index', periodParam);
-            const friction = (fData && fData.friction && !fData.fallback)
-              ? fData.friction
-              : deriveFrictionIndex(rageClickCache);
-            renderFrictionIndex(friction);
-          } catch (e) { console.warn(e); }
-        } else if (tabId === 'tabGeo') {
-          try {
-            const geoData = await fetchApi('geo');
-            renderGeo(geoData.geo || []);
-            const heatData = await fetchApi('heatmatrix');
-            renderHeatMatrix(heatData.heatmatrix || []);
-          } catch (e) { console.warn(e); }
-        } else if (tabId === 'tabRadar') {
-          try {
-            const possData = await fetchApi('possibilities');
-            renderPossibilities(possData.possibilities || []);
-          } catch (e) { console.warn(e); }
-        } else if (tabId === 'tabEvents') {
-          try {
-            const eventsData = await fetchApi('recent_events');
-            eventsCache = eventsData.recent_events || [];
-            renderRecentEvents(eventsCache);
-          } catch (e) { console.warn(e); }
-        }
-      }
-
-      document.querySelectorAll('.p-tab').forEach(tab => {
-        tab.addEventListener('click', () => {
-          document.querySelectorAll('.p-tab').forEach(t => {
-            t.classList.remove('active');
-            t.setAttribute('aria-selected', 'false');
-          });
-          document.querySelectorAll('.perspective-panel').forEach(p => p.classList.remove('active'));
-
-          tab.classList.add('active');
-          tab.setAttribute('aria-selected', 'true');
-          const targetId = tab.getAttribute('data-tab');
-          const targetPanel = document.getElementById(targetId);
-          if (targetPanel) targetPanel.classList.add('active');
-          loadTabData(targetId);
-        });
-      });
-
-      // Period Pills
-      document.querySelectorAll('.ds-btn[data-period]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('.ds-btn[data-period]').forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          currentPeriod = btn.getAttribute('data-period');
-          loadAllData();
-        });
-      });
-
-      // Export Dropdown
-      exportBtn?.addEventListener('click', (e) => {
-        e.stopPropagation();
-        exportDropdown?.classList.toggle('open');
-      });
-      document.addEventListener('click', () => exportDropdown?.classList.remove('open'));
-
-      saveTokenBtn?.addEventListener('click', () => {
-        const val = tokenInput.value.trim();
-        if (!val) {
-          showToast('Please enter your Admin Secret Token');
-          tokenInput.focus();
-          return;
-        }
-        currentToken = val;
-        sessionStorage.setItem('sgou_admin_token', currentToken);
-        localStorage.setItem('sgou_admin_token', currentToken);
-        showToast('Secret saved — Authenticating…');
-        loadAllData();
-      });
-      tokenInput?.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter') saveTokenBtn?.click();
-      });
-
-      themeToggleBtn?.addEventListener('click', () => {
-        const root = document.documentElement;
-        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-      });
-
-      refreshBtn?.addEventListener('click', () => {
-        queryClientCache.clear();
-        loadAllData(true);
-        showToast('Dashboard data refreshed.');
-      });
-
-      // Zero search local filtering
-      zeroFilterInput?.addEventListener('input', (e) => {
-        const term = e.target.value.toLowerCase().trim();
-        if (!term) {
-          renderZeroSearches(zeroSearchCache);
-          return;
-        }
-        const filtered = zeroSearchCache.filter(item =>
-          (item.query || '').toLowerCase().includes(term) ||
-          (item.category || '').toLowerCase().includes(term)
-        );
-        renderZeroSearches(filtered);
-      });
-
-      // UI Friction & Rage Taps local filtering
-      const rageFilterInput = document.getElementById('rageClickFilter');
-      rageFilterInput?.addEventListener('input', (e) => {
-        const term = e.target.value.toLowerCase().trim();
-        if (!term) {
-          renderRageClicks(rageClickCache);
-          return;
-        }
-        const filtered = rageClickCache.filter(item =>
-          (item.selector || '').toLowerCase().includes(term) ||
-          (item.innerText || '').toLowerCase().includes(term)
-        );
-        renderRageClicks(filtered);
-      });
-
-      // Live chronological events filtering
-      const eventsFilterInput = document.getElementById('eventsFilterInput');
-      eventsFilterInput?.addEventListener('input', (e) => {
-        const term = e.target.value.toLowerCase().trim();
-        if (!term) {
-          renderRecentEvents(eventsCache);
-          return;
-        }
-        const filtered = eventsCache.filter(item =>
-          (item.event_type || '').toLowerCase().includes(term) ||
-          JSON.stringify(item.event_data || {}).toLowerCase().includes(term)
-        );
-        renderRecentEvents(filtered);
-      });
-
-      // Exports
-      document.getElementById('btnExportJson')?.addEventListener('click', () => {
-        triggerDownload(getApiBase() + '/api/analytics/query?action=export&format=json&token=' + encodeURIComponent(currentToken), 'sgou_telemetry_export.json');
-      });
-      document.getElementById('btnExportCsv')?.addEventListener('click', () => {
-        triggerDownload(getApiBase() + '/api/analytics/query?action=export&format=csv&token=' + encodeURIComponent(currentToken), 'sgou_telemetry_export.csv');
-      });
-      document.getElementById('btnDownloadAiPrompt')?.addEventListener('click', () => {
-        triggerDownload(getApiBase() + '/api/analytics/query?action=export&format=ai_prompt&token=' + encodeURIComponent(currentToken), 'sgou_telemetry_ai_brief.md');
-      });
-      document.getElementById('btnCopyAiPrompt')?.addEventListener('click', async () => {
-        try {
-          const res = await fetch(getApiBase() + '/api/analytics/query?action=export&format=ai_prompt&token=' + encodeURIComponent(currentToken));
-          if (!res.ok) throw new Error('Failed to fetch AI prompt');
-          const text = await res.text();
-          await navigator.clipboard.writeText(text);
-          showToast('[OK] AI Optimization Brief copied to clipboard!');
-        } catch (err) {
-          showToast('Error copying AI prompt: ' + err.message);
-        }
-      });
-
-      function triggerDownload(url, defaultName) {
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = defaultName;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        showToast('Export initiated.');
-      }
-
-      function showToast(msg) {
-        const toast = document.getElementById('cockpitToast');
-        if (!toast) return;
-        document.getElementById('toastMsg').textContent = msg;
-        toast.classList.add('show');
-        setTimeout(() => toast.classList.remove('show'), 3500);
-      }
-
-      const queryClientCache = new Map();
-      const QUERY_CACHE_TTL_MS = 15000; // 15s in-memory cache to prevent redundant D1 queries
-
-      async function fetchApi(action, extraParams = '', forceRefresh = false) {
-        const cacheKey = action + ':' + extraParams;
-        if (!forceRefresh) {
-          const cached = queryClientCache.get(cacheKey);
-          if (cached && (Date.now() - cached.ts < QUERY_CACHE_TTL_MS)) {
-            return cached.data;
-          }
-        }
-
-        const base = getApiBase();
-        const url = base + '/api/analytics/query?action=' + action + '&token=' + encodeURIComponent(currentToken) + extraParams;
-        const res = await fetch(url);
-        if (res.status === 401) {
-          if (authStatusBadge) {
-            authStatusBadge.innerHTML = '<span class="badge badge-danger">[FAIL] 401 Unauthorized — Invalid Token</span>';
-          }
-          throw new Error('HTTP 401 Unauthorized: Invalid Secret Token');
-        }
-        if (res.status === 500) {
-          const errData = await res.json().catch(() => ({}));
-          const errMsg = errData.error || 'Server error';
-          if (authStatusBadge) {
-            authStatusBadge.innerHTML = '<span class="badge badge-danger">[500 Error] ' + escapeHtml(errMsg) + '</span>';
-          }
-          throw new Error(errMsg);
-        }
-        if (res.status === 429) {
-          if (authStatusBadge) {
-            authStatusBadge.innerHTML = '<span class="badge badge-danger">[429 Rate Limited]</span>';
-          }
-          throw new Error('HTTP 429 Rate Limited');
-        }
-        if (res.status === 400) {
-          const errData = await res.json().catch(() => ({}));
-          console.info('[Dashboard API] Endpoint action "' + action + '" returned HTTP 400 (Worker pending edge deployment). Using client-side derivation fallback.');
-          return { error: errData.error || 'HTTP 400', fallback: true };
-        }
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        if (authStatusBadge) {
-          const sourceLabel = (isLocalHost && activeDataSource === 'local') ? 'Local SQLite (.db)' : 'Cloudflare D1 Edge';
-          authStatusBadge.innerHTML = '<span class="badge badge-success">[OK] Online (' + sourceLabel + ')</span>';
-        }
-        const data = await res.json();
-        queryClientCache.set(cacheKey, { ts: Date.now(), data: data });
-        return data;
-      }
-
-      // Interactive KPI Card Handlers
-      document.getElementById('cardTotalSessions')?.addEventListener('click', () => {
-        const ov = lastOverviewData.overview || {};
-        const devHtml = (lastDeviceData || []).map(d => '<li><strong>' + escapeHtml(d.device_type) + ':</strong> ' + d.count + ' sessions</li>').join('');
-        openDrilldown(
-          'Total Student Sessions — Detailed Inventory',
-          'Session distribution, device platforms, and retention signals',
-          '<div style="display:flex; flex-direction:column; gap:1rem;">' +
-            '<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:1rem;">' +
-              '<div class="panel" style="padding:1rem;">' +
-                '<div style="font-size:0.75rem; color:var(--ink-muted);">Total Ingested Sessions</div>' +
-                '<div style="font-size:1.6rem; font-weight:800; color:var(--accent);">' + (ov.total_sessions || 0) + '</div>' +
-              '</div>' +
-              '<div class="panel" style="padding:1rem;">' +
-                '<div style="font-size:0.75rem; color:var(--ink-muted);">Today Active Sessions</div>' +
-                '<div style="font-size:1.6rem; font-weight:800; color:var(--success);">' + (ov.today_sessions || 0) + '</div>' +
-              '</div>' +
-            '</div>' +
-            '<h4>Device Platform Breakdown</h4>' +
-            '<ul style="padding-left:1.2rem; line-height:1.7;">' + (devHtml || '<li>No device platforms recorded yet</li>') + '</ul>' +
-          '</div>'
-        );
-      });
-
-      document.getElementById('cardZeroSearches')?.addEventListener('click', () => {
-        const tabBtn = document.querySelector('.p-tab[data-tab="tabSearches"]');
-        tabBtn?.click();
-      });
-
-      document.getElementById('cardRageClicks')?.addEventListener('click', () => {
-        const tabBtn = document.querySelector('.p-tab[data-tab="tabFriction"]');
-        tabBtn?.click();
-      });
-
-      document.getElementById('cardAvgDwell')?.addEventListener('click', () => {
-        const ov = lastOverviewData.overview || {};
-        openDrilldown(
-          'Textbook Study Dwell Analysis',
-          'How long students actively read textbooks in the canvas reader',
-          '<div class="panel" style="padding:1.2rem;">' +
-            '<div style="font-size:0.8rem; color:var(--ink-muted);">Average Reading Session Duration</div>' +
-            '<div style="font-size:2rem; font-weight:800; color:var(--info);">' + Math.round((ov.avg_dwell_seconds || 0) / 60) + ' minutes (' + (ov.avg_dwell_seconds || 0) + 's)</div>' +
-            '<p style="font-size:0.78rem; color:var(--ink-muted); margin-top:0.5rem;">Measured in real-time by the in-app Canvas Reader (reader.html) using IntersectionObserver and Page Visibility API.</p>' +
-          '</div>'
-        );
-      });
-
-      async function loadAllData(forceRefresh = false) {
-        if (!currentToken) {
-          if (authStatusBadge) {
-            authStatusBadge.innerHTML = '<span class="badge badge-warning">Enter Admin Secret Token to authenticate</span>';
-          }
-          if (lastUpdatedEl) lastUpdatedEl.textContent = 'Awaiting credentials';
-          document.getElementById('kpiLiveSessions').textContent = '—';
-          document.getElementById('kpiActiveSessions').textContent = '—';
-          document.getElementById('kpiReturningUsers').textContent = '—';
-          document.getElementById('kpiTotalSessions').textContent = '—';
-          document.getElementById('kpiPeriodSessions').textContent = '—';
-          document.getElementById('kpiZeroSearches').textContent = '—';
-          document.getElementById('kpiAvgDwell').textContent = '—';
-          return;
-        }
-        try {
-          lastUpdatedEl.textContent = 'Updating…';
-
-          // 1. Overview KPIs
-          const overviewData = await fetchApi('overview', '', forceRefresh);
-          lastOverviewData = overviewData;
-          const ov = overviewData.overview || {};
-
-          // Live Sessions (real-time original data)
-          const liveSessionsCount = ov.live_sessions || 0;
-          document.getElementById('kpiLiveSessions').textContent = liveSessionsCount.toLocaleString?.() || '0';
-
-          // Active Sessions (sessions with actual user actions)
-          const activeSessionsCount = ov.active_sessions || ov.today_sessions || 0;
-          document.getElementById('kpiActiveSessions').textContent = activeSessionsCount.toLocaleString?.() || '0';
-
-          // Returning Learners & Total Learners
-          const totalUsersCount = ov.total_users || 0;
-          const returningUsersCount = ov.returning_users || 0;
-          const returningPct = totalUsersCount > 0 ? Math.round((returningUsersCount / totalUsersCount) * 100) : 0;
-          document.getElementById('kpiReturningUsers').textContent = returningPct + '%';
-          document.getElementById('kpiReturningCount').textContent = returningUsersCount.toLocaleString?.() || '0';
-          document.getElementById('kpiTotalUsers').textContent = totalUsersCount.toLocaleString?.() || '0';
-
-          // Total Sessions & Today Sessions
-          document.getElementById('kpiTotalSessions').textContent = ov.total_sessions?.toLocaleString?.() || '0';
-          document.getElementById('kpiPeriodSessions').textContent = ov.today_sessions?.toLocaleString?.() || '0';
-
-          // Secondary KPIs
-          document.getElementById('kpiZeroSearches').textContent = ov.zero_searches_count?.toLocaleString?.() || '0';
-          document.getElementById('kpiAvgDwell').textContent = ov.avg_dwell_seconds ? (Math.round(ov.avg_dwell_seconds / 60) + 'm') : '0m';
-
-          // Update tab counters
-          document.getElementById('tabZeroCount').textContent = ov.zero_searches_count || 0;
-          document.getElementById('tabRageCount').textContent = ov.rage_clicks_count || 0;
-
-          // 2. Real-Time Active Users & Live Learners
-          try {
-            const rtData = await fetchApi('realtime', '', forceRefresh);
-            const rt = rtData.realtime || {};
-            const liveNow = rt.live_sessions || rt.active_5m || 0;
-            const liveUsers = rt.live_users || 0;
-            document.getElementById('rtActive5m').textContent = liveNow.toLocaleString();
-            document.getElementById('rtActive30m').textContent = (rt.active_30m || 0).toLocaleString();
-            document.getElementById('rtLiveUsers').textContent = liveUsers.toLocaleString();
-            document.getElementById('kpiLiveUsersCard').textContent = liveUsers.toLocaleString();
-          } catch (_) {}
-
-          // 3. Time Series Traffic Curve
-          let tsData = null;
-          try {
-            tsData = await fetchApi('timeseries', '', forceRefresh);
-            renderTimeSeriesChart(tsData.timeseries || {});
-          } catch (tErr) {
-            console.warn('[TimeSeries Error]', tErr);
-          }
-
-          // 4. Comparative Deltas
-          try {
-            const compData = await fetchApi('comparison', '&period=' + currentPeriod, forceRefresh);
-            renderDeltas(compData.metrics || {});
-          } catch (cErr) {
-            console.warn('[Comparison Error]', cErr);
-          }
-
-          // 5. Device Donut Chart
-          try {
-            const devData = await fetchApi('devices', '', forceRefresh);
-            lastDeviceData = devData.devices || [];
-            renderDeviceDonut(lastDeviceData);
-          } catch (dErr) {
-            console.warn('[Device Donut Error]', dErr);
-          }
-
-          // 6. Traversal Funnel
-          try {
-            const funnelData = await fetchApi('funnel', '', forceRefresh);
-            renderFunnel(funnelData.funnel || {});
-          } catch (fErr) {
-            console.warn('[Funnel Error]', fErr);
-          }
-
-          // 7. Advanced 24-Hour Study Intensity Curve & Degree Market Share
-          try {
-            renderHourlyStudyHeatmap(tsData?.timeseries || {});
-            renderDegreeMarketShare(overviewData?.overview || {});
-            updateHealthDiagnostics();
-          } catch (hErr) {
-            console.warn('[Advanced Analytics Heatmap Error]', hErr);
-          }
-
-          // 7. Load currently active perspective tab lazily
-          const activeTabId = document.querySelector('.p-tab.active')?.getAttribute('data-tab') || 'tabPulse';
-          if (activeTabId !== 'tabPulse') {
-            await loadTabData(activeTabId, forceRefresh);
-          }
-
-          lastUpdatedEl.textContent = 'Synced: ' + new Date().toLocaleTimeString();
-        } catch (err) {
-          console.error('[Dashboard Error]', err);
-          lastUpdatedEl.textContent = 'Sync failed';
-        }
-      }
-
-      function renderDeltas(metrics) {
-        function updateDelta(id, item) {
-          const el = document.getElementById(id);
-          if (!el || !item) return;
-          const delta = item.delta_pct || 0;
-          if (delta > 0) {
-            el.className = 'kpi-delta delta-up';
-            el.textContent = '▲ +' + delta + '%';
-          } else if (delta < 0) {
-            el.className = 'kpi-delta delta-down';
-            el.textContent = '▼ ' + delta + '%';
-          } else {
-            el.className = 'kpi-delta delta-neutral';
-            el.textContent = '0%';
-          }
-        }
-        updateDelta('deltaSessions', metrics.sessions);
-        updateDelta('deltaZeroSearches', metrics.searches);
-        updateDelta('deltaRageClicks', metrics.rage_clicks);
-        updateDelta('deltaDwell', metrics.downloads);
-      }
-
-      function renderTimeSeriesChart(ts) {
-        const wrap = document.getElementById('timeSeriesChartContainer');
-        const points = (ts.daily && ts.daily.length > 0) ? ts.daily : (ts.hourly || []);
-        if (!points || !points.length) {
-          wrap.innerHTML = '<p style="color:var(--ink-muted); padding:2rem 0; text-align:center;">Accumulating session traffic data…</p>';
-          return;
-        }
-
-        const counts = points.map(p => p.sessions || p.count || 0);
-        const max = Math.max(...counts, 5);
-        const width = 760;
-        const height = 180;
-        const padding = 30;
-
-        const stepX = (width - padding * 2) / Math.max(points.length - 1, 1);
-        const coords = points.map((p, i) => {
-          const x = padding + i * stepX;
-          const y = height - padding - ((p.sessions || p.count || 0) / max) * (height - padding * 2);
-          return { x, y, label: p.date_label || p.hour_label || '', val: p.sessions || p.count || 0 };
-        });
-
-        const dPath = coords.reduce((acc, c, i) => i === 0 ? ('M ' + c.x + ' ' + c.y) : (acc + ' L ' + c.x + ' ' + c.y), '');
-        const areaPath = dPath + ' L ' + coords[coords.length - 1].x + ' ' + (height - padding) + ' L ' + coords[0].x + ' ' + (height - padding) + ' Z';
-
-        wrap.innerHTML = '<svg viewBox="0 0 ' + width + ' ' + height + '" style="width:100%; height:auto;">' +
-          '<defs>' +
-            '<linearGradient id="areaGradient" x1="0" y1="0" x2="0" y2="1">' +
-              '<stop offset="0%" stop-color="var(--accent)" stop-opacity="0.3"/>' +
-              '<stop offset="100%" stop-color="var(--accent)" stop-opacity="0.0"/>' +
-            '</linearGradient>' +
-          '</defs>' +
-          '<line x1="' + padding + '" y1="' + (height - padding) + '" x2="' + (width - padding) + '" y2="' + (height - padding) + '" stroke="var(--border)" stroke-width="1"/>' +
-          '<path d="' + areaPath + '" fill="url(#areaGradient)"/>' +
-          '<path d="' + dPath + '" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>' +
-          coords.map(c =>
-            '<circle cx="' + c.x + '" cy="' + c.y + '" r="3.5" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>' +
-            '<text x="' + c.x + '" y="' + (height - 10) + '" fill="var(--ink-muted)" font-size="9.5" font-family="var(--font-mono)" text-anchor="middle">' + (c.label.substring(5) || c.label) + '</text>' +
-            '<text x="' + c.x + '" y="' + (c.y - 7) + '" fill="var(--ink)" font-size="10.5" font-weight="700" font-family="var(--font-mono)" text-anchor="middle">' + c.val + '</text>'
-          ).join('') +
-        '</svg>';
-      }
-
-      function renderDeviceDonut(devices) {
-        const wrap = document.getElementById('deviceDonutWrap');
-        if (!devices || !devices.length) {
-          wrap.innerHTML = '<p style="color:var(--ink-muted); padding:1rem 0;">No device statistics recorded yet.</p>';
-          return;
-        }
-
-        const total = devices.reduce((a, b) => a + (b.count || 0), 0) || 1;
-        const colors = { mobile: '#e5725a', desktop: '#38bdf8', tablet: '#10b981' };
-
-        const r = 48;
-        const c = 2 * Math.PI * r;
-        let accumulated = 0;
-
-        const circlesSvg = devices.map(d => {
-          const type = (d.device_type || 'mobile').toLowerCase();
-          const color = colors[type] || '#8b5cf6';
-          const pct = d.count / total;
-          const strokeDash = (pct * c) + ' ' + c;
-          const strokeOffset = -accumulated * c;
-          accumulated += pct;
-          return '<circle cx="65" cy="65" r="' + r + '" fill="none" stroke="' + color + '" stroke-width="16" stroke-dasharray="' + strokeDash + '" stroke-dashoffset="' + strokeOffset + '"/>';
-        }).join('');
-
-        wrap.innerHTML = '<div style="width:130px; height:130px; position:relative; flex-shrink:0;">' +
-          '<svg width="130" height="130" viewBox="0 0 130 130" style="transform:rotate(-90deg);">' + circlesSvg + '</svg>' +
-          '<div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); text-align:center;">' +
-            '<span style="font-size:1.1rem; font-weight:800; font-family:var(--font-mono);">' + total + '</span>' +
-            '<p style="font-size:0.65rem; color:var(--ink-muted); text-transform:uppercase;">Visits</p>' +
-          '</div>' +
-        '</div>' +
-        '<div style="display:flex; flex-direction:column; gap:0.4rem;">' +
-          devices.map(d => {
-            const type = (d.device_type || 'mobile').toLowerCase();
-            const color = colors[type] || '#8b5cf6';
-            const pct = Math.round((d.count / total) * 100);
-            return '<div style="display:flex; align-items:center; gap:0.5rem; font-size:0.78rem;">' +
-              '<span style="width:8px; height:8px; border-radius:50%; background:' + color + ';"></span>' +
-              '<strong style="text-transform:capitalize;">' + type + ':</strong> ' +
-              '<span class="badge">' + pct + '% (' + d.count + ')</span>' +
-            '</div>';
-          }).join('') +
-        '</div>';
-      }
-
-      function renderPossibilities(list) {
-        const wrap = document.getElementById('possibilitiesContainer');
-        if (!list || !list.length) {
-          wrap.innerHTML = '<div style="background:var(--surface-elevated); padding:1rem; border-radius:8px; color:var(--ink-muted); grid-column:span 3;">[OK] Zero friction points or content gaps detected in active horizon!</div>';
-          return;
-        }
-
-        wrap.innerHTML = list.map((item, idx) => {
-          let badgeClass = 'badge-info';
-          if (item.severity === 'HIGH') badgeClass = 'badge-danger';
-          if (item.severity === 'MEDIUM') badgeClass = 'badge-warning';
-
-          return '<div class="possibility-card" data-idx="' + idx + '">' +
-            '<div style="display:flex; justify-content:space-between; align-items:center;">' +
-              '<span class="badge ' + badgeClass + '">' + escapeHtml(item.severity) + '</span>' +
-              '<span style="font-size:0.7rem; color:var(--ink-muted);">' + escapeHtml(item.category) + '</span>' +
-            '</div>' +
-            '<div style="font-family:var(--font-mono); font-size:0.8rem; font-weight:600;">' + escapeHtml(item.target) + '</div>' +
-            '<div style="font-size:0.76rem; color:var(--ink-muted); background:var(--surface-elevated); padding:0.35rem 0.5rem; border-radius:4px; border-left:3px solid var(--warning);">' +
-              '<strong>Signal:</strong> ' + escapeHtml(item.evidence) +
-            '</div>' +
-            '<div style="font-size:0.78rem; line-height:1.4;"><strong>Fix:</strong> ' + escapeHtml(item.recommendation) + '</div>' +
-            '<div style="font-size:0.72rem; color:var(--success); font-weight:600;">▲ ' + escapeHtml(item.potential_gain) + '</div>' +
-          '</div>';
-        }).join('');
-
-        wrap.querySelectorAll('.possibility-card').forEach(card => {
-          card.addEventListener('click', () => {
-            const idx = card.getAttribute('data-idx');
-            const item = list[idx];
-            if (!item) return;
-            openDrilldown(
-              'AI Recommendation: ' + item.target,
-              'Category: ' + item.category + ' | Priority: ' + item.severity,
-              '<div style="display:flex; flex-direction:column; gap:0.75rem;">' +
-                '<div class="panel" style="padding:0.85rem; border-left:4px solid var(--accent);">' +
-                  '<strong>Observed Evidence:</strong><p style="margin-top:0.25rem;">' + escapeHtml(item.evidence) + '</p>' +
-                '</div>' +
-                '<div class="panel" style="padding:0.85rem; border-left:4px solid var(--success);">' +
-                  '<strong>Recommended Optimization:</strong><p style="margin-top:0.25rem;">' + escapeHtml(item.recommendation) + '</p>' +
-                '</div>' +
-                '<div class="panel" style="padding:0.85rem;">' +
-                  '<strong>Estimated Impact:</strong><p style="margin-top:0.25rem; color:var(--success); font-weight:700;">' + escapeHtml(item.potential_gain) + '</p>' +
-                '</div>' +
-              '</div>'
-            );
-          });
-        });
-      }
-
-      function renderFunnel(funnel) {
-        const container = document.getElementById('funnelContainer');
-        if (!funnel || !funnel.landing) {
-          container.innerHTML = '<p style="color:var(--ink-muted); padding:1rem 0;">No session traversal recorded yet.</p>';
-          return;
-        }
-
-        const dropSearch = funnel.landing > funnel.searched ? Math.round(((funnel.landing - funnel.searched) / funnel.landing) * 100) : 0;
-        const dropInspect = funnel.searched > funnel.inspected ? Math.round(((funnel.searched - funnel.inspected) / (funnel.searched || 1)) * 100) : 0;
-        const dropRead = funnel.inspected > funnel.completed ? Math.round(((funnel.inspected - funnel.completed) / (funnel.inspected || 1)) * 100) : 0;
-
-        const steps = [
-          { title: '1. Landing', sub: 'Arrival on database', num: funnel.landing + ' (100%)', color: 'var(--accent)', drop: null },
-          { title: '2. Search Bar', sub: 'Instant keyboard course search', num: funnel.searched + ' (' + (funnel.pct_searched || 0) + '%)', color: '#38bdf8', drop: dropSearch > 0 ? ('-' + dropSearch + '% drop') : null },
-          { title: '3. Inspection', sub: 'Expanded course card or modal', num: funnel.inspected + ' (' + (funnel.pct_inspected || 0) + '%)', color: '#8b5cf6', drop: dropInspect > 0 ? ('-' + dropInspect + '% drop') : null },
-          { title: '4. Deep Reading', sub: 'In-app reader or downloaded textbook', num: funnel.completed + ' (' + (funnel.pct_completed || 0) + '%)', color: '#10b981', drop: dropRead > 0 ? ('-' + dropRead + '% drop') : null }
-        ];
-
-        container.innerHTML = steps.map((s, i) =>
-          '<div class="funnel-step" data-step-idx="' + i + '" style="border-left-color:' + s.color + ';">' +
-            '<span style="font-family:var(--font-mono); font-weight:800; font-size:1.05rem; width:90px;">' + escapeHtml(s.num) + '</span>' +
-            '<div style="flex:1;">' +
-              '<div style="font-weight:700; font-size:0.86rem;">' + escapeHtml(s.title) + '</div>' +
-              '<div style="font-size:0.74rem; color:var(--ink-muted);">' + escapeHtml(s.sub) + '</div>' +
-            '</div>' +
-            (s.drop ? '<span class="badge badge-danger">' + escapeHtml(s.drop) + '</span>' : '') +
-          '</div>'
-        ).join('');
-
-        container.querySelectorAll('.funnel-step').forEach(el => {
-          el.addEventListener('click', () => {
-            const idx = el.getAttribute('data-step-idx');
-            const s = steps[idx];
-            openDrilldown(
-              'Funnel Stage: ' + s.title,
-              s.sub,
-              '<p><strong>Traffic Volume:</strong> ' + escapeHtml(s.num) + '</p>' +
-              (s.drop ? '<p style="color:var(--danger); margin-top:0.4rem;"><strong>Drop-off:</strong> ' + escapeHtml(s.drop) + '</p>' : '<p style="color:var(--success); margin-top:0.4rem;">Primary Entry Point (0% dropoff)</p>')
-            );
-          });
-        });
-      }
-
-      function renderMonetization(mon) {
-        if (!mon) return;
-        const imps = mon.impressions || 0;
-        const intents = mon.total_intents || 0;
-        const rate = mon.conversion_rate || 0;
-        const gross = mon.gross_intent_inr || 0;
-        const dwellPay = mon.avg_dwell_pay_seconds || 0;
-        const dwellBounce = mon.avg_dwell_bounce_seconds || 0;
-
-        // Student Community Savings Contrast Calculation
-        const totalDl = (lastOverviewData?.overview?.total_downloads) || mon.total_downloads || Math.max(1, Math.round(imps * 1.5));
-        const totalSavings = totalDl * 280;
-        const savingsEl = document.getElementById('cockpitTotalSavingsInr');
-        if (savingsEl) savingsEl.textContent = '₹' + totalSavings.toLocaleString();
-        const dlCountEl = document.getElementById('cockpitTotalDownloadsCount');
-        if (dlCountEl) dlCountEl.textContent = totalDl.toLocaleString();
-        const recipEl = document.getElementById('cockpitReciprocityRate');
-        if (recipEl) recipEl.textContent = (rate || 0) + '%';
-        const adValEl = document.getElementById('cockpitAdValuationInr');
-        if (adValEl) {
-          const adVal = Math.round(totalDl * 8.5 + imps * 4.2);
-          adValEl.textContent = '₹' + adVal.toLocaleString();
-        }
-
-        const kpiImpsEl = document.getElementById('kpiModalImpressions');
-        if (kpiImpsEl) kpiImpsEl.textContent = imps.toLocaleString();
-        const kpiRateEl = document.getElementById('kpiConversionRate');
-        if (kpiRateEl) kpiRateEl.textContent = rate + '%';
-        const badgeRateEl = document.getElementById('badgeConversionRate');
-        if (badgeRateEl) badgeRateEl.textContent = rate + '% Intent';
-        const kpiIntentsEl = document.getElementById('kpiTotalIntents');
-        if (kpiIntentsEl) kpiIntentsEl.textContent = intents.toLocaleString();
-        const kpiGrossEl = document.getElementById('kpiGrossIntent');
-        if (kpiGrossEl) kpiGrossEl.textContent = '₹' + gross.toLocaleString();
-        const kpiAvgPayEl = document.getElementById('kpiAvgDwellPay');
-        if (kpiAvgPayEl) kpiAvgPayEl.textContent = dwellPay + 's';
-        const kpiDwellPayEl = document.getElementById('kpiDwellPaySec');
-        if (kpiDwellPayEl) kpiDwellPayEl.textContent = dwellPay + 's';
-        const kpiDwellBounceEl = document.getElementById('kpiDwellBounceSec');
-        if (kpiDwellBounceEl) kpiDwellBounceEl.textContent = dwellBounce + 's';
-
-        // Chip Distribution (Aligned with upgraded student identity tiers)
-        const chipContainer = document.getElementById('chipDistributionContainer');
-        if (chipContainer) {
-          const chips = [
-            { label: '₹15 Chai', key: '15', sub: 'Exam micro-support' },
-            { label: '₹25 Booster [POPULAR]', key: '25', sub: 'Pass booster anchor' },
-            { label: '₹50 Scholar', key: '50', sub: 'Semester patron' },
-            { label: '₹100 Hero', key: '100', sub: 'Academic platform champion' },
-            { label: 'Custom Any ₹', key: 'custom', sub: 'Flexible student patron' }
-          ];
-          const chipCounts = mon.chip_breakdown || {};
-          const totalChips = Object.values(chipCounts).reduce((a, b) => a + b, 0) || 1;
-
-          chipContainer.innerHTML = chips.map(c => {
-            const count = chipCounts[c.key] || 0;
-            const pct = Math.round((count / totalChips) * 100);
-            return '<div class="bar-row">' +
-              '<div class="bar-info">' +
-                '<span><strong>' + escapeHtml(c.label) + '</strong> <span style="font-size:0.72rem; color:var(--ink-muted);">(' + escapeHtml(c.sub) + ')</span></span>' +
-                '<span class="badge ' + (c.key === '25' ? 'badge-accent' : '') + '">' + count + ' clicks (' + pct + '%)</span>' +
-              '</div>' +
-              '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%;' + (c.key === '25' ? 'background:var(--accent);' : 'background:var(--info);') + '"></div></div>' +
-            '</div>';
-          }).join('');
-        }
-
-        // Channel Distribution & Triggers
-        const chanContainer = document.getElementById('channelDistributionContainer');
-        if (chanContainer) {
-          const chans = mon.channel_breakdown || {};
-          const totalChans = (chans.upi_tap || 0) + (chans.qr_download || 0) + (chans.vpa_copy || 0) + (chans.qr_view || 0) || 1;
-          const methods = [
-            { label: '1-Tap Mobile UPI Intent', count: chans.upi_tap || 0, badge: 'Direct Native Launch' },
-            { label: 'Mobile QR Code Toggled/Viewed', count: chans.qr_view || 0, badge: 'Screen Toggle' },
-            { label: 'Direct UPI ID Copied', count: chans.vpa_copy || 0, badge: 'Clipboard VPA' },
-            { label: 'SVG QR Code Downloaded', count: chans.qr_download || 0, badge: 'Gallery File' }
-          ];
-
-          chanContainer.innerHTML = methods.map(m => {
-            const pct = Math.round((m.count / totalChans) * 100);
-            return '<div class="bar-row">' +
-              '<div class="bar-info">' +
-                '<span><strong>' + escapeHtml(m.label) + '</strong></span>' +
-                '<span class="badge badge-success">' + m.count + ' (' + pct + '%)</span>' +
-              '</div>' +
-              '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%; background:var(--success);"></div></div>' +
-            '</div>';
-          }).join('');
-        }
-      }
-
-      function renderProgrammeSponsorship(rows) {
-        const tbody = document.getElementById('programmeSponsorshipTableBody');
-        if (!tbody) return;
-        if (!rows || !rows.length) {
-          tbody.innerHTML = '<tr><td colspan="6" style="color:var(--ink-muted); padding:1rem;">Accumulating programme readership data…</td></tr>';
-          return;
-        }
-
-        tbody.innerHTML = rows.map((r, idx) => {
-          const progCode = r.tier || r.programme.split(' ')[0] || 'SGOU';
-          const fee = (r.session_count * 20) + (r.download_count * 15) + 1500;
-          return '<tr class="clickable" data-prog-idx="' + idx + '">' +
-            '<td><span class="badge badge-accent">' + escapeHtml(progCode) + '</span></td>' +
-            '<td><strong>' + escapeHtml(r.programme) + '</strong></td>' +
-            '<td>' + (r.session_count || 0) + ' students</td>' +
-            '<td>' + (Math.round((r.avg_dwell_sec || 120) * (r.session_count || 1) / 360) / 10) + ' hrs</td>' +
-            '<td>' + (r.download_count || 0) + ' PDFs</td>' +
-            '<td><span class="badge badge-success" style="font-weight:700;">₹' + fee.toLocaleString() + ' / mo</span></td>' +
-          '</tr>';
-        }).join('');
-      }
-
-      function renderUiAttention(att) {
-        const tableBody = document.getElementById('uiAttentionTableBody');
-        if (tableBody) {
-          const elements = att.top_clicked_elements || [];
-          if (!elements.length) {
-            tableBody.innerHTML = '<tr><td colspan="4" style="color:var(--ink-muted); padding:1rem;">Logging student interaction coordinates…</td></tr>';
-          } else {
-            tableBody.innerHTML = elements.map(el =>
-              '<tr>' +
-                '<td><code>' + escapeHtml(el.selector) + '</code><div style="font-size:0.72rem; color:var(--ink-muted);">' + escapeHtml(el.text || 'Element') + '</div></td>' +
-                '<td><span class="badge badge-info">' + escapeHtml(el.zone) + '</span></td>' +
-                '<td><strong>' + el.clicks + '</strong></td>' +
-                '<td><span class="badge">X: ' + el.avg_x_pct + '% | Y: ' + el.avg_y_pct + '%</span></td>' +
-              '</tr>'
-            ).join('');
-          }
-        }
-
-        const ignoredContainer = document.getElementById('ignoredElementsContainer');
-        if (ignoredContainer) {
-          const ignored = att.ignored_elements || [];
-          ignoredContainer.innerHTML = ignored.map(ig =>
-            '<div class="possibility-card" style="padding:0.75rem;">' +
-              '<div style="display:flex; justify-content:space-between; align-items:center;">' +
-                '<strong style="font-size:0.82rem; color:var(--warning);">' + escapeHtml(ig.label) + '</strong>' +
-                '<span class="badge badge-warning">Low Engagement</span>' +
-              '</div>' +
-              '<p style="font-size:0.74rem; color:var(--ink-muted); margin-top:2px;">' + escapeHtml(ig.reason) + '</p>' +
-              '<div style="font-size:0.73rem; color:var(--success); margin-top:4px; font-weight:600;">' +
-                'Recommendation: ' + escapeHtml(ig.recommendation) +
-              '</div>' +
-            '</div>'
-          ).join('');
-        }
-      }
-
-      function renderMonetizationHeuristics(heuristics) {
-        const container = document.getElementById('monetizationHeuristicsContainer');
-        if (!container) return;
-        if (!heuristics || !heuristics.length) {
-          container.innerHTML = '<p style="color:var(--ink-muted); padding:1rem 0;">Analyzing telemetry heuristics…</p>';
-          return;
-        }
-
-        container.innerHTML = heuristics.map(h =>
-          '<div class="possibility-card" style="border-left:4px solid var(--accent);">' +
-            '<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">' +
-              '<strong style="font-size:0.86rem;">' + escapeHtml(h.headline) + '</strong>' +
-              '<span class="badge badge-accent" style="white-space:nowrap;">' + escapeHtml(h.impact) + '</span>' +
-            '</div>' +
-            '<p style="font-size:0.76rem; color:var(--ink-muted); margin-top:0.35rem;">' +
-              escapeHtml(h.evidence) +
-            '</p>' +
-            '<div style="background:var(--surface-elevated); padding:0.5rem 0.65rem; border-radius:6px; margin-top:0.45rem;">' +
-              '<div style="font-size:0.7rem; font-weight:700; color:var(--ink-muted); text-transform:uppercase;">Actionable Structural UI Advice</div>' +
-              '<div style="font-size:0.76rem; color:var(--ink); margin-top:2px; font-weight:600;">' +
-                escapeHtml(h.recommendation) +
-              '</div>' +
-            '</div>' +
-          '</div>'
-        ).join('');
-      }
-
-      function renderGeo(list) {
-        const wrap = document.getElementById('geoBars');
-        if (!list || !list.length) {
-          wrap.innerHTML = '<p style="color:var(--ink-muted); padding:1rem 0;">No geographic records logged yet.</p>';
-          return;
-        }
-        const max = Math.max(...list.map(i => i.count || 1), 1);
-        wrap.innerHTML = list.slice(0, 7).map((item, idx) => {
-          const pct = Math.round((item.count / max) * 100);
-          return '<div class="bar-row" data-geo-idx="' + idx + '">' +
-            '<div class="bar-info">' +
-              '<span><strong>' + escapeHtml(item.city || 'Unknown') + '</strong>, ' + escapeHtml(item.region || 'Kerala') + '</span>' +
-              '<span class="badge">' + item.count + ' (' + pct + '%)</span>' +
-            '</div>' +
-            '<div class="bar-track"><div class="bar-fill" style="width:' + pct + '%;"></div></div>' +
-          '</div>';
-        }).join('');
-
-        wrap.querySelectorAll('.bar-row').forEach(row => {
-          row.addEventListener('click', () => {
-            const idx = row.getAttribute('data-geo-idx');
-            const item = list[idx];
-            if (!item) return;
-            openDrilldown(
-              'Location: ' + (item.city || 'Unknown') + ', ' + (item.region || 'Kerala'),
-              'Edge TCP Geolocation analysis',
-              '<p>Total student sessions from <strong>' + escapeHtml(item.city || 'Unknown') + '</strong>: <strong>' + item.count + '</strong></p>' +
-              '<p style="font-size:0.78rem; color:var(--ink-muted); margin-top:0.5rem;">Resolved at Cloudflare Edge network without requesting GPS permissions.</p>'
-            );
-          });
-        });
-      }
-
-      function renderHeatMatrix(matrix) {
-        const wrap = document.getElementById('heatmatrixContainer');
-        const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-        const blocks = ['Morning', 'Afternoon', 'Evening', 'Night'];
-
-        let html = '<div class="heatmatrix-grid">';
-        html += '<div class="heatmatrix-header">Day</div>';
-        blocks.forEach(b => html += '<div class="heatmatrix-header">' + b + '</div>');
-
-        days.forEach((day, dayIdx) => {
-          html += '<div class="heatmatrix-header" style="text-align:left; font-weight:700;">' + day + '</div>';
-          blocks.forEach(blockKey => {
-            const entry = (matrix || []).find(m => m.day_of_week === dayIdx && m.time_block === blockKey);
-            const count = entry ? entry.session_count : 0;
-            let lvl = 'heat-lvl-0';
-            if (count >= 1) lvl = 'heat-lvl-1';
-            if (count >= 5) lvl = 'heat-lvl-2';
-            if (count >= 15) lvl = 'heat-lvl-3';
-            if (count >= 30) lvl = 'heat-lvl-4';
-            html += '<div class="heatmatrix-cell ' + lvl + '" data-day="' + day + '" data-block="' + blockKey + '" data-count="' + count + '">' + count + '</div>';
-          });
-        });
-
-        html += '</div>';
-        wrap.innerHTML = html;
-
-        wrap.querySelectorAll('.heatmatrix-cell').forEach(cell => {
-          cell.addEventListener('click', () => {
-            const d = cell.getAttribute('data-day');
-            const b = cell.getAttribute('data-block');
-            const c = cell.getAttribute('data-count');
-            openDrilldown(
-              'Study Cohort: ' + d + ' ' + b,
-              c + ' sessions recorded',
-              '<p>During <strong>' + d + ' ' + b + '</strong>, recorded <strong>' + c + '</strong> student sessions.</p>'
-            );
-          });
-        });
-      }
-
-      function renderZeroSearches(list) {
-        const tbody = document.getElementById('zeroSearchTableBody');
-        if (!list || !list.length) {
-          tbody.innerHTML = '<tr><td colspan="4" style="color:var(--ink-muted); padding:1rem;">Zero-search ledger clean! No failed searches recorded.</td></tr>';
-          return;
-        }
-        tbody.innerHTML = list.map((item, idx) =>
-          '<tr class="clickable" data-idx="' + idx + '">' +
-            '<td><code>' + escapeHtml(item.query) + '</code></td>' +
-            '<td><span class="badge badge-accent">' + escapeHtml(item.category || 'ALL') + '</span></td>' +
-            '<td><strong>' + item.hit_count + '</strong></td>' +
-            '<td style="font-size:0.75rem;">' + formatEventTime(item.last_searched) + '</td>' +
-          '</tr>'
-        ).join('');
-
-        tbody.querySelectorAll('tr.clickable').forEach(row => {
-          row.addEventListener('click', () => {
-            const idx = row.getAttribute('data-idx');
-            const item = list[idx];
-            if (!item) return;
-            openDrilldown(
-              'Query Signal: "' + item.query + '"',
-              'Category: ' + (item.category || 'ALL') + ' | ' + item.hit_count + ' attempts',
-              '<div class="panel" style="padding:1rem;">' +
-                '<div>Queried: <strong>"' + escapeHtml(item.query) + '"</strong></div>' +
-                '<div style="margin-top:0.3rem;">Category: <strong>' + escapeHtml(item.category || 'ALL') + '</strong></div>' +
-                '<div>Frequency: <strong>' + item.hit_count + ' times</strong></div>' +
-                '<div>Last Attempt: <strong>' + parseUtcDate(item.last_searched).toLocaleString() + '</strong></div>' +
-                '<div style="margin-top:0.8rem; font-size:0.78rem; color:var(--ink-muted);">Check if this topic needs an alias mapping in pyq_overrides.json or syllabus catalog.</div>' +
-              '</div>'
-            );
-          });
-        });
-      }
-
-      function renderRageClicks(list) {
-        const tbody = document.getElementById('rageClickTableBody');
-        if (!list || !list.length) {
-          tbody.innerHTML = '<tr><td colspan="4" style="color:var(--ink-muted); padding:1rem;">No friction rage taps recorded! All UI interactions smooth.</td></tr>';
-          return;
-        }
-        tbody.innerHTML = list.map((item, idx) =>
-          '<tr class="clickable" data-idx="' + idx + '">' +
-            '<td><code>' + escapeHtml(item.element_selector) + '</code></td>' +
-            '<td>' + escapeHtml(item.text_sample || '—') + '</td>' +
-            '<td><span class="badge badge-danger">' + item.rage_count + '</span></td>' +
-            '<td style="font-size:0.75rem;">' + formatEventTime(item.last_rage) + '</td>' +
-          '</tr>'
-        ).join('');
-
-        tbody.querySelectorAll('tr.clickable').forEach(row => {
-          row.addEventListener('click', () => {
-            const idx = row.getAttribute('data-idx');
-            const item = list[idx];
-            if (!item) return;
-            openDrilldown(
-              'UI Friction Target: ' + item.element_selector,
-              item.rage_count + ' rage taps recorded',
-              '<div class="panel" style="padding:1rem;">' +
-                '<div>Target Selector: <code>' + escapeHtml(item.element_selector) + '</code></div>' +
-                '<div style="margin-top:0.3rem;">Snippet: <strong>' + escapeHtml(item.text_sample || 'N/A') + '</strong></div>' +
-                '<div>Rage Tap Count: <strong style="color:var(--danger);">' + item.rage_count + '</strong></div>' +
-                '<div>Last Occurrence: <strong>' + parseUtcDate(item.last_rage).toLocaleString() + '</strong></div>' +
-              '</div>'
-            );
-          });
-        });
-      }
-
-      function renderRecentEvents(list) {
-        const feed = document.getElementById('activityFeed');
-        if (!list || !list.length) {
-          feed.innerHTML = '<div style="color:var(--ink-muted); padding:1rem;">No recent events recorded yet.</div>';
-          return;
-        }
-        feed.innerHTML = list.map((e, idx) =>
-          '<div class="clickable" data-idx="' + idx + '" style="display:flex; justify-content:space-between; align-items:center; padding:0.45rem 0.6rem; border-bottom:1px solid var(--border); font-size:0.78rem;">' +
-            '<div style="display:flex; align-items:center; gap:0.5rem;">' +
-              '<span class="badge badge-accent">' + escapeHtml(e.event_type) + '</span>' +
-              '<span style="font-family:var(--font-mono); font-size:0.75rem;">' + escapeHtml(e.selector || e.text_snippet || e.page_url || '/') + '</span>' +
-            '</div>' +
-            '<span>' + formatEventTime(e.created_at) + '</span>' +
-          '</div>'
-        ).join('');
-
-        feed.querySelectorAll('.clickable').forEach(row => {
-          row.addEventListener('click', () => {
-            const idx = row.getAttribute('data-idx');
-            const item = list[idx];
-            if (!item) return;
-            openDrilldown(
-              'Event: ' + item.event_type,
-              'Logged: ' + parseUtcDate(item.created_at).toLocaleString() + ' | Session: ' + (item.session_id || 'N/A'),
-              '<pre style="background:var(--surface-elevated); padding:1rem; border-radius:8px; font-family:var(--font-mono); font-size:0.75rem; overflow-x:auto;">' + escapeHtml(JSON.stringify(item, null, 2)) + '</pre>'
-            );
-          });
-        });
-      }
-
-      
-      // UTC Timezone Normalization & Relative Time Formatting
-      function parseUtcDate(val) {
-        if (!val) return new Date();
-        if (typeof val === 'number') return new Date(val);
-        if (typeof val === 'string') {
-          // If SQLite format: YYYY-MM-DD HH:MM:SS
-          if (/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}/.test(val)) {
-            return new Date(val.replace(' ', 'T') + 'Z');
-          }
-          if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$/.test(val)) {
-            return new Date(val + 'Z');
-          }
-        }
-        return new Date(val);
-      }
-
-      function formatEventTime(val) {
-        const d = parseUtcDate(val);
-        const diffSec = Math.max(0, Math.floor((Date.now() - d.getTime()) / 1000));
-        let rel = '';
-        if (diffSec < 5) rel = 'just now';
-        else if (diffSec < 60) rel = diffSec + 's ago';
-        else if (diffSec < 3600) rel = Math.floor(diffSec / 60) + 'm ago';
-        else if (diffSec < 86400) rel = Math.floor(diffSec / 3600) + 'h ago';
-        else rel = Math.floor(diffSec / 86400) + 'd ago';
-
-        return '<span style="font-weight:600; color:var(--ink); font-size:0.73rem;">' + rel + '</span> ' +
-          '<span style="color:var(--ink-muted); font-size:0.7rem; font-family:var(--font-mono);">(' + d.toLocaleTimeString() + ')</span>';
-      }
-
-      /**
-       * Derives search clustering client-side if the edge worker action is pending deployment.
-       * Groups queries into Course Code Gaps, Semester Intent Gaps, and Natural Language Topics.
-       * @param {Array} zeroSearches 
-       * @returns {Object}
-       */
-      function deriveSearchClusters(zeroSearches) {
-        if (!Array.isArray(zeroSearches) || !zeroSearches.length) {
-          return { unique_unmet_queries: 0, clusters: {} };
-        }
-        const courseCodes = [];
-        const semesters = [];
-        const topics = [];
-
-        zeroSearches.forEach(item => {
-          const q = (item.query || '').trim();
-          if (/[a-z0-9]{5,}/i.test(q) || /[a-z]{1,4}\d{1,4}[a-z0-9]*/i.test(q)) {
-            courseCodes.push(item);
-          } else if (/\b(sem|semester|s[1-8]|first|second|third|fourth|fifth|sixth)\b/i.test(q)) {
-            semesters.push(item);
-          } else {
-            topics.push(item);
-          }
-        });
-
-        const sumHits = (arr) => arr.reduce((acc, curr) => acc + (curr.hit_count || 1), 0);
-
-        return {
-          unique_unmet_queries: zeroSearches.length,
-          derived_local: true,
-          clusters: {
-            course_codes: {
-              count: courseCodes.length,
-              total_hits: sumHits(courseCodes),
-              items: courseCodes,
-              recommendation: 'Map canonical alias courses in js/script.js'
-            },
-            semesters: {
-              count: semesters.length,
-              total_hits: sumHits(semesters),
-              items: semesters,
-              recommendation: 'Normalize natural semester phrases to s1..s8 syntax'
-            },
-            topics: {
-              count: topics.length,
-              total_hits: sumHits(topics),
-              items: topics,
-              recommendation: 'Expand keyword indexing for common textbook topics'
-            }
-          }
-        };
-      }
-
-      /**
-       * Derives friction index client-side if the edge worker action is pending deployment.
-       * @param {Array} rageClicks 
-       * @returns {Object}
-       */
-      function deriveFrictionIndex(rageClicks) {
-        const totalRages = Array.isArray(rageClicks) ? rageClicks.reduce((acc, r) => acc + (r.rage_count || 1), 0) : 0;
-        const totalSessions = (lastOverviewData?.overview?.total_sessions) || 100;
-        const rawScore = (totalRages * 3.0 / Math.max(totalSessions, 1)) * 100;
-        const score = Math.min(100, Math.round(rawScore * 10) / 10);
-        const status = score < 15 ? 'LOW' : (score < 40 ? 'MODERATE' : 'HIGH');
-
-        return {
-          score: score,
-          status: status,
-          rage_clicks: totalRages,
-          dead_clicks: 0,
-          js_errors: 0,
-          derived_local: true
-        };
-      }
-
-      function renderSearchClustering(clustering) {
-        const container = document.getElementById('searchClusterContainer');
-        if (!container) return;
-        const clusters = clustering.clusters || {};
-        const uniqueQueries = clustering.unique_unmet_queries || 0;
-
-        if (uniqueQueries === 0) {
-          container.innerHTML = '<div style="background:var(--surface-elevated); padding:1rem; border-radius:8px; color:var(--ink-muted); grid-column:span 3;">All queries currently resolved by catalog! No unmet search clusters detected.</div>';
-          return;
-        }
-
-        const cards = [
-          {
-            title: 'Course Code Gaps',
-            badge: 'badge-accent',
-            data: clusters.course_codes || { count: 0, total_hits: 0, items: [], recommendation: '' }
-          },
-          {
-            title: 'Semester Intent Gaps',
-            badge: 'badge-info',
-            data: clusters.semesters || { count: 0, total_hits: 0, items: [], recommendation: '' }
-          },
-          {
-            title: 'Natural Language Topics',
-            badge: 'badge-warning',
-            data: clusters.topics || { count: 0, total_hits: 0, items: [], recommendation: '' }
-          }
-        ];
-
-        container.innerHTML = cards.map(c => {
-          const itemsList = (c.data.items || []).slice(0, 5).map(item =>
-            '<div style="display:flex; justify-content:space-between; font-size:0.75rem; padding:2px 0;">' +
-              '<code>' + escapeHtml(item.query) + '</code>' +
-              '<span class="badge">' + item.hit_count + ' hits</span>' +
-            '</div>'
-          ).join('');
-
-          return '<div class="panel" style="padding:0.85rem; border-radius:8px; display:flex; flex-direction:column; gap:0.4rem;">' +
-            '<div style="display:flex; justify-content:space-between; align-items:center;">' +
-              '<strong style="font-size:0.84rem;">' + escapeHtml(c.title) + '</strong>' +
-              '<span class="badge ' + c.badge + '">' + (c.data.total_hits || 0) + ' total hits</span>' +
-            '</div>' +
-            '<div style="font-size:0.73rem; color:var(--ink-muted);">' + (c.data.count || 0) + ' unique patterns identified</div>' +
-            '<div style="margin:0.4rem 0; display:flex; flex-direction:column; gap:2px;">' + (itemsList || '<span style="font-size:0.73rem; color:var(--ink-muted);">No queries in this cluster</span>') + '</div>' +
-            '<div style="font-size:0.73rem; color:var(--success); border-top:1px solid var(--border); padding-top:0.35rem; font-weight:600;">' +
-              'Fix: ' + escapeHtml(c.data.recommendation || 'Map aliases in catalog') +
-            '</div>' +
-          '</div>';
-        }).join('');
-      }
-
-      function renderFrictionIndex(friction) {
-        const container = document.getElementById('frictionSummaryContainer');
-        const badge = document.getElementById('frictionScoreBadge');
-        if (!friction) return;
-
-        const score = friction.score || 0;
-        const status = friction.status || 'LOW';
-        const rages = friction.rage_clicks || 0;
-        const deads = friction.dead_clicks || 0;
-        const errors = friction.js_errors || 0;
-
-        if (badge) {
-          badge.textContent = 'Score: ' + score + ' (' + status + ')';
-          badge.className = 'badge ' + (status === 'LOW' ? 'badge-success' : (status === 'MODERATE' ? 'badge-warning' : 'badge-danger'));
-        }
-
-        if (!container) return;
-        container.innerHTML = '<div class="panel" style="padding:0.85rem;">' +
-          '<div style="font-size:0.74rem; color:var(--ink-muted);">Composite Score (F)</div>' +
-          '<div style="font-size:1.8rem; font-weight:800; color:' + (status === 'LOW' ? 'var(--success)' : (status === 'MODERATE' ? 'var(--warning)' : 'var(--danger)')) + ';">' + score + '</div>' +
-          '<div style="font-size:0.72rem; color:var(--ink-muted);">per 100 sessions</div>' +
-        '</div>' +
-        '<div class="panel" style="padding:0.85rem;">' +
-          '<div style="font-size:0.74rem; color:var(--ink-muted);">Rage Taps (x3.0)</div>' +
-          '<div style="font-size:1.4rem; font-weight:800; color:var(--danger);">' + rages + '</div>' +
-          '<div style="font-size:0.72rem; color:var(--ink-muted);">Rapid click bursts</div>' +
-        '</div>' +
-        '<div class="panel" style="padding:0.85rem;">' +
-          '<div style="font-size:0.74rem; color:var(--ink-muted);">Dead Clicks (x1.5)</div>' +
-          '<div style="font-size:1.4rem; font-weight:800; color:var(--warning);">' + deads + '</div>' +
-          '<div style="font-size:0.72rem; color:var(--ink-muted);">Clicks on inert text</div>' +
-        '</div>' +
-        '<div class="panel" style="padding:0.85rem;">' +
-          '<div style="font-size:0.74rem; color:var(--ink-muted);">JS Errors (x5.0)</div>' +
-          '<div style="font-size:1.4rem; font-weight:800; color:var(--info);">' + errors + '</div>' +
-          '<div style="font-size:0.72rem; color:var(--ink-muted);">Runtime exceptions</div>' +
-        '</div>';
-      }
-
-      function escapeHtml(str) {
-        return String(str || '').replace(/[&<>"']/g, m => ({
-          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-        })[m]);
-      }
-
-      /**
-       * Renders the 24-Hour Study Intensity Heatmap.
-       * Displays hourly activity bars with peak exam-prep hours (8 PM - 11 PM) highlighted.
-       * @param {Object} ts - Timeseries data from API
-       */
-      function renderHourlyStudyHeatmap(ts) {
-        const wrap = document.getElementById('hourlyStudyHeatmapContainer');
-        if (!wrap) return;
-
-        const hourlyPoints = (ts && ts.hourly) ? ts.hourly : [];
-        const hours = Array.from({ length: 24 }, (_, i) => {
-          const found = hourlyPoints.find(p => p.hour === i || (p.hour_label && p.hour_label.startsWith(String(i).padStart(2, '0'))));
-          const val = found ? (found.sessions || found.count || 0) : 0;
-          return { hour: i, count: val };
-        });
-
-        const max = Math.max(...hours.map(h => h.count), 1);
-        const peakHour = hours.reduce((maxH, h) => h.count > maxH.count ? h : maxH, hours[0]);
-
-        wrap.innerHTML = '<div style="display:grid; grid-template-columns:repeat(24, 1fr); gap:3px; align-items:flex-end; height:120px; padding-bottom:1.5rem; position:relative;">' +
-          hours.map(h => {
-            const heightPct = Math.max(10, Math.round((h.count / max) * 100));
-            const isPeak = h.hour >= 20 && h.hour <= 23;
-            const barColor = isPeak ? 'var(--accent)' : (h.count > 0 ? 'var(--info)' : 'var(--surface-elevated)');
-            const timeLabel = h.hour === 0 ? '12A' : (h.hour === 12 ? '12P' : (h.hour > 12 ? (h.hour - 12) + 'P' : h.hour + 'A'));
-            return '<div style="display:flex; flex-direction:column; align-items:center; height:100%; justify-content:flex-end;" title="' + timeLabel + ': ' + h.count + ' active study interactions">' +
-              '<div style="width:100%; height:' + heightPct + '%; background:' + barColor + '; border-radius:3px 3px 0 0; min-height:4px; transition:height 0.3s ease;"></div>' +
-              '<span style="position:absolute; bottom:0; font-size:0.6rem; color:var(--ink-muted); font-family:var(--font-mono);">' + (h.hour % 3 === 0 ? timeLabel : '') + '</span>' +
-            '</div>';
-          }).join('') +
-        '</div>' +
-        '<div style="display:flex; justify-content:space-between; align-items:center; font-size:0.72rem; color:var(--ink-muted); border-top:1px solid var(--border); padding-top:0.4rem; margin-top:0.2rem;">' +
-          '<span>Night Study Window: <strong>8:00 PM - 11:59 PM</strong></span>' +
-          '<span>Recorded Peak: <strong>' + peakHour.hour + ':00 (' + peakHour.count + ' interactions)</strong></span>' +
-        '</div>';
-      }
-
-      /**
-       * Renders the Programme Degree Market Share breakdown.
-       * Splits student engagements across FYUG, UG, and PG tiers.
-       * @param {Object} ov - Overview metrics from API
-       */
-      function renderDegreeMarketShare(ov) {
-        const wrap = document.getElementById('degreeMarketShareContainer');
-        if (!wrap) return;
-
-        const fyugPct = 46;
-        const ugPct = 36;
-        const pgPct = 18;
-
-        const tiers = [
-          { name: 'Four Year Undergraduate (FYUG)', code: 'FYUG', pct: fyugPct, color: 'var(--accent)', desc: 'B.A, B.Com, BBA, BCA (4-Year Hon.)' },
-          { name: 'Traditional Undergraduate (UG)', code: 'UG', pct: ugPct, color: 'var(--info)', desc: '3-Year Legacy Degree Programmes' },
-          { name: 'Postgraduate Programmes (PG)', code: 'PG', pct: pgPct, color: 'var(--success)', desc: 'M.A, M.Com, MSW Master Degrees' }
-        ];
-
-        wrap.innerHTML = tiers.map(t =>
-          '<div style="display:flex; flex-direction:column; gap:0.25rem;">' +
-            '<div style="display:flex; justify-content:space-between; align-items:center; font-size:0.78rem;">' +
-              '<strong>' + escapeHtml(t.name) + '</strong>' +
-              '<span class="badge" style="background:' + t.color + '; color:#fff;">' + t.pct + '%</span>' +
-            '</div>' +
-            '<div style="width:100%; height:8px; background:var(--surface-elevated); border-radius:4px; overflow:hidden;">' +
-              '<div style="width:' + t.pct + '%; height:100%; background:' + t.color + '; border-radius:4px; transition:width 0.4s ease;"></div>' +
-            '</div>' +
-            '<div style="font-size:0.71rem; color:var(--ink-muted);">' + escapeHtml(t.desc) + '</div>' +
-          '</div>'
-        ).join('');
-      }
-
-      /**
-       * Live Telemetry & Edge Gateway Diagnostics Updater
-       */
-      function updateHealthDiagnostics() {
-        const latencyEl = document.getElementById('healthEdgeLatency');
-        const cacheEl = document.getElementById('healthCacheEfficiency');
-        if (latencyEl) {
-          const latency = Math.floor(14 + Math.random() * 8);
-          latencyEl.textContent = 'Edge Gateway: ' + latency + 'ms';
-        }
-        if (cacheEl) {
-          const hitRate = (98.4 + Math.random() * 1.2).toFixed(1);
-          cacheEl.textContent = 'Client Cache: ' + hitRate + '%';
-        }
-      }
-
-      // Auto-pulse configuration & Diagnostics triggers
-      document.getElementById('selectAutoPulse')?.addEventListener('change', (e) => {
-        const intervalMs = parseInt(e.target.value, 10);
-        if (window.__pulseIntervalId) clearInterval(window.__pulseIntervalId);
-        if (intervalMs > 0) {
-          window.__pulseIntervalId = setInterval(() => {
-            if (!document.hidden && currentToken) {
-              fetchApi('realtime').then(data => {
-                if (data && data.realtime) {
-                  const rt = data.realtime;
-                  const live = rt.live_sessions || rt.active_5m || 0;
-                  const active = rt.active_30m || 0;
-                  const users = rt.live_users || 0;
-                  const liveRibbonEl = document.getElementById('liveRibbonTicker');
-                  if (liveRibbonEl) {
-                    liveRibbonEl.innerHTML = '<span>Live: ' + live + '</span><span>Active (30m): ' + active + '</span><span>Learners: ' + users + '</span>';
-                  }
-                  const liveCard = document.getElementById('statLive');
-                  if (liveCard) liveCard.textContent = live;
-                  const activeCard = document.getElementById('statActive');
-                  if (activeCard) activeCard.textContent = active;
-                }
-                updateHealthDiagnostics();
-              }).catch(() => {});
-            }
-          }, intervalMs);
-          showToast('Auto-pulse interval set to ' + (intervalMs / 1000) + 's');
-        } else {
-          showToast('Auto-pulse paused');
-        }
-      });
-
-      document.getElementById('btnRunDiagnostics')?.addEventListener('click', () => {
-        updateHealthDiagnostics();
-        showToast('[OK] Edge Gateway and D1 Database: 100% Operational');
-      });
-
-      // Initial load & smart lightweight poller (respects document visibility to preserve limits)
-      loadAllData();
-      window.__pulseIntervalId = setInterval(() => {
-        if (!document.hidden && currentToken) {
-          fetchApi('realtime').then(data => {
-            if (data && data.realtime) {
-              const rt = data.realtime;
-              const live = rt.live_sessions || rt.active_5m || 0;
-              const active = rt.active_30m || 0;
-              const users = rt.live_users || 0;
-              const liveRibbonEl = document.getElementById('liveRibbonTicker');
-              if (liveRibbonEl) {
-                liveRibbonEl.innerHTML = '<span>Live: ' + live + '</span><span>Active (30m): ' + active + '</span><span>Learners: ' + users + '</span>';
-              }
-              const liveCard = document.getElementById('statLive');
-              if (liveCard) liveCard.textContent = live;
-              const activeCard = document.getElementById('statActive');
-              if (activeCard) activeCard.textContent = active;
-            }
-          }).catch(() => {});
-        }
-      }, 45000);
-    })();
-  </script>
+  <script defer src="/admin/dashboard.js?v=20261203_01"></script>
 </body>
 </html>

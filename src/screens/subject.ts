@@ -69,6 +69,7 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
             <div style="display:flex;gap:8px;flex-wrap:nowrap">
               <button class="btn" style="flex:1" data-read="${escHtml(bookDoc.spec)}">${icon('book', 's')}Read</button>
               <button class="btn out" data-dl="${escHtml(bookDoc.spec)}">${icon(bookDl ? 'ok' : 'dl', 's')}${bookDl ? 'Offline' : 'Download'}</button>
+              <button class="circle-btn" data-rep-spec="${escHtml(bookDoc.spec)}" aria-label="Report textbook issue" title="Report issue">${icon('flag', 's')}</button>
             </div>
           </div>
         </div>

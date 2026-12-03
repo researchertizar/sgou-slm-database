@@ -99,19 +99,33 @@ export async function downloadForOffline(params: {
   const reader = resp.body?.getReader();
   const chunks: Uint8Array[] = [];
   let loaded = 0;
+  let headerChecked = false;
+  let headBuf = new Uint8Array(0);
 
   if (reader) {
     while (true) {
       const { done, value } = await reader.read();
       if (done) break;
       if (value) {
-        if (chunks.length === 0 && !isPdfMagicHeader(value)) {
-          throw new Error('Invalid PDF response received from server.');
+        if (!headerChecked) {
+          const merged = new Uint8Array(headBuf.length + value.length);
+          merged.set(headBuf);
+          merged.set(value, headBuf.length);
+          headBuf = merged;
+          if (headBuf.length >= 4) {
+            if (!isPdfMagicHeader(headBuf)) {
+              throw new Error('Invalid PDF response received from server.');
+            }
+            headerChecked = true;
+          }
         }
         chunks.push(value);
         loaded += value.byteLength;
         onProgress(loaded, contentLen);
       }
+    }
+    if (!headerChecked && headBuf.length > 0 && !isPdfMagicHeader(headBuf)) {
+      throw new Error('Invalid PDF response received from server.');
     }
   } else {
     const buf = new Uint8Array(await resp.arrayBuffer());
@@ -123,12 +137,16 @@ export async function downloadForOffline(params: {
     onProgress(loaded, loaded);
   }
 
-  if (!loaded || (chunks[0] && !isPdfMagicHeader(chunks[0]))) {
+  if (!loaded) {
     throw new Error('Empty or invalid PDF file.');
   }
 
   const blob = new Blob(chunks as BlobPart[], { type: 'application/pdf' });
   const sizeBytes = blob.size;
+
+  if (!('caches' in window) && !fileHandle) {
+    throw new Error('Offline browser storage is unavailable on this connection.');
+  }
 
   if ('caches' in window) {
     try {

@@ -7,13 +7,28 @@ const APP_VERSION = '__SGOU_APP_VERSION__';
 const CACHE = `sgou-shell-${APP_VERSION}`;
 const OFFLINE_DOCS = 'sgou-offline-docs';
 const BUILD_ASSETS = __SGOU_BUILD_ASSETS__;
+const PROXY_HOSTS = new Set([
+  'd198y4z1gpgoxg.cloudfront.net',
+  'sgou-pdf-proxy.researcher-tizar.workers.dev'
+]);
 
 const SHELL = Array.from(
   new Set([
     '/',
     '/index.html',
+    '/404.html',
+    '/503.html',
+    '/offline.html',
     '/manifest.json',
-    '/assets/icons/icon-192.png?v=20261202_04',
+    '/assets/icons/icon-192.png?v=20261203_01',
+    '/assets/icons/icon-512.png?v=20261203_01',
+    '/assets/icons/icon-maskable-512.png?v=20261203_01',
+    '/assets/icons/favicon-32x32.png?v=20261203_01',
+    '/assets/icons/icon.svg?v=20261203_01',
+    '/assets/icons/shortcut-search.png?v=20261203_01',
+    '/assets/icons/shortcut-books.png?v=20261203_01',
+    '/assets/icons/shortcut-papers.png?v=20261203_01',
+    '/assets/icons/shortcut-offline.png?v=20261203_01',
     '/js/config.js',
     '/js/qrcode.min.js',
     '/js/theme-init.js',
@@ -24,11 +39,19 @@ const SHELL = Array.from(
   ])
 );
 
+const CRITICAL_SHELL = new Set(['/', '/index.html', '/manifest.json', '/offline.html', '/503.html', '/404.html', ...BUILD_ASSETS]);
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((cache) => Promise.all(SHELL.map((assetUrl) => cache.add(assetUrl).catch(() => undefined))))
+    caches.open(CACHE).then((cache) =>
+      Promise.all(
+        SHELL.map((assetUrl) =>
+          cache.add(assetUrl).catch((err) => {
+            if (CRITICAL_SHELL.has(assetUrl)) throw err;
+          })
+        )
+      )
+    )
   );
 });
 
@@ -38,7 +61,9 @@ self.addEventListener('activate', (event) => {
       .keys()
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== OFFLINE_DOCS).map((k) => caches.delete(k))))
       .then(() =>
-        caches.open(CACHE).then((cache) => cache.match('/data/data.json').then((hit) => (hit ? undefined : cache.add('/data/data.json').catch(() => undefined))))
+        caches
+          .open(CACHE)
+          .then((cache) => cache.match('/data/data.json').then((hit) => (hit ? undefined : cache.add('/data/data.json').catch(() => undefined))))
       )
       .then(() => self.clients.claim())
   );
@@ -66,8 +91,8 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Offline-saved PDFs take precedence when cached in sgou-offline-docs
-  if (url.hostname === 'd198y4z1gpgoxg.cloudfront.net' || url.pathname === '/api/download') {
-    const targetPdfUrl = url.pathname === '/api/download' ? url.searchParams.get('url') || req.url : req.url;
+  if (PROXY_HOSTS.has(url.hostname) || url.pathname === '/api/download') {
+    const targetPdfUrl = url.searchParams.get('url') || req.url;
     event.respondWith(
       caches.open(OFFLINE_DOCS).then(async (cache) => {
         const hit = (await cache.match(targetPdfUrl)) || (await cache.match(req.url));
@@ -75,17 +100,17 @@ self.addEventListener('fetch', (event) => {
         try {
           return await fetch(req);
         } catch {
-          return new Response('Offline', { status: 503, statusText: 'Offline' });
+          return new Response('Offline PDF unavailable', { status: 503, statusText: 'Offline' });
         }
       })
     );
     return;
   }
 
-  // Always check network first for manifest.json (root or Vite-hashed)
+  // Always check network first for manifest.json (ignoring ?v= cache-busters offline)
   if (url.pathname === '/manifest.json' || (url.pathname.startsWith('/assets/manifest-') && url.pathname.endsWith('.json'))) {
     event.respondWith(
-      fetch(req, { cache: 'no-cache' }).catch(async () => (await caches.match(req)) || new Response('Offline', { status: 503 }))
+      fetch(req, { cache: 'no-cache' }).catch(async () => (await caches.match('/manifest.json', { ignoreSearch: true })) || new Response('Offline', { status: 503 }))
     );
     return;
   }
@@ -107,7 +132,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Stale-while-revalidate for Google Fonts stylesheets & font files
+  // Stale-while-revalidate for Google Fonts
   if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
     event.respondWith(
       caches.open(CACHE).then(async (cache) => {
@@ -124,7 +149,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // SPA navigation fallback (excluding admin & sitemaps)
+  // SPA navigation fallback + branded 503 / Offline recovery (excluding admin & sitemaps)
   if (
     req.mode === 'navigate' &&
     !url.pathname.startsWith('/admin') &&
@@ -132,26 +157,37 @@ self.addEventListener('fetch', (event) => {
     !url.pathname.startsWith('/sitemaps')
   ) {
     event.respondWith(
-      fetch(req).catch(async () => (await caches.match('/index.html')) || (await caches.match('/')) || new Response('Offline', { status: 503 }))
+      fetch(req)
+        .then(async (resp) => {
+          if (resp.status >= 500) {
+            return (await caches.match('/503.html')) || (await caches.match('/index.html')) || resp;
+          }
+          return resp;
+        })
+        .catch(async () => (await caches.match('/index.html')) || (await caches.match('/offline.html')) || (await caches.match('/')) || new Response('Offline', { status: 503 }))
     );
     return;
   }
 
-  // Cache-first for static app shell & assets with safe offline fallback
+  // Cache-first for static app shell & assets (same-origin)
   if (url.origin === self.location.origin) {
     event.respondWith(
-      caches.match(req).then(async (cached) => {
+      caches.match(req).then((cached) => {
         if (cached) return cached;
-        try {
-          const resp = await fetch(req);
-          if (resp.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/pdfjs/'))) {
-            const copy = resp.clone();
-            void caches.open(CACHE).then((c) => c.put(req, copy));
-          }
-          return resp;
-        } catch {
-          return new Response('Offline', { status: 503, statusText: 'Offline' });
-        }
+        return fetch(req)
+          .then((resp) => {
+            if (resp && resp.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/pdfjs/') || url.pathname.startsWith('/js/'))) {
+              const copy = resp.clone();
+              void caches.open(CACHE).then((cache) => cache.put(req, copy));
+            }
+            return resp;
+          })
+          .catch(async () => {
+            if (req.destination === 'document') {
+              return (await caches.match('/offline.html')) || new Response('Offline', { status: 503 });
+            }
+            return new Response('Offline', { status: 503 });
+          });
       })
     );
   }

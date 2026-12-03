@@ -1,4 +1,4 @@
-import { escHtml, LEVEL_INFO } from '../data/client';
+import { escHtml, LEVEL_INFO, parseAcademicQuery } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Level, Programme } from '../types/catalogue';
 import { icon } from '../ui/icons';
@@ -37,7 +37,7 @@ export function bindBrowse(el: HTMLElement, index: CatalogueIndex, store: AppSto
   if (!inp || !list) return;
 
   const draw = () => {
-    const q = inp.value.trim().toLowerCase();
+    const q = parseAcademicQuery(inp.value);
     const stars = store.getStars();
     let html = '';
 
@@ -47,7 +47,7 @@ export function bindBrowse(el: HTMLElement, index: CatalogueIndex, store: AppSto
         if (p.l !== lv) return false;
         if (activeLevel === 'star' && !stars.includes(p.index)) return false;
         if (!q) return true;
-        return `${p.s} ${p.n}`.toLowerCase().includes(q);
+        return `${p.s} ${p.n} ${p.l}`.toLowerCase().includes(q);
       });
       if (!items.length) return;
 

@@ -1,4 +1,4 @@
-import { escHtml, normalizeBatch, searchSubjects, suggestSearchTerm } from '../data/client';
+import { escHtml, normalizeBatch, parseAcademicQuery, searchSubjects, suggestSearchTerm } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Level } from '../types/catalogue';
 import { icon } from '../ui/icons';
@@ -83,10 +83,10 @@ export function bindSearch(
     }
 
     const hits = searchSubjects(index, q);
-    const toks = q.toLowerCase().split(/\s+/);
+    const toks = parseAcademicQuery(q).split(/\s+/).filter(Boolean);
     const progHits = index.programmes
       .filter((p) => {
-        const s = `${p.s} ${p.n}`.toLowerCase();
+        const s = `${p.s} ${p.n} ${p.l}`.toLowerCase();
         return toks.every((t) => s.includes(t));
       })
       .slice(0, 6);
@@ -199,44 +199,78 @@ export function bindMaterialList(el: HTMLElement, index: CatalogueIndex, kind: '
   }
 
   let activeLv: Level | '' = '';
-  let limit = 60;
+  const BATCH_SIZE = 40;
+  let limit = BATCH_SIZE;
+  let io: IntersectionObserver | null = null;
 
-  const draw = () => {
-    const toks = inp.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const draw = (appendOnly = false) => {
+    io?.disconnect();
+    const toks = parseAcademicQuery(inp.value).split(/\s+/).filter(Boolean);
     const filtered = items.filter((it) => (!activeLv || it.lv === activeLv) && toks.every((t) => it.searchKey.includes(t)));
-    let html = `<div class="sec-head" style="margin-top:4px"><span class="sub">${filtered.length.toLocaleString()} ${filtered.length === 1 ? 'item' : 'items'}</span></div><div class="card-grid">${filtered
-      .slice(0, limit)
-      .map(
-        (it) =>
-          `<button class="doc-row" style="text-align:left;width:100%" ${it.nav ? `data-nav="${it.nav}"` : `data-read="${escHtml(it.read)}"`}><span class="doc-tag ${it.cls}">${it.tag}</span><span class="doc-main"><b>${escHtml(it.t)}</b><small>${escHtml(it.s)}</small>${it.bad ? '<span class="badge err" style="margin-top:4px">Wrong file on university site</span>' : ''}</span><span style="color:var(--sg-ink-3)">${icon('chev', 's')}</span></button>`
-      )
-      .join('')}</div>`;
-    if (filtered.length > limit) {
-      html += '<button class="btn tonal block" style="margin-top:14px" id="moreMat">Show more</button>';
+    const slice = filtered.slice(0, limit);
+
+    if (!appendOnly || !list.querySelector('.card-grid')) {
+      let html = `<div class="sec-head" style="margin-top:4px"><span class="sub">${filtered.length.toLocaleString()} ${filtered.length === 1 ? 'item' : 'items'}</span></div><div class="card-grid" id="tlGrid">${slice
+        .map(
+          (it) =>
+            `<button class="doc-row" style="text-align:left;width:100%" ${it.nav ? `data-nav="${it.nav}"` : `data-read="${escHtml(it.read)}"`}><span class="doc-tag ${it.cls}">${it.tag}</span><span class="doc-main"><b>${escHtml(it.t)}</b><small>${escHtml(it.s)}</small>${it.bad ? '<span class="badge err" style="margin-top:4px">Wrong file on university site</span>' : ''}</span><span style="color:var(--sg-ink-3)">${icon('chev', 's')}</span></button>`
+        )
+        .join('')}</div>`;
+      if (filtered.length > limit) {
+        html += '<div id="tlSentinel" style="padding:12px 0"><button class="btn tonal block" id="moreMat">Load more items</button></div>';
+      }
+      if (!filtered.length) {
+        html = emptyState('search', 'Nothing matches', 'Clear the filter or choose All levels.');
+      }
+      list.innerHTML = html;
+    } else {
+      const grid = list.querySelector('#tlGrid');
+      const prevLen = Math.max(0, limit - BATCH_SIZE);
+      const nextChunk = slice.slice(prevLen);
+      if (grid && nextChunk.length) {
+        grid.insertAdjacentHTML(
+          'beforeend',
+          nextChunk
+            .map(
+              (it) =>
+                `<button class="doc-row" style="text-align:left;width:100%" ${it.nav ? `data-nav="${it.nav}"` : `data-read="${escHtml(it.read)}"`}><span class="doc-tag ${it.cls}">${it.tag}</span><span class="doc-main"><b>${escHtml(it.t)}</b><small>${escHtml(it.s)}</small>${it.bad ? '<span class="badge err" style="margin-top:4px">Wrong file on university site</span>' : ''}</span><span style="color:var(--sg-ink-3)">${icon('chev', 's')}</span></button>`
+            )
+            .join('')
+        );
+      }
+      if (filtered.length <= limit) list.querySelector('#tlSentinel')?.remove();
     }
-    if (!filtered.length) {
-      html = emptyState('search', 'Nothing matches', 'Clear the filter or choose All levels.');
-    }
-    list.innerHTML = html;
-    list.querySelector('#moreMat')?.addEventListener('click', () => {
-      limit += 60;
-      draw();
+
+    const moreBtn = list.querySelector('#moreMat');
+    moreBtn?.addEventListener('click', () => {
+      limit += BATCH_SIZE;
+      draw(true);
     });
+    const sentinel = list.querySelector('#tlSentinel');
+    if (sentinel && 'IntersectionObserver' in window) {
+      io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting) && filtered.length > limit) {
+          limit += BATCH_SIZE;
+          draw(true);
+        }
+      });
+      io.observe(sentinel);
+    }
     onSelectHighlight();
   };
 
   el.querySelectorAll('[data-tlv]').forEach((btn) => {
     btn.addEventListener('click', () => {
       activeLv = ((btn as HTMLElement).dataset.tlv as Level | '') ?? '';
-      limit = 60;
+      limit = BATCH_SIZE;
       el.querySelectorAll('[data-tlv]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-      draw();
+      draw(false);
     });
   });
 
   inp.addEventListener('input', () => {
-    limit = 60;
-    draw();
+    limit = BATCH_SIZE;
+    draw(false);
   });
-  draw();
+  draw(false);
 }
