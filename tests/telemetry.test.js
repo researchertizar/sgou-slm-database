@@ -80,6 +80,8 @@ test('Management Dashboard: admin/dashboard.html interface integrity', () => {
   assert.ok(content.includes('id="programmeSponsorshipTableBody"'), 'Must have programme readership & sponsorship table');
   assert.ok(content.includes('id="uiAttentionTableBody"'), 'Must have UI attention table');
   assert.ok(content.includes('id="monetizationHeuristicsContainer"'), 'Must have monetization heuristics container');
+  assert.ok(content.includes('id="tabUsers"'), 'Must have Users & Flows tab');
+  assert.ok(content.includes('id="usersTableBody"'), 'Must have tracked users table');
 });
 
 test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
@@ -323,6 +325,97 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     });
     assert.strictEqual(perfRes.status, 200, 'GET reader_perf with Bearer header should return 200');
     assert.ok(perfRes.data.reader_perf && 'first_page_p50_ms' in perfRes.data.reader_perf, 'reader_perf should include metrics');
+    assert.strictEqual(perfRes.data.reader_perf.vitals.method, 'p75', 'Web Vitals should use p75 aggregation');
+
+    // 11b. Test Per-User Flow Timeline, Lag Sensors, Monotonic Funnel & Deduplicated Monetization
+    const flowPayload = JSON.stringify({
+      sid: 'test_session_flow_99',
+      uid: 'test_user_flow_99',
+      sync_user: 1,
+      is_returning: 0,
+      visit_count: 1,
+      is_active: 1,
+      profile: { touch: true, screen: '390x844', ram_gb: 4, pwa: true, theme: 'dark', net_type: '4g' },
+      events: [
+        { t: 'app_boot', ts: 100, url: '/', d: { version: 'v2.0.1' } },
+        { t: 'search', ts: 500, url: '/search?q=bca', d: { q: 'bca' } },
+        { t: 'subject_open', ts: 900, url: '/course/B21CA01DC', d: { code: 'B21CA01DC', prog: 'BCA', lv: 'UG' } },
+        { t: 'reader_load', ts: 1400, url: '/reader', d: { prog: 'BCA', lv: 'UG', first_page_ms: 420, source: 'proxy' } },
+        { t: 'ui_lag', ts: 1900, url: '/reader', d: { duration_ms: 185, route: 'reader' } },
+        { t: 'support_modal_open', ts: 2500, url: '/reader', d: { context: 'download' } },
+        { t: 'support_upi_click', ts: 2800, url: '/reader', d: { amount: 25, dwell_ms: 1200 } },
+        { t: 'support_copy_upi', ts: 3000, url: '/reader', d: { amount: 50 } }
+      ]
+    });
+    const flowPost = await new Promise((resolve, reject) => {
+      const req = http.request({
+        hostname: 'localhost',
+        port,
+        path: '/api/telemetry',
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(flowPayload) }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      });
+      req.on('error', reject);
+      req.write(flowPayload);
+      req.end();
+    });
+    assert.strictEqual(flowPost.status, 200, 'POST flow telemetry should return 200');
+
+    const usersRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=users`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(usersRes.status, 200, 'GET action=users should return 200');
+    const trackedFlowUser = usersRes.data.users.list.find(u => u.user_id === 'test_user_flow_99');
+    assert.ok(trackedFlowUser, 'Tracked user test_user_flow_99 should appear in users list');
+    assert.strictEqual(trackedFlowUser.health_status, 'Slow / Lag', 'User with ui_lag should be marked Slow / Lag');
+
+    const timelineRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=user_timeline&uid=test_user_flow_99`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(timelineRes.status, 200, 'GET action=user_timeline should return 200');
+    assert.ok(timelineRes.data.timeline.length >= 8, 'Timeline should preserve chronological events');
+
+    const seqFunnelRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=funnel`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    const sf = seqFunnelRes.data.funnel;
+    assert.ok(sf.landing >= sf.searched && sf.searched >= sf.inspected && sf.inspected >= sf.completed, 'Funnel must remain strictly monotonic');
+    assert.ok(sf.completed >= 1, 'Sequential journey test_user_flow_99 should complete stage 4');
+
+    const monDedupRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=monetization`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.ok(monDedupRes.data.monetization.conversion_rate <= 100, 'Conversion rate must never exceed 100%');
+    assert.strictEqual(monDedupRes.data.monetization.total_intents, 1, 'Repeated support intents in one session should deduplicate to 1');
+    assert.strictEqual(monDedupRes.data.monetization.gross_intent_inr, 50, 'Deduplicated session intent INR should take session max (50)');
 
     // 12. Test POST action=reset_telemetry (requires confirmation, resets all counters to zero)
     const badReset = await new Promise((resolve, reject) => {

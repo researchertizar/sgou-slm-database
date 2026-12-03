@@ -1,8 +1,19 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, it, expect } from 'vitest';
-import { clampScale, buildPdfSourceCandidates, getOptimalRasterScale } from '../../src/reader/pdf-engine';
+import { clampScale, buildPdfSourceCandidates, getOptimalRasterScale, preloadPdfRuntime } from '../../src/reader/pdf-engine';
 import { hasEnoughStorage, isPdfMagicHeader, OFFLINE_CACHE_NAME, resolveDownloadUrl } from '../../src/offline/downloads';
 
 describe('PDF.js engine helpers', () => {
+  it('exposes lazy preloadPdfRuntime and configures range streaming with disableAutoFetch: true', () => {
+    expect(typeof preloadPdfRuntime).toBe('function');
+    const engineSrc = fs.readFileSync(path.resolve(process.cwd(), 'src/reader/pdf-engine.ts'), 'utf8');
+    expect(engineSrc).toContain('disableAutoFetch: true');
+    expect(engineSrc).toContain('rangeChunkSize: 262144');
+    const workerSrc = fs.readFileSync(path.resolve(process.cwd(), 'cloudflare-worker/worker.js'), 'utf8');
+    expect(workerSrc).toContain("request.method !== 'GET' && request.method !== 'HEAD'");
+    expect(workerSrc).toContain('if (!bypassFullCache)');
+  });
   it('clamps zoom scales to [0.35, 3.5] and caps raster scale by memory tier', () => {
     expect(clampScale(0.1)).toBe(0.35);
     expect(clampScale(5)).toBe(3.5);

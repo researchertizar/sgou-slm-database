@@ -56,7 +56,18 @@ function bootstrap(): void {
     Boolean((navigator as { standalone?: boolean }).standalone);
   let histSeq = typeof history.state?.sgIdx === 'number' ? Number(history.state.sgIdx) : 0;
   let readerPopBypass = false;
+  let routeEnteredAt = Date.now();
+  let pdfRuntimePreloaded = false;
   const scrollCache = new Map<number, number>();
+
+  const schedulePdfRuntimePreload = () => {
+    if (pdfRuntimePreloaded) return;
+    pdfRuntimePreloaded = true;
+    const run = () => void loadReaderMod().then(({ preloadPdfRuntime }) => preloadPdfRuntime());
+    const ric = (window as Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => void }).requestIdleCallback;
+    if (ric) ric(run, { timeout: 1500 });
+    else window.setTimeout(run, 350);
+  };
 
   const isAppInstalled = () => installedRuntime;
   const pwaUpdates = createPwaUpdateController();
@@ -473,9 +484,10 @@ function bootstrap(): void {
           index.programmes[Number(route.progId)];
         if (!prog) {
           el.innerHTML = renderNotFoundScreen(`/programme/${route.progId}`);
+          trackEvent('not_found_hit', { path: `/programme/${route.progId}`, kind: 'programme' });
         } else {
           el.innerHTML = renderProgramme({ index, store, prog, sem: route.sem });
-          trackEvent('programme_open', { prog: prog.s, prog_id: prog.id, sem: route.sem || 0 });
+          trackEvent('programme_open', { prog: prog.s, prog_id: prog.id, lv: prog.l, sem: route.sem || 0 });
         }
         break;
       }
@@ -483,14 +495,17 @@ function bootstrap(): void {
         const subj = resolveSubject(route);
         if (!subj) {
           el.innerHTML = renderNotFoundScreen(`/course/${route.code ?? route.key ?? ''}`);
+          trackEvent('not_found_hit', { path: `/course/${route.code ?? route.key ?? ''}`, kind: 'subject' });
         } else {
           const backPath = toPath(lastListRoute);
           el.innerHTML = renderSubject({ index, store, subject: subj, backPath });
           trackEvent('subject_open', {
             code: subj.code,
             prog: index.programmes[subj.pi]?.s || '',
-            prog_id: index.programmes[subj.pi]?.id || ''
+            prog_id: index.programmes[subj.pi]?.id || '',
+            lv: index.programmes[subj.pi]?.l || ''
           });
+          schedulePdfRuntimePreload();
         }
         break;
       }
@@ -502,6 +517,7 @@ function bootstrap(): void {
         break;
       case 'library':
         el.innerHTML = renderLibrary(index, store, route.tab ?? 'saved');
+        schedulePdfRuntimePreload();
         break;
       case 'me':
         el.innerHTML = renderMe(index, store, version, getInstallState(), pwaUpdates.getState().available);
@@ -511,6 +527,7 @@ function bootstrap(): void {
         break;
       case 'notFound':
         el.innerHTML = renderNotFoundScreen(route.path);
+        trackEvent('not_found_hit', { path: route.path, kind: 'route' });
         break;
     }
 
@@ -609,7 +626,13 @@ function bootstrap(): void {
     syncNavChrome(activeTab, libCount);
 
     if (curRoute?.name !== parsed.name || force) {
-      trackEvent('route_view', { route: parsed.name, prev: curRoute?.name || 'boot' });
+      const nowMs = Date.now();
+      trackEvent('route_view', {
+        route: parsed.name,
+        prev: curRoute?.name || 'boot',
+        dwell_ms: curRoute ? Math.max(0, nowMs - routeEnteredAt) : 0
+      });
+      if (curRoute?.name !== parsed.name) routeEnteredAt = nowMs;
     }
     curRoute = parsed;
     syncInstallBanner();
@@ -1094,6 +1117,7 @@ function bootstrap(): void {
       dismissSplash();
       const msg = err instanceof Error ? err.message : 'Unable to load catalogue';
       pushDiagnosticError('catalogue_boot', msg);
+      trackEvent('api_error', { stage: 'catalogue_boot', message: msg.slice(0, 180) });
       panePrimary.innerHTML = renderServiceErrorScreen(503, msg);
       panePrimary.querySelector('#retryCatalogBtn')?.addEventListener('click', () => location.reload());
     });

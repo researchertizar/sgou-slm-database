@@ -62,6 +62,19 @@ interface PdfJsLibLike {
 
 let pdfJsPromise: Promise<PdfJsLibLike> | null = null;
 
+export function preloadPdfRuntime(): Promise<PdfJsLibLike> | null {
+  if (typeof window === 'undefined' || typeof document === 'undefined') return null;
+  if (!document.querySelector('link[data-pdf-worker-preload]')) {
+    const link = document.createElement('link');
+    link.rel = 'prefetch';
+    link.as = 'script';
+    link.href = '/pdfjs/pdf.worker.min.js';
+    link.setAttribute('data-pdf-worker-preload', '1');
+    document.head.appendChild(link);
+  }
+  return loadPdfJs().catch(() => null as unknown as PdfJsLibLike);
+}
+
 function loadPdfJs(): Promise<PdfJsLibLike> {
   const w = window as unknown as { pdfjsLib?: PdfJsLibLike };
   if (w.pdfjsLib) {
@@ -197,9 +210,10 @@ export async function mountPdfDocument(params: {
         onStatus(i === 0 ? 'Loading PDF\u2026' : 'Retrying direct stream\u2026');
         const task = pdfjsLib.getDocument({
           url: cand,
-          rangeChunkSize: 65536,
-          disableAutoFetch: false,
-          disableStream: false
+          rangeChunkSize: 262144,
+          disableAutoFetch: true,
+          disableStream: false,
+          disableRange: false
         });
         task.onProgress = (p) => {
           if (p.total > 0) {

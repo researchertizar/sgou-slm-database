@@ -5,7 +5,8 @@ import type { ComfortMode, Doc } from '../types/catalogue';
 import { openSheet, closeSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
 import { copyToClipboard } from '../ui/shell';
-import { mountPdfDocument, type PdfController, type PdfSearchMatch } from './pdf-engine';
+import { mountPdfDocument, preloadPdfRuntime, type PdfController, type PdfSearchMatch } from './pdf-engine';
+export { preloadPdfRuntime };
 
 export interface ReaderLaunchParams {
   docs: Doc[];
@@ -76,6 +77,8 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     if (sec >= 2 && sec <= 1800) {
       trackEvent('reader_page_dwell', {
         course_code: doc.code || doc.name,
+        prog: doc.prog,
+        lv: doc.lv,
         spec: doc.spec,
         page: pageDwellPage,
         dwell_seconds: sec
@@ -275,12 +278,25 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
         }
       });
       statusEl.hidden = true;
+      const firstPageMs = Math.round(performance.now() - loadStart);
       trackEvent('reader_load', {
         spec: doc.spec,
+        prog: doc.prog,
+        lv: doc.lv,
         source: controller.sourceKind,
-        first_page_ms: Math.round(performance.now() - loadStart),
+        first_page_ms: firstPageMs,
         pages: controller.totalPages
       });
+      if (firstPageMs >= 3500) {
+        trackEvent('pdf_slow_load', {
+          spec: doc.spec,
+          prog: doc.prog,
+          lv: doc.lv,
+          source: controller.sourceKind,
+          first_page_ms: firstPageMs,
+          pages: controller.totalPages
+        });
+      }
     } catch (err) {
       statusEl.hidden = false;
       const reason =

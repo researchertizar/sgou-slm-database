@@ -168,10 +168,13 @@
       </div>
     </section>
 
-    <!-- 7 Cohesive Domain Perspectives -->
+    <!-- 8 Cohesive Domain Perspectives -->
     <nav class="perspective-tabs" role="tablist" aria-label="Dashboard sections">
       <button type="button" class="p-tab active" data-tab="tabPulse" role="tab" aria-selected="true">
         Overview &amp; Geo
+      </button>
+      <button type="button" class="p-tab" data-tab="tabUsers" role="tab" aria-selected="false">
+        Users &amp; Flows <span class="tab-count" id="tabUsersCount">0</span>
       </button>
       <button type="button" class="p-tab" data-tab="tabSearches" role="tab" aria-selected="false">
         Demand &amp; Courses <span class="tab-count" id="tabZeroCount">0</span>
@@ -211,7 +214,7 @@
           <div class="panel-header">
             <div>
               <h2 class="panel-title">24-Hour Study Window</h2>
-              <p class="panel-sub">Hourly distribution today (8 PM–11 PM highlighted)</p>
+              <p class="panel-sub">Hourly distribution today (IST · 8 PM–11 PM highlighted)</p>
             </div>
             <span class="badge badge-brass">Hourly</span>
           </div>
@@ -322,7 +325,7 @@
                   <th>Learners</th>
                   <th>Read Hours</th>
                   <th>Downloads</th>
-                  <th>Est. Monthly Value</th>
+                  <th>Save Rate</th>
                 </tr>
               </thead>
               <tbody id="programmeSponsorshipTableBody">
@@ -341,6 +344,48 @@
             <span class="badge badge-info">Tier Split</span>
           </div>
           <div id="degreeMarketShareContainer"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2b. Per-User Tracking, Flows & Issue Timeline -->
+    <div class="perspective-panel" id="tabUsers">
+      <div id="usersSummaryContainer" class="kpi-grid cols-4"></div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">Tracked Student Devices &amp; Issue Health</h2>
+            <p class="panel-sub">Inspect per-user flows, lag spikes, errors, and dwell history · click any user row for full timeline</p>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+            <div class="segmented" role="group" aria-label="User health filter">
+              <button type="button" class="ds-btn active" data-user-filter="all">All</button>
+              <button type="button" class="ds-btn" data-user-filter="errored">Errored</button>
+              <button type="button" class="ds-btn" data-user-filter="laggy">Slow / Lag</button>
+              <button type="button" class="ds-btn" data-user-filter="returning">Returning</button>
+            </div>
+            <input type="text" id="userSearchInput" class="auth-input" placeholder="Search UID, city, device…">
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>User ID</th>
+                <th>Location / Device</th>
+                <th>Sessions</th>
+                <th>Reads / Saves</th>
+                <th>Study Dwell</th>
+                <th>Errors / Lags</th>
+                <th>Health</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="usersTableBody">
+              <tr><td colspan="8" class="panel-sub">Loading tracked users…</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </div>
@@ -613,7 +658,12 @@
               <option value="ui_click">ui_click</option>
               <option value="rage_click">rage_click</option>
               <option value="dead_click">dead_click</option>
-              <option value="js_error">js_error / reader_error</option>
+              <option value="ui_lag">ui_lag</option>
+              <option value="pdf_slow_load">pdf_slow_load</option>
+              <option value="js_error">js_error / errors</option>
+              <option value="asset_error">asset_error</option>
+              <option value="api_error">api_error</option>
+              <option value="not_found_hit">not_found_hit</option>
               <option value="web_vital">web_vital</option>
             </select>
             <input type="text" id="eventsFilterInput" class="auth-input" placeholder="Search path, selector, payload…">

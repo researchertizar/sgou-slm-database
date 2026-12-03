@@ -48,6 +48,10 @@ function getOrCreateUid(): { uid: string; isReturning: number; visitCount: numbe
 
 const sid = `s_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
 const identity = getOrCreateUid();
+
+export function getTelemetryUserId(): string {
+  return identity.uid;
+}
 const eventQueue: TelemetryEventRecord[] = [];
 const recentErrors: DiagnosticErrorEntry[] = [];
 let flushTimer: number | undefined;
@@ -182,6 +186,8 @@ const URGENT_EVENTS = new Set([
   'reader_error',
   'js_error',
   'promise_rejection',
+  'asset_error',
+  'api_error',
   'feedback_submit',
   'doc_report',
   'partner_inquiry',
@@ -323,8 +329,23 @@ export function initAnalyticsCollectors(
     { capture: true, passive: true }
   );
 
-  // Global stability & crash sensors
+  // Global stability, resource & crash sensors
   window.addEventListener('error', (ev) => {
+    const targetEl = ev.target;
+    if (targetEl && targetEl !== window && targetEl instanceof HTMLElement) {
+      const tag = targetEl.tagName.toLowerCase();
+      if (tag === 'script' || tag === 'img' || tag === 'link') {
+        const src = (targetEl as HTMLScriptElement).src || (targetEl as HTMLLinkElement).href || '';
+        const msg = `Failed to load <${tag}> ${src}`.trim();
+        pushDiagnosticError('asset_error', msg, src);
+        trackEvent('asset_error', {
+          tag,
+          src: src.slice(0, 180),
+          route: contextProvider().route
+        });
+      }
+      return;
+    }
     const msg = ev.message || 'Script error';
     pushDiagnosticError('js_error', msg, ev.filename ? `${ev.filename}:${ev.lineno}` : undefined);
     trackEvent('js_error', {
@@ -332,7 +353,7 @@ export function initAnalyticsCollectors(
       source: ev.filename ? `${ev.filename}:${ev.lineno}:${ev.colno}` : '',
       route: contextProvider().route
     });
-  });
+  }, true);
 
   window.addEventListener('unhandledrejection', (ev) => {
     const reason = ev.reason instanceof Error ? ev.reason.message : String(ev.reason || 'Unhandled rejection');
@@ -343,9 +364,30 @@ export function initAnalyticsCollectors(
     });
   });
 
-  // Web Vitals (LCP, FCP, CLS)
+  // Web Vitals (LCP, FCP, CLS) & UI Main-Thread Lag (Long Tasks >= 120ms)
   if ('PerformanceObserver' in window) {
     try {
+      let lastLagReport = 0;
+      let lagReports = 0;
+      try {
+        const lagObs = new PerformanceObserver((list) => {
+          const now = Date.now();
+          for (const entry of list.getEntries()) {
+            if (entry.duration >= 120 && lagReports < 10 && now - lastLagReport >= 5000) {
+              lastLagReport = now;
+              lagReports++;
+              trackEvent('ui_lag', {
+                duration_ms: Math.round(entry.duration),
+                route: contextProvider().route
+              });
+            }
+          }
+        });
+        lagObs.observe({ type: 'longtask', buffered: false });
+      } catch {
+        // longtask observer unsupported on some browsers (e.g., iOS Safari)
+      }
+
       let clsTotal = 0;
       const clsObs = new PerformanceObserver((list) => {
         for (const entry of list.getEntries() as Array<PerformanceEntry & { value?: number; hadRecentInput?: boolean }>) {

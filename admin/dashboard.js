@@ -12,6 +12,7 @@
     let activeTab = 'tabPulse';
     let activeFeedbackKind = 'all';
     let activeFeedbackStatus = 'all';
+    let activeUserFilter = 'all';
     let pollIntervalMs = 30000;
     let pollTimer = null;
 
@@ -23,6 +24,7 @@
     let lastFeedbackItems = [];
     let lastFeedbackSummary = {};
     let lastPerfErrors = [];
+    let lastUsersList = [];
     let lastLatencyMs = 0;
     let cacheHits = 0;
     let cacheTotal = 0;
@@ -280,6 +282,7 @@
       setElText('kpiDownloadsSummary', ov.total_downloads ?? 0);
 
       // Tab counts
+      setElText('tabUsersCount', ov.total_users ?? 0);
       setElText('tabZeroCount', ov.zero_searches_count ?? 0);
       setElText('tabRageCount', ov.rage_clicks_count ?? 0);
       const fbEl = document.getElementById('tabFeedbackCount');
@@ -339,6 +342,11 @@
       map.forEach(([id, item]) => {
         const el = document.getElementById(id);
         if (!el || !item) return;
+        if (item.comparable === false || item.delta_pct === null || item.delta_pct === undefined) {
+          el.textContent = (item.current || 0) > 0 ? 'Baseline: new' : 'No prior data';
+          el.className = 'kpi-delta';
+          return;
+        }
         const pct = Number(item.delta_pct) || 0;
         el.textContent = (pct >= 0 ? '+' : '') + pct + '% vs prior';
         el.className = 'kpi-delta ' + (pct >= 0 ? 'up' : 'down');
@@ -459,15 +467,18 @@
         { label: '1. App Landing Sessions', count: f.landing || 0, pct: 100, note: 'All unique entry sessions' },
         { label: '2. Syllabus Search Engaged', count: f.searched || 0, pct: f.pct_searched || 0, note: (f.step_1_to_2_drop || 0) + '% drop from landing' },
         { label: '3. Subject / Material Opened', count: f.inspected || 0, pct: f.pct_inspected || 0, note: (f.step_2_to_3_drop || 0) + '% step drop' },
-        { label: '4. PDF Read or Saved Offline', count: f.completed || 0, pct: f.pct_completed || 0, note: (f.overall_conversion || 0) + '% end-to-end conversion' }
+        { label: '4. Sequential Search-to-PDF Read / Save', count: f.completed || 0, pct: f.pct_completed || 0, note: (f.overall_conversion || 0) + '% sequential conversion' }
       ];
+      const directNote = (f.direct_discovery || 0) > 0
+        ? '<div class="panel-sub" style="margin-top:0.5rem; padding-top:0.45rem; border-top:1px dashed var(--border);">+' + f.direct_discovery + ' sessions reached PDFs via direct course/resume links (' + (f.any_path_conversion || 0) + '% any-path completion)</div>'
+        : '';
       wrap.innerHTML = steps.map(s =>
         '<div class="funnel-step">' +
           '<div class="bar-info"><strong>' + escapeHtml(s.label) + '</strong><span style="font-family:var(--font-mono);">' + s.count + ' (' + s.pct + '%)</span></div>' +
           '<div class="bar-track" style="margin-top:0.35rem;"><div class="bar-fill" style="width:' + Math.min(100, Math.max(s.count > 0 ? 4 : 0, s.pct)) + '%;"></div></div>' +
           '<div class="panel-sub" style="margin-top:0.25rem;">' + escapeHtml(s.note) + '</div>' +
         '</div>'
-      ).join('');
+      ).join('') + directNote;
     }
 
     function renderGeo(geoRows) {
@@ -550,10 +561,11 @@
       const rows = Array.isArray(leaderboard) ? leaderboard : [];
       const tiers = { FYUG: 0, UG: 0, PG: 0 };
       rows.forEach(r => {
+        const tierRaw = String(r.level_tier || '').toUpperCase().trim();
         const p = String(r.programme || '').toUpperCase();
         const cnt = Number(r.session_count) || 0;
-        if (/\b(FYUG|4YR|HONOURS)\b/.test(p) || p.includes('FYUG')) tiers.FYUG += cnt;
-        else if (/^(MA|M\.A|MSC|M\.SC|MCOM|M\.COM|MCA|MBA)/.test(p) || p.includes('PG')) tiers.PG += cnt;
+        if (tierRaw === 'FYUG' || /\b(FYUG|4YR|HONOURS)\b/.test(p) || p.includes('FYUG')) tiers.FYUG += cnt;
+        else if (tierRaw === 'PG' || /^(MA|M\.A|MSC|M\.SC|MCOM|M\.COM|MCA|MBA)/.test(p) || p.includes('PG')) tiers.PG += cnt;
         else tiers.UG += cnt;
       });
       const total = tiers.FYUG + tiers.UG + tiers.PG;
@@ -586,16 +598,16 @@
       }
       body.innerHTML = rows.map(r => {
         const sessions = Number(r.session_count) || 0;
-        const dwellHrs = (((Number(r.avg_dwell_sec) || 0) * sessions) / 3600).toFixed(1);
+        const dwellHrs = (r.total_read_hours != null ? Number(r.total_read_hours) : (((Number(r.avg_dwell_sec) || 0) * sessions) / 3600)).toFixed(2);
         const dl = Number(r.download_count) || 0;
-        const valInr = Math.round(sessions * 18 + dl * 25);
+        const saveRate = sessions > 0 ? Math.min(100, Math.round((dl / sessions) * 100)) : 0;
         return '<tr>' +
-          '<td><strong>' + escapeHtml(r.programme) + '</strong></td>' +
+          '<td><strong>' + escapeHtml(r.programme) + '</strong>' + (r.level_tier ? ' <span class="badge">' + escapeHtml(r.level_tier) + '</span>' : '') + '</td>' +
           '<td><code>' + escapeHtml(r.programme) + '</code></td>' +
           '<td>' + sessions + '</td>' +
           '<td>' + dwellHrs + ' h</td>' +
           '<td>' + dl + '</td>' +
-          '<td><strong>₹' + valInr.toLocaleString('en-IN') + '</strong></td>' +
+          '<td><strong>' + saveRate + '%</strong></td>' +
         '</tr>';
       }).join('');
     }
@@ -606,10 +618,10 @@
       if (metricsWrap) {
         const vitals = p.vitals || {};
         metricsWrap.innerHTML =
-          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">First-Page p50 / p95</span><span class="badge badge-info">PDF.js</span></div><div class="kpi-value">' + (p.first_page_p50_ms || 0) + ' / ' + (p.first_page_p95_ms || 0) + ' ms</div><div class="kpi-hint">' + (p.loads || 0) + ' document loads</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">First-Page p50 / p95</span><span class="badge badge-info">PDF.js</span></div><div class="kpi-value">' + (p.first_page_p50_ms || 0) + ' / ' + (p.first_page_p95_ms || 0) + ' ms</div><div class="kpi-hint">' + (p.loads || 0) + ' document loads · ' + (p.lag_events || 0) + ' lag alerts</div></div>' +
           '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Zoom / In-PDF Search</span><span class="badge badge-brass">Reader UX</span></div><div class="kpi-value">' + (p.zoom_events || 0) + ' / ' + (p.pdf_searches || 0) + '</div><div class="kpi-hint">Focused zoom &amp; Ctrl+F usage</div></div>' +
-          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Avg LCP / FCP</span><span class="badge badge-success">Web Vitals</span></div><div class="kpi-value">' + (vitals.lcp_ms || 0) + ' / ' + (vitals.fcp_ms || 0) + ' ms</div><div class="kpi-hint">Paint &amp; largest content timings</div></div>' +
-          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Avg Layout Shift (CLS)</span><span class="badge">Stability</span></div><div class="kpi-value">' + (vitals.cls ?? 0) + '</div><div class="kpi-hint">Target &lt; 0.10</div></div>';
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">LCP / FCP (p75)</span><span class="badge badge-success">Web Vitals</span></div><div class="kpi-value">' + (vitals.lcp_ms || 0) + ' / ' + (vitals.fcp_ms || 0) + ' ms</div><div class="kpi-hint">75th percentile paint &amp; content</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Layout Shift CLS (p75)</span><span class="badge">Stability</span></div><div class="kpi-value">' + (vitals.cls ?? 0) + '</div><div class="kpi-hint">Target &lt; 0.10</div></div>';
       }
 
       const srcWrap = document.getElementById('perfSourcesContainer');
@@ -661,18 +673,116 @@
       const fi = ov?.friction_index || {};
       const badge = document.getElementById('frictionScoreBadge');
       const wrap = document.getElementById('frictionSummaryContainer');
+      const healthScore = fi.health_score ?? fi.score ?? 100;
       if (badge) {
         const status = fi.status || 'LOW';
-        badge.textContent = 'Score: ' + (fi.score ?? 0) + ' (' + status + ')';
+        badge.textContent = 'UX Health: ' + healthScore + '/100 (' + status + ')';
         badge.className = 'badge ' + (status === 'ELEVATED' ? 'badge-danger' : (status === 'MODERATE' ? 'badge-warning' : 'badge-success'));
       }
       if (wrap) {
         wrap.innerHTML =
-          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Rage Clicks (×3)</span></div><div class="kpi-value" style="color:var(--danger);">' + (fi.rages || 0) + '</div><div class="kpi-hint">Repeated rapid frustration taps</div></div>' +
-          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Dead Clicks (×1.5)</span></div><div class="kpi-value" style="color:var(--warning);">' + (fi.deads || 0) + '</div><div class="kpi-hint">Clicks on inert non-buttons</div></div>' +
-          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">JS &amp; PDF Errors (×5)</span></div><div class="kpi-value" style="color:var(--info);">' + (fi.errors || 0) + '</div><div class="kpi-hint">Runtime exceptions &amp; load errors</div></div>' +
-          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Composite Score</span></div><div class="kpi-value">' + (fi.score ?? 0) + '</div><div class="kpi-hint">Weighted per session</div></div>';
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Rage Clicks (×3)</span></div><div class="kpi-value" style="color:var(--danger);">' + (fi.rages || 0) + '</div><div class="kpi-hint">Rapid frustration taps</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Dead / Lag (×1.5 / ×1)</span></div><div class="kpi-value" style="color:var(--warning);">' + (fi.deads || 0) + ' / ' + (fi.lags || 0) + '</div><div class="kpi-hint">Inert clicks &amp; UI lag spikes</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Runtime Errors (×5)</span></div><div class="kpi-value" style="color:var(--info);">' + (fi.errors || 0) + '</div><div class="kpi-hint">JS, PDF, Asset &amp; API errors</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">UX Health Score</span></div><div class="kpi-value">' + healthScore + '<span style="font-size:0.85rem;color:var(--ink-muted);">/100</span></div><div class="kpi-hint">Rate: ' + (fi.weighted_rate ?? 0) + ' / session</div></div>';
       }
+    }
+
+    async function openUserTimeline(uid) {
+      if (!uid) return;
+      openDrilldown('User Flow Timeline · ' + uid, 'Loading chronological steps & issue history…', '<p class="panel-sub">Querying events &amp; sessions…</p>');
+      try {
+        const data = await fetchApi('user_timeline', '&uid=' + encodeURIComponent(uid), { skipCache: true });
+        const user = data?.user || { user_id: uid };
+        const sessions = data?.sessions || [];
+        const timeline = data?.timeline || [];
+        const latestSess = sessions[0] || {};
+        const headerHtml =
+          '<div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.9rem;">' +
+            '<span class="badge badge-info">Sessions: ' + (user.total_sessions || sessions.length || 0) + '</span>' +
+            '<span class="badge">Reads: ' + (user.total_reads || 0) + '</span>' +
+            '<span class="badge">Saves: ' + (user.total_downloads || 0) + '</span>' +
+            (user.device_type ? '<span class="badge">' + escapeHtml(user.device_type) + (latestSess.ram_gb ? ' · ' + latestSess.ram_gb + 'GB' : '') + '</span>' : '') +
+            (latestSess.network_type ? '<span class="badge">' + escapeHtml(latestSess.network_type) + '</span>' : '') +
+          '</div>';
+        const stepsHtml = timeline.length
+          ? '<div class="user-timeline-list">' + timeline.map(ev => {
+              const t = String(ev.event_type || '');
+              const isErr = /error|rejection|not_found_hit/.test(t);
+              const isLag = /lag|slow|rage/.test(t);
+              const d = ev.details || {};
+              const summaryParts = [];
+              if (d.prog) summaryParts.push(d.prog);
+              if (d.code) summaryParts.push(d.code);
+              if (d.q) summaryParts.push('q="' + d.q + '"');
+              if (d.route) summaryParts.push('route=' + d.route + (d.dwell_ms ? ' (' + d.dwell_ms + 'ms)' : ''));
+              if (d.first_page_ms) summaryParts.push(d.first_page_ms + 'ms (' + (d.source || '') + ')');
+              if (d.duration_ms) summaryParts.push('lag=' + d.duration_ms + 'ms');
+              if (d.message) summaryParts.push(String(d.message).slice(0, 120));
+              if (d.selector) summaryParts.push(d.selector);
+              return '<div class="timeline-step ' + (isErr ? 'is-error' : (isLag ? 'is-lag' : '')) + '">' +
+                '<div class="timeline-step-head">' +
+                  '<span class="badge ' + (isErr ? 'badge-danger' : (isLag ? 'badge-warning' : 'badge-accent')) + '">' + escapeHtml(t) + '</span>' +
+                  '<span class="panel-sub">' + escapeHtml(formatEventTime(ev.created_at)) + ' · <code>' + escapeHtml(ev.page_url || '/') + '</code></span>' +
+                '</div>' +
+                (summaryParts.length ? '<div class="timeline-step-meta">' + escapeHtml(summaryParts.join(' · ')) + '</div>' : '') +
+              '</div>';
+            }).join('') + '</div>'
+          : '<p class="panel-sub">No recorded workflow events for this user ID yet.</p>';
+        if (drilldownTitle) drilldownTitle.textContent = 'User Flow · ' + uid;
+        if (drilldownSubtitle) drilldownSubtitle.textContent = ([user.city, user.region].filter(Boolean).join(', ') || 'Unknown location') + ' · Last seen ' + formatEventTime(user.last_seen);
+        if (drilldownBody) drilldownBody.innerHTML = headerHtml + stepsHtml;
+      } catch (err) {
+        if (drilldownBody) drilldownBody.innerHTML = '<p class="panel-sub" style="color:var(--danger);">Failed to load user timeline: ' + escapeHtml(err.message) + '</p>';
+      }
+    }
+
+    function renderUsersTab(usersData) {
+      const uObj = usersData?.users || {};
+      const sum = uObj.summary || {};
+      const list = Array.isArray(uObj.list) ? uObj.list : [];
+      lastUsersList = list;
+      setElText('tabUsersCount', sum.total_users ?? list.length ?? 0);
+
+      const sumWrap = document.getElementById('usersSummaryContainer');
+      if (sumWrap) {
+        const erroredCount = list.filter(u => (u.error_count || 0) > 0).length;
+        const laggyCount = list.filter(u => (u.lag_count || 0) > 0 || (u.rage_count || 0) > 0).length;
+        sumWrap.innerHTML =
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Tracked Users</span></div><div class="kpi-value">' + (sum.total_users || 0) + '</div><div class="kpi-hint">' + (sum.returning_users || 0) + ' returning · ' + (sum.new_users || 0) + ' new</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Reads / Offline Saves</span></div><div class="kpi-value">' + (sum.total_user_reads || 0) + ' / ' + (sum.total_user_downloads || 0) + '</div><div class="kpi-hint">Lifetime user library actions</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Users With Lags / Frictions</span></div><div class="kpi-value" style="color:var(--warning);">' + laggyCount + '</div><div class="kpi-hint">Long tasks, slow PDFs, or rage clicks</div></div>' +
+          '<div class="kpi-card"><div class="kpi-top"><span class="kpi-label">Users With Errors</span></div><div class="kpi-value" style="color:var(--danger);">' + erroredCount + '</div><div class="kpi-hint">JS, reader, asset, or API errors</div></div>';
+      }
+
+      const tbody = document.getElementById('usersTableBody');
+      if (!tbody) return;
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="8" class="panel-sub">No matching tracked users yet.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = list.map(u => {
+        const health = u.health_status || 'Healthy';
+        const healthCls = health === 'Errored' ? 'badge-danger' : (health === 'Slow / Lag' ? 'badge-warning' : 'badge-success');
+        const loc = [u.city, u.region].filter(Boolean).join(', ') || 'Unknown';
+        return '<tr data-uid="' + escapeHtml(u.user_id) + '">' +
+          '<td><code>' + escapeHtml(u.user_id) + '</code><br><small class="panel-sub">Last: ' + escapeHtml(formatEventTime(u.last_seen)) + '</small></td>' +
+          '<td>' + escapeHtml(loc) + '<br><small class="panel-sub">' + escapeHtml(u.device_type || 'unknown') + '</small></td>' +
+          '<td style="font-family:var(--font-mono);">' + (u.total_sessions || 1) + '</td>' +
+          '<td style="font-family:var(--font-mono);">' + (u.total_reads || 0) + ' / ' + (u.total_downloads || 0) + '</td>' +
+          '<td style="font-family:var(--font-mono);">' + escapeHtml(formatDuration(u.total_dwell_sec || 0)) + '</td>' +
+          '<td style="font-family:var(--font-mono);">' + (u.error_count || 0) + ' err / ' + ((u.lag_count || 0) + (u.rage_count || 0)) + ' lag</td>' +
+          '<td><span class="badge ' + healthCls + '">' + escapeHtml(health) + '</span></td>' +
+          '<td><button type="button" class="btn btn-sm btn-accent" data-inspect-uid="' + escapeHtml(u.user_id) + '">Inspect Flow</button></td>' +
+        '</tr>';
+      }).join('');
+
+      tbody.querySelectorAll('[data-uid]').forEach(row => {
+        row.addEventListener('click', () => {
+          openUserTimeline(row.getAttribute('data-uid'));
+        });
+      });
     }
 
     function renderRageClicks(rows) {
@@ -915,7 +1025,7 @@
         if (typeSel !== 'all') {
           const et = String(e.event_type || '').toLowerCase();
           if (typeSel === 'js_error') {
-            if (!['js_error', 'promise_rejection', 'reader_error'].includes(et)) return false;
+            if (!['js_error', 'promise_rejection', 'reader_error', 'asset_error', 'api_error'].includes(et)) return false;
           } else if (et !== typeSel) {
             return false;
           }
@@ -982,6 +1092,11 @@
           renderFunnel(fn);
           renderGeo(geo?.geo || []);
           renderHeatMatrix(hm?.heatmatrix || []);
+        } else if (tabId === 'tabUsers') {
+          const uq = (document.getElementById('userSearchInput')?.value || '').trim();
+          const uParams = '&filter=' + encodeURIComponent(activeUserFilter) + (uq ? '&q=' + encodeURIComponent(uq) : '');
+          const us = await fetchApi('users', uParams, { skipCache: true });
+          renderUsersTab(us);
         } else if (tabId === 'tabSearches') {
           const [zs, cl, lb] = await Promise.all([
             fetchApi('zero_searches', tf),
@@ -1199,6 +1314,21 @@
         renderFeedbackTab({ feedback: { summary: lastFeedbackSummary, items: lastFeedbackItems } });
         loadTabData('tabFeedback');
       });
+    });
+
+    document.querySelectorAll('[data-user-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-user-filter]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeUserFilter = btn.getAttribute('data-user-filter') || 'all';
+        loadTabData('tabUsers');
+      });
+    });
+
+    let userSearchTimer = null;
+    document.getElementById('userSearchInput')?.addEventListener('input', () => {
+      if (userSearchTimer) clearTimeout(userSearchTimer);
+      userSearchTimer = setTimeout(() => loadTabData('tabUsers'), 220);
     });
 
     document.getElementById('zeroSearchFilter')?.addEventListener('input', () => renderZeroSearches(lastZeroSearches));
