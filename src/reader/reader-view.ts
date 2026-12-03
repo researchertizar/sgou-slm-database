@@ -1,10 +1,11 @@
-import { escHtml } from '../data/client';
+import { escHtml, formatApa, isAiCompanionEnabled, isSafePdfUrl, normalizeBatch } from '../data/client';
 import type { AppStore } from '../state/store';
+import { pushDiagnosticError, trackEvent } from '../telemetry/analytics';
 import type { ComfortMode, Doc } from '../types/catalogue';
 import { openSheet, closeSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
-import { copyToClipboard, showSnack } from '../ui/shell';
-import { mountPdfDocument, type PdfController } from './pdf-engine';
+import { copyToClipboard } from '../ui/shell';
+import { mountPdfDocument, type PdfController, type PdfSearchMatch } from './pdf-engine';
 
 export interface ReaderLaunchParams {
   docs: Doc[];
@@ -21,13 +22,20 @@ export interface ReaderLaunchParams {
 const COMFORT_MODES: [ComfortMode, string, string][] = [
   ['normal', 'Normal', '#FFFFFF'],
   ['sepia', 'Sepia', '#F4E9CF'],
-  ['dark', 'Dark', '#181C1B'],
+  ['dark', 'Dark', '#181B19'],
   ['contrast', 'High contrast', '#FFFFFF']
 ];
 
 export interface ActiveReaderHandle {
   isFullscreen: () => boolean;
   exitFullscreen: () => void;
+  toggleFullscreen: () => void;
+  isFindOpen: () => boolean;
+  openFind: () => void;
+  closeFind: () => void;
+  isSelectionOpen: () => boolean;
+  clearSelection: () => void;
+  zoomBy: (delta: number) => void;
   close: (silent?: boolean) => void;
   stepPage: (delta: number) => void;
   getCurrentDoc: () => Doc;
@@ -41,50 +49,167 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   let fullscreen = false;
   let controller: PdfController | null = null;
   let selectedText = '';
+  let findOpen = false;
+  let findMatches: PdfSearchMatch[] = [];
+  let findIndex = -1;
+  let findAbort: AbortController | null = null;
+  let pageDwellStart = Date.now();
+  let pageDwellPage = currentPage;
+  const openerEl = document.activeElement instanceof HTMLElement ? document.activeElement : null;
 
   const root = document.createElement('div');
   root.id = 'sgReader';
   root.className = 'reader';
+  root.setAttribute('role', 'dialog');
+  root.setAttribute('aria-modal', 'true');
   root.dataset.comfort = store.getComfort();
   document.body.appendChild(root);
 
+  const flushPageDwell = () => {
+    const doc = docs[docIndex];
+    if (!doc || document.visibilityState === 'hidden') {
+      pageDwellStart = Date.now();
+      return;
+    }
+    const sec = Math.round((Date.now() - pageDwellStart) / 100) / 10;
+    pageDwellStart = Date.now();
+    if (sec >= 2 && sec <= 1800) {
+      trackEvent('reader_page_dwell', {
+        course_code: doc.code || doc.name,
+        spec: doc.spec,
+        page: pageDwellPage,
+        dwell_seconds: sec
+      });
+    }
+  };
+
+  const resetFindState = () => {
+    findAbort?.abort();
+    findAbort = null;
+    findMatches = [];
+    findIndex = -1;
+    controller?.clearHighlights();
+  };
+
+  const toggleFindBar = (open?: boolean) => {
+    findOpen = open ?? !findOpen;
+    const bar = root.querySelector('#rSearchBar') as HTMLElement | null;
+    const inp = root.querySelector('#rSearchInp') as HTMLInputElement | null;
+    if (!bar) return;
+    bar.hidden = !findOpen;
+    if (findOpen) {
+      inp?.focus();
+      inp?.select();
+    } else {
+      resetFindState();
+      const cnt = root.querySelector('#rSearchCnt');
+      if (cnt) cnt.textContent = '';
+    }
+  };
+
+  const openFileSwitcherSheet = () => {
+    const html = `
+      <div class="modal-head">
+        <div class="modal-head-l">
+          <div class="modal-ico">${icon('book', 's')}</div>
+          <div><h2>Switch Document</h2><p>${docs.length} files in ${escHtml(docs[docIndex]?.code || 'subject')}</p></div>
+        </div>
+        <button class="circle-btn" id="rSwClose" aria-label="Close">${icon('x', 's')}</button>
+      </div>
+      <div role="radiogroup" aria-label="Subject documents">
+        ${docs
+          .map((d, i) => {
+            const label = d.kind === 'book' ? 'SLM Textbook' : `Question paper \u00b7 ${normalizeBatch(d.sub || d.session || `Paper ${i}`)}`;
+            const active = i === docIndex;
+            return `<button class="rope tap" role="radio" aria-checked="${active}" data-sw-idx="${i}">
+              <span class="doc-tag ${d.kind === 'book' ? 'slm' : 'pyq'}">${d.kind === 'book' ? 'SLM' : 'PYQ'}</span>
+              <span style="flex:1;min-width:0;text-align:left"><b style="display:block;font-size:13.5px">${escHtml(label)}</b>${d.session ? `<small class="sub">${escHtml(d.session)}</small>` : ''}</span>
+              <span class="rad"></span>
+            </button>`;
+          })
+          .join('')}
+      </div>
+      <div class="modal-foot">
+        <button class="btn out sm" id="rSwPrev"${docIndex <= 0 ? ' disabled' : ''}>Previous</button>
+        <button class="btn sm" id="rSwNext"${docIndex >= docs.length - 1 ? ' disabled' : ''}>Next File</button>
+      </div>`;
+
+    const sh = openSheet(html, false, 'Switch Document');
+    const selectIdx = (nextIdx: number) => {
+      if (nextIdx < 0 || nextIdx >= docs.length || nextIdx === docIndex) {
+        closeSheet();
+        return;
+      }
+      flushPageDwell();
+      selectedText = '';
+      resetFindState();
+      findOpen = false;
+      docIndex = nextIdx;
+      const targetDoc = docs[docIndex]!;
+      currentPage = store.getDocPage(targetDoc.spec);
+      trackEvent('reader_doc_switch', { spec: targetDoc.spec, index: docIndex, count: docs.length });
+      closeSheet();
+      renderChrome();
+    };
+
+    sh.querySelector('#rSwClose')?.addEventListener('click', () => closeSheet());
+    sh.querySelector('#rSwPrev')?.addEventListener('click', () => selectIdx(docIndex - 1));
+    sh.querySelector('#rSwNext')?.addEventListener('click', () => selectIdx(docIndex + 1));
+    sh.querySelectorAll('[data-sw-idx]').forEach((btn) => {
+      btn.addEventListener('click', () => selectIdx(Number((btn as HTMLElement).dataset.swIdx)));
+    });
+  };
+
   const renderChrome = () => {
     const doc = docs[docIndex]!;
+    const aiEnabled = isAiCompanionEnabled();
     const kindLabel = doc.kind === 'book' ? 'Textbook' : 'Question paper';
     const sub = `${kindLabel}${doc.session ? ` \u00b7 ${doc.session}` : ''}`;
+    root.setAttribute('aria-label', `${doc.name} PDF Reader`);
 
     root.innerHTML = `
       <div class="rtop" id="rTop">
         <button class="ib" id="rClose" aria-label="Close reader">${icon('x')}</button>
         <div class="ttl"><b>${escHtml(doc.name)}</b><span>${escHtml(sub)}</span></div>
+        ${docs.length > 1 ? `<button class="rdoc-switch tap" id="rDocSwitch" aria-label="Switch file (${docIndex + 1} of ${docs.length})">File ${docIndex + 1}/${docs.length} \u25be</button>` : ''}
         <button class="pgchip tap" id="rPageChip" aria-label="Jump to page">1 / 1</button>
+        <button class="ib" id="rSearchToggle" aria-label="Search words in PDF" title="Find in PDF (Ctrl+F)">${icon('search')}</button>
         <button class="ib" id="rFull" aria-label="Full screen">${icon('full')}</button>
         <button class="ib" id="rMore" aria-label="More actions">${icon('dots')}</button>
       </div>
       <div class="rprog" id="rProgWrap"><i id="rProg"></i></div>
+      <div class="rsearchbar" id="rSearchBar" hidden>
+        <input id="rSearchInp" class="rsearch-inp" type="search" placeholder="Find word in PDF\u2026" aria-label="Find word in PDF" autocomplete="off">
+        <span class="rsearch-cnt" id="rSearchCnt"></span>
+        <button class="circle-btn sm" id="rSearchPrev" aria-label="Previous match">${icon('back', 's')}</button>
+        <button class="circle-btn sm" id="rSearchNext" aria-label="Next match">${icon('chev', 's')}</button>
+        <button class="circle-btn sm" id="rSearchClose" aria-label="Close search">${icon('x', 's')}</button>
+      </div>
       <div class="rbody">
         <div class="rscroll" id="rScroll">
           ${doc.bad ? `<div class="rwarn" style="max-width:640px;margin:0 auto 12px"><div class="warn-box">${icon('warn')}<span><b>Wrong file on the university site.</b> ${escHtml(doc.bad)} <button class="txt" style="min-height:24px;padding:0 6px;color:inherit;text-decoration:underline" id="rWarnReport">Report</button></span></div></div>` : ''}
           <div id="rStatus" class="sub" style="text-align:center;color:var(--sg-reader-ink);padding:20px 0">Loading PDF\u2026</div>
           <div class="pages" id="rPages"></div>
         </div>
-        <aside class="rai-dock" id="rAiDock" hidden aria-label="Study companion"></aside>
+        ${aiEnabled ? '<aside class="rai-dock" id="rAiDock" hidden aria-label="Study companion"></aside>' : ''}
       </div>
       <div class="rtools" id="rTools">
-        <button class="ib" id="rPrevDoc" aria-label="Previous file"${docIndex === 0 ? ' disabled style="opacity:.3"' : ''}>${icon('back')}</button>
         <span class="grp2">
           <button class="ib" id="rZoomOut" aria-label="Zoom out">${icon('minus')}</button>
           <button class="zc tap" id="rZoomChip" aria-label="Toggle fit width">100%</button>
           <button class="ib" id="rZoomIn" aria-label="Zoom in">${icon('plus')}</button>
         </span>
-        <button class="ib" id="rComfort" aria-label="Reading colours">${icon('palette')}</button>
-        <button class="ai" id="rAiBtn" aria-label="Study Companion AI">${icon('spark')}<span class="ai-lbl">Ask AI</span></button>
+        <div style="display:flex;align-items:center;gap:6px">
+          <button class="ib" id="rComfort" aria-label="Reading colours">${icon('palette')}</button>
+          ${aiEnabled ? `<button class="ai" id="rAiBtn" aria-label="Study Companion AI">${icon('spark')}<span class="ai-lbl">Ask AI</span></button>` : ''}
+        </div>
       </div>
       <button class="exitfs" id="rExitFs" hidden>Exit full screen</button>
       <div class="selpill" id="rSelPill" hidden>
         <button data-sel="copy" aria-label="Copy text">${icon('copy', 's')}<span>Copy</span></button>
+        <button data-sel="quote" aria-label="Copy with citation">${icon('quote', 's')}<span>Quote</span></button>
         <button data-sel="web" aria-label="Search web">${icon('web', 's')}<span>Search</span></button>
-        <button data-sel="ai" aria-label="Explain with AI">${icon('spark', 's')}<span>Explain</span></button>
+        ${aiEnabled ? `<button data-sel="ai" aria-label="Explain with AI">${icon('spark', 's')}<span>Explain</span></button>` : ''}
       </div>`;
 
     wireChromeEvents(doc);
@@ -96,10 +221,13 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     const rTop = root.querySelector('#rTop') as HTMLElement;
     const rProg = root.querySelector('#rProgWrap') as HTMLElement;
     const rTools = root.querySelector('#rTools') as HTMLElement;
+    const rSearchBar = root.querySelector('#rSearchBar') as HTMLElement;
     const rExit = root.querySelector('#rExitFs') as HTMLElement;
     rTop.hidden = fullscreen;
     rProg.hidden = fullscreen;
     rTools.hidden = fullscreen;
+    if (fullscreen) rSearchBar.hidden = true;
+    else rSearchBar.hidden = !findOpen;
     rExit.hidden = !fullscreen;
   };
 
@@ -112,6 +240,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     const pageChip = root.querySelector('#rPageChip') as HTMLElement;
     const progBar = root.querySelector('#rProg') as HTMLElement;
     const zoomChip = root.querySelector('#rZoomChip') as HTMLElement;
+    const loadStart = performance.now();
 
     try {
       controller = await mountPdfDocument({
@@ -123,11 +252,16 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
           statusEl.textContent = msg;
         },
         onPageChange: (page, total) => {
+          if (page !== pageDwellPage) {
+            flushPageDwell();
+            pageDwellPage = page;
+          }
           currentPage = page;
           totalPages = total;
           pageChip.textContent = `${page} / ${total}`;
           progBar.style.width = `${(page / Math.max(1, total)) * 100}%`;
           const kindLabel = doc.kind === 'book' ? 'Textbook' : 'Question paper';
+          store.setDocPage(doc.spec, page);
           store.setContinueReading({
             spec: doc.spec,
             title: doc.name,
@@ -141,11 +275,21 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
         }
       });
       statusEl.hidden = true;
+      trackEvent('reader_load', {
+        spec: doc.spec,
+        source: controller.sourceKind,
+        first_page_ms: Math.round(performance.now() - loadStart),
+        pages: controller.totalPages
+      });
     } catch (err) {
       statusEl.hidden = false;
-      const reason = err instanceof Error && err.message && !/invalid pdf/i.test(err.message)
-        ? err.message
-        : 'Unable to stream PDF — check connection or retry.';
+      const reason =
+        err instanceof Error && err.message && !/invalid pdf/i.test(err.message)
+          ? err.message
+          : 'Unable to stream PDF \u2014 check connection or retry.';
+      pushDiagnosticError('reader_error', reason, doc.spec);
+      trackEvent('reader_error', { spec: doc.spec, message: reason.slice(0, 140) });
+      const safeExternal = isSafePdfUrl(doc.url);
       statusEl.innerHTML = `
         <div class="rerr-card">
           <div class="modal-ico err" style="margin:0 auto 10px">${icon('warn', 's')}</div>
@@ -154,7 +298,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
           <div class="rerr-acts">
             <button class="btn sm" id="rRetry">${icon('sync', 's')}Retry</button>
             <button class="circle-btn sm" id="rErrReport" aria-label="Report PDF issue" title="Report issue">${icon('flag', 's')}</button>
-            <a class="circle-btn sm" href="${escHtml(doc.url)}" target="_blank" rel="noopener" aria-label="Open original PDF URL" title="Open link">${icon('web', 's')}</a>
+            ${safeExternal ? `<a class="circle-btn sm" href="${escHtml(doc.url)}" target="_blank" rel="noopener" aria-label="Open original PDF URL" title="Open link">${icon('web', 's')}</a>` : ''}
           </div>
         </div>`;
       statusEl.querySelector('#rRetry')?.addEventListener('click', () => void loadActiveDoc(doc));
@@ -183,7 +327,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   const openComfortSheet = (keep = false) => {
     const cur = store.getComfort();
     const sh = openSheet(
-      `<h2>Page colour</h2><p class="sub">Easier on the eyes for long study sessions.</p><div role="radiogroup" style="margin-top:6px">${COMFORT_MODES.map(
+      `<h2>Page colour</h2><p class="sub">Easier on the eyes for long study sessions.</p><div role="radiogroup" aria-label="Page colour mode" style="margin-top:6px">${COMFORT_MODES.map(
         ([id, label, swatch]) =>
           `<button class="rope tap" role="radio" aria-checked="${cur === id}" data-cm="${id}"><span class="sw" style="background:${swatch}"></span><span style="flex:1">${label}</span><span class="rad"></span></button>`
       ).join('')}</div>`,
@@ -195,12 +339,14 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
         const mode = (btn as HTMLElement).dataset.cm as ComfortMode;
         store.setComfort(mode);
         root.dataset.comfort = mode;
+        trackEvent('reader_comfort_change', { mode });
         openComfortSheet(true);
       });
     });
   };
 
   const triggerAi = async (sel: string) => {
+    if (!isAiCompanionEnabled()) return;
     const doc = docs[docIndex]!;
     const dockEl = isDesktop() ? (root.querySelector('#rAiDock') as HTMLElement) : null;
     if (dockEl && !dockEl.hidden && !sel) {
@@ -209,6 +355,13 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     }
     const pageText = sel ? '' : (await controller?.getPageText(currentPage).catch(() => '')) || '';
     onOpenAi(doc, currentPage, sel, pageText, dockEl);
+  };
+
+  const clearSelection = () => {
+    selectedText = '';
+    window.getSelection()?.removeAllRanges();
+    const pill = root.querySelector('#rSelPill') as HTMLElement | null;
+    if (pill) pill.hidden = true;
   };
 
   const onSelectionChange = () => {
@@ -221,22 +374,52 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     if (text && el?.closest('.textLayer')) {
       selectedText = text;
       pill.hidden = false;
-    } else if (!pill.matches(':hover')) {
+    } else if (!text) {
+      selectedText = '';
       pill.hidden = true;
     }
   };
   document.addEventListener('selectionchange', onSelectionChange);
 
+  const onTrapFocus = (e: KeyboardEvent) => {
+    if (e.key !== 'Tab' || document.getElementById('sgDialog')) return;
+    const focusables = Array.from(
+      root.querySelectorAll<HTMLElement>('button:not([disabled]):not([hidden]), input:not([hidden]), a[href]')
+    ).filter((el) => el.offsetParent !== null);
+    if (!focusables.length) return;
+    const first = focusables[0]!;
+    const last = focusables[focusables.length - 1]!;
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  };
+  root.addEventListener('keydown', onTrapFocus);
+
   const wireChromeEvents = (doc: Doc) => {
     root.querySelector('#rClose')?.addEventListener('click', () => close(false));
+    root.querySelector('#rDocSwitch')?.addEventListener('click', openFileSwitcherSheet);
     root.querySelector('#rFull')?.addEventListener('click', () => toggleFullscreen());
     root.querySelector('#rExitFs')?.addEventListener('click', () => toggleFullscreen(false));
     root.querySelector('#rMore')?.addEventListener('click', () => onMoreActions(doc));
     root.querySelector('#rWarnReport')?.addEventListener('click', () => onReportDoc(doc));
     root.querySelector('#rPageChip')?.addEventListener('click', openJumpSheet);
     root.querySelector('#rComfort')?.addEventListener('click', () => openComfortSheet(false));
-    root.querySelector('#rZoomIn')?.addEventListener('click', () => controller?.setScale(controller.getScale() + 0.25));
-    root.querySelector('#rZoomOut')?.addEventListener('click', () => controller?.setScale(controller.getScale() - 0.25));
+    root.querySelector('#rZoomIn')?.addEventListener('click', () => {
+      if (!controller) return;
+      const next = controller.getScale() + 0.25;
+      controller.setScale(next);
+      trackEvent('reader_zoom', { method: 'button', scale: Math.round(next * 100) });
+    });
+    root.querySelector('#rZoomOut')?.addEventListener('click', () => {
+      if (!controller) return;
+      const next = controller.getScale() - 0.25;
+      controller.setScale(next);
+      trackEvent('reader_zoom', { method: 'button', scale: Math.round(next * 100) });
+    });
     root.querySelector('#rZoomChip')?.addEventListener('click', () => {
       if (!controller) return;
       const fw = controller.getFitWidthScale();
@@ -244,26 +427,88 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
       const next = Math.abs(controller.getScale() - fw) < 0.08 ? fh : fw;
       controller.setScale(next);
     });
-    root.querySelector('#rPages')?.addEventListener('dblclick', () => {
+    root.querySelector('#rPages')?.addEventListener('dblclick', (e) => {
       if (!controller) return;
+      const ev = e as MouseEvent;
       const fw = controller.getFitWidthScale();
       const next = controller.getScale() > fw + 0.12 ? fw : Math.min(3.5, fw * 1.65);
-      controller.setScale(next);
+      controller.setScale(next, ev.clientX, ev.clientY);
     });
-    root.querySelector('#rPrevDoc')?.addEventListener('click', () => {
-      if (docIndex > 0) {
-        docIndex--;
-        currentPage = 1;
-        renderChrome();
+
+    // In-PDF Word Search wiring
+    const searchInp = root.querySelector('#rSearchInp') as HTMLInputElement | null;
+    const searchCnt = root.querySelector('#rSearchCnt') as HTMLElement | null;
+    let searchDebounce: number | undefined;
+
+    const stepMatch = (delta: number) => {
+      if (!findMatches.length || !searchInp) return;
+      findIndex = (findIndex + delta + findMatches.length) % findMatches.length;
+      if (searchCnt) searchCnt.textContent = `${findIndex + 1} / ${findMatches.length}`;
+      void controller?.focusMatch(searchInp.value, findMatches[findIndex] ?? null);
+    };
+
+    const runSearch = () => {
+      if (!controller || !searchInp || !searchCnt) return;
+      const q = searchInp.value.trim();
+      findAbort?.abort();
+      if (!q) {
+        resetFindState();
+        searchCnt.textContent = '';
+        return;
+      }
+      findAbort = new AbortController();
+      searchCnt.textContent = '\u2026';
+      void controller.searchInDocument(q, findAbort.signal, (matches, done) => {
+        findMatches = matches;
+        if (!matches.length) {
+          findIndex = -1;
+          searchCnt.textContent = done ? '0 / 0' : '\u2026';
+          return;
+        }
+        if (findIndex === -1) {
+          findIndex = 0;
+          void controller?.focusMatch(q, matches[0] ?? null);
+        }
+        searchCnt.textContent = `${findIndex + 1} / ${matches.length}${done ? '' : '+'}`;
+        if (done) trackEvent('reader_pdf_search', { spec: doc.spec, matches: matches.length });
+      });
+    };
+
+    root.querySelector('#rSearchToggle')?.addEventListener('click', () => toggleFindBar());
+    root.querySelector('#rSearchClose')?.addEventListener('click', () => toggleFindBar(false));
+    root.querySelector('#rSearchPrev')?.addEventListener('click', () => stepMatch(-1));
+    root.querySelector('#rSearchNext')?.addEventListener('click', () => stepMatch(1));
+    searchInp?.addEventListener('input', () => {
+      findIndex = -1;
+      window.clearTimeout(searchDebounce);
+      searchDebounce = window.setTimeout(runSearch, 180);
+    });
+    searchInp?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        if (findMatches.length) stepMatch(e.shiftKey ? -1 : 1);
+        else runSearch();
       }
     });
+
     root.querySelector('#rAiBtn')?.addEventListener('click', () => void triggerAi(''));
     root.querySelectorAll('[data-sel]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const action = (btn as HTMLElement).dataset.sel;
-        if (action === 'copy') void copyToClipboard(selectedText, 'Copied');
-        else if (action === 'web') window.open(`https://www.google.com/search?q=${encodeURIComponent(selectedText)}`, '_blank', 'noopener');
-        else if (action === 'ai') void triggerAi(selectedText);
+        const text = selectedText;
+        if (!text) return;
+        trackEvent('reader_selection_action', { action, spec: doc.spec });
+        if (action === 'copy') {
+          void copyToClipboard(text, 'Copied');
+        } else if (action === 'quote') {
+          const quote = `\u201c${text}\u201d\n\u2014 ${formatApa(doc)} (p. ${currentPage})`;
+          void copyToClipboard(quote, 'Quote & citation copied');
+        } else if (action === 'web') {
+          window.open(`https://www.google.com/search?q=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        } else if (action === 'ai') {
+          void triggerAi(text);
+        }
+        clearSelection();
       });
     });
 
@@ -271,10 +516,14 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   };
 
   const close = (silent = false) => {
+    flushPageDwell();
+    findAbort?.abort();
     document.removeEventListener('selectionchange', onSelectionChange);
+    root.removeEventListener('keydown', onTrapFocus);
     controller?.destroy();
     closeSheet(true);
     root.remove();
+    if (openerEl && document.body.contains(openerEl)) openerEl.focus({ preventScroll: true });
     onClose(silent);
   };
 
@@ -283,6 +532,16 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   return {
     isFullscreen: () => fullscreen,
     exitFullscreen: () => toggleFullscreen(false),
+    toggleFullscreen: () => toggleFullscreen(),
+    isFindOpen: () => findOpen,
+    openFind: () => toggleFindBar(true),
+    closeFind: () => toggleFindBar(false),
+    isSelectionOpen: () => Boolean(selectedText),
+    clearSelection,
+    zoomBy: (delta: number) => {
+      if (!controller) return;
+      controller.setScale(controller.getScale() + delta);
+    },
     close,
     stepPage: (delta: number) => controller?.gotoPage(currentPage + delta),
     getCurrentDoc: () => docs[docIndex]!

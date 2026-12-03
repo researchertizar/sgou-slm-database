@@ -21,26 +21,11 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS_DIR = r"C:\Windows\Fonts"
 
 ANY_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B6E58"/>
-      <stop offset="100%" stop-color="#074C3D"/>
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="100%" stop-color="#6EE7B7"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Forest Emerald Squircle Background -->
-  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
-  <rect x="2" y="2" width="508" height="508" rx="114" fill="none" stroke="rgba(255, 255, 255, 0.14)" stroke-width="4"/>
-
-  <!-- Academic Serif Monogram: SG -->
-  <text x="256" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="214" font-weight="bold" letter-spacing="-6" fill="#F6F8F5" text-anchor="middle" dominant-baseline="central">SG</text>
-
-  <!-- Clean Mint Emerald Accent Bar -->
-  <rect x="96" y="368" width="320" height="22" rx="11" fill="url(#accentGrad)"/>
+  <rect width="512" height="512" rx="112" fill="#0F3A31"/>
+  <rect x="6" y="6" width="500" height="500" rx="106" fill="none" stroke="rgba(250, 247, 240, 0.16)" stroke-width="6"/>
+  <rect x="58" y="88" width="32" height="336" rx="16" fill="#D9A441"/>
+  <text x="272" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="210" font-weight="bold" letter-spacing="-6" fill="#FAF7F0" text-anchor="middle" dominant-baseline="central">SG</text>
+  <rect x="148" y="384" width="248" height="24" rx="12" fill="#D9A441"/>
 </svg>"""
 
 
@@ -94,29 +79,29 @@ def get_font(name, size):
 
 def create_base_icon(size=512, maskable=False, rounded=True):
     """
-    Creates the Forest Emerald SG icon mark matching SGOU Scholar v2.
+    Creates the Malabar Archival Deep Spruce + Brass Bookplate SG icon mark.
     When maskable=True, fills the entire square canvas and scales the emblem into the 72% safe-zone.
     """
     im = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     draw = ImageDraw.Draw(im)
 
-    # Diagonal gradient fill from #0B6E58 to #074C3D
+    # Deep Archival Spruce gradient (#124238 -> #0B2D26)
     y, x = np.mgrid[:size, :size]
     t = (x + y) / (2.0 * max(1, size - 1))
-    r = (11 + t * (7 - 11)).astype(np.uint8)
-    g = (110 + t * (76 - 110)).astype(np.uint8)
-    b = (88 + t * (61 - 88)).astype(np.uint8)
+    r = (18 + t * (11 - 18)).astype(np.uint8)
+    g = (66 + t * (45 - 66)).astype(np.uint8)
+    b = (56 + t * (38 - 56)).astype(np.uint8)
     grad = Image.fromarray(np.dstack([r, g, b, np.full((size, size), 255, dtype=np.uint8)]), "RGBA")
 
     if rounded and not maskable:
         mask = Image.new("L", (size, size), 0)
-        ImageDraw.Draw(mask).rounded_rectangle([0, 0, size - 1, size - 1], radius=int(size * 0.226), fill=255)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, size - 1, size - 1], radius=int(size * 0.22), fill=255)
         im.paste(grad, (0, 0), mask=mask)
         draw = ImageDraw.Draw(im)
         draw.rounded_rectangle(
             [1, 1, size - 2, size - 2],
-            radius=int(size * 0.222),
-            outline=(255, 255, 255, 36),
+            radius=int(size * 0.216),
+            outline=(250, 247, 240, 42),
             width=max(2, int(size * 0.008)),
         )
     else:
@@ -124,28 +109,68 @@ def create_base_icon(size=512, maskable=False, rounded=True):
         draw = ImageDraw.Draw(im)
 
     scale = 0.72 if maskable else 1.0
-    font_sg = get_font("georgiab.ttf", int(size * 0.42 * scale))
+    pad = (size - size * scale) / 2.0
+    brass = (217, 164, 65, 255)
+    ivory = (250, 247, 240, 255)
+
+    # Left vertical Malabar Brass book-spine accent
+    spine_w = max(4, int(size * 0.062 * scale))
+    spine_h = int(size * 0.66 * scale)
+    spine_x = int(pad + size * 0.115 * scale)
+    spine_y = int((size - spine_h) / 2)
+    draw.rounded_rectangle([spine_x, spine_y, spine_x + spine_w, spine_y + spine_h], radius=spine_w // 2, fill=brass)
+
+    font_sg = get_font("georgiab.ttf", int(size * 0.41 * scale))
     text = "SG"
     bbox = font_sg.getbbox(text)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    tx = (size - tw) // 2 - bbox[0]
-    ty = int(size * (0.5 - 0.19 * scale)) - bbox[1]
-    draw.text((tx, ty), text, font=font_sg, fill=(246, 248, 245, 255))
+    tx = int(size * 0.53) - tw // 2 - bbox[0]
+    ty = int(size * (0.49 - 0.19 * scale)) - bbox[1]
+    draw.text((tx, ty), text, font=font_sg, fill=ivory)
 
-    bar_w = int(size * 0.625 * scale)
-    bar_h = max(3, int(size * 0.043 * scale))
-    bar_x = (size - bar_w) // 2
-    bar_y = int(size * (0.5 + 0.22 * scale))
-    draw.rounded_rectangle([bar_x, bar_y, bar_x + bar_w, bar_y + bar_h], radius=bar_h // 2, fill=(78, 222, 168, 255))
+    bar_w = int(size * 0.49 * scale)
+    bar_h = max(3, int(size * 0.046 * scale))
+    bar_x = int(size * 0.53) - bar_w // 2
+    bar_y = int(size * (0.5 + 0.23 * scale))
+    draw.rounded_rectangle([bar_x, bar_y, bar_x + bar_w, bar_y + bar_h], radius=bar_h // 2, fill=brass)
 
     return im
 
 
+def create_shortcut_icon(glyph, accent_fill=(217, 164, 65, 255)):
+    """Generates crisp 96x96 monochrome-clear shortcut badge PNGs for manifest shortcuts."""
+    size = 96
+    im = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(im)
+    draw.rounded_rectangle([0, 0, 95, 95], radius=24, fill=(15, 58, 49, 255), outline=(250, 247, 240, 42), width=2)
+    ivory = (250, 247, 240, 255)
+    w = 5
+    if glyph == "search":
+        draw.ellipse([24, 24, 60, 60], outline=ivory, width=w)
+        draw.line([55, 55, 72, 72], fill=accent_fill, width=w + 1)
+    elif glyph == "books":
+        draw.rounded_rectangle([26, 22, 70, 74], radius=7, outline=ivory, width=w)
+        draw.line([36, 24, 36, 72], fill=accent_fill, width=5)
+        draw.line([44, 38, 62, 38], fill=ivory, width=4)
+        draw.line([44, 50, 60, 50], fill=ivory, width=4)
+    elif glyph == "papers":
+        draw.rounded_rectangle([26, 20, 66, 76], radius=6, outline=ivory, width=w)
+        draw.line([36, 38, 56, 38], fill=ivory, width=4)
+        draw.line([36, 50, 56, 50], fill=ivory, width=4)
+        draw.line([36, 62, 50, 62], fill=accent_fill, width=4)
+    else:
+        draw.line([48, 22, 48, 58], fill=ivory, width=w)
+        draw.line([34, 46, 48, 60], fill=ivory, width=w)
+        draw.line([62, 46, 48, 60], fill=ivory, width=w)
+        draw.line([26, 70, 70, 70], fill=accent_fill, width=w)
+    return im
+
+
 def generate_icons():
-    """Generates SVG and all standard PWA/touch/favicon formats into assets/icons/."""
+    """Generates SVG and all standard PWA/touch/favicon/shortcut formats into assets/icons/."""
     icons_dir = os.path.join(REPO_ROOT, "assets", "icons")
     os.makedirs(icons_dir, exist_ok=True)
-    print("Generating SGOU Scholar Emerald icons...")
+    print("Generating SGOU Scholar Archival Spruce & Brass icons...")
 
     with open(os.path.join(icons_dir, "icon.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(ANY_SVG)
@@ -163,7 +188,9 @@ def generate_icons():
     create_base_icon(180, maskable=False, rounded=False).save(
         os.path.join(icons_dir, "apple-touch-icon.png"), "PNG", optimize=True
     )
-    print("  -> icon.svg, icon-512.png, icon-maskable-512.png, icon-192.png, apple-touch-icon.png, favicons generated.")
+    for name in ("search", "books", "papers", "offline"):
+        create_shortcut_icon(name).save(os.path.join(icons_dir, f"shortcut-{name}.png"), "PNG", optimize=True)
+    print("  -> icon.svg, icon-512.png, icon-maskable-512.png, icon-192.png, apple-touch-icon.png, favicons & shortcut icons generated.")
 
 
 def capture_retina_viewport(target_url, raw_temp_path):

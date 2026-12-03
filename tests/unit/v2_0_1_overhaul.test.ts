@@ -1,0 +1,88 @@
+import { describe, it, expect, beforeEach } from 'vitest';
+import fs from 'node:fs';
+import path from 'node:path';
+import { brandMarkSvg } from '../../src/ui/icons';
+import { isAiCompanionEnabled, isSafePdfUrl } from '../../src/data/client';
+import { parseUrl, toPath } from '../../src/router/routes';
+import { createStore } from '../../src/state/store';
+
+const ROOT = path.resolve(__dirname, '../..');
+
+describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
+  it('uses strict 3-part SemVer v2.0.1 across manifests and runtime', () => {
+    const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+    const dataManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/manifest.json'), 'utf8'));
+    const mainTs = fs.readFileSync(path.join(ROOT, 'src/main.ts'), 'utf8');
+    expect(pkg.version).toBe('2.0.1');
+    expect(dataManifest.version).toBe('v2.0.1');
+    expect(mainTs).toContain("'v2.0.1'");
+  });
+
+  it('renders self-contained brandMarkSvg() without duplicate SVG defs or neon mint', () => {
+    const a = brandMarkSvg();
+    expect(a).not.toContain('<defs>');
+    expect(a).not.toContain('linearGradient');
+    expect(a).toContain('#0F3A31');
+    expect(a).toContain('#D9A441');
+  });
+
+  it('includes 4 PWA shortcuts with dedicated icons, cold splash, and developer credit', () => {
+    const webManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest.json'), 'utf8'));
+    expect(Array.isArray(webManifest.shortcuts)).toBe(true);
+    expect(webManifest.shortcuts).toHaveLength(4);
+    for (const sc of webManifest.shortcuts) {
+      expect(sc.icons?.[0]?.sizes).toBe('96x96');
+    }
+
+    const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+    expect(indexHtml).toContain('id="sgSplash"');
+    expect(indexHtml).toContain('by Ahayas');
+
+    expect(fs.existsSync(path.join(ROOT, '404.html'))).toBe(true);
+    expect(fs.existsSync(path.join(ROOT, '503.html'))).toBe(true);
+    expect(fs.existsSync(path.join(ROOT, 'offline.html'))).toBe(true);
+  });
+
+  it('pauses AI Study Companion in UI/config and validates PDF URLs', () => {
+    (globalThis as unknown as { SGOU_CONFIG?: { FEATURES?: { AI_COMPANION?: boolean } } }).SGOU_CONFIG = {
+      FEATURES: { AI_COMPANION: false }
+    };
+    expect(isAiCompanionEnabled()).toBe(false);
+
+    expect(isSafePdfUrl('https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/eng1.pdf')).toBe(true);
+    expect(isSafePdfUrl('javascript:alert(1)')).toBe(false);
+    expect(isSafePdfUrl('https://evil.example.com/payload.pdf')).toBe(false);
+  });
+
+  it('enforces external script CSP & Bearer auth in admin dashboard', () => {
+    const dashHtml = fs.readFileSync(path.join(ROOT, 'admin/dashboard.html'), 'utf8');
+    const dashJs = fs.readFileSync(path.join(ROOT, 'admin/dashboard.js'), 'utf8');
+    expect(dashHtml).toContain("script-src 'self'");
+    expect(dashHtml).not.toMatch(/script-src[^;]*'unsafe-inline'/);
+    expect(dashHtml).toContain('/admin/dashboard.js');
+    expect(dashHtml).toContain('id="tabFeedback"');
+    expect(dashHtml).toContain('id="tabPerf"');
+    expect(dashJs).toContain("'Authorization': 'Bearer ' + currentToken");
+    expect(dashJs).not.toContain("'&token='");
+  });
+
+  it('routes 404 fallback, #c0-1 anchor, reader page param, and per-doc progress map', () => {
+    expect(parseUrl(new URL('https://sgou.app/nonexistent/route/xyz'))).toEqual({
+      name: 'notFound',
+      path: '/nonexistent/route/xyz'
+    });
+    const legacySubj = parseUrl(new URL('https://sgou.app/#c0-1'));
+    expect(legacySubj).toEqual({ name: 'subject', key: '0-1' });
+    expect(toPath(legacySubj)).toBe('/course/0-1?k=0-1');
+
+    const rPath = toPath({ name: 'reader', spec: 'c|0-0|0', page: 7 });
+    expect(rPath).toContain('page=7');
+
+    localStorage.clear();
+    const store = createStore();
+    store.setDocPage('c|0-0|0', 14);
+    store.setDocPage('c|0-0|1', 3);
+    expect(store.getDocPage('c|0-0|0')).toBe(14);
+    expect(store.getDocPage('c|0-0|1')).toBe(3);
+  });
+});

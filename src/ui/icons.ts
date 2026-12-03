@@ -51,7 +51,8 @@ export const ICON_SPRITE = `
 `;
 
 export function brandMarkSvg(): string {
-  return `<svg viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="sgLogoBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0B6E58"/><stop offset="100%" stop-color="#074C3D"/></linearGradient></defs><rect width="36" height="36" fill="url(#sgLogoBg)"/><text x="18" y="18.5" text-anchor="middle" dominant-baseline="central" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#F6F8F5" letter-spacing="-0.5">SG</text><rect x="7" y="27.5" width="22" height="2.4" rx="1.2" fill="#5EEAD4"/></svg>`;
+  // Self-contained archival bookplate mark (no duplicate SVG <defs> IDs across multiple headers)
+  return `<svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" fill="#0F3A31"/><rect x="0.75" y="0.75" width="34.5" height="34.5" rx="7.25" fill="none" stroke="rgba(250,247,240,0.16)" stroke-width="1.5"/><rect x="4" y="6" width="2.5" height="24" rx="1.25" fill="#D9A441"/><text x="19" y="18" text-anchor="middle" dominant-baseline="central" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#FAF7F0" letter-spacing="-0.5">SG</text><rect x="10.5" y="27.5" width="17" height="2" rx="1" fill="#D9A441"/></svg>`;
 }
 
 export function icon(name: IconName, extraClass = ''): string {

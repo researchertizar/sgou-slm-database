@@ -21,7 +21,7 @@
     { "source": "/view.html", "destination": "/" },
     { "source": "/reader.html", "destination": "/" },
     { "source": "/api/:path*", "destination": "https://sgou-pdf-proxy.researcher-tizar.workers.dev/api/:path*" },
-    { "source": "/((?!admin|dashboard|api|data|assets|pdfjs|sitemaps|.*\\.).*)", "destination": "/" }
+    { "source": "/((?!admin|dashboard|api|data|assets|pdfjs|sitemaps|offline|503|404|.*\\.).*)", "destination": "/" }
   ],
   "headers": [
     {
@@ -35,6 +35,24 @@
         { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    },
+    {
+      "source": "/404.html",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    },
+    {
+      "source": "/503.html",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/offline.html",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
       ]
     },
     {

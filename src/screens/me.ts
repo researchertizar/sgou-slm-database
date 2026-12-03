@@ -44,7 +44,7 @@ export function renderMe(
       <div class="card-grid">
         ${moreRow('grid', 'Pinned Programme', prog ? `${escHtml(prog.s)} \u00b7 Sem ${currentSemesterFor(index, store, prog.index)}${stars.length > 1 ? ` \u00b7 ${stars.length} starred` : ''}` : 'Choose programme', 'data-act="switch"')}
         ${moreRow('moon', 'Appearance', themeText, 'data-act="theme"')}
-        ${moreRow('kbd', 'Keyboard Shortcuts', 'Desktop navigation keys', 'data-act="keys"', '', 'desk-only')}
+        ${moreRow('kbd', 'Keyboard Shortcuts', 'Desktop navigation &amp; reader keys', 'data-act="keys"', '', 'desk-only')}
       </div>
 
       <div class="me-group-title">Offline &amp; App</div>
@@ -56,7 +56,7 @@ export function renderMe(
           updateAvailable
             ? 'App Update Ready <span class="badge ok" style="margin-left:6px">Update ready</span>'
             : 'Check for Updates',
-          updateAvailable ? `New version ready \u00b7 Build ${escHtml(version)}` : `Build ${escHtml(version)}`,
+          updateAvailable ? `New version ready \u00b7 Build ${escHtml(version)}` : `Version ${escHtml(version)}`,
           'data-act="upd"',
           updateAvailable ? 'background:var(--sg-ok-c);color:var(--sg-ok)' : ''
         )}
@@ -64,12 +64,12 @@ export function renderMe(
 
       <div class="me-group-title">Community</div>
       <div class="card-grid">
-        ${moreRow('heart', 'Support SGOU Scholar', 'Voluntary UPI contribution &amp; Study Pass', 'data-act="support"', 'background:var(--sg-heart-c);color:var(--sg-heart)')}
+        ${moreRow('heart', 'Support SGOU Scholar', 'Voluntary UPI contribution to support free hosting', 'data-act="support"', 'background:var(--sg-heart-c);color:var(--sg-heart)')}
         ${moreRow('org', 'Partner With Us', 'Colleges, tuitions &amp; institutional placements', 'data-act="partner"')}
-        ${moreRow('flag', 'Report a Problem', 'Flag broken, missing, or mismatched PDFs', 'data-act="helpr"', 'background:var(--sg-error-c);color:var(--sg-error)')}
+        ${moreRow('info', 'Feedback', 'Share ideas, UI bugs, or missing PDFs', 'data-act="helpr"', 'background:var(--sg-brass-c);color:var(--sg-brass-ink)')}
       </div>
 
-      <p class="sub" style="margin:20px 2px 0;font-size:12px">Independent student resource portal by Ahayas. Source PDFs originate from Sree Narayana Guru Open University.</p>
+      <p class="sub" style="margin:20px 2px 0;font-size:12px">Built by Ahayas \u00b7 Independent student resource portal (${escHtml(version)}). Source PDFs originate from Sree Narayana Guru Open University.</p>
     </div>
     <div class="pad-b"></div>`;
 }

@@ -1,5 +1,6 @@
 import { escHtml } from '../data/client';
 import type { AppStore } from '../state/store';
+import { trackEvent } from '../telemetry/analytics';
 import { closeSheet, openSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
 import { showSnack } from '../ui/shell';
@@ -74,9 +75,10 @@ export function openPartnerSheet(store: AppStore): void {
       showSnack('Enter institution name and phone number');
       return;
     }
-    store.setLeads([{ org: f.org, who: f.who || f.org, contact: f.contact, tier: f.cat, t: Date.now() }, ...store.getLeads()]);
+    store.setLeads([{ org: f.org, who: f.who || f.org, contact: f.contact, tier: f.cat, dist: f.dist, note: f.note, t: Date.now() }, ...store.getLeads()]);
+    trackEvent('partner_inquiry', { org: f.org, tier: f.cat, district: f.dist, channel: 'save' });
     closeSheet();
-    showSnack('Inquiry saved locally');
+    showSnack('Inquiry submitted & saved');
   });
 
   const wa = sh.querySelector('#pWaBtn') as HTMLAnchorElement | null;
@@ -87,7 +89,8 @@ export function openPartnerSheet(store: AppStore): void {
       showSnack('Enter institution name and phone number');
       return;
     }
-    store.setLeads([{ org: f.org, who: f.who || f.org, contact: f.contact, tier: f.cat, t: Date.now() }, ...store.getLeads()]);
+    store.setLeads([{ org: f.org, who: f.who || f.org, contact: f.contact, tier: f.cat, dist: f.dist, note: f.note, t: Date.now() }, ...store.getLeads()]);
+    trackEvent('partner_inquiry', { org: f.org, tier: f.cat, district: f.dist, channel: 'whatsapp' });
     wa.href = buildPartnerWhatsAppUrl(f.org, f.who || f.org, f.contact, f.cat, f.dist, f.note);
   });
 }

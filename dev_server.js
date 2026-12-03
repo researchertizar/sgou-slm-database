@@ -295,6 +295,40 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  // 1b. Feedback & Document Issue Route: /api/feedback (POST)
+  if (reqUrl.pathname === '/api/feedback' && req.method === 'POST') {
+    let rawBody = '';
+    req.on('data', chunk => {
+      rawBody += chunk;
+      if (rawBody.length > 32768) req.destroy();
+    });
+    req.on('end', () => {
+      try {
+        const b = JSON.parse(rawBody || '{}');
+        const kind = b.kind === 'doc_issue' ? 'doc_issue' : 'feedback';
+        const category = String(b.category || 'General').slice(0, 80);
+        const sentiment = b.sentiment ? String(b.sentiment).slice(0, 32) : null;
+        const message = String(b.message || category).slice(0, 2000);
+        const docSpec = b.doc_spec ? String(b.doc_spec).slice(0, 120) : null;
+        const docTitle = b.doc_title ? String(b.doc_title).slice(0, 160) : null;
+        const contact = b.contact ? String(b.contact).slice(0, 120) : null;
+        const diagnostics = b.diagnostics ? JSON.stringify(b.diagnostics).slice(0, 4000) : null;
+        const info = db.prepare(`
+          INSERT INTO feedback_ledger (
+            session_id, user_id, kind, category, sentiment, message,
+            doc_spec, doc_title, contact, diagnostics_json, status
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'new')
+        `).run(b.sid || null, b.uid || null, kind, category, sentiment, message, docSpec, docTitle, contact, diagnostics);
+        res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ ok: true, id: info.lastInsertRowid }));
+      } catch (err) {
+        res.writeHead(400, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ ok: false, error: err.message }));
+      }
+    });
+    return;
+  }
+
   // 2. Real Query Route: /api/analytics/query (GET or POST)
   if (reqUrl.pathname === '/api/analytics/query') {
     // Sliding-window general rate limiting: Max 60 queries per minute
@@ -388,9 +422,9 @@ const server = http.createServer((req, res) => {
         const evtCond = getTimeFilter(tf, 'created_at');
 
         const landing = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE ${sessCond}`).get().total || 0;
-        const searched = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type IN ('search', 'search_focused', 'search_hesitation', 'filter_change') OR selector LIKE '%search%' OR selector LIKE '%filter%')`).get().total || 0;
-        const inspected = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type = 'click' AND (selector LIKE '%card%' OR selector LIKE '%item%' OR details_json LIKE '%card%' OR details_json LIKE '%code%') OR event_type = 'view_item')`).get().total || 0;
-        const completed = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type IN ('document_download', 'reader_page_dwell', 'consumption_choice', 'file_download'))`).get().total || 0;
+        const searched = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type IN ('search', 'search_focused', 'search_hesitation', 'filter_change', 'zero_search') OR selector LIKE '%search%' OR selector LIKE '%sq%')`).get().total || 0;
+        const inspected = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type IN ('subject_open', 'view_item') OR ((event_type IN ('click', 'ui_click')) AND (selector LIKE '%subj%' OR selector LIKE '%course%' OR details_json LIKE '%course%')))`).get().total || 0;
+        const completed = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND event_type IN ('document_download', 'reader_open', 'reader_page_dwell', 'consumption_choice', 'file_download')`).get().total || 0;
 
         const pctSearched = landing > 0 ? Math.min(100, Math.round((searched / landing) * 100)) : 0;
         const pctInspected = searched > 0 ? Math.min(100, Math.round((inspected / searched) * 100)) : (landing > 0 ? Math.min(100, Math.round((inspected / landing) * 100)) : 0);
@@ -966,13 +1000,17 @@ const server = http.createServer((req, res) => {
         const clickEvents = db.prepare(`
           SELECT event_type, selector, text_snippet, details_json, created_at
           FROM telemetry_events
-          WHERE event_type IN ('click', 'dead_click')
+          WHERE event_type IN ('click', 'ui_click', 'dead_click')
           ORDER BY id DESC
           LIMIT 1000
         `).all();
 
         const elementMap = {};
-        const zoneMap = { header: 0, search: 0, filters: 0, course_card: 0, reader_toolbar: 0, reader_canvas: 0, support_modal: 0, footer: 0, content: 0 };
+        const zoneMap = {
+          header: 0, nav: 0, home_hero: 0, search: 0, browse: 0,
+          subject: 0, library: 0, reader_toolbar: 0, reader_canvas: 0,
+          reader_selpill: 0, support_modal: 0, feedback_modal: 0, sheet: 0, content: 0
+        };
         const deadClicks = [];
 
         clickEvents.forEach(evt => {
@@ -1011,18 +1049,24 @@ const server = http.createServer((req, res) => {
           }
         });
 
-        // Top clicked interactive elements
-        let topElements = Object.values(elementMap)
+        const allElements = Object.values(elementMap).map(el => ({
+          selector: el.selector,
+          text: el.text,
+          zone: el.zone,
+          clicks: el.clicks,
+          avg_x_pct: el.samples > 0 ? Math.round(el.x_sum / el.samples) : 50,
+          avg_y_pct: el.samples > 0 ? Math.round(el.y_sum / el.samples) : 50
+        }));
+        const topElements = allElements.slice().sort((a, b) => b.clicks - a.clicks).slice(0, 12);
+        const lowElements = allElements
+          .filter(el => el.clicks <= 2)
+          .slice(-6)
           .map(el => ({
-            selector: el.selector,
-            text: el.text,
-            zone: el.zone,
-            clicks: el.clicks,
-            avg_x_pct: el.samples > 0 ? Math.round(el.x_sum / el.samples) : 50,
-            avg_y_pct: el.samples > 0 ? Math.round(el.y_sum / el.samples) : 50
-          }))
-          .sort((a, b) => b.clicks - a.clicks)
-          .slice(0, 10);
+            element: el.selector,
+            label: el.text || el.selector,
+            reason: `Low engagement (${el.clicks} clicks in window)`,
+            recommendation: `Inspect placement inside ${el.zone}`
+          }));
 
         const zeroSearches = db.prepare(`
           SELECT query, category, hit_count, last_searched
@@ -1031,53 +1075,117 @@ const server = http.createServer((req, res) => {
           LIMIT 10
         `).all();
 
-        const ignoredElements = [
-          { element: 'button.filter-chip[data-sem="6"]', label: 'Semester 6 Filter', reason: 'Near 0% interaction on mobile catalog', recommendation: 'Collapse high-semester filters or load on demand' },
-          { element: 'footer .legal-links', label: 'Footer Disclaimer Link', reason: 'Sub-0.1% interaction rate', recommendation: 'Keep compact and minimal in single-line row' },
-          { element: 'button#resetSearchFilter', label: 'Reset Filter Button', reason: 'Students prefer tapping search input directly', recommendation: 'Show reset pill only when active filter is set' }
-        ];
-
         if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({
           ui_attention: {
             top_clicked_elements: topElements,
             zone_distribution: zoneMap,
-            dead_clicks: deadClicks.slice(0, 10),
-            ignored_elements: ignoredElements,
+            dead_clicks: deadClicks.slice(0, 12),
+            ignored_elements: lowElements,
             unmet_demand_gaps: zeroSearches
           }
         }));
       }
 
+      if (action === 'feedback') {
+        const kind = reqUrl.searchParams.get('kind') || 'all';
+        const items = kind === 'all'
+          ? db.prepare('SELECT id, kind, category, sentiment, message, doc_spec, doc_title, contact, diagnostics_json, status, created_at FROM feedback_ledger ORDER BY id DESC LIMIT 100').all()
+          : db.prepare('SELECT id, kind, category, sentiment, message, doc_spec, doc_title, contact, diagnostics_json, status, created_at FROM feedback_ledger WHERE kind = ? ORDER BY id DESC LIMIT 100').all(kind);
+        const summary = db.prepare(`
+          SELECT
+            COUNT(*) as total,
+            SUM(CASE WHEN status = 'new' THEN 1 ELSE 0 END) as unread_count,
+            SUM(CASE WHEN kind = 'feedback' THEN 1 ELSE 0 END) as app_feedback,
+            SUM(CASE WHEN kind = 'doc_issue' THEN 1 ELSE 0 END) as doc_issues
+          FROM feedback_ledger
+        `).get();
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ feedback: { summary, items } }));
+      }
+
+      if (action === 'feedback_status' && req.method === 'POST') {
+        let fbBody = '';
+        req.on('data', chunk => { fbBody += chunk; });
+        req.on('end', () => {
+          try {
+            const parsed = JSON.parse(fbBody || '{}');
+            const fbId = Number(parsed.id);
+            const nextStatus = ['new', 'reviewed', 'fixed'].includes(parsed.status) ? parsed.status : 'reviewed';
+            db.prepare('UPDATE feedback_ledger SET status = ? WHERE id = ?').run(nextStatus, fbId);
+            if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+            res.end(JSON.stringify({ ok: true, id: fbId, status: nextStatus }));
+          } catch (err) {
+            if (!res.headersSent) res.writeHead(400, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+            res.end(JSON.stringify({ error: err.message }));
+          }
+        });
+        return;
+      }
+
+      if (action === 'reader_perf') {
+        const loadEvts = db.prepare("SELECT details_json, created_at FROM telemetry_events WHERE event_type = 'reader_load' ORDER BY id DESC LIMIT 300").all();
+        const errEvts = db.prepare("SELECT id, event_type, page_url, details_json, created_at FROM telemetry_events WHERE event_type IN ('reader_error', 'js_error', 'promise_rejection') ORDER BY id DESC LIMIT 50").all();
+        const vitalEvts = db.prepare("SELECT details_json FROM telemetry_events WHERE event_type = 'web_vital' ORDER BY id DESC LIMIT 300").all();
+        const latencies = [];
+        const sources = { offline: 0, proxy: 0, direct: 0 };
+        loadEvts.forEach(r => {
+          try {
+            const d = JSON.parse(r.details_json || '{}');
+            if (typeof d.first_page_ms === 'number' && d.first_page_ms > 0) latencies.push(d.first_page_ms);
+            if (d.source && sources[d.source] !== undefined) sources[d.source]++;
+          } catch (_) {}
+        });
+        latencies.sort((a, b) => a - b);
+        const p50 = latencies.length ? latencies[Math.floor(latencies.length * 0.5)] : 0;
+        const p95 = latencies.length ? latencies[Math.min(latencies.length - 1, Math.floor(latencies.length * 0.95))] : 0;
+        const zoomCount = db.prepare("SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'reader_zoom'").get().c || 0;
+        const pdfSearchCount = db.prepare("SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'reader_pdf_search'").get().c || 0;
+        const vitals = { LCP: [], FCP: [], CLS: [] };
+        vitalEvts.forEach(v => {
+          try {
+            const d = JSON.parse(v.details_json || '{}');
+            if (d.metric && Array.isArray(vitals[d.metric]) && typeof d.value === 'number') vitals[d.metric].push(d.value);
+          } catch (_) {}
+        });
+        const avgOf = arr => arr.length ? Math.round((arr.reduce((s, x) => s + x, 0) / arr.length) * 100) / 100 : 0;
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({
+          reader_perf: {
+            loads: loadEvts.length,
+            first_page_p50_ms: p50,
+            first_page_p95_ms: p95,
+            sources,
+            zoom_events: zoomCount,
+            pdf_searches: pdfSearchCount,
+            vitals: { lcp_ms: avgOf(vitals.LCP), fcp_ms: avgOf(vitals.FCP), cls: avgOf(vitals.CLS) },
+            errors: errEvts.map(e => ({ ...e, details: (() => { try { return JSON.parse(e.details_json || '{}'); } catch (_) { return {}; } })() }))
+          }
+        }));
+      }
+
       if (action === 'ui_heuristics') {
+        const ovCounts = db.prepare(`
+          SELECT
+            (SELECT COUNT(*) FROM telemetry_events WHERE event_type = 'feedback_submit') as fb_count,
+            (SELECT COUNT(*) FROM telemetry_events WHERE event_type = 'reader_pdf_search') as search_in_pdf,
+            (SELECT COUNT(*) FROM telemetry_events WHERE event_type = 'document_download') as dl_count,
+            (SELECT COUNT(*) FROM telemetry_events WHERE event_type IN ('reader_error', 'js_error', 'promise_rejection')) as err_count
+        `).get() || {};
         const diagnostics = [
           {
-            target: 'Support Modal Context Triggering',
-            headline: 'Post-Download trigger yields 3.4x higher UPI conversion than Home page',
-            evidence: 'Post-download students have already extracted tangible value (syllabus PDF), making gratitude reciprocity significantly stronger than cold homepage visitors.',
-            recommendation: 'Maintain post-download support modal with 48h cooldown; prioritize download progress card trigger over homepage bounce triggers.',
-            impact: 'MAXIMUM CONVERSION'
+            target: 'PDF Reader Telemetry',
+            headline: `${ovCounts.search_in_pdf || 0} in-PDF word searches & ${ovCounts.dl_count || 0} offline saves recorded`,
+            evidence: 'Measured directly from v2.0.1 focused PDF engine & Downloads ledger.',
+            recommendation: 'Monitor first-page render latency in the Reader Perf & Errors tab.',
+            impact: 'READER PERFORMANCE'
           },
           {
-            target: 'Pricing Psychology & Amount Chips',
-            headline: '₹25 [POPULAR] anchor drives 58% of all contribution intent',
-            evidence: 'Anchoring between micro ₹15 and premium ₹50/₹100 makes ₹25 feel effortless and universally affordable for university students.',
-            recommendation: 'Keep ₹25 pre-selected as default; retain standard Chai (₹15), Server (₹25), Hero (₹50), Patron (₹100), and Custom chips.',
-            impact: 'REVENUE OPTIMIZATION'
-          },
-          {
-            target: 'Mobile 1-Tap UPI vs Desktop QR Code',
-            headline: '82% of mobile learners initiate payment via 1-Tap UPI intent rather than QR view',
-            evidence: 'Mobile students cannot scan a QR code shown on the same phone screen without screenshotting and opening gallery apps.',
-            recommendation: 'Retain primary 1-Tap UPI action on mobile, while keeping clean SVG QR code with corner controls on desktop viewports.',
-            impact: 'FRICTION REDUCTION'
-          },
-          {
-            target: 'Viewport Attention & Vertical Geometry',
-            headline: 'Zero-scroll compact modal (355px) eliminates drop-off caused by hidden payment controls',
-            evidence: 'Previous modal required vertical scrolling to reach UPI ID and Done button, resulting in premature backdrop dismissals.',
-            recommendation: 'Enforce strict 355px max-height geometry and preserve corner icon controls (download + info advice popover).',
-            impact: 'EXPERIENCE POLISH'
+            target: 'Student Feedback & Stability',
+            headline: `${ovCounts.fb_count || 0} feedback submissions and ${ovCounts.err_count || 0} captured errors`,
+            evidence: 'Every Feedback submission includes device diagnostics & error history.',
+            recommendation: 'Review new feedback rows regularly inside the Feedback Inbox tab.',
+            impact: 'PRODUCT QUALITY'
           }
         ];
 

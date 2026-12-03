@@ -1,22 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B6E58"/>
-      <stop offset="100%" stop-color="#074C3D"/>
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="100%" stop-color="#6EE7B7"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Forest Emerald Squircle Background -->
-  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
-  <rect x="2" y="2" width="508" height="508" rx="114" fill="none" stroke="rgba(255, 255, 255, 0.14)" stroke-width="4"/>
-
-  <!-- Academic Serif Monogram: SG -->
-  <text x="256" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="214" font-weight="bold" letter-spacing="-6" fill="#F6F8F5" text-anchor="middle" dominant-baseline="central">SG</text>
-
-  <!-- Clean Mint Emerald Accent Bar -->
-  <rect x="96" y="368" width="320" height="22" rx="11" fill="url(#accentGrad)"/>
+  <rect width="512" height="512" rx="112" fill="#0F3A31"/>
+  <rect x="6" y="6" width="500" height="500" rx="106" fill="none" stroke="rgba(250, 247, 240, 0.16)" stroke-width="6"/>
+  <rect x="58" y="88" width="32" height="336" rx="16" fill="#D9A441"/>
+  <text x="272" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="210" font-weight="bold" letter-spacing="-6" fill="#FAF7F0" text-anchor="middle" dominant-baseline="central">SG</text>
+  <rect x="148" y="384" width="248" height="24" rx="12" fill="#D9A441"/>
 </svg>

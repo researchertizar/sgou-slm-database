@@ -230,6 +230,11 @@ function isClientRateLimited(map, clientIp, maxPerMinute) {
 
   const now = Date.now();
   const windowStart = now - 60000;
+  if (map.size > 250) {
+    for (const [k, ts] of map.entries()) {
+      if (!ts.length || ts[ts.length - 1] < windowStart) map.delete(k);
+    }
+  }
 
   let timestamps = map.get(clientIp);
   if (!timestamps) {
@@ -466,6 +471,51 @@ export default {
     }
 
     // ========================================================================
+    // 2b. UNIFIED FEEDBACK & DOCUMENT ISSUE INGESTION: /api/feedback (POST)
+    // ========================================================================
+    if (pathname === '/api/feedback' && request.method === 'POST') {
+      if (isClientRateLimited(telemetryRateLimitMap, clientIp, 15)) {
+        return new Response(JSON.stringify({ ok: false, error: 'Too many submissions. Please wait a minute.' }), {
+          status: 429,
+          headers: { ...corsHeaders, 'Content-Type': 'application/json', 'Retry-After': '60' }
+        });
+      }
+      try {
+        const body = await request.json();
+        const kind = body.kind === 'doc_issue' ? 'doc_issue' : 'feedback';
+        const category = String(body.category || 'General').slice(0, 80);
+        const sentiment = body.sentiment ? String(body.sentiment).slice(0, 32) : null;
+        const message = String(body.message || category).slice(0, 2000);
+        const docSpec = body.doc_spec ? String(body.doc_spec).slice(0, 120) : null;
+        const docTitle = body.doc_title ? String(body.doc_title).slice(0, 160) : null;
+        const contact = body.contact ? String(body.contact).slice(0, 120) : null;
+        const diagnostics = body.diagnostics ? JSON.stringify(body.diagnostics).slice(0, 4000) : null;
+        const fSid = body.sid ? String(body.sid).slice(0, 80) : null;
+        const fUid = body.uid ? String(body.uid).slice(0, 80) : null;
+
+        let insertedId = Date.now();
+        if (env && env.DB) {
+          const info = await env.DB.prepare(`
+            INSERT INTO feedback_ledger (
+              session_id, user_id, kind, category, sentiment, message,
+              doc_spec, doc_title, contact, diagnostics_json, status
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'new')
+          `).bind(fSid, fUid, kind, category, sentiment, message, docSpec, docTitle, contact, diagnostics).run();
+          if (info?.meta?.last_row_id) insertedId = info.meta.last_row_id;
+        }
+        return new Response(JSON.stringify({ ok: true, id: insertedId }), {
+          status: 200,
+          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        });
+      } catch (err) {
+        return new Response(JSON.stringify({ ok: false, error: err.message }), {
+          status: 400,
+          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        });
+      }
+    }
+
+    // ========================================================================
     // 3. DASHBOARD QUERY ROUTE: /api/analytics/query (GET or POST)
     // ========================================================================
     if (pathname === '/api/analytics/query') {
@@ -537,9 +587,9 @@ export default {
           const evtCond = getTimeFilter(tf, 'created_at');
 
           const landing = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE ${sessCond}`).first('total') || 0;
-          const searched = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type IN ('search', 'search_focused', 'search_hesitation', 'filter_change') OR selector LIKE '%search%' OR selector LIKE '%filter%')`).first('total') || 0;
-          const inspected = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type = 'click' AND (selector LIKE '%card%' OR selector LIKE '%item%' OR details_json LIKE '%card%' OR details_json LIKE '%code%') OR event_type = 'view_item')`).first('total') || 0;
-          const completed = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type IN ('document_download', 'reader_page_dwell', 'consumption_choice', 'file_download'))`).first('total') || 0;
+          const searched = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type IN ('search', 'search_focused', 'search_hesitation', 'filter_change', 'zero_search') OR selector LIKE '%search%' OR selector LIKE '%sq%')`).first('total') || 0;
+          const inspected = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND (event_type IN ('subject_open', 'view_item') OR ((event_type IN ('click', 'ui_click')) AND (selector LIKE '%subj%' OR selector LIKE '%course%' OR details_json LIKE '%course%')))`).first('total') || 0;
+          const completed = await env.DB.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_events WHERE ${evtCond} AND event_type IN ('document_download', 'reader_open', 'reader_page_dwell', 'consumption_choice', 'file_download')`).first('total') || 0;
 
           const pctSearched = landing > 0 ? Math.min(100, Math.round((searched / landing) * 100)) : 0;
           const pctInspected = searched > 0 ? Math.min(100, Math.round((inspected / searched) * 100)) : (landing > 0 ? Math.min(100, Math.round((inspected / landing) * 100)) : 0);
@@ -1133,13 +1183,17 @@ export default {
           const { results: clickEvents } = await env.DB.prepare(`
             SELECT event_type, selector, text_snippet, details_json, created_at
             FROM telemetry_events
-            WHERE event_type IN ('click', 'dead_click')
+            WHERE event_type IN ('click', 'ui_click', 'dead_click')
             ORDER BY id DESC
             LIMIT 1000
           `).all();
 
           const elementMap = {};
-          const zoneMap = { header: 0, search: 0, filters: 0, course_card: 0, reader_toolbar: 0, reader_canvas: 0, support_modal: 0, footer: 0, content: 0 };
+          const zoneMap = {
+            header: 0, nav: 0, home_hero: 0, search: 0, browse: 0,
+            subject: 0, library: 0, reader_toolbar: 0, reader_canvas: 0,
+            reader_selpill: 0, support_modal: 0, feedback_modal: 0, sheet: 0, content: 0
+          };
           const deadClicks = [];
 
           (clickEvents || []).forEach(evt => {
@@ -1178,17 +1232,24 @@ export default {
             }
           });
 
-          let topElements = Object.values(elementMap)
+          const allElements = Object.values(elementMap).map(el => ({
+            selector: el.selector,
+            text: el.text,
+            zone: el.zone,
+            clicks: el.clicks,
+            avg_x_pct: el.samples > 0 ? Math.round(el.x_sum / el.samples) : 50,
+            avg_y_pct: el.samples > 0 ? Math.round(el.y_sum / el.samples) : 50
+          }));
+          const topElements = allElements.slice().sort((a, b) => b.clicks - a.clicks).slice(0, 12);
+          const lowElements = allElements
+            .filter(el => el.clicks <= 2)
+            .slice(-6)
             .map(el => ({
-              selector: el.selector,
-              text: el.text,
-              zone: el.zone,
-              clicks: el.clicks,
-              avg_x_pct: el.samples > 0 ? Math.round(el.x_sum / el.samples) : 50,
-              avg_y_pct: el.samples > 0 ? Math.round(el.y_sum / el.samples) : 50
-            }))
-            .sort((a, b) => b.clicks - a.clicks)
-            .slice(0, 10);
+              element: el.selector,
+              label: el.text || el.selector,
+              reason: `Low engagement (${el.clicks} clicks in window)`,
+              recommendation: `Inspect placement inside ${el.zone}`
+            }));
 
           const { results: zeroSearches } = await env.DB.prepare(`
             SELECT query, category, hit_count, last_searched
@@ -1197,52 +1258,140 @@ export default {
             LIMIT 10
           `).all();
 
-          const ignoredElements = [
-            { element: 'button.filter-chip[data-sem="6"]', label: 'Semester 6 Filter', reason: 'Near 0% interaction on mobile catalog', recommendation: 'Collapse high-semester filters or load on demand' },
-            { element: 'footer .legal-links', label: 'Footer Disclaimer Link', reason: 'Sub-0.1% interaction rate', recommendation: 'Keep compact and minimal in single-line row' },
-            { element: 'button#resetSearchFilter', label: 'Reset Filter Button', reason: 'Students prefer tapping search input directly', recommendation: 'Show reset pill only when active filter is set' }
-          ];
-
           return new Response(JSON.stringify({
             ui_attention: {
               top_clicked_elements: topElements,
               zone_distribution: zoneMap,
-              dead_clicks: deadClicks.slice(0, 10),
-              ignored_elements: ignoredElements,
+              dead_clicks: deadClicks.slice(0, 12),
+              ignored_elements: lowElements,
               unmet_demand_gaps: zeroSearches || []
             }
           }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
         }
 
+        if (action === 'feedback') {
+          const kind = urlObj.searchParams.get('kind') || 'all';
+          const cond = kind === 'all' ? '1=1' : 'kind = ?';
+          const stmt = env.DB.prepare(`
+            SELECT id, kind, category, sentiment, message, doc_spec, doc_title, contact, diagnostics_json, status, created_at
+            FROM feedback_ledger
+            WHERE ${cond}
+            ORDER BY id DESC
+            LIMIT 100
+          `);
+          const items = (kind === 'all' ? (await stmt.all()) : (await stmt.bind(kind).all())).results || [];
+          const summary = await env.DB.prepare(`
+            SELECT
+              COUNT(*) as total,
+              SUM(CASE WHEN status = 'new' THEN 1 ELSE 0 END) as unread_count,
+              SUM(CASE WHEN kind = 'feedback' THEN 1 ELSE 0 END) as app_feedback,
+              SUM(CASE WHEN kind = 'doc_issue' THEN 1 ELSE 0 END) as doc_issues
+            FROM feedback_ledger
+          `).first();
+          return new Response(JSON.stringify({ feedback: { summary, items } }), {
+            status: 200,
+            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          });
+        }
+
+        if (action === 'feedback_status' && request.method === 'POST') {
+          const body = await request.json();
+          const fbId = Number(body.id);
+          const nextStatus = ['new', 'reviewed', 'fixed'].includes(body.status) ? body.status : 'reviewed';
+          if (!Number.isFinite(fbId) || fbId <= 0) {
+            return new Response(JSON.stringify({ error: 'Invalid feedback id' }), { status: 400, headers: corsHeaders });
+          }
+          await env.DB.prepare('UPDATE feedback_ledger SET status = ? WHERE id = ?').bind(nextStatus, fbId).run();
+          return new Response(JSON.stringify({ ok: true, id: fbId, status: nextStatus }), {
+            status: 200,
+            headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+          });
+        }
+
+        if (action === 'reader_perf') {
+          const { results: loadEvts } = await env.DB.prepare(`
+            SELECT details_json, created_at
+            FROM telemetry_events
+            WHERE event_type = 'reader_load'
+            ORDER BY id DESC
+            LIMIT 300
+          `).all();
+          const { results: errEvts } = await env.DB.prepare(`
+            SELECT id, event_type, page_url, details_json, created_at
+            FROM telemetry_events
+            WHERE event_type IN ('reader_error', 'js_error', 'promise_rejection')
+            ORDER BY id DESC
+            LIMIT 50
+          `).all();
+          const { results: vitalEvts } = await env.DB.prepare(`
+            SELECT details_json
+            FROM telemetry_events
+            WHERE event_type = 'web_vital'
+            ORDER BY id DESC
+            LIMIT 300
+          `).all();
+
+          const latencies = [];
+          const sources = { offline: 0, proxy: 0, direct: 0 };
+          (loadEvts || []).forEach(r => {
+            try {
+              const d = JSON.parse(r.details_json || '{}');
+              if (typeof d.first_page_ms === 'number' && d.first_page_ms > 0) latencies.push(d.first_page_ms);
+              if (d.source && sources[d.source] !== undefined) sources[d.source]++;
+            } catch (_) {}
+          });
+          latencies.sort((a, b) => a - b);
+          const p50 = latencies.length ? latencies[Math.floor(latencies.length * 0.5)] : 0;
+          const p95 = latencies.length ? latencies[Math.min(latencies.length - 1, Math.floor(latencies.length * 0.95))] : 0;
+
+          const zoomCount = await env.DB.prepare("SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'reader_zoom'").first('c') || 0;
+          const pdfSearchCount = await env.DB.prepare("SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'reader_pdf_search'").first('c') || 0;
+
+          const vitals = { LCP: [], FCP: [], CLS: [] };
+          (vitalEvts || []).forEach(v => {
+            try {
+              const d = JSON.parse(v.details_json || '{}');
+              if (d.metric && Array.isArray(vitals[d.metric]) && typeof d.value === 'number') vitals[d.metric].push(d.value);
+            } catch (_) {}
+          });
+          const avgOf = arr => arr.length ? Math.round((arr.reduce((s, x) => s + x, 0) / arr.length) * 100) / 100 : 0;
+
+          return new Response(JSON.stringify({
+            reader_perf: {
+              loads: (loadEvts || []).length,
+              first_page_p50_ms: p50,
+              first_page_p95_ms: p95,
+              sources,
+              zoom_events: zoomCount,
+              pdf_searches: pdfSearchCount,
+              vitals: { lcp_ms: avgOf(vitals.LCP), fcp_ms: avgOf(vitals.FCP), cls: avgOf(vitals.CLS) },
+              errors: (errEvts || []).map(e => ({ ...e, details: (() => { try { return JSON.parse(e.details_json || '{}'); } catch (_) { return {}; } })() }))
+            }
+          }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json' } });
+        }
+
         if (action === 'ui_heuristics') {
+          const ovCounts = await env.DB.prepare(`
+            SELECT
+              (SELECT COUNT(*) FROM telemetry_events WHERE event_type = 'feedback_submit') as fb_count,
+              (SELECT COUNT(*) FROM telemetry_events WHERE event_type = 'reader_pdf_search') as search_in_pdf,
+              (SELECT COUNT(*) FROM telemetry_events WHERE event_type = 'document_download') as dl_count,
+              (SELECT COUNT(*) FROM telemetry_events WHERE event_type IN ('reader_error', 'js_error', 'promise_rejection')) as err_count
+          `).first() || {};
           const diagnostics = [
             {
-              target: 'Support Modal Context Triggering',
-              headline: 'Post-Download trigger yields 3.4x higher UPI conversion than Home page',
-              evidence: 'Post-download students have already extracted tangible value (syllabus PDF), making gratitude reciprocity significantly stronger than cold homepage visitors.',
-              recommendation: 'Maintain post-download support modal with 48h cooldown; prioritize download progress card trigger over homepage bounce triggers.',
-              impact: 'MAXIMUM CONVERSION'
+              target: 'PDF Reader Telemetry',
+              headline: `${ovCounts.search_in_pdf || 0} in-PDF word searches & ${ovCounts.dl_count || 0} offline saves recorded`,
+              evidence: 'Measured directly from v2.0.1 focused PDF engine & Downloads ledger.',
+              recommendation: 'Monitor first-page render latency in the Reader Perf & Errors tab.',
+              impact: 'READER PERFORMANCE'
             },
             {
-              target: 'Pricing Psychology & Amount Chips',
-              headline: '₹25 [POPULAR] anchor drives 58% of all contribution intent',
-              evidence: 'Anchoring between micro ₹15 and premium ₹50/₹100 makes ₹25 feel effortless and universally affordable for university students.',
-              recommendation: 'Keep ₹25 pre-selected as default; retain standard Chai (₹15), Server (₹25), Hero (₹50), Patron (₹100), and Custom chips.',
-              impact: 'REVENUE OPTIMIZATION'
-            },
-            {
-              target: 'Mobile 1-Tap UPI vs Desktop QR Code',
-              headline: '82% of mobile learners initiate payment via 1-Tap UPI intent rather than QR view',
-              evidence: 'Mobile students cannot scan a QR code shown on the same phone screen without screenshotting and opening gallery apps.',
-              recommendation: 'Retain primary 1-Tap UPI action on mobile, while keeping clean SVG QR code with corner controls on desktop viewports.',
-              impact: 'FRICTION REDUCTION'
-            },
-            {
-              target: 'Viewport Attention & Vertical Geometry',
-              headline: 'Zero-scroll compact modal (355px) eliminates drop-off caused by hidden payment controls',
-              evidence: 'Previous modal required vertical scrolling to reach UPI ID and Done button, resulting in premature backdrop dismissals.',
-              recommendation: 'Enforce strict 355px max-height geometry and preserve corner icon controls (download + info advice popover).',
-              impact: 'EXPERIENCE POLISH'
+              target: 'Student Feedback & Stability',
+              headline: `${ovCounts.fb_count || 0} feedback submissions and ${ovCounts.err_count || 0} captured errors`,
+              evidence: 'Every Feedback submission includes device diagnostics & error history.',
+              recommendation: 'Review new feedback rows regularly inside the Feedback Inbox tab.',
+              impact: 'PRODUCT QUALITY'
             }
           ];
 
@@ -1400,6 +1549,21 @@ export default {
     }
 
     if (pathname === '/api/test-gemini' && request.method === 'GET') {
+      const configuredSecret = (env && (env.ADMIN_SECRET || env.ADMIN_SECRET_TOKEN || '')).trim();
+      const authHeader = request.headers.get('Authorization') || '';
+      const token = authHeader.replace(/^Bearer\s+/i, '').trim();
+      if (!configuredSecret || !token || !timingSafeEqual(token, configuredSecret)) {
+        return new Response(JSON.stringify({ error: 'Unauthorized' }), {
+          status: 401,
+          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        });
+      }
+      if (String(env?.AI_ENABLED || '').toLowerCase() !== 'true') {
+        return new Response(JSON.stringify({ error: 'AI feature is paused' }), {
+          status: 503,
+          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        });
+      }
       const apiKey = env.GEMINI_API_KEY || '';
       const testModel = urlObj.searchParams.get('model') || 'gemini-3.8-flash';
       const prompt = urlObj.searchParams.get('prompt') || 'Say hello in 3 words';
@@ -1461,6 +1625,12 @@ export default {
 
     // Route: AI Study Tutor Generation (POST)
     if (pathname === '/api/ai-tutor/generate' && request.method === 'POST') {
+      if (String(env?.AI_ENABLED || '').toLowerCase() !== 'true') {
+        return new Response(JSON.stringify({ error: 'AI Study Companion is currently paused.' }), {
+          status: 503,
+          headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+        });
+      }
       try {
         const body = await request.json();
         const {

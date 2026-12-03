@@ -10,7 +10,8 @@ export type Route =
   | { name: 'materialList'; kind: 'book' | 'paper' }
   | { name: 'library'; tab?: 'saved' | 'recent' | 'dl' }
   | { name: 'me' }
-  | { name: 'reader'; spec?: string; url?: string; title?: string; page?: number };
+  | { name: 'reader'; spec?: string; url?: string; title?: string; page?: number }
+  | { name: 'notFound'; path: string };
 
 const ROOT_NAMES = new Set(['setup', 'home', 'browse', 'search', 'library', 'me']);
 
@@ -103,7 +104,7 @@ export function parseUrl(url: URL, needsSetup = false): Route {
   }
 
   // Clean History API routes
-  if (path === '/') return needsSetup ? { name: 'setup' } : { name: 'home' };
+  if (path === '/' || path === '/index.html') return needsSetup ? { name: 'setup' } : { name: 'home' };
   if (path === '/setup') return { name: 'setup' };
   if (path === '/browse') return { name: 'browse', level: legacyLevel ?? '' };
   if (path === '/search') return { name: 'search', query: params.get('q') ?? '' };
@@ -146,16 +147,17 @@ export function parseUrl(url: URL, needsSetup = false): Route {
   const courseMatch = path.match(/^\/(?:course|view|subject)\/([^/]+)$/);
   if (courseMatch?.[1]) {
     const prog = params.get('prog') || undefined;
-    const key = params.get('k') || undefined;
+    const rawSeg = decodeURIComponent(courseMatch[1]).trim();
+    const key = params.get('k') || (/^\d+-\d+$/.test(rawSeg) ? rawSeg : undefined);
     return {
       name: 'subject',
-      code: decodeURIComponent(courseMatch[1]).trim().toUpperCase(),
+      ...(/^\d+-\d+$/.test(rawSeg) ? {} : { code: rawSeg.toUpperCase() }),
       ...(prog ? { prog } : {}),
       ...(key ? { key } : {})
     };
   }
 
-  return { name: 'home' };
+  return { name: 'notFound', path };
 }
 
 export function toPath(route: Route): string {
@@ -168,9 +170,11 @@ export function toPath(route: Route): string {
       const base = route.code
         ? `/course/${encodeURIComponent(route.code)}`
         : `/course/${encodeURIComponent(route.key ?? '')}`;
-      if (route.prog) return `${base}?prog=${encodeURIComponent(route.prog)}`;
-      if (route.code && route.key) return `${base}?k=${encodeURIComponent(route.key)}`;
-      return base;
+      const qs = new URLSearchParams();
+      if (route.prog) qs.set('prog', route.prog);
+      if (route.key) qs.set('k', route.key);
+      const str = qs.toString();
+      return str ? `${base}?${str}` : base;
     }
     case 'search': return route.query ? `/search?q=${encodeURIComponent(route.query)}` : '/search';
     case 'materialList': return `/search/${route.kind}`;
@@ -181,9 +185,11 @@ export function toPath(route: Route): string {
       if (route.spec) qs.set('spec', route.spec);
       if (route.url) qs.set('url', route.url);
       if (route.title) qs.set('title', route.title);
+      if (route.page && route.page > 1) qs.set('page', String(route.page));
       const str = qs.toString();
       return str ? `/reader?${str}` : '/reader';
     }
+    case 'notFound': return route.path || '/404';
   }
 }
 
@@ -191,9 +197,11 @@ export function routeKey(route: Route): string {
   switch (route.name) {
     case 'programme': return `prog:${route.progId}:${route.sem ?? ''}`;
     case 'subject': return `subj:${route.code ?? ''}:${route.prog ?? route.key ?? ''}`;
+    case 'search': return `search:${route.query ?? ''}`;
     case 'materialList': return `mat:${route.kind}`;
     case 'browse': return `browse:${route.level ?? ''}`;
     case 'library': return `lib:${route.tab ?? 'saved'}`;
+    case 'notFound': return `notfound:${route.path}`;
     default: return route.name;
   }
 }

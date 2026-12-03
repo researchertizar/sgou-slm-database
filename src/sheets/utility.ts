@@ -2,6 +2,7 @@ import { escHtml, formatApa, LEVEL_INFO, safeFilename } from '../data/client';
 import { downloadForOffline, removeOfflineDownload, type SaveFileHandle } from '../offline/downloads';
 import type { UpdateCheckResult } from '../pwa/updates';
 import type { AppStore } from '../state/store';
+import { trackEvent } from '../telemetry/analytics';
 import type { CatalogueIndex, Doc, ThemeMode } from '../types/catalogue';
 import { closeSheet, openSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
@@ -204,6 +205,7 @@ export function openDownloadSheet(params: {
       }
     });
 
+    const dlStart = performance.now();
     try {
       const { sizeBytes, savedToPickedFile } = await downloadForOffline({
         doc,
@@ -229,6 +231,14 @@ export function openDownloadSheet(params: {
       });
 
       const mb = (sizeBytes / (1024 * 1024)).toFixed(1);
+      trackEvent('document_download', {
+        spec: doc.spec,
+        kind: doc.kind,
+        prog: doc.prog,
+        size_bytes: sizeBytes,
+        duration_ms: Math.round(performance.now() - dlStart),
+        ok: true
+      });
       showFloatingProgressCard({
         fname,
         pct: 100,
@@ -246,7 +256,9 @@ export function openDownloadSheet(params: {
     } catch (err) {
       clearFloatingProgressCard();
       if (abortCtrl.signal.aborted) return;
-      showSnack(err instanceof Error ? err.message : 'Download failed');
+      const msg = err instanceof Error ? err.message : 'Download failed';
+      trackEvent('document_download', { spec: doc.spec, kind: doc.kind, prog: doc.prog, ok: false, error: msg.slice(0, 100) });
+      showSnack(msg);
     }
   };
 
@@ -254,7 +266,7 @@ export function openDownloadSheet(params: {
   sh.querySelector('#dlFolderBtn')?.addEventListener('click', () => void runDownload(true));
 }
 
-export function openStorageHelpSheet(tab: 'ios' | 'and' | 'pc' = 'ios', keep = false): void {
+export function openStorageHelpSheet(tab: 'ios' | 'and' | 'pc' = detectInstallPlatform(), keep = false): void {
   const tabs: Record<'ios' | 'and' | 'pc', [string, string]> = {
     ios: ['iPhone / iPad', 'Open the Files app \u2192 Browse \u2192 On My iPhone \u2192 Downloads. Saved copies also open offline in Library \u2192 Offline.'],
     and: ['Android', 'Open Files \u2192 Downloads. In-app offline copies remain available inside Library \u2192 Offline.'],
@@ -332,11 +344,14 @@ export function openThemeSheet(store: AppStore): void {
 export function openShortcutsSheet(): void {
   const keys: [string, string][] = [
     ['/', 'Focus Search (also Ctrl/Cmd + K)'],
+    ['Ctrl + F', 'Find word inside open PDF'],
     ['T', 'Switch Light / Dark theme'],
     ['D', 'Open Offline Library'],
     ['J / K', 'Next / Previous page in Reader'],
+    ['F', 'Toggle Reader fullscreen'],
+    ['+ / -', 'Zoom in / out in Reader'],
     ['?', 'Show Keyboard shortcuts'],
-    ['Esc', 'Close dialog, exit fullscreen, or close Reader']
+    ['Esc', 'Close overlay, search, fullscreen, or Reader']
   ];
   const sh = openSheet(
     `<div class="modal-head">

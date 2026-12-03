@@ -91,7 +91,7 @@ export function renderHome({ index, store }: HomeRenderParams): string {
         <button class="text-link" data-nav="/programme/${encodeURIComponent(prog.id)}">Programme</button>
       </div>
       <div class="chips" role="tablist" aria-label="Semester" style="margin-bottom:12px">
-        ${prog.semNums.map((s) => `<button class="fc" role="tab" data-hsem="${s}" aria-pressed="${s === sem}">Sem ${s}</button>`).join('')}
+        ${prog.semNums.map((s) => `<button class="fc" role="tab" data-hsem="${s}" aria-selected="${s === sem}">${`Sem ${s}`}</button>`).join('')}
       </div>
       <div class="card-grid">${courses.map((s) => subjectRow(index, s, false)).join('')}</div>`;
   }
