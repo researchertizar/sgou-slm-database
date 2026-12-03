@@ -818,3 +818,64 @@ table.data-table tr[data-evt-idx]:hover td {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* Per-user workflow timeline inside drilldown modal */
+.user-timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  border-left: 2px solid var(--border-accent);
+  padding-left: 1rem;
+  margin-left: 0.35rem;
+}
+
+.timeline-step {
+  position: relative;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.78rem;
+}
+
+.timeline-step::before {
+  content: '';
+  position: absolute;
+  left: -1.34rem;
+  top: 0.85rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent-ink);
+  border: 2px solid var(--surface);
+}
+
+.timeline-step.is-error {
+  border-left: 3px solid var(--danger);
+}
+
+.timeline-step.is-error::before {
+  background: var(--danger);
+}
+
+.timeline-step.is-lag {
+  border-left: 3px solid var(--warning);
+}
+
+.timeline-step.is-lag::before {
+  background: var(--warning);
+}
+
+.timeline-step-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.timeline-step-meta {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  margin-top: 0.25rem;
+  word-break: break-word;
+}

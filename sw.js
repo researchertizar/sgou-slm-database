@@ -93,10 +93,27 @@ self.addEventListener('fetch', (event) => {
   // Offline-saved PDFs take precedence when cached in sgou-offline-docs
   if (PROXY_HOSTS.has(url.hostname) || url.pathname === '/api/download') {
     const targetPdfUrl = url.searchParams.get('url') || req.url;
+    const rangeHeader = req.headers.get('range');
     event.respondWith(
       caches.open(OFFLINE_DOCS).then(async (cache) => {
         const hit = (await cache.match(targetPdfUrl)) || (await cache.match(req.url));
-        if (hit) return hit;
+        if (hit) {
+          if (rangeHeader) {
+            const m = /^bytes=(\d+)-(\d*)$/i.exec(rangeHeader.trim());
+            if (m) {
+              const buf = await hit.arrayBuffer();
+              const total = buf.byteLength;
+              const start = Math.min(Number(m[1]), Math.max(0, total - 1));
+              const end = m[2] ? Math.min(Number(m[2]), total - 1) : total - 1;
+              const headers = new Headers(hit.headers);
+              headers.set('Content-Range', `bytes ${start}-${end}/${total}`);
+              headers.set('Content-Length', String(end - start + 1));
+              headers.set('Accept-Ranges', 'bytes');
+              return new Response(buf.slice(start, end + 1), { status: 206, headers });
+            }
+          }
+          return hit;
+        }
         try {
           return await fetch(req);
         } catch {

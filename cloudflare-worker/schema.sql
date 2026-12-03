@@ -60,6 +60,7 @@ CREATE INDEX IF NOT EXISTS idx_usr_last_seen ON telemetry_users(last_seen);
 CREATE TABLE IF NOT EXISTS telemetry_events (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     session_id TEXT NOT NULL,
+    user_id TEXT,
     event_type TEXT NOT NULL,
     page_url TEXT,
     time_offset_ms INTEGER,
@@ -70,6 +71,7 @@ CREATE TABLE IF NOT EXISTS telemetry_events (
 );
 CREATE INDEX IF NOT EXISTS idx_evt_type ON telemetry_events(event_type);
 CREATE INDEX IF NOT EXISTS idx_evt_session ON telemetry_events(session_id);
+CREATE INDEX IF NOT EXISTS idx_evt_uid ON telemetry_events(user_id);
 CREATE INDEX IF NOT EXISTS idx_evt_created ON telemetry_events(created_at);
 
 -- 3. Zero-Search Demand Ledger
