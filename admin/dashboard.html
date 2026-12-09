@@ -54,10 +54,12 @@
             Export ▾
           </button>
           <div class="dropdown-content" role="menu">
-            <button type="button" class="dropdown-item" id="btnExportJson">Export Clean JSON</button>
-            <button type="button" class="dropdown-item" id="btnExportCsv">Export CSV Ledger</button>
-            <button type="button" class="dropdown-item" id="btnCopyAiPrompt">Copy Optimization Brief</button>
-            <button type="button" class="dropdown-item" id="btnDownloadAiPrompt">Download Brief (.md)</button>
+            <button type="button" class="dropdown-item" id="btnExportJson">Export Clean JSON (Timeframe)</button>
+            <button type="button" class="dropdown-item" id="btnExportCsv">Export Multi-Section CSV</button>
+            <button type="button" class="dropdown-item" id="btnCopyAiPrompt">Copy Master AI Brief (.md)</button>
+            <button type="button" class="dropdown-item" id="btnDownloadAiPrompt">Download Master Brief (.md)</button>
+            <button type="button" class="dropdown-item" id="btnOpenPromptStudio">Section Prompt Studio…</button>
+            <button type="button" class="dropdown-item" id="btnStoragePrune">D1 Storage &amp; Prune (7d/14d)</button>
           </div>
         </div>
 
@@ -92,14 +94,14 @@
         <span class="rt-pill">Learners Online: <strong id="rtLiveUsers">0</strong></span>
         <span id="healthEdgeLatency" class="badge badge-info">API Latency: —</span>
         <span id="healthCacheEfficiency" class="badge">Query Cache: —</span>
-        <span id="healthD1Database" class="badge badge-accent">Storage: —</span>
+        <button type="button" id="healthD1Database" class="badge badge-accent health-badge-btn" title="Inspect storage quotas and prune expired raw telemetry (7d/14d)">Storage: —</button>
       </div>
       <div class="health-right">
         <label for="selectAutoPulse" class="panel-sub">Auto-Pulse:</label>
         <select id="selectAutoPulse" class="select-compact">
           <option value="15000">15s Rapid</option>
-          <option value="30000" selected>30s Normal</option>
-          <option value="60000">60s Economy</option>
+          <option value="30000">30s Normal</option>
+          <option value="60000" selected>60s Economy</option>
           <option value="0">Paused</option>
         </select>
         <button type="button" class="btn btn-sm" id="btnRunDiagnostics">Sync Check</button>
@@ -198,6 +200,10 @@
 
     <!-- 1. Overview, Traffic & Regional Geo -->
     <div class="perspective-panel active" id="tabPulse">
+      <div class="section-action-bar">
+        <span class="panel-sub">Overview, Funnels &amp; Regional Reach</span>
+        <button type="button" class="btn btn-sm btn-accent" data-prompt-section="tabPulse">Fix Prompt</button>
+      </div>
       <div class="grid-2col wide-left">
         <div class="panel">
           <div class="panel-header">
@@ -274,6 +280,10 @@
 
     <!-- 2. Demand, Unmet Searches & Academic Programmes -->
     <div class="perspective-panel" id="tabSearches">
+      <div class="section-action-bar">
+        <span class="panel-sub">Demand, Zero-Result Clusters &amp; Programme Leaderboard</span>
+        <button type="button" class="btn btn-sm btn-accent" data-prompt-section="tabSearches">Fix Prompt</button>
+      </div>
       <div class="panel">
         <div class="panel-header">
           <div>
@@ -350,6 +360,10 @@
 
     <!-- 2b. Per-User Tracking, Flows & Issue Timeline -->
     <div class="perspective-panel" id="tabUsers">
+      <div class="section-action-bar">
+        <span class="panel-sub">Per-User Flows &amp; Issue Health</span>
+        <button type="button" class="btn btn-sm btn-accent" data-prompt-section="tabUsers">Fix Prompt</button>
+      </div>
       <div id="usersSummaryContainer" class="kpi-grid cols-4"></div>
 
       <div class="panel">
@@ -392,6 +406,10 @@
 
     <!-- 3. Reader Performance, Core Web Vitals & Errors -->
     <div class="perspective-panel" id="tabPerf">
+      <div class="section-action-bar">
+        <span class="panel-sub">PDF Reader Latency, Web Vitals &amp; Error Logs</span>
+        <button type="button" class="btn btn-sm btn-accent" data-prompt-section="tabPerf">Fix Prompt</button>
+      </div>
       <div id="perfMetricsContainer" class="kpi-grid cols-4"></div>
 
       <div class="panel">
@@ -433,6 +451,10 @@
 
     <!-- 4. UX Friction, Attention Hotspots & Heuristic Radar -->
     <div class="perspective-panel" id="tabFriction">
+      <div class="section-action-bar">
+        <span class="panel-sub">UX Friction, Rage Taps &amp; UI Attention</span>
+        <button type="button" class="btn btn-sm btn-accent" data-prompt-section="tabFriction">Fix Prompt</button>
+      </div>
       <div class="panel">
         <div class="panel-header">
           <div>
@@ -515,6 +537,10 @@
 
     <!-- 5. Feedback Inbox & Triage -->
     <div class="perspective-panel" id="tabFeedback">
+      <div class="section-action-bar">
+        <span class="panel-sub">Student Feedback &amp; Document Issue Triage</span>
+        <button type="button" class="btn btn-sm btn-accent" data-prompt-section="tabFeedback">Fix Prompt</button>
+      </div>
       <div id="feedbackSummaryContainer" class="kpi-grid cols-4"></div>
 
       <div class="panel">
@@ -559,6 +585,10 @@
 
     <!-- 6. Support, Savings & B2B Inquiries -->
     <div class="perspective-panel" id="tabMonetization">
+      <div class="section-action-bar">
+        <span class="panel-sub">Print Savings, Support Intent &amp; Partner Inquiries</span>
+        <button type="button" class="btn btn-sm btn-accent" data-prompt-section="tabMonetization">Fix Prompt</button>
+      </div>
       <div class="kpi-grid cols-4">
         <div class="kpi-card">
           <div class="kpi-top"><span class="kpi-label">Print Savings Delivered</span><span class="badge badge-brass">₹280 / PDF</span></div>
@@ -637,6 +667,10 @@
 
     <!-- 7. Live Event Stream -->
     <div class="perspective-panel" id="tabEvents">
+      <div class="section-action-bar">
+        <span class="panel-sub">Live Telemetry Stream (7d passive / 14d raw TTL)</span>
+        <button type="button" class="btn btn-sm btn-accent" data-prompt-section="tabEvents">Fix Prompt</button>
+      </div>
       <div class="panel">
         <div class="panel-header">
           <div>

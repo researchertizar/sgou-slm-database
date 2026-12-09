@@ -56,6 +56,9 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   let findAbort: AbortController | null = null;
   let pageDwellStart = Date.now();
   let pageDwellPage = currentPage;
+  let docDwellAccumSec = 0;
+  const docPagesVisited = new Set<number>([currentPage]);
+  let zoomDebounceTimer: number | undefined;
   const openerEl = document.activeElement instanceof HTMLElement ? document.activeElement : null;
 
   const root = document.createElement('div');
@@ -66,24 +69,43 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   root.dataset.comfort = store.getComfort();
   document.body.appendChild(root);
 
-  const flushPageDwell = () => {
+  // Accumulate page dwell in-memory across page turns; flush once per document on switch/close/hide
+  const flushPageDwell = (commitNow = false) => {
     const doc = docs[docIndex];
-    if (!doc || document.visibilityState === 'hidden') {
+    if (!doc) {
       pageDwellStart = Date.now();
       return;
     }
-    const sec = Math.round((Date.now() - pageDwellStart) / 100) / 10;
+    if (document.visibilityState !== 'hidden') {
+      const deltaSec = Math.round((Date.now() - pageDwellStart) / 100) / 10;
+      if (deltaSec >= 1 && deltaSec <= 1800) {
+        docDwellAccumSec += deltaSec;
+        docPagesVisited.add(pageDwellPage);
+      }
+    }
     pageDwellStart = Date.now();
-    if (sec >= 2 && sec <= 1800) {
+
+    if (commitNow && docDwellAccumSec >= 2) {
+      const totalSec = Math.min(3600, Math.round(docDwellAccumSec * 10) / 10);
+      docDwellAccumSec = 0;
       trackEvent('reader_page_dwell', {
         course_code: doc.code || doc.name,
         prog: doc.prog,
         lv: doc.lv,
         spec: doc.spec,
         page: pageDwellPage,
-        dwell_seconds: sec
+        pages_viewed: docPagesVisited.size,
+        dwell_seconds: totalSec
       });
+      docPagesVisited.clear();
     }
+  };
+
+  const trackSettledZoom = (scalePct: number) => {
+    window.clearTimeout(zoomDebounceTimer);
+    zoomDebounceTimer = window.setTimeout(() => {
+      trackEvent('reader_zoom', { method: 'button', scale: scalePct });
+    }, 1200);
   };
 
   const resetFindState = () => {
@@ -143,7 +165,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
         closeSheet();
         return;
       }
-      flushPageDwell();
+      flushPageDwell(true);
       selectedText = '';
       resetFindState();
       findOpen = false;
@@ -428,13 +450,13 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
       if (!controller) return;
       const next = controller.getScale() + 0.25;
       controller.setScale(next);
-      trackEvent('reader_zoom', { method: 'button', scale: Math.round(next * 100) });
+      trackSettledZoom(Math.round(next * 100));
     });
     root.querySelector('#rZoomOut')?.addEventListener('click', () => {
       if (!controller) return;
       const next = controller.getScale() - 0.25;
       controller.setScale(next);
-      trackEvent('reader_zoom', { method: 'button', scale: Math.round(next * 100) });
+      trackSettledZoom(Math.round(next * 100));
     });
     root.querySelector('#rZoomChip')?.addEventListener('click', () => {
       if (!controller) return;
@@ -531,8 +553,15 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     (root.querySelector('#rClose') as HTMLElement | null)?.focus();
   };
 
+  const onVisHideDwell = () => {
+    if (document.visibilityState === 'hidden') flushPageDwell(true);
+  };
+  document.addEventListener('visibilitychange', onVisHideDwell);
+
   const close = (silent = false) => {
-    flushPageDwell();
+    window.clearTimeout(zoomDebounceTimer);
+    document.removeEventListener('visibilitychange', onVisHideDwell);
+    flushPageDwell(true);
     findAbort?.abort();
     document.removeEventListener('selectionchange', onSelectionChange);
     root.removeEventListener('keydown', onTrapFocus);

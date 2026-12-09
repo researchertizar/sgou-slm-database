@@ -234,7 +234,8 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
       }).on('error', reject);
     });
     assert.strictEqual(exportJsonRes.status, 200, 'Export JSON should return 200');
-    assert.ok(exportJsonRes.data.data.sessions, 'Export JSON should contain sessions');
+    assert.ok(exportJsonRes.data.overview && typeof exportJsonRes.data.overview.total_sessions === 'number', 'Export JSON should contain overview metrics');
+    assert.ok(Array.isArray(exportJsonRes.data.users) && Array.isArray(exportJsonRes.data.programme_leaderboard), 'Export JSON should contain users and programme_leaderboard arrays');
 
     const exportAiRes = await new Promise((resolve, reject) => {
       http.get(`http://localhost:${port}/api/analytics/query?action=export&format=ai_prompt&token=${encodeURIComponent(token)}`, res => {
@@ -416,6 +417,127 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     assert.ok(monDedupRes.data.monetization.conversion_rate <= 100, 'Conversion rate must never exceed 100%');
     assert.strictEqual(monDedupRes.data.monetization.total_intents, 1, 'Repeated support intents in one session should deduplicate to 1');
     assert.strictEqual(monDedupRes.data.monetization.gross_intent_inr, 50, 'Deduplicated session intent INR should take session max (50)');
+
+    // 11c. Signal-First ui_attention_summary, programme_leaderboard rollup, Storage Stats, Prune & Multi-Section Export
+    const attSummaryPayload = JSON.stringify({
+      sid: 'test_session_flow_99',
+      uid: 'test_user_flow_99',
+      sync_session: 0,
+      events: [
+        {
+          t: 'ui_attention_summary',
+          ts: 3100,
+          url: '/course/B21CA01DC',
+          d: {
+            items: [
+              { selector: 'button.download-pdf', zone: 'action', text: '=CMD("calc")', count: 6, avg_x_pct: 48, avg_y_pct: 62 }
+            ]
+          }
+        }
+      ]
+    });
+    const attPost = await new Promise((resolve, reject) => {
+      const req = http.request({
+        hostname: 'localhost',
+        port,
+        path: '/api/telemetry',
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(attSummaryPayload) }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      });
+      req.on('error', reject);
+      req.write(attSummaryPayload);
+      req.end();
+    });
+    assert.strictEqual(attPost.status, 200, 'POST ui_attention_summary should return 200');
+
+    const attCheck = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=ui_attention`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.ok(attCheck.data.ui_attention.top_clicked_elements.some(e => e.selector === 'button.download-pdf' && e.clicks >= 6), 'ui_attention_ledger should aggregate summary clicks');
+
+    const lbCheck = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=programme_leaderboard&timeframe=all`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(lbCheck.status, 200, 'GET action=programme_leaderboard should return 200');
+    assert.ok(lbCheck.data.leaderboard.some(r => r.programme === 'BCA'), 'programme_leaderboard should reflect BCA from rollup ledger');
+
+    const csvRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=export&format=csv&timeframe=all`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(csvRes.status, 200, 'Export CSV should return 200');
+    assert.ok(csvRes.data.includes('PROGRAMME DEMAND LEADERBOARD'), 'CSV export should contain multi-section headings');
+    assert.ok(csvRes.data.includes("'=CMD"), 'CSV export should neutralize formula-injection payloads');
+
+    const perfPromptRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=export&format=ai_prompt&section=perf&timeframe=30d`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(perfPromptRes.status, 200, 'Section-scoped AI prompt export should return 200');
+    assert.ok(perfPromptRes.data.includes('PERF · 30D') && perfPromptRes.data.includes('Reader Performance'), 'Section-scoped prompt should include section header');
+
+    const storageRes = await new Promise((resolve, reject) => {
+      http.get(`http://localhost:${port}/api/analytics/query?action=storage_stats`, {
+        headers: { Authorization: `Bearer ${token}` }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      }).on('error', reject);
+    });
+    assert.strictEqual(storageRes.status, 200, 'GET action=storage_stats should return 200');
+    assert.ok(storageRes.data.tables && 'telemetry_events' in storageRes.data.tables && 'programme_ledger' in storageRes.data.tables, 'storage_stats should expose table row counts');
+
+    const pruneRes = await new Promise((resolve, reject) => {
+      const body = JSON.stringify({ confirm: 'PRUNE' });
+      const req = http.request({
+        hostname: 'localhost',
+        port,
+        path: '/api/analytics/query?action=prune_telemetry',
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/json',
+          'Content-Length': Buffer.byteLength(body)
+        }
+      }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      });
+      req.on('error', reject);
+      req.write(body);
+      req.end();
+    });
+    assert.strictEqual(pruneRes.status, 200, 'POST action=prune_telemetry should return 200');
+    assert.strictEqual(pruneRes.data.ok, true, 'prune_telemetry should return ok: true');
+    assert.ok(typeof pruneRes.data.deleted_rows === 'number', 'prune_telemetry should return deleted_rows count');
 
     // 12. Test POST action=reset_telemetry (requires confirmation, resets all counters to zero)
     const badReset = await new Promise((resolve, reject) => {

@@ -35,12 +35,10 @@ CREATE TABLE IF NOT EXISTS telemetry_sessions (
     last_active TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 CREATE INDEX IF NOT EXISTS idx_sess_user ON telemetry_sessions(user_id);
-CREATE INDEX IF NOT EXISTS idx_sess_active ON telemetry_sessions(last_active);
-CREATE INDEX IF NOT EXISTS idx_sess_region ON telemetry_sessions(region);
-CREATE INDEX IF NOT EXISTS idx_sess_city ON telemetry_sessions(city);
-CREATE INDEX IF NOT EXISTS idx_sess_time ON telemetry_sessions(start_time);
+CREATE INDEX IF NOT EXISTS idx_sess_active_user ON telemetry_sessions(last_active, user_id);
+CREATE INDEX IF NOT EXISTS idx_sess_time_user ON telemetry_sessions(start_time, user_id, is_returning, visit_count);
 
--- 1b. Persistent User Identification Ledger
+-- 1b. Persistent User Identification Ledger (Denormalized Lifetime Rollups)
 CREATE TABLE IF NOT EXISTS telemetry_users (
     user_id TEXT PRIMARY KEY,
     first_seen TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
@@ -48,15 +46,20 @@ CREATE TABLE IF NOT EXISTS telemetry_users (
     total_sessions INTEGER DEFAULT 1,
     total_downloads INTEGER DEFAULT 0,
     total_reads INTEGER DEFAULT 0,
+    total_events INTEGER DEFAULT 0,
+    total_errors INTEGER DEFAULT 0,
+    total_lags INTEGER DEFAULT 0,
+    total_rages INTEGER DEFAULT 0,
+    total_dwell_sec REAL DEFAULT 0,
     country TEXT,
     region TEXT,
     city TEXT,
     device_type TEXT,
     preferred_programme TEXT
 );
-CREATE INDEX IF NOT EXISTS idx_usr_last_seen ON telemetry_users(last_seen);
+CREATE INDEX IF NOT EXISTS idx_usr_last_seen ON telemetry_users(last_seen DESC);
 
--- 2. Chronological Interaction Event Stream
+-- 2. Chronological High-Signal Event Stream (Bounded 7d/14d Retention)
 CREATE TABLE IF NOT EXISTS telemetry_events (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     session_id TEXT NOT NULL,
@@ -69,9 +72,9 @@ CREATE TABLE IF NOT EXISTS telemetry_events (
     details_json TEXT,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-CREATE INDEX IF NOT EXISTS idx_evt_type ON telemetry_events(event_type);
-CREATE INDEX IF NOT EXISTS idx_evt_session ON telemetry_events(session_id);
-CREATE INDEX IF NOT EXISTS idx_evt_uid ON telemetry_events(user_id);
+CREATE INDEX IF NOT EXISTS idx_evt_type_time ON telemetry_events(event_type, created_at);
+CREATE INDEX IF NOT EXISTS idx_evt_uid_id ON telemetry_events(user_id, id DESC);
+CREATE INDEX IF NOT EXISTS idx_evt_sess_type ON telemetry_events(session_id, event_type, id);
 CREATE INDEX IF NOT EXISTS idx_evt_created ON telemetry_events(created_at);
 
 -- 3. Zero-Search Demand Ledger
@@ -101,7 +104,46 @@ CREATE TABLE IF NOT EXISTS reading_dwell_ledger (
     dwell_seconds REAL NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
-CREATE INDEX IF NOT EXISTS idx_reading_course ON reading_dwell_ledger(course_code);
+CREATE INDEX IF NOT EXISTS idx_dwell_time_sess ON reading_dwell_ledger(created_at, session_id, dwell_seconds);
+
+-- 5b. Pre-Aggregated Programme Demand Ledger (O(1) All-Time Leaderboard)
+CREATE TABLE IF NOT EXISTS programme_ledger (
+    programme TEXT PRIMARY KEY,
+    level_tier TEXT,
+    session_count INTEGER DEFAULT 0,
+    read_count INTEGER DEFAULT 0,
+    download_count INTEGER DEFAULT 0,
+    search_count INTEGER DEFAULT 0,
+    total_dwell_sec REAL DEFAULT 0,
+    last_active TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 5c. Pre-Aggregated Daily IST Summary Ledger
+CREATE TABLE IF NOT EXISTS daily_stats_ledger (
+    day_ist TEXT PRIMARY KEY,
+    sessions INTEGER DEFAULT 0,
+    reads INTEGER DEFAULT 0,
+    downloads INTEGER DEFAULT 0,
+    searches INTEGER DEFAULT 0,
+    errors INTEGER DEFAULT 0,
+    lags INTEGER DEFAULT 0,
+    rages INTEGER DEFAULT 0,
+    deads INTEGER DEFAULT 0
+);
+
+-- 5d. Compact UI Click Attention Hotspot Ledger
+CREATE TABLE IF NOT EXISTS ui_attention_ledger (
+    selector_zone TEXT PRIMARY KEY,
+    selector TEXT NOT NULL,
+    zone TEXT NOT NULL,
+    text_sample TEXT,
+    click_count INTEGER DEFAULT 0,
+    x_sum INTEGER DEFAULT 0,
+    y_sum INTEGER DEFAULT 0,
+    samples INTEGER DEFAULT 0,
+    last_clicked TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_ui_att_clicks ON ui_attention_ledger(click_count DESC);
 
 -- 6. AI Study Companion Zero-Token Cache (15-Day Server TTL, Passive Lookup)
 CREATE TABLE IF NOT EXISTS ai_cache (

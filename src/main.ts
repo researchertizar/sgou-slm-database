@@ -16,7 +16,7 @@ import { clearAllOfflineDownloads, removeOfflineDownload } from './offline/downl
 import { createPwaUpdateController } from './pwa/updates';
 import { migrateLegacyV1State } from './state/migration';
 import { createStore } from './state/store';
-import { initAnalyticsCollectors, pushDiagnosticError, recordZeroSearch, trackEvent } from './telemetry/analytics';
+import { initAnalyticsCollectors, pushDiagnosticError, recordLocalBreadcrumb, recordZeroSearch, trackEvent } from './telemetry/analytics';
 import type { CatalogueIndex, Doc, Level, WindowClass } from './types/catalogue';
 import { closeSheet, isSheetOpen, openSheet, setDialogWindowClassGetter } from './ui/dialog';
 import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
@@ -627,11 +627,8 @@ function bootstrap(): void {
 
     if (curRoute?.name !== parsed.name || force) {
       const nowMs = Date.now();
-      trackEvent('route_view', {
-        route: parsed.name,
-        prev: curRoute?.name || 'boot',
-        dwell_ms: curRoute ? Math.max(0, nowMs - routeEnteredAt) : 0
-      });
+      const dwellMs = curRoute ? Math.max(0, nowMs - routeEnteredAt) : 0;
+      recordLocalBreadcrumb('route_view', `${curRoute?.name || 'boot'}->${parsed.name} (${dwellMs}ms)`);
       if (curRoute?.name !== parsed.name) routeEnteredAt = nowMs;
     }
     curRoute = parsed;

@@ -69,6 +69,15 @@ try {
     const evtCols = db.prepare("PRAGMA table_info(telemetry_events)").all().map(c => c.name);
     if (!evtCols.includes('user_id')) db.exec("ALTER TABLE telemetry_events ADD COLUMN user_id TEXT");
   }
+  const usrTableCheck = db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='telemetry_users'").get();
+  if (usrTableCheck) {
+    const usrCols = db.prepare("PRAGMA table_info(telemetry_users)").all().map(c => c.name);
+    if (!usrCols.includes('total_events')) db.exec("ALTER TABLE telemetry_users ADD COLUMN total_events INTEGER DEFAULT 0");
+    if (!usrCols.includes('total_errors')) db.exec("ALTER TABLE telemetry_users ADD COLUMN total_errors INTEGER DEFAULT 0");
+    if (!usrCols.includes('total_lags')) db.exec("ALTER TABLE telemetry_users ADD COLUMN total_lags INTEGER DEFAULT 0");
+    if (!usrCols.includes('total_rages')) db.exec("ALTER TABLE telemetry_users ADD COLUMN total_rages INTEGER DEFAULT 0");
+    if (!usrCols.includes('total_dwell_sec')) db.exec("ALTER TABLE telemetry_users ADD COLUMN total_dwell_sec REAL DEFAULT 0");
+  }
 } catch (e) {
   console.warn('[DB Migration]', e);
 }
@@ -184,74 +193,65 @@ const server = http.createServer((req, res) => {
           return res.end(JSON.stringify({ error: 'Missing session ID' }));
         }
 
-        // Upsert real session into SQLite
-        db.prepare(`
-          INSERT INTO telemetry_sessions (
-            session_id, user_id, is_returning, visit_count, is_active,
-            country, region, city, isp, device_type, screen_res,
-            viewport, dpr, ram_gb, cpu_cores, touch, is_pwa, network_type,
-            downlink_mbps, rtt_ms, save_data, theme, last_active
-          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
-          ON CONFLICT(session_id) DO UPDATE SET
-            last_active = CURRENT_TIMESTAMP,
-            user_id = COALESCE(excluded.user_id, telemetry_sessions.user_id),
-            is_returning = MAX(telemetry_sessions.is_returning, excluded.is_returning),
-            visit_count = MAX(telemetry_sessions.visit_count, excluded.visit_count),
-            is_active = MAX(telemetry_sessions.is_active, excluded.is_active),
-            network_type = excluded.network_type,
-            downlink_mbps = excluded.downlink_mbps,
-            rtt_ms = excluded.rtt_ms,
-            theme = excluded.theme
-        `).run(
-          sid,
-          uid,
-          is_returning ? 1 : 0,
-          visit_count,
-          is_active ? 1 : 0,
-          'IN',
-          'Kerala',
-          'Kollam',
-          'Local Development Server',
-          profile.touch ? 'mobile' : 'desktop',
-          profile.screen || null,
-          profile.viewport || null,
-          profile.dpr || 1,
-          profile.ram_gb || null,
-          profile.cores || null,
-          profile.touch ? 1 : 0,
-          profile.pwa ? 1 : 0,
-          profile.net_type || 'unknown',
-          profile.downlink || null,
-          profile.rtt || null,
-          profile.save_data ? 1 : 0,
-          profile.theme || 'dark'
-        );
-
-        // Upsert user identification record cleanly on boot, milestones, reads, and downloads
-        const hasDownloads = events.filter(e => e.t === 'document_download' || e.t === 'reader_download').length;
-        const hasReads = events.filter(e => e.t === 'reader_open').length;
-        const shouldSyncUser = payload.sync_user === 1 || events.some(e => e.t === 'app_boot' || e.t === 'document_download' || e.t === 'reader_open' || e.t === 'reader_page_dwell');
-        if (uid && shouldSyncUser) {
+        // Conditionally upsert session when sync_session !== 0
+        if (payload.sync_session !== 0) {
           db.prepare(`
-            INSERT INTO telemetry_users (
-              user_id, first_seen, last_seen, total_sessions, total_downloads, total_reads, country, region, city, device_type
-            ) VALUES (?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP, ?, ?, ?, ?, ?, ?, ?)
-            ON CONFLICT(user_id) DO UPDATE SET
-              last_seen = CURRENT_TIMESTAMP,
-              total_sessions = MAX(telemetry_users.total_sessions, excluded.total_sessions),
-              total_downloads = telemetry_users.total_downloads + excluded.total_downloads,
-              total_reads = telemetry_users.total_reads + excluded.total_reads,
-              country = COALESCE(excluded.country, telemetry_users.country),
-              region = COALESCE(excluded.region, telemetry_users.region),
-              city = COALESCE(excluded.city, telemetry_users.city),
-              device_type = COALESCE(excluded.device_type, telemetry_users.device_type)
-          `).run(uid, visit_count, hasDownloads, hasReads, 'IN', 'Kerala', 'Kollam', profile.touch ? 'mobile' : 'desktop');
+            INSERT INTO telemetry_sessions (
+              session_id, user_id, is_returning, visit_count, is_active,
+              country, region, city, isp, device_type, screen_res,
+              viewport, dpr, ram_gb, cpu_cores, touch, is_pwa, network_type,
+              downlink_mbps, rtt_ms, save_data, theme, last_active
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
+            ON CONFLICT(session_id) DO UPDATE SET
+              last_active = CURRENT_TIMESTAMP,
+              user_id = COALESCE(excluded.user_id, telemetry_sessions.user_id),
+              is_returning = MAX(telemetry_sessions.is_returning, excluded.is_returning),
+              visit_count = MAX(telemetry_sessions.visit_count, excluded.visit_count),
+              is_active = MAX(telemetry_sessions.is_active, excluded.is_active),
+              network_type = excluded.network_type,
+              downlink_mbps = excluded.downlink_mbps,
+              rtt_ms = excluded.rtt_ms,
+              theme = excluded.theme
+          `).run(
+            sid,
+            uid,
+            is_returning ? 1 : 0,
+            visit_count,
+            is_active ? 1 : 0,
+            'IN',
+            'Kerala',
+            'Kollam',
+            'Local Development Server',
+            profile.touch ? 'mobile' : 'desktop',
+            profile.screen || null,
+            profile.viewport || null,
+            profile.dpr || 1,
+            profile.ram_gb || null,
+            profile.cores || null,
+            profile.touch ? 1 : 0,
+            profile.pwa ? 1 : 0,
+            profile.net_type || 'unknown',
+            profile.downlink || null,
+            profile.rtt || null,
+            profile.save_data ? 1 : 0,
+            profile.theme || 'dark'
+          );
         }
 
-        // Insert real events into SQLite
         const insertEvt = db.prepare(`
           INSERT INTO telemetry_events (session_id, user_id, event_type, page_url, time_offset_ms, selector, text_snippet, details_json)
           VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+        `);
+        const insertUiAtt = db.prepare(`
+          INSERT INTO ui_attention_ledger (selector_zone, selector, zone, text_sample, click_count, x_sum, y_sum, samples, last_clicked)
+          VALUES (?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
+          ON CONFLICT(selector_zone) DO UPDATE SET
+            text_sample = COALESCE(NULLIF(excluded.text_sample, ''), ui_attention_ledger.text_sample),
+            click_count = ui_attention_ledger.click_count + excluded.click_count,
+            x_sum = ui_attention_ledger.x_sum + excluded.x_sum,
+            y_sum = ui_attention_ledger.y_sum + excluded.y_sum,
+            samples = ui_attention_ledger.samples + excluded.samples,
+            last_clicked = CURRENT_TIMESTAMP
         `);
         const insertZero = db.prepare(`
           INSERT INTO zero_search_ledger (query, category, hit_count, last_searched)
@@ -268,12 +268,57 @@ const server = http.createServer((req, res) => {
           VALUES (?, ?, ?, ?)
         `);
 
+        let eventsAdded = 0;
+        let errorsAdded = 0;
+        let lagsAdded = 0;
+        let ragesAdded = 0;
+        let deadsAdded = 0;
+        let downloadsAdded = 0;
+        let readsAdded = 0;
+        let searchesAdded = 0;
+        let dwellAdded = 0;
+        let bootAdded = 0;
+        const progRollups = new Map();
+
         for (const evt of events) {
+          const t = evt.t || 'generic';
+          if (t === 'section_in_view' || t === 'route_view') continue;
           const d = evt.d || {};
+
+          if (t === 'ui_attention_summary' && Array.isArray(d.items)) {
+            for (const it of d.items.slice(0, 12)) {
+              const sel = String(it.selector || 'unknown').slice(0, 90);
+              const zone = String(it.zone || 'content').slice(0, 32);
+              const cnt = Math.max(1, Number(it.count) || 1);
+              const ax = Number(it.avg_x_pct) || 50;
+              const ay = Number(it.avg_y_pct) || 50;
+              insertUiAtt.run(`${zone}|${sel}`, sel, zone, String(it.text || '').slice(0, 48), cnt, ax * cnt, ay * cnt, cnt);
+            }
+            continue;
+          }
+          if (t === 'ui_click') {
+            const sel = String(d.selector || 'unknown').slice(0, 90);
+            const zone = String(d.zone || 'content').slice(0, 32);
+            const ax = Number(d.x_pct) || 50;
+            const ay = Number(d.y_pct) || 50;
+            insertUiAtt.run(`${zone}|${sel}`, sel, zone, String(d.text || '').slice(0, 48), 1, ax, ay, 1);
+            continue;
+          }
+
+          eventsAdded++;
+          if (t === 'app_boot') bootAdded++;
+          if (t === 'document_download' || t === 'reader_download') downloadsAdded++;
+          if (t === 'reader_open' || t === 'reader_load') readsAdded++;
+          if (t === 'search' || t === 'zero_search') searchesAdded++;
+          if (t === 'rage_click') ragesAdded++;
+          if (t === 'dead_click') deadsAdded++;
+          if (t === 'ui_lag' || t === 'pdf_slow_load') lagsAdded++;
+          if (t === 'reader_error' || t === 'js_error' || t === 'promise_rejection' || t === 'asset_error' || t === 'api_error') errorsAdded++;
+
           insertEvt.run(
             sid,
             uid || null,
-            evt.t || 'generic',
+            t,
             evt.url || '/',
             evt.ts || 0,
             d.selector || d.el || d.tag || null,
@@ -281,18 +326,90 @@ const server = http.createServer((req, res) => {
             JSON.stringify(d)
           );
 
-          if (evt.t === 'zero_search' && d.q) {
+          const progName = String(d.prog || d.code || '').trim();
+          if (progName && (t === 'programme_open' || t === 'subject_open' || t === 'reader_open' || t === 'reader_load' || t === 'document_download' || t === 'reader_download' || t === 'reader_page_dwell' || t === 'search')) {
+            const pr = progRollups.get(progName) || { lv: d.lv || '', sessions: 0, reads: 0, downloads: 0, searches: 0, dwell: 0 };
+            if (d.lv && !pr.lv) pr.lv = String(d.lv);
+            if (t === 'programme_open' || t === 'subject_open') pr.sessions++;
+            if (t === 'reader_open' || t === 'reader_load') pr.reads++;
+            if (t === 'document_download' || t === 'reader_download') pr.downloads++;
+            if (t === 'search') pr.searches++;
+            progRollups.set(progName, pr);
+          }
+
+          if (t === 'zero_search' && d.q) {
             insertZero.run(String(d.q).trim().toLowerCase(), d.tab || 'ALL');
           }
-          if (evt.t === 'rage_click' && d.selector) {
+          if (t === 'rage_click' && d.selector) {
             insertRage.run(String(d.selector).slice(0, 100), String(d.text || '').slice(0, 50));
           }
-          if (evt.t === 'reader_page_dwell' && d.course_code) {
+          if (t === 'reader_page_dwell' && d.course_code) {
             const dwellSec = Number(d.dwell_seconds ?? d.dwell_sec ?? (d.duration_ms ? d.duration_ms / 1000 : 0)) || 0;
-            if (dwellSec >= 1 && dwellSec <= 1800) {
+            if (dwellSec >= 1 && dwellSec <= 3600) {
+              dwellAdded += dwellSec;
+              if (progName && progRollups.has(progName)) progRollups.get(progName).dwell += dwellSec;
               insertReading.run(sid, d.course_code, d.page || 1, dwellSec);
             }
           }
+        }
+
+        if (uid && (payload.sync_user === 1 || eventsAdded > 0 || dwellAdded > 0)) {
+          db.prepare(`
+            INSERT INTO telemetry_users (
+              user_id, first_seen, last_seen, total_sessions, total_downloads, total_reads,
+              total_events, total_errors, total_lags, total_rages, total_dwell_sec,
+              country, region, city, device_type
+            ) VALUES (?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(user_id) DO UPDATE SET
+              last_seen = CURRENT_TIMESTAMP,
+              total_sessions = MAX(telemetry_users.total_sessions, excluded.total_sessions),
+              total_downloads = telemetry_users.total_downloads + excluded.total_downloads,
+              total_reads = telemetry_users.total_reads + excluded.total_reads,
+              total_events = telemetry_users.total_events + excluded.total_events,
+              total_errors = telemetry_users.total_errors + excluded.total_errors,
+              total_lags = telemetry_users.total_lags + excluded.total_lags,
+              total_rages = telemetry_users.total_rages + excluded.total_rages,
+              total_dwell_sec = telemetry_users.total_dwell_sec + excluded.total_dwell_sec,
+              country = COALESCE(excluded.country, telemetry_users.country),
+              region = COALESCE(excluded.region, telemetry_users.region),
+              city = COALESCE(excluded.city, telemetry_users.city),
+              device_type = COALESCE(excluded.device_type, telemetry_users.device_type)
+          `).run(
+            uid, visit_count, downloadsAdded, readsAdded, eventsAdded, errorsAdded, lagsAdded, ragesAdded, Math.round(dwellAdded * 10) / 10,
+            'IN', 'Kerala', 'Kollam', profile.touch ? 'mobile' : 'desktop'
+          );
+        }
+
+        const insertProg = db.prepare(`
+          INSERT INTO programme_ledger (programme, level_tier, session_count, read_count, download_count, search_count, total_dwell_sec, last_active)
+          VALUES (?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
+          ON CONFLICT(programme) DO UPDATE SET
+            level_tier = COALESCE(NULLIF(excluded.level_tier, ''), programme_ledger.level_tier),
+            session_count = programme_ledger.session_count + excluded.session_count,
+            read_count = programme_ledger.read_count + excluded.read_count,
+            download_count = programme_ledger.download_count + excluded.download_count,
+            search_count = programme_ledger.search_count + excluded.search_count,
+            total_dwell_sec = programme_ledger.total_dwell_sec + excluded.total_dwell_sec,
+            last_active = CURRENT_TIMESTAMP
+        `);
+        for (const [pName, pr] of progRollups.entries()) {
+          insertProg.run(pName.slice(0, 64), pr.lv || null, Math.max(1, pr.sessions), pr.reads, pr.downloads, pr.searches, Math.round(pr.dwell * 10) / 10);
+        }
+
+        if (bootAdded > 0 || readsAdded > 0 || downloadsAdded > 0 || searchesAdded > 0 || errorsAdded > 0 || lagsAdded > 0 || ragesAdded > 0 || deadsAdded > 0) {
+          db.prepare(`
+            INSERT INTO daily_stats_ledger (day_ist, sessions, reads, downloads, searches, errors, lags, rages, deads)
+            VALUES (date('now', '+330 minutes'), ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(day_ist) DO UPDATE SET
+              sessions = daily_stats_ledger.sessions + excluded.sessions,
+              reads = daily_stats_ledger.reads + excluded.reads,
+              downloads = daily_stats_ledger.downloads + excluded.downloads,
+              searches = daily_stats_ledger.searches + excluded.searches,
+              errors = daily_stats_ledger.errors + excluded.errors,
+              lags = daily_stats_ledger.lags + excluded.lags,
+              rages = daily_stats_ledger.rages + excluded.rages,
+              deads = daily_stats_ledger.deads + excluded.deads
+          `).run(bootAdded, readsAdded, downloadsAdded, searchesAdded, errorsAdded, lagsAdded, ragesAdded, deadsAdded);
         }
 
         // Headers will be set per action
@@ -417,58 +534,99 @@ const server = http.createServer((req, res) => {
         const zeroCond = getTimeFilter(tf, 'last_searched');
         const rageCond = getTimeFilter(tf, 'last_rage');
 
-        const stats = db.prepare(`
+        const sessAgg = db.prepare(`
           SELECT
-            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions WHERE ${sessCond}) as total_sessions,
-            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions WHERE start_time >= datetime('now', '${IST_OFFSET}', 'start of day', '-330 minutes')) as today_sessions,
-            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions WHERE last_active >= datetime('now', '-3 minutes')) as live_sessions,
-            (SELECT COUNT(DISTINCT user_id) FROM telemetry_sessions WHERE last_active >= datetime('now', '-3 minutes') AND user_id IS NOT NULL AND user_id != '') as live_users,
-            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions WHERE is_active = 1 AND ${sessCond}) as active_sessions,
-            (SELECT COUNT(DISTINCT user_id) FROM telemetry_sessions WHERE user_id IS NOT NULL AND user_id != '' AND ${sessCond}) as total_users,
-            (SELECT COUNT(DISTINCT user_id) FROM telemetry_sessions WHERE user_id IS NOT NULL AND user_id != '' AND (is_returning = 1 OR visit_count > 1) AND ${sessCond}) as returning_users,
+            COUNT(DISTINCT CASE WHEN ${sessCond} THEN session_id END) as total_sessions,
+            COUNT(DISTINCT CASE WHEN start_time >= datetime('now', '${IST_OFFSET}', 'start of day', '-330 minutes') THEN session_id END) as today_sessions,
+            COUNT(DISTINCT CASE WHEN last_active >= datetime('now', '-3 minutes') THEN session_id END) as live_sessions,
+            COUNT(DISTINCT CASE WHEN last_active >= datetime('now', '-3 minutes') AND user_id IS NOT NULL AND user_id != '' THEN user_id END) as live_users,
+            COUNT(DISTINCT CASE WHEN is_active = 1 AND ${sessCond} THEN session_id END) as active_sessions,
+            COUNT(DISTINCT CASE WHEN user_id IS NOT NULL AND user_id != '' AND ${sessCond} THEN user_id END) as total_users,
+            COUNT(DISTINCT CASE WHEN user_id IS NOT NULL AND user_id != '' AND (is_returning = 1 OR visit_count > 1) AND ${sessCond} THEN user_id END) as returning_users,
+            COUNT(DISTINCT CASE WHEN is_pwa = 1 AND ${sessCond} THEN session_id END) as pwa_sessions,
+            COUNT(DISTINCT CASE WHEN theme = 'dark' AND ${sessCond} THEN session_id END) as dark_theme_sessions,
+            COUNT(DISTINCT CASE WHEN theme = 'light' AND ${sessCond} THEN session_id END) as light_theme_sessions
+          FROM telemetry_sessions
+          WHERE ${sessCond} OR last_active >= datetime('now', '-3 minutes') OR start_time >= datetime('now', '${IST_OFFSET}', 'start of day', '-330 minutes')
+        `).get() || {};
+
+        const evtAgg = db.prepare(`
+          SELECT
+            COUNT(*) as total_events,
+            SUM(CASE WHEN event_type IN ('document_download', 'reader_download') THEN 1 ELSE 0 END) as total_downloads,
+            SUM(CASE WHEN event_type IN ('reader_open', 'reader_load') THEN 1 ELSE 0 END) as total_reads,
+            SUM(CASE WHEN event_type = 'rage_click' THEN 1 ELSE 0 END) as rages,
+            SUM(CASE WHEN event_type = 'dead_click' THEN 1 ELSE 0 END) as deads,
+            SUM(CASE WHEN event_type IN ('reader_error', 'js_error', 'promise_rejection', 'asset_error', 'api_error') THEN 1 ELSE 0 END) as errors,
+            SUM(CASE WHEN event_type IN ('ui_lag', 'pdf_slow_load') THEN 1 ELSE 0 END) as lags
+          FROM telemetry_events
+          WHERE ${evtCond}
+        `).get() || {};
+
+        const ledgerAgg = db.prepare(`
+          SELECT
             (SELECT COUNT(*) FROM zero_search_ledger WHERE ${zeroCond}) as zero_searches_count,
             (SELECT COALESCE(SUM(rage_count), 0) FROM rage_click_ledger WHERE ${rageCond}) as rage_clicks_count,
-            (SELECT COUNT(*) FROM telemetry_events WHERE event_type IN ('document_download', 'reader_download') AND ${evtCond}) as total_downloads,
-            (SELECT COUNT(*) FROM telemetry_events WHERE event_type = 'reader_open' AND ${evtCond}) as total_reads,
-            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions WHERE is_pwa = 1 AND ${sessCond}) as pwa_sessions,
-            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions WHERE theme = 'dark' AND ${sessCond}) as dark_theme_sessions,
-            (SELECT COUNT(DISTINCT session_id) FROM telemetry_sessions WHERE theme = 'light' AND ${sessCond}) as light_theme_sessions,
-            (SELECT COUNT(*) FROM telemetry_events WHERE ${evtCond}) as total_events,
             (SELECT COUNT(*) FROM feedback_ledger WHERE status = 'new') as feedback_unread
-        `).get();
+        `).get() || {};
 
         const dwellRows = db.prepare(`
           SELECT SUM(dwell_seconds) as sess_dwell
-          FROM reading_dwell_ledger
-          WHERE dwell_seconds BETWEEN 1 AND 1800 AND ${evtCond}
+          FROM (
+            SELECT session_id, dwell_seconds
+            FROM reading_dwell_ledger
+            WHERE dwell_seconds BETWEEN 1 AND 3600 AND ${evtCond}
+            ORDER BY id DESC
+            LIMIT 1000
+          )
           GROUP BY session_id
           ORDER BY sess_dwell ASC
         `).all();
         const dwellValues = dwellRows.map(r => Number(r.sess_dwell) || 0).filter(v => v > 0);
-        stats.avg_dwell_seconds = dwellValues.length ? Math.round(dwellValues.reduce((a, b) => a + b, 0) / dwellValues.length) : 0;
-        stats.median_session_dwell_seconds = Math.round(calcPercentile(dwellValues, 0.5));
-        stats.returning_rate_pct = stats.total_users > 0
-          ? Math.round((stats.returning_users / stats.total_users) * 1000) / 10
-          : 0;
-        stats.timezone_label = 'IST (UTC+05:30)';
-        stats.server_time_iso = new Date().toISOString();
+        const avgDwell = dwellValues.length ? Math.round(dwellValues.reduce((a, b) => a + b, 0) / dwellValues.length) : 0;
+        const medianDwell = Math.round(calcPercentile(dwellValues, 0.5));
 
-        const totalSess = stats.total_sessions || 0;
-        const rages = db.prepare(`SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'rage_click' AND ${evtCond}`).get().c || 0;
-        const deads = db.prepare(`SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'dead_click' AND ${evtCond}`).get().c || 0;
-        const errors = db.prepare(`SELECT COUNT(*) as c FROM telemetry_events WHERE event_type IN ('reader_error', 'js_error', 'promise_rejection', 'asset_error', 'api_error') AND ${evtCond}`).get().c || 0;
-        const lags = db.prepare(`SELECT COUNT(*) as c FROM telemetry_events WHERE event_type IN ('ui_lag', 'pdf_slow_load') AND ${evtCond}`).get().c || 0;
+        const totalSess = Number(sessAgg.total_sessions) || 0;
+        const totalUsr = Number(sessAgg.total_users) || 0;
+        const retUsr = Number(sessAgg.returning_users) || 0;
+        const rages = Number(evtAgg.rages) || 0;
+        const deads = Number(evtAgg.deads) || 0;
+        const errors = Number(evtAgg.errors) || 0;
+        const lags = Number(evtAgg.lags) || 0;
         const uxHealth = calcUxHealth({ totalSessions: totalSess, rages, deads, errors, lags });
 
-        stats.friction_index = {
-          score: uxHealth.health_score,
-          health_score: uxHealth.health_score,
-          weighted_rate: uxHealth.weighted_rate,
-          status: uxHealth.status,
-          rages,
-          deads,
-          errors,
-          lags
+        const stats = {
+          total_sessions: totalSess,
+          today_sessions: Number(sessAgg.today_sessions) || 0,
+          live_sessions: Number(sessAgg.live_sessions) || 0,
+          live_users: Number(sessAgg.live_users) || 0,
+          active_sessions: Number(sessAgg.active_sessions) || 0,
+          total_users: totalUsr,
+          returning_users: retUsr,
+          returning_rate_pct: totalUsr > 0 ? Math.round((retUsr / totalUsr) * 1000) / 10 : 0,
+          zero_searches_count: Number(ledgerAgg.zero_searches_count) || 0,
+          rage_clicks_count: Number(ledgerAgg.rage_clicks_count) || 0,
+          avg_dwell_seconds: avgDwell,
+          median_session_dwell_seconds: medianDwell,
+          total_downloads: Number(evtAgg.total_downloads) || 0,
+          total_reads: Number(evtAgg.total_reads) || 0,
+          pwa_sessions: Number(sessAgg.pwa_sessions) || 0,
+          dark_theme_sessions: Number(sessAgg.dark_theme_sessions) || 0,
+          light_theme_sessions: Number(sessAgg.light_theme_sessions) || 0,
+          total_events: Number(evtAgg.total_events) || 0,
+          feedback_unread: Number(ledgerAgg.feedback_unread) || 0,
+          timezone_label: 'IST (UTC+05:30)',
+          server_time_iso: new Date().toISOString(),
+          friction_index: {
+            score: uxHealth.health_score,
+            health_score: uxHealth.health_score,
+            weighted_rate: uxHealth.weighted_rate,
+            status: uxHealth.status,
+            rages,
+            deads,
+            errors,
+            lags
+          }
         };
 
         if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
@@ -484,11 +642,13 @@ const server = http.createServer((req, res) => {
           WITH sess_steps AS (
             SELECT
               s.session_id,
-              MIN(CASE WHEN e.event_type IN ('search', 'search_focused', 'search_hesitation', 'filter_change', 'zero_search') OR e.selector LIKE '%search%' OR e.selector LIKE '%sq%' THEN e.id END) AS search_eid,
-              MIN(CASE WHEN e.event_type IN ('subject_open', 'view_item', 'programme_open') OR ((e.event_type IN ('click', 'ui_click')) AND (e.selector LIKE '%subj%' OR e.selector LIKE '%course%' OR e.details_json LIKE '%course%')) THEN e.id END) AS inspect_eid,
+              MIN(CASE WHEN e.event_type IN ('search', 'search_focused', 'search_hesitation', 'filter_change', 'zero_search') THEN e.id END) AS search_eid,
+              MIN(CASE WHEN e.event_type IN ('subject_open', 'view_item', 'programme_open') THEN e.id END) AS inspect_eid,
               MIN(CASE WHEN e.event_type IN ('document_download', 'reader_download', 'reader_open', 'reader_load', 'reader_page_dwell', 'consumption_choice', 'file_download') THEN e.id END) AS complete_eid
             FROM telemetry_sessions s
-            LEFT JOIN telemetry_events e ON e.session_id = s.session_id AND (${evtCond})
+            LEFT JOIN telemetry_events e ON e.session_id = s.session_id
+              AND e.event_type IN ('search', 'search_focused', 'search_hesitation', 'filter_change', 'zero_search', 'subject_open', 'view_item', 'programme_open', 'document_download', 'reader_download', 'reader_open', 'reader_load', 'reader_page_dwell', 'consumption_choice', 'file_download')
+              AND (${evtCond})
             WHERE ${sessCond}
             GROUP BY s.session_id
           )
@@ -734,31 +894,34 @@ const server = http.createServer((req, res) => {
         const whereParts = ['1=1'];
         const bindArgs = [];
         if (q) {
-          whereParts.push('(u.user_id LIKE ? OR u.city LIKE ? OR u.region LIKE ? OR u.device_type LIKE ?)');
+          whereParts.push('(user_id LIKE ? OR city LIKE ? OR region LIKE ? OR device_type LIKE ?)');
           const pat = `%${q}%`;
           bindArgs.push(pat, pat, pat, pat);
         }
+        if (healthFilter === 'errored') whereParts.push('total_errors > 0');
+        else if (healthFilter === 'laggy') whereParts.push('(total_lags > 0 OR total_rages > 0)');
+        else if (healthFilter === 'returning') whereParts.push('total_sessions > 1');
 
         const listSql = `
           SELECT
-            u.user_id,
-            COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', u.first_seen), u.first_seen) as first_seen,
-            COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', u.last_seen), u.last_seen) as last_seen,
-            u.total_sessions,
-            u.total_downloads,
-            u.total_reads,
-            u.country,
-            u.region,
-            u.city,
-            u.device_type,
-            (SELECT COUNT(*) FROM telemetry_events e LEFT JOIN telemetry_sessions s ON s.session_id = e.session_id WHERE COALESCE(e.user_id, s.user_id) = u.user_id) as events_count,
-            (SELECT COUNT(*) FROM telemetry_events e LEFT JOIN telemetry_sessions s ON s.session_id = e.session_id WHERE COALESCE(e.user_id, s.user_id) = u.user_id AND e.event_type IN ('reader_error', 'js_error', 'promise_rejection', 'asset_error', 'api_error')) as error_count,
-            (SELECT COUNT(*) FROM telemetry_events e LEFT JOIN telemetry_sessions s ON s.session_id = e.session_id WHERE COALESCE(e.user_id, s.user_id) = u.user_id AND e.event_type IN ('ui_lag', 'pdf_slow_load')) as lag_count,
-            (SELECT COUNT(*) FROM telemetry_events e LEFT JOIN telemetry_sessions s ON s.session_id = e.session_id WHERE COALESCE(e.user_id, s.user_id) = u.user_id AND e.event_type = 'rage_click') as rage_count,
-            (SELECT COALESCE(SUM(rd.dwell_seconds), 0) FROM reading_dwell_ledger rd JOIN telemetry_sessions s ON s.session_id = rd.session_id WHERE s.user_id = u.user_id) as total_dwell_sec
-          FROM telemetry_users u
+            user_id,
+            COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', first_seen), first_seen) as first_seen,
+            COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', last_seen), last_seen) as last_seen,
+            total_sessions,
+            total_downloads,
+            total_reads,
+            country,
+            region,
+            city,
+            device_type,
+            COALESCE(total_events, 0) as events_count,
+            COALESCE(total_errors, 0) as error_count,
+            COALESCE(total_lags, 0) as lag_count,
+            COALESCE(total_rages, 0) as rage_count,
+            COALESCE(total_dwell_sec, 0) as total_dwell_sec
+          FROM telemetry_users
           WHERE ${whereParts.join(' AND ')}
-          ORDER BY u.last_seen DESC
+          ORDER BY last_seen DESC
           LIMIT 100
         `;
         const rawList = db.prepare(listSql).all(...bindArgs) || [];
@@ -770,11 +933,6 @@ const server = http.createServer((req, res) => {
           if (errCount > 0) healthStatus = 'Errored';
           else if (lagCount > 0 || rageCount > 0) healthStatus = 'Slow / Lag';
           return { ...u, error_count: errCount, lag_count: lagCount, rage_count: rageCount, health_status: healthStatus };
-        }).filter(u => {
-          if (healthFilter === 'errored') return u.error_count > 0;
-          if (healthFilter === 'laggy') return u.lag_count > 0 || u.rage_count > 0;
-          if (healthFilter === 'returning') return Number(u.total_sessions) > 1;
-          return true;
         });
 
         if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
@@ -789,6 +947,7 @@ const server = http.createServer((req, res) => {
         }
         const userRow = db.prepare(`
           SELECT user_id, total_sessions, total_downloads, total_reads, country, region, city, device_type,
+                 COALESCE(total_errors, 0) as total_errors, COALESCE(total_lags, 0) as total_lags, COALESCE(total_dwell_sec, 0) as total_dwell_sec,
                  COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', first_seen), first_seen) as first_seen,
                  COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', last_seen), last_seen) as last_seen
           FROM telemetry_users
@@ -803,15 +962,26 @@ const server = http.createServer((req, res) => {
           ORDER BY start_time DESC
           LIMIT 20
         `).all(uid) || [];
-        const rawEvents = db.prepare(`
-          SELECT e.id, e.session_id, e.event_type, e.page_url, e.time_offset_ms, e.selector, e.text_snippet, e.details_json,
-                 COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', e.created_at), e.created_at) as created_at
-          FROM telemetry_events e
-          LEFT JOIN telemetry_sessions s ON s.session_id = e.session_id
-          WHERE COALESCE(e.user_id, s.user_id) = ?
-          ORDER BY e.id ASC
-          LIMIT 250
+        let rawEvents = db.prepare(`
+          SELECT id, session_id, event_type, page_url, time_offset_ms, selector, text_snippet, details_json,
+                 COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', created_at), created_at) as created_at
+          FROM telemetry_events
+          WHERE user_id = ?
+          ORDER BY id DESC
+          LIMIT 200
         `).all(uid) || [];
+        if (!rawEvents.length && sessions.length) {
+          const sIds = sessions.slice(0, 10).map(s => `'${String(s.session_id).replace(/'/g, "''")}'`).join(',');
+          rawEvents = db.prepare(`
+            SELECT id, session_id, event_type, page_url, time_offset_ms, selector, text_snippet, details_json,
+                   COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', created_at), created_at) as created_at
+            FROM telemetry_events
+            WHERE session_id IN (${sIds})
+            ORDER BY id DESC
+            LIMIT 200
+          `).all() || [];
+        }
+        rawEvents.reverse();
         const timeline = rawEvents.map(e => {
           let details = {};
           try { details = JSON.parse(e.details_json || '{}'); } catch (_) {}
@@ -845,55 +1015,58 @@ const server = http.createServer((req, res) => {
         const istYesterdayStart = `datetime('now', '${IST_OFFSET}', 'start of day', '-1 day', '-330 minutes')`;
         const istYesterdayMatchedEnd = `datetime(${istYesterdayStart}, '+' || CAST(MAX(1, ROUND((julianday('now') - julianday(${istTodayStart})) * 86400)) AS INTEGER) || ' seconds')`;
 
-        let curFilter = `start_time >= ${istTodayStart}`;
-        let prevFilter = `start_time >= ${istYesterdayStart} AND start_time < ${istYesterdayMatchedEnd}`;
-        let curEventFilter = `created_at >= ${istTodayStart}`;
-        let prevEventFilter = `created_at >= ${istYesterdayStart} AND created_at < ${istYesterdayMatchedEnd}`;
+        let curStart = istTodayStart;
+        let prevStart = istYesterdayStart;
+        let prevEnd = istYesterdayMatchedEnd;
 
         if (period === '24h') {
-          curFilter = "start_time >= datetime('now', '-24 hours')";
-          prevFilter = "start_time >= datetime('now', '-48 hours') AND start_time < datetime('now', '-24 hours')";
-          curEventFilter = "created_at >= datetime('now', '-24 hours')";
-          prevEventFilter = "created_at >= datetime('now', '-48 hours') AND created_at < datetime('now', '-24 hours')";
+          curStart = "datetime('now', '-24 hours')";
+          prevStart = "datetime('now', '-48 hours')";
+          prevEnd = "datetime('now', '-24 hours')";
         } else if (period === '7d') {
-          curFilter = `start_time >= datetime('now', '${IST_OFFSET}', 'start of day', '-6 days', '-330 minutes')`;
-          prevFilter = `start_time >= datetime('now', '${IST_OFFSET}', 'start of day', '-13 days', '-330 minutes') AND start_time < datetime('now', '${IST_OFFSET}', 'start of day', '-6 days', '-330 minutes')`;
-          curEventFilter = `created_at >= datetime('now', '${IST_OFFSET}', 'start of day', '-6 days', '-330 minutes')`;
-          prevEventFilter = `created_at >= datetime('now', '${IST_OFFSET}', 'start of day', '-13 days', '-330 minutes') AND created_at < datetime('now', '${IST_OFFSET}', 'start of day', '-6 days', '-330 minutes')`;
+          curStart = `datetime('now', '${IST_OFFSET}', 'start of day', '-6 days', '-330 minutes')`;
+          prevStart = `datetime('now', '${IST_OFFSET}', 'start of day', '-13 days', '-330 minutes')`;
+          prevEnd = curStart;
         } else if (period === '30d' || period === 'all') {
-          curFilter = `start_time >= datetime('now', '${IST_OFFSET}', 'start of day', '-29 days', '-330 minutes')`;
-          prevFilter = `start_time >= datetime('now', '${IST_OFFSET}', 'start of day', '-59 days', '-330 minutes') AND start_time < datetime('now', '${IST_OFFSET}', 'start of day', '-29 days', '-330 minutes')`;
-          curEventFilter = `created_at >= datetime('now', '${IST_OFFSET}', 'start of day', '-29 days', '-330 minutes')`;
-          prevEventFilter = `created_at >= datetime('now', '${IST_OFFSET}', 'start of day', '-59 days', '-330 minutes') AND created_at < datetime('now', '${IST_OFFSET}', 'start of day', '-29 days', '-330 minutes')`;
+          curStart = `datetime('now', '${IST_OFFSET}', 'start of day', '-29 days', '-330 minutes')`;
+          prevStart = `datetime('now', '${IST_OFFSET}', 'start of day', '-59 days', '-330 minutes')`;
+          prevEnd = curStart;
         }
 
-        const curSessions = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE ${curFilter}`).get().total || 0;
-        const prevSessions = db.prepare(`SELECT COUNT(DISTINCT session_id) as total FROM telemetry_sessions WHERE ${prevFilter}`).get().total || 0;
+        const sessComp = db.prepare(`
+          SELECT
+            COUNT(DISTINCT CASE WHEN start_time >= ${curStart} THEN session_id END) as cur_sessions,
+            COUNT(DISTINCT CASE WHEN start_time >= ${prevStart} AND start_time < ${prevEnd} THEN session_id END) as prev_sessions
+          FROM telemetry_sessions
+          WHERE start_time >= ${prevStart}
+        `).get() || {};
 
-        const curSearches = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type IN ('search', 'zero_search') AND ${curEventFilter}`).get().total || 0;
-        const prevSearches = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type IN ('search', 'zero_search') AND ${prevEventFilter}`).get().total || 0;
+        const evtComp = db.prepare(`
+          SELECT
+            SUM(CASE WHEN created_at >= ${curStart} AND event_type IN ('search', 'zero_search') THEN 1 ELSE 0 END) as cur_searches,
+            SUM(CASE WHEN created_at >= ${prevStart} AND created_at < ${prevEnd} AND event_type IN ('search', 'zero_search') THEN 1 ELSE 0 END) as prev_searches,
+            SUM(CASE WHEN created_at >= ${curStart} AND event_type = 'rage_click' THEN 1 ELSE 0 END) as cur_rages,
+            SUM(CASE WHEN created_at >= ${prevStart} AND created_at < ${prevEnd} AND event_type = 'rage_click' THEN 1 ELSE 0 END) as prev_rages,
+            SUM(CASE WHEN created_at >= ${curStart} AND event_type IN ('document_download', 'reader_download') THEN 1 ELSE 0 END) as cur_downloads,
+            SUM(CASE WHEN created_at >= ${prevStart} AND created_at < ${prevEnd} AND event_type IN ('document_download', 'reader_download') THEN 1 ELSE 0 END) as prev_downloads
+          FROM telemetry_events
+          WHERE created_at >= ${prevStart} AND event_type IN ('search', 'zero_search', 'rage_click', 'document_download', 'reader_download')
+        `).get() || {};
 
-        const curRages = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type = 'rage_click' AND ${curEventFilter}`).get().total || 0;
-        const prevRages = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type = 'rage_click' AND ${prevEventFilter}`).get().total || 0;
-
-        const curDownloads = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type IN ('document_download', 'reader_download') AND ${curEventFilter}`).get().total || 0;
-        const prevDownloads = db.prepare(`SELECT COUNT(*) as total FROM telemetry_events WHERE event_type IN ('document_download', 'reader_download') AND ${prevEventFilter}`).get().total || 0;
-
-        const calcMetric = (cur, prev) => ({
-          current: cur,
-          previous: prev,
-          comparable: prev > 0,
-          delta_pct: prev > 0 ? Math.round(((cur - prev) / prev) * 100) : null
-        });
+        const calcMetric = (cur, prev) => {
+          const c = Number(cur) || 0;
+          const p = Number(prev) || 0;
+          return { current: c, previous: p, comparable: p > 0, delta_pct: p > 0 ? Math.round(((c - p) / p) * 100) : null };
+        };
 
         if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({
           period,
           metrics: {
-            sessions: calcMetric(curSessions, prevSessions),
-            searches: calcMetric(curSearches, prevSearches),
-            rage_clicks: calcMetric(curRages, prevRages),
-            downloads: calcMetric(curDownloads, prevDownloads)
+            sessions: calcMetric(sessComp.cur_sessions, sessComp.prev_sessions),
+            searches: calcMetric(evtComp.cur_searches, evtComp.prev_searches),
+            rage_clicks: calcMetric(evtComp.cur_rages, evtComp.prev_rages),
+            downloads: calcMetric(evtComp.cur_downloads, evtComp.prev_downloads)
           }
         }));
       }
@@ -970,52 +1143,146 @@ const server = http.createServer((req, res) => {
       }
 
       if (action === 'export') {
-        const format = reqUrl.searchParams.get('format') || 'json';
-        const sessions = db.prepare(`SELECT * FROM telemetry_sessions ORDER BY start_time DESC`).all();
-        const events = db.prepare(`SELECT id, session_id, event_type, page_url, selector, text_snippet, details_json,
-                 COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', created_at), strftime('%Y-%m-%dT%H:%M:%SZ', 'now')) AS created_at
-          FROM telemetry_events ORDER BY id DESC LIMIT 500`).all();
-        const zeroSearches = db.prepare(`SELECT query, category, hit_count, last_searched FROM zero_search_ledger ORDER BY hit_count DESC`).all();
-        const frictions = db.prepare(`SELECT element_selector, text_sample, rage_count, last_rage FROM rage_click_ledger ORDER BY rage_count DESC`).all();
+        const format = (reqUrl.searchParams.get('format') || 'json').toLowerCase();
+        const tf = reqUrl.searchParams.get('timeframe') || reqUrl.searchParams.get('period') || 'all';
+        const section = (reqUrl.searchParams.get('section') || 'all').toLowerCase();
+        const sessCond = getTimeFilter(tf, 'start_time');
+        const evtCond = getTimeFilter(tf, 'created_at');
+
+        const csvSafe = (val) => {
+          let s = String(val == null ? '' : val).replace(/"/g, '""');
+          if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`;
+          return `"${s}"`;
+        };
+
+        const sessAgg = db.prepare(`SELECT COUNT(DISTINCT session_id) as total_sessions, COUNT(DISTINCT CASE WHEN user_id IS NOT NULL AND user_id != '' THEN user_id END) as total_users, COUNT(DISTINCT CASE WHEN is_returning = 1 OR visit_count > 1 THEN user_id END) as returning_users, COUNT(DISTINCT CASE WHEN is_pwa = 1 THEN session_id END) as pwa_sessions, SUM(CASE WHEN device_type = 'mobile' THEN 1 ELSE 0 END) as mobile_sessions, SUM(CASE WHEN ram_gb <= 4 THEN 1 ELSE 0 END) as low_ram_sessions FROM telemetry_sessions WHERE ${sessCond}`).get() || {};
+        const evtAgg = db.prepare(`SELECT COUNT(*) as total_events, SUM(CASE WHEN event_type IN ('document_download', 'reader_download') THEN 1 ELSE 0 END) as downloads, SUM(CASE WHEN event_type IN ('reader_open', 'reader_load') THEN 1 ELSE 0 END) as reads, SUM(CASE WHEN event_type IN ('reader_error', 'js_error', 'promise_rejection', 'asset_error', 'api_error') THEN 1 ELSE 0 END) as errors, SUM(CASE WHEN event_type IN ('ui_lag', 'pdf_slow_load') THEN 1 ELSE 0 END) as lags FROM telemetry_events WHERE ${evtCond}`).get() || {};
+        const usersList = db.prepare('SELECT user_id, first_seen, last_seen, total_sessions, total_reads, total_downloads, total_events, total_errors, total_lags, total_rages, total_dwell_sec, region, city, device_type FROM telemetry_users ORDER BY last_seen DESC LIMIT 200').all() || [];
+        const progRows = db.prepare('SELECT programme, level_tier, session_count, read_count, download_count, search_count, ROUND(total_dwell_sec / 3600.0, 2) as total_read_hours FROM programme_ledger ORDER BY session_count DESC LIMIT 30').all() || [];
+        const zeroSearches = db.prepare('SELECT query, category, hit_count, last_searched FROM zero_search_ledger ORDER BY hit_count DESC LIMIT 100').all() || [];
+        const frictions = db.prepare('SELECT element_selector, text_sample, rage_count, last_rage FROM rage_click_ledger ORDER BY rage_count DESC LIMIT 50').all() || [];
+        const uiAttRows = db.prepare('SELECT selector, zone, text_sample, click_count, ROUND(x_sum / MAX(1, samples), 1) as avg_x_pct, ROUND(y_sum / MAX(1, samples), 1) as avg_y_pct, last_clicked FROM ui_attention_ledger ORDER BY click_count DESC LIMIT 50').all() || [];
+        const perfRows = db.prepare(`SELECT details_json FROM telemetry_events WHERE event_type = 'reader_load' AND ${evtCond} ORDER BY id DESC LIMIT 200`).all() || [];
+        const errRows = db.prepare(`SELECT id, user_id, event_type, page_url, details_json, created_at FROM telemetry_events WHERE event_type IN ('reader_error', 'js_error', 'promise_rejection', 'asset_error', 'api_error', 'pdf_slow_load', 'ui_lag', 'not_found_hit') AND ${evtCond} ORDER BY id DESC LIMIT 100`).all() || [];
+        const fbRows = db.prepare('SELECT id, kind, category, sentiment, message, doc_spec, doc_title, status, created_at FROM feedback_ledger ORDER BY id DESC LIMIT 100').all() || [];
+        const monRows = db.prepare(`SELECT session_id, event_type, details_json FROM telemetry_events WHERE event_type LIKE 'support_%' AND ${evtCond} ORDER BY id DESC LIMIT 300`).all() || [];
+        const partnerRows = db.prepare(`SELECT COALESCE(json_extract(details_json, '$.org'), json_extract(details_json, '$.brand_name')) as brand_name, COALESCE(json_extract(details_json, '$.tier'), json_extract(details_json, '$.category')) as category, json_extract(details_json, '$.district') as district, COALESCE(json_extract(details_json, '$.channel'), json_extract(details_json, '$.contact')) as contact, created_at FROM telemetry_events WHERE event_type = 'partner_inquiry' ORDER BY id DESC LIMIT 30`).all() || [];
+        const recentEvents = db.prepare(`SELECT id, user_id, session_id, event_type, page_url, selector, details_json, created_at FROM telemetry_events WHERE ${evtCond} ORDER BY id DESC LIMIT 200`).all() || [];
+
+        const latencies = [];
+        perfRows.forEach(r => { try { const d = JSON.parse(r.details_json || '{}'); if (typeof d.first_page_ms === 'number' && d.first_page_ms > 0) latencies.push(d.first_page_ms); } catch (_) {} });
+        latencies.sort((a, b) => a - b);
+
+        const monSess = new Set();
+        const monPaid = new Map();
+        monRows.forEach(r => {
+          let d = {};
+          try { d = JSON.parse(r.details_json || '{}'); } catch (_) {}
+          const sk = r.session_id || 'anon';
+          if (r.event_type === 'support_modal_open') monSess.add(sk);
+          if (r.event_type === 'support_upi_click' || r.event_type === 'support_copy_upi' || r.event_type === 'support_qr_download') {
+            monPaid.set(sk, Math.max(monPaid.get(sk) || 0, Number(d.amount) || 25));
+          }
+        });
+        let grossInr = 0;
+        for (const v of monPaid.values()) grossInr += v;
+
+        const snapshot = {
+          export_timestamp: new Date().toISOString(),
+          platform: 'SGOU Scholar Analytics (Local SQLite)',
+          timeframe: tf,
+          section,
+          timezone: 'IST (UTC+05:30)',
+          overview: {
+            ...sessAgg,
+            ...evtAgg,
+            first_page_p50_ms: Math.round(calcPercentile(latencies, 0.5)),
+            first_page_p95_ms: Math.round(calcPercentile(latencies, 0.95)),
+            support_impressions: monSess.size,
+            support_unique_intents: monPaid.size,
+            support_gross_intent_inr: grossInr
+          },
+          users: usersList,
+          programme_leaderboard: progRows,
+          zero_searches: zeroSearches,
+          frictions,
+          ui_attention: uiAttRows,
+          errors_and_lags: errRows.map(e => ({ ...e, details: (() => { try { return JSON.parse(e.details_json || '{}'); } catch (_) { return {}; } })() })),
+          feedback: fbRows,
+          partner_inquiries: partnerRows,
+          recent_events: recentEvents
+        };
 
         if (format === 'json') {
+          const payload = section === 'all' ? snapshot : {
+            export_timestamp: snapshot.export_timestamp,
+            timeframe: tf,
+            section,
+            overview: snapshot.overview,
+            ...(section === 'users' ? { users: snapshot.users } : {}),
+            ...(section === 'demand' ? { programme_leaderboard: snapshot.programme_leaderboard, zero_searches: snapshot.zero_searches } : {}),
+            ...(section === 'perf' ? { errors_and_lags: snapshot.errors_and_lags } : {}),
+            ...(section === 'friction' ? { frictions: snapshot.frictions, ui_attention: snapshot.ui_attention } : {}),
+            ...(section === 'feedback' ? { feedback: snapshot.feedback } : {}),
+            ...(section === 'monetization' ? { partner_inquiries: snapshot.partner_inquiries } : {}),
+            ...(section === 'events' ? { recent_events: snapshot.recent_events } : {})
+          };
           res.writeHead(200, {
             'Content-Type': 'application/json; charset=utf-8',
-            'Content-Disposition': 'attachment; filename="sgou_telemetry_export_' + Date.now() + '.json"',
+            'Content-Disposition': `attachment; filename="sgou_export_${section}_${tf}_${Date.now()}.json"`,
             'Access-Control-Allow-Origin': '*'
           });
-          if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-        return res.end(JSON.stringify({
-            export_timestamp: new Date().toISOString(),
-            platform: 'SGOU Academic Database Telemetry',
-            sessions_count: sessions.length,
-            events_count: events.length,
-            zero_searches_count: zeroSearches.length,
-            frictions_count: frictions.length,
-            data: { sessions, events, zero_searches: zeroSearches, frictions }
-          }, null, 2));
+          return res.end(JSON.stringify(payload, null, 2));
         }
 
         if (format === 'csv') {
           res.writeHead(200, {
             'Content-Type': 'text/csv; charset=utf-8',
-            'Content-Disposition': 'attachment; filename="sgou_telemetry_export_' + Date.now() + '.csv"',
+            'Content-Disposition': `attachment; filename="sgou_export_${tf}_${Date.now()}.csv"`,
             'Access-Control-Allow-Origin': '*'
           });
 
-          let csv = '--- ZERO SEARCH LEDGER ---\r\nQuery,Category,Hit Count,Last Searched\r\n';
-          zeroSearches.forEach(z => {
-            csv += `"${(z.query || '').replace(/"/g, '""')}","${z.category || ''}",${z.hit_count},"${z.last_searched}"\r\n`;
+          let csv = `--- OVERVIEW (${tf.toUpperCase()} · IST) ---\r\nTotal Sessions,Tracked Users,Returning Users,Reads,Downloads,Errors,Lags,PDF p50 ms,PDF p95 ms,Support Intent INR\r\n`;
+          csv += `${snapshot.overview.total_sessions || 0},${snapshot.overview.total_users || 0},${snapshot.overview.returning_users || 0},${snapshot.overview.reads || 0},${snapshot.overview.downloads || 0},${snapshot.overview.errors || 0},${snapshot.overview.lags || 0},${snapshot.overview.first_page_p50_ms},${snapshot.overview.first_page_p95_ms},${grossInr}\r\n`;
+
+          csv += '\r\n--- TRACKED USERS & HEALTH ---\r\nUser ID,Location,Device,Sessions,Reads,Downloads,Dwell Sec,Errors,Lags,Rage Clicks,Last Seen\r\n';
+          snapshot.users.forEach(u => {
+            csv += `${csvSafe(u.user_id)},${csvSafe([u.city, u.region].filter(Boolean).join(', '))},${csvSafe(u.device_type)},${u.total_sessions || 1},${u.total_reads || 0},${u.total_downloads || 0},${u.total_dwell_sec || 0},${u.total_errors || 0},${u.total_lags || 0},${u.total_rages || 0},${csvSafe(u.last_seen)}\r\n`;
+          });
+
+          csv += '\r\n--- PROGRAMME DEMAND LEADERBOARD ---\r\nProgramme,Tier,Sessions,Reads,Downloads,Read Hours\r\n';
+          snapshot.programme_leaderboard.forEach(p => {
+            csv += `${csvSafe(p.programme)},${csvSafe(p.level_tier || 'UG')},${p.session_count || 0},${p.read_count || 0},${p.download_count || 0},${p.total_read_hours || 0}\r\n`;
+          });
+
+          csv += '\r\n--- ZERO SEARCH LEDGER ---\r\nQuery,Category,Hit Count,Last Searched\r\n';
+          snapshot.zero_searches.forEach(z => {
+            csv += `${csvSafe(z.query)},${csvSafe(z.category || 'ALL')},${z.hit_count || 1},${csvSafe(z.last_searched)}\r\n`;
           });
 
           csv += '\r\n--- FRICTION RAGE CLICK LEDGER ---\r\nSelector,Text Snippet,Rage Count,Last Rage\r\n';
-          frictions.forEach(f => {
-            csv += `"${(f.element_selector || '').replace(/"/g, '""')}","${(f.text_sample || '').replace(/"/g, '""')}",${f.rage_count},"${f.last_rage}"\r\n`;
+          snapshot.frictions.forEach(f => {
+            csv += `${csvSafe(f.element_selector)},${csvSafe(f.text_sample)},${f.rage_count || 1},${csvSafe(f.last_rage)}\r\n`;
           });
 
-          csv += '\r\n--- STUDENT SESSIONS ---\r\nSession ID,Country,Region,City,Device,Network,RAM GB,Cores,Start Time\r\n';
-          sessions.forEach(s => {
-            csv += `"${s.session_id}","${s.country || ''}","${s.region || ''}","${s.city || ''}","${s.device_type || ''}","${s.network_type || ''}",${s.ram_gb || 0},${s.cpu_cores || 0},"${s.start_time}"\r\n`;
+          csv += '\r\n--- UI ATTENTION HOTSPOTS ---\r\nSelector,Zone,Text Sample,Clicks,Avg X%,Avg Y%,Last Clicked\r\n';
+          snapshot.ui_attention.forEach(u => {
+            csv += `${csvSafe(u.selector)},${csvSafe(u.zone)},${csvSafe(u.text_sample)},${u.click_count || 0},${u.avg_x_pct || 50},${u.avg_y_pct || 50},${csvSafe(u.last_clicked)}\r\n`;
+          });
+
+          csv += '\r\n--- PARTNER INQUIRIES ---\r\nOrganization,Category,District,Contact,Date\r\n';
+          snapshot.partner_inquiries.forEach(p => {
+            csv += `${csvSafe(p.brand_name)},${csvSafe(p.category)},${csvSafe(p.district)},${csvSafe(p.contact)},${csvSafe(p.created_at)}\r\n`;
+          });
+
+          csv += '\r\n--- ERRORS & LAGS ---\r\nTime,Type,User ID,URL,Details\r\n';
+          snapshot.errors_and_lags.forEach(er => {
+            csv += `${csvSafe(er.created_at)},${csvSafe(er.event_type)},${csvSafe(er.user_id)},${csvSafe(er.page_url)},${csvSafe(er.details_json)}\r\n`;
+          });
+
+          csv += '\r\n--- STUDENT FEEDBACK INBOX ---\r\nTime,Kind,Category,Status,Doc,Message\r\n';
+          snapshot.feedback.forEach(fb => {
+            csv += `${csvSafe(fb.created_at)},${csvSafe(fb.kind)},${csvSafe(fb.category)},${csvSafe(fb.status)},${csvSafe(fb.doc_title)},${csvSafe(fb.message)}\r\n`;
           });
 
           return res.end(csv);
@@ -1024,40 +1291,56 @@ const server = http.createServer((req, res) => {
         if (format === 'ai_prompt') {
           res.writeHead(200, {
             'Content-Type': 'text/markdown; charset=utf-8',
-            'Content-Disposition': 'attachment; filename="sgou_telemetry_ai_brief_' + Date.now() + '.md"',
+            'Content-Disposition': `attachment; filename="sgou_prompt_${section}_${tf}_${Date.now()}.md"`,
             'Access-Control-Allow-Origin': '*'
           });
 
-          let md = '# SGOU Academic Database — AI UX Optimization Brief\n\n';
-          md += '**Export Date:** ' + new Date().toISOString() + '\n';
-          md += '**Total Analyzed Sessions:** ' + sessions.length + '\n\n';
-          md += '## 1. System Overview\n';
-          md += '- **Total Zero-Result Searches:** ' + zeroSearches.length + '\n';
-          md += '- **Primary Friction Points:** ' + frictions.length + '\n\n';
+          const ov = snapshot.overview;
+          const mobPct = Math.round(((ov.mobile_sessions || 0) / Math.max(1, ov.total_sessions || 1)) * 100);
+          const errUsers = snapshot.users.filter(u => (u.total_errors || 0) > 0 || (u.total_lags || 0) > 0);
+          const parts = [];
+          parts.push(`# SGOU Scholar — AI UX Optimization Brief (${section.toUpperCase()} · ${tf.toUpperCase()})`);
+          parts.push(`Generated: ${snapshot.export_timestamp} | Timezone: IST (UTC+05:30)\n`);
 
-          md += '## 2. Top Unmet Student Search Queries (Syllabus Gaps)\n';
-          zeroSearches.slice(0, 10).forEach((z, i) => {
-            md += (i + 1) + '. `' + z.query + '` [' + z.category + '] — ' + z.hit_count + ' failed attempts (Last: ' + z.last_searched + ')\n';
-          });
+          if (section === 'all' || section === 'overview') {
+            parts.push(`## Overview & Platform Reach\n- Sessions: ${ov.total_sessions || 0} (${ov.total_users || 0} tracked users, ${ov.returning_users || 0} returning, ${mobPct}% mobile, ${ov.pwa_sessions || 0} PWA)\n- Core Actions: ${ov.reads || 0} reads, ${ov.downloads || 0} downloads, ${ov.errors || 0} errors, ${ov.lags || 0} lag alerts\n- Focus files: \`src/main.ts\`, \`src/screens/home.ts\`, \`src/pwa/updates.ts\`, \`sw.js\``);
+          }
+          if (section === 'all' || section === 'users') {
+            parts.push(`## Users & Issue Flows\n- Tracked users: ${snapshot.users.length}, Affected users (errors/lags): ${errUsers.length}\n` +
+              (errUsers.slice(0, 6).map((u, i) => `${i + 1}. \`${u.user_id}\` (${u.city || 'Unknown'}, ${u.device_type}): ${u.total_errors} err, ${u.total_lags} lag, ${u.total_rages} rage`).join('\n') || '- No errored user flows recorded.') +
+              `\n- Focus files: \`src/main.ts\`, \`src/telemetry/analytics.ts\`, \`src/router/routes.ts\``);
+          }
+          if (section === 'all' || section === 'demand') {
+            parts.push(`## Syllabus Demand & Unmet Searches\n` +
+              (snapshot.zero_searches.slice(0, 8).map((z, i) => `${i + 1}. Zero-search \`${z.query}\` [${z.category}] — ${z.hit_count} hits`).join('\n') || '- No zero searches recorded.') +
+              `\n- Top Programmes:\n` +
+              (snapshot.programme_leaderboard.slice(0, 5).map(p => `  - ${p.programme} (${p.level_tier || 'UG'}): ${p.session_count} sessions, ${p.total_read_hours || 0}h read, ${p.download_count} saves`).join('\n') || '  - None recorded.') +
+              `\n- Focus files: \`src/screens/search.ts\`, \`data/sgou_slm_data.json\`, \`data/pyq_overrides.json\``);
+          }
+          if (section === 'all' || section === 'perf') {
+            parts.push(`## Reader Performance & Runtime Errors\n- PDF First-Page Latency: p50=${ov.first_page_p50_ms}ms, p95=${ov.first_page_p95_ms}ms | Errors=${ov.errors || 0} | Lags=${ov.lags || 0}\n` +
+              (snapshot.errors_and_lags.slice(0, 6).map((er, i) => `${i + 1}. [${er.event_type}] ${er.page_url} — ${String(er.details?.message || er.details_json || '').slice(0, 120)}`).join('\n') || '- Zero runtime or PDF errors.') +
+              `\n- Focus files: \`src/reader/pdf-engine.ts\`, \`src/reader/reader-view.ts\`, \`cloudflare-worker/worker.js\`, \`sw.js\``);
+          }
+          if (section === 'all' || section === 'friction') {
+            parts.push(`## UX Friction & Rage Clicks\n` +
+              (snapshot.frictions.slice(0, 8).map((f, i) => `${i + 1}. \`${f.element_selector}\` ("${f.text_sample || ''}") — ${f.rage_count} rage clicks`).join('\n') || '- Zero rage clicks.') +
+              `\n- Focus files: \`src/styles/app.css\`, \`src/ui/dialog.ts\`, \`src/ui/shell.ts\``);
+          }
+          if (section === 'all' || section === 'feedback') {
+            parts.push(`## Student Feedback & Doc Issues\n` +
+              (snapshot.feedback.filter(f => f.status !== 'fixed').slice(0, 8).map((f, i) => `${i + 1}. [${f.kind}/${f.category}/${f.status}] ${f.doc_title ? `(${f.doc_title}) ` : ''}${String(f.message).slice(0, 140)}`).join('\n') || '- No unresolved feedback items.') +
+              `\n- Focus files: \`src/sheets/report.ts\`, \`data/pyq_overrides.json\``);
+          }
+          if (section === 'all' || section === 'monetization') {
+            parts.push(`## Support & Partner Conversion\n- Support Sessions: ${ov.support_impressions} impressions, ${ov.support_unique_intents} intents (INR ${ov.support_gross_intent_inr})\n- Partner Leads: ${snapshot.partner_inquiries.length}\n- Focus files: \`src/sheets/support.ts\`, \`src/sheets/partner.ts\``);
+          }
+          parts.push(`\n## Engineering Directive\n> Analyze the telemetry above for SGOU Scholar, identify the highest-leverage root causes across the listed source files, propose concrete code patches without breaking offline PWA functionality, and list verification commands (\`npm run build\`, \`npm test\`, \`npm run test:e2e\`).`);
 
-          md += '\n## 3. UI Friction Hotspots (Rage Clicks)\n';
-          frictions.slice(0, 10).forEach((f, i) => {
-            md += (i + 1) + '. Selector: `' + f.element_selector + '` ("' + (f.text_sample || '') + '") — ' + f.rage_count + ' rage clicks\n';
-          });
-
-          md += '\n## 4. Hardware & Network Environmental Profile\n';
-          const mobileCount = sessions.filter(s => s.device_type === 'mobile').length;
-          const lowRamCount = sessions.filter(s => (s.ram_gb || 0) <= 4).length;
-          md += '- **Mobile Users:** ' + Math.round((mobileCount / (sessions.length || 1)) * 100) + '% (' + mobileCount + ' sessions)\n';
-          md += '- **Low RAM Devices (<=4GB):** ' + Math.round((lowRamCount / (sessions.length || 1)) * 100) + '% (' + lowRamCount + ' sessions)\n\n';
-
-          md += '## 5. AI Prompt Directive\n';
-          md += '> "Act as a Lead UI/UX Engineer and Educational Platform Architect. Review the telemetry data above from the SGOU Academic Database. Propose a concrete, prioritized redesign plan that solves the top rage click friction points, improves discovery for the unmet search queries, and optimizes the canvas reader for the detected mobile hardware profile. Provide exact CSS, HTML layout patterns, and JavaScript event optimizations."\n';
-
-          return res.end(md);
+          return res.end(parts.join('\n\n'));
         }
 
-        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        if (!res.headersSent) res.writeHead(400, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({ error: 'Unsupported format. Use format=json, csv, or ai_prompt' }));
       }
 
@@ -1065,7 +1348,7 @@ const server = http.createServer((req, res) => {
         const tf = reqUrl.searchParams.get('timeframe') || reqUrl.searchParams.get('period') || 'all';
         const evtCond = getTimeFilter(tf, 'created_at');
         const results = db.prepare(`
-          SELECT id, session_id, event_type, page_url, selector, text_snippet, details_json,
+          SELECT id, user_id, session_id, event_type, page_url, selector, text_snippet, details_json,
                  COALESCE(strftime('%Y-%m-%dT%H:%M:%SZ', created_at), strftime('%Y-%m-%dT%H:%M:%SZ', 'now')) AS created_at
           FROM telemetry_events
           WHERE ${evtCond}
@@ -1077,7 +1360,21 @@ const server = http.createServer((req, res) => {
       }
 
       if (action === 'programme_leaderboard') {
-        const tf = reqUrl.searchParams.get('timeframe') || reqUrl.searchParams.get('period') || 'all';
+        const tf = (reqUrl.searchParams.get('timeframe') || reqUrl.searchParams.get('period') || 'all').toLowerCase();
+        if (tf === 'all') {
+          const ledgerRows = db.prepare(`
+            SELECT programme, level_tier, session_count, download_count, read_count, search_count,
+                   ROUND(total_dwell_sec / 3600.0, 2) as total_read_hours,
+                   CASE WHEN read_count > 0 THEN ROUND(total_dwell_sec / read_count, 1) ELSE 0 END as avg_dwell_sec
+            FROM programme_ledger
+            ORDER BY session_count DESC
+            LIMIT 15
+          `).all();
+          if (ledgerRows && ledgerRows.length) {
+            if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+            return res.end(JSON.stringify({ leaderboard: ledgerRows }));
+          }
+        }
         const evtCond = getTimeFilter(tf, 'created_at');
         const results = db.prepare(`
           SELECT 
@@ -1085,13 +1382,15 @@ const server = http.createServer((req, res) => {
             MAX(NULLIF(json_extract(details_json, '$.lv'), '')) as level_tier,
             COUNT(DISTINCT session_id) as session_count,
             COUNT(CASE WHEN event_type IN ('document_download', 'reader_download') THEN 1 END) as download_count,
-            COUNT(CASE WHEN event_type IN ('reader_open') THEN 1 END) as read_count,
+            COUNT(CASE WHEN event_type IN ('reader_open', 'reader_load') THEN 1 END) as read_count,
             COUNT(CASE WHEN event_type IN ('search', 'search_focused') THEN 1 END) as search_count,
             ROUND(COALESCE(SUM(CASE WHEN event_type = 'reader_page_dwell' THEN cast(COALESCE(json_extract(details_json, '$.dwell_seconds'), json_extract(details_json, '$.dwell_sec')) as real) END), 0) / 3600.0, 2) as total_read_hours,
             ROUND(AVG(CASE WHEN event_type = 'reader_page_dwell' THEN cast(COALESCE(json_extract(details_json, '$.dwell_seconds'), json_extract(details_json, '$.dwell_sec')) as real) END), 1) as avg_dwell_sec
           FROM telemetry_events
-          WHERE ${evtCond} AND (json_extract(details_json, '$.prog') IS NOT NULL OR json_extract(details_json, '$.code') IS NOT NULL)
+          WHERE event_type IN ('programme_open', 'subject_open', 'reader_open', 'reader_load', 'document_download', 'reader_download', 'reader_page_dwell', 'search')
+            AND ${evtCond}
           GROUP BY programme
+          HAVING programme != 'General Academic'
           ORDER BY session_count DESC
           LIMIT 15
         `).all();
@@ -1217,69 +1516,50 @@ const server = http.createServer((req, res) => {
       }
 
       if (action === 'ui_attention') {
-        const clickEvents = db.prepare(`
-          SELECT event_type, selector, text_snippet, details_json, created_at
+        const attRows = db.prepare(`
+          SELECT selector, zone, text_sample as text, click_count as clicks,
+                 CASE WHEN samples > 0 THEN ROUND(CAST(x_sum AS REAL) / samples) ELSE 50 END as avg_x_pct,
+                 CASE WHEN samples > 0 THEN ROUND(CAST(y_sum AS REAL) / samples) ELSE 50 END as avg_y_pct
+          FROM ui_attention_ledger
+          ORDER BY click_count DESC
+          LIMIT 20
+        `).all() || [];
+        const deadRes = db.prepare(`
+          SELECT selector, text_snippet, details_json
           FROM telemetry_events
-          WHERE event_type IN ('click', 'ui_click', 'dead_click')
+          WHERE event_type = 'dead_click'
           ORDER BY id DESC
-          LIMIT 1000
-        `).all();
+          LIMIT 12
+        `).all() || [];
+        const zeroSearches = db.prepare(`
+          SELECT query, category, hit_count, last_searched
+          FROM zero_search_ledger
+          ORDER BY hit_count DESC
+          LIMIT 10
+        `).all() || [];
 
-        const elementMap = {};
         const zoneMap = {
           header: 0, nav: 0, home_hero: 0, search: 0, browse: 0,
           subject: 0, library: 0, reader_toolbar: 0, reader_canvas: 0,
           reader_selpill: 0, support_modal: 0, feedback_modal: 0, sheet: 0, content: 0
         };
-        const deadClicks = [];
-
-        clickEvents.forEach(evt => {
+        attRows.forEach(el => {
+          const z = el.zone || 'content';
+          zoneMap[z] = (zoneMap[z] || 0) + (Number(el.clicks) || 0);
+        });
+        const deadClicks = deadRes.map(evt => {
           let d = {};
           try { d = JSON.parse(evt.details_json || '{}'); } catch (_) {}
-          const zone = d.zone || 'content';
-          zoneMap[zone] = (zoneMap[zone] || 0) + 1;
-
-          const key = d.selector || evt.selector || 'unknown';
-          if (!elementMap[key]) {
-            elementMap[key] = {
-              selector: key,
-              text: d.text || evt.text_snippet || '',
-              zone: zone,
-              clicks: 0,
-              x_sum: 0,
-              y_sum: 0,
-              samples: 0
-            };
-          }
-          elementMap[key].clicks++;
-          if (d.x_pct !== undefined && d.y_pct !== undefined) {
-            elementMap[key].x_sum += d.x_pct;
-            elementMap[key].y_sum += d.y_pct;
-            elementMap[key].samples++;
-          }
-
-          if (evt.event_type === 'dead_click') {
-            deadClicks.push({
-              element: d.tag || key,
-              text: d.text || evt.text_snippet || '',
-              zone: zone,
-              x_pct: d.x_pct || 50,
-              y_pct: d.y_pct || 50
-            });
-          }
+          return {
+            element: d.tag || evt.selector || 'unknown',
+            text: d.text || evt.text_snippet || '',
+            zone: d.zone || 'content',
+            x_pct: d.x_pct || 50,
+            y_pct: d.y_pct || 50
+          };
         });
-
-        const allElements = Object.values(elementMap).map(el => ({
-          selector: el.selector,
-          text: el.text,
-          zone: el.zone,
-          clicks: el.clicks,
-          avg_x_pct: el.samples > 0 ? Math.round(el.x_sum / el.samples) : 50,
-          avg_y_pct: el.samples > 0 ? Math.round(el.y_sum / el.samples) : 50
-        }));
-        const topElements = allElements.slice().sort((a, b) => b.clicks - a.clicks).slice(0, 12);
-        const lowElements = allElements
-          .filter(el => el.clicks <= 2)
+        const lowElements = attRows
+          .filter(el => (Number(el.clicks) || 0) <= 2)
           .slice(-6)
           .map(el => ({
             element: el.selector,
@@ -1288,19 +1568,12 @@ const server = http.createServer((req, res) => {
             recommendation: `Inspect placement inside ${el.zone}`
           }));
 
-        const zeroSearches = db.prepare(`
-          SELECT query, category, hit_count, last_searched
-          FROM zero_search_ledger
-          ORDER BY hit_count DESC
-          LIMIT 10
-        `).all();
-
         if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         return res.end(JSON.stringify({
           ui_attention: {
-            top_clicked_elements: topElements,
+            top_clicked_elements: attRows.slice(0, 12),
             zone_distribution: zoneMap,
-            dead_clicks: deadClicks.slice(0, 12),
+            dead_clicks: deadClicks,
             ignored_elements: lowElements,
             unmet_demand_gaps: zeroSearches
           }
@@ -1344,9 +1617,10 @@ const server = http.createServer((req, res) => {
       }
 
       if (action === 'reader_perf') {
-        const loadEvts = db.prepare("SELECT details_json, created_at FROM telemetry_events WHERE event_type = 'reader_load' ORDER BY id DESC LIMIT 300").all();
+        const loadEvts = db.prepare("SELECT details_json, created_at FROM telemetry_events WHERE event_type = 'reader_load' ORDER BY id DESC LIMIT 200").all();
         const errEvts = db.prepare("SELECT id, user_id, session_id, event_type, page_url, details_json, created_at FROM telemetry_events WHERE event_type IN ('reader_error', 'js_error', 'promise_rejection', 'asset_error', 'api_error', 'pdf_slow_load', 'ui_lag') ORDER BY id DESC LIMIT 60").all();
-        const vitalEvts = db.prepare("SELECT details_json FROM telemetry_events WHERE event_type = 'web_vital' ORDER BY id DESC LIMIT 300").all();
+        const vitalEvts = db.prepare("SELECT details_json FROM telemetry_events WHERE event_type = 'web_vital' ORDER BY id DESC LIMIT 200").all();
+        const countsAgg = db.prepare("SELECT SUM(CASE WHEN event_type = 'reader_zoom' THEN 1 ELSE 0 END) as zooms, SUM(CASE WHEN event_type = 'reader_pdf_search' THEN 1 ELSE 0 END) as pdf_searches, SUM(CASE WHEN event_type IN ('ui_lag', 'pdf_slow_load') THEN 1 ELSE 0 END) as lags FROM telemetry_events WHERE event_type IN ('reader_zoom', 'reader_pdf_search', 'ui_lag', 'pdf_slow_load')").get() || {};
         const latencies = [];
         const sources = { offline: 0, proxy: 0, direct: 0 };
         loadEvts.forEach(r => {
@@ -1359,14 +1633,20 @@ const server = http.createServer((req, res) => {
         latencies.sort((a, b) => a - b);
         const p50 = Math.round(calcPercentile(latencies, 0.5));
         const p95 = Math.round(calcPercentile(latencies, 0.95));
-        const zoomCount = db.prepare("SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'reader_zoom'").get().c || 0;
-        const pdfSearchCount = db.prepare("SELECT COUNT(*) as c FROM telemetry_events WHERE event_type = 'reader_pdf_search'").get().c || 0;
-        const lagCount = db.prepare("SELECT COUNT(*) as c FROM telemetry_events WHERE event_type IN ('ui_lag', 'pdf_slow_load')").get().c || 0;
+        const zoomCount = Number(countsAgg.zooms) || 0;
+        const pdfSearchCount = Number(countsAgg.pdf_searches) || 0;
+        const lagCount = Number(countsAgg.lags) || 0;
         const vitals = { LCP: [], FCP: [], CLS: [] };
         vitalEvts.forEach(v => {
           try {
             const d = JSON.parse(v.details_json || '{}');
-            if (d.metric && Array.isArray(vitals[d.metric]) && typeof d.value === 'number') vitals[d.metric].push(d.value);
+            if (d.metric && Array.isArray(vitals[d.metric]) && typeof d.value === 'number') {
+              vitals[d.metric].push(d.value);
+            } else {
+              if (typeof d.lcp_ms === 'number' && d.lcp_ms > 0) vitals.LCP.push(d.lcp_ms);
+              if (typeof d.fcp_ms === 'number' && d.fcp_ms > 0) vitals.FCP.push(d.fcp_ms);
+              if (typeof d.cls === 'number') vitals.CLS.push(d.cls);
+            }
           } catch (_) {}
         });
         vitals.LCP.sort((a, b) => a - b);
@@ -1422,6 +1702,35 @@ const server = http.createServer((req, res) => {
         return res.end(JSON.stringify({ ui_heuristics: diagnostics }));
       }
 
+      if (action === 'storage_stats') {
+        const stats = db.prepare(`
+          SELECT
+            (SELECT COUNT(*) FROM telemetry_events) as telemetry_events,
+            (SELECT COUNT(*) FROM telemetry_sessions) as telemetry_sessions,
+            (SELECT COUNT(*) FROM telemetry_users) as telemetry_users,
+            (SELECT COUNT(*) FROM reading_dwell_ledger) as reading_dwell_ledger,
+            (SELECT COUNT(*) FROM programme_ledger) as programme_ledger,
+            (SELECT COUNT(*) FROM daily_stats_ledger) as daily_stats_ledger,
+            (SELECT COUNT(*) FROM ui_attention_ledger) as ui_attention_ledger,
+            (SELECT COUNT(*) FROM zero_search_ledger) as zero_search_ledger,
+            (SELECT COUNT(*) FROM rage_click_ledger) as rage_click_ledger,
+            (SELECT COUNT(*) FROM feedback_ledger) as feedback_ledger,
+            (SELECT COUNT(*) FROM telemetry_events WHERE created_at < datetime('now', '-14 days')) as expired_14d_events,
+            (SELECT COUNT(*) FROM telemetry_events WHERE event_type IN ('ui_click', 'route_view', 'web_vital', 'reader_zoom', 'reader_comfort_change', 'reader_doc_switch', 'reader_selection_action') AND created_at < datetime('now', '-7 days')) as expired_7d_passive
+        `).get() || {};
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ ok: true, retention: '7d_passive / 14d_raw', tables: stats }));
+      }
+
+      if (action === 'prune_telemetry' && req.method === 'POST') {
+        const r1 = db.prepare("DELETE FROM telemetry_events WHERE event_type IN ('ui_click', 'route_view', 'web_vital', 'reader_zoom', 'reader_comfort_change', 'reader_doc_switch', 'reader_selection_action') AND created_at < datetime('now', '-7 days')").run();
+        const r2 = db.prepare("DELETE FROM telemetry_events WHERE created_at < datetime('now', '-14 days')").run();
+        const r3 = db.prepare("DELETE FROM reading_dwell_ledger WHERE created_at < datetime('now', '-14 days')").run();
+        const deletedRows = (Number(r1.changes) || 0) + (Number(r2.changes) || 0) + (Number(r3.changes) || 0);
+        if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+        return res.end(JSON.stringify({ ok: true, retention: '7d_passive / 14d_raw', deleted_rows: deletedRows, pruned_at: new Date().toISOString() }));
+      }
+
       if (action === 'reset_telemetry' && req.method === 'POST') {
         let rstBody = '';
         req.on('data', chunk => { rstBody += chunk; });
@@ -1439,6 +1748,9 @@ const server = http.createServer((req, res) => {
               'zero_search_ledger',
               'rage_click_ledger',
               'reading_dwell_ledger',
+              'programme_ledger',
+              'daily_stats_ledger',
+              'ui_attention_ledger',
               'feedback_ledger',
               'support_claims',
               'ai_cache'
