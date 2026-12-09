@@ -17,18 +17,22 @@ export function renderLibrary(index: CatalogueIndex, store: AppStore, activeTab:
     if (!downloads.length) {
       body = emptyState('dl', 'No offline downloads yet', 'Download any textbook or question paper to keep it ready offline.');
     } else {
-      const totalMb = (downloads.reduce((sum, d) => sum + d.sizeBytes, 0) / (1024 * 1024)).toFixed(1);
+      const totalBytes = downloads.reduce((sum, d) => sum + d.sizeBytes, 0);
+      const totalMb = (totalBytes / (1024 * 1024)).toFixed(1);
+      const largestFirst = downloads
+        .map((d, origIdx) => ({ d, origIdx }))
+        .sort((a, b) => b.d.sizeBytes - a.d.sizeBytes);
       body = `
         <div class="sec-head" style="margin-top:4px">
-          <h2>${downloads.length} files \u00b7 ${totalMb} MB</h2>
+          <h2>${downloads.length} files \u00b7 ${totalMb} MB used</h2>
           <div style="display:flex;gap:10px">
             <button class="text-link" data-act="chkupd">Check updates</button>
             <button class="text-link" data-act="dlclear" style="color:var(--sg-error)">Clear all</button>
           </div>
         </div>
         <div>
-          ${downloads
-            .map((d, i) => {
+          ${largestFirst
+            .map(({ d, origIdx }) => {
               const mb = (d.sizeBytes / (1024 * 1024)).toFixed(1);
               return `
                 <div class="doc-row">
@@ -38,7 +42,8 @@ export function renderLibrary(index: CatalogueIndex, store: AppStore, activeTab:
                     <small>${escHtml(d.prog)} \u00b7 ${mb} MB</small>
                   </button>
                   <button class="btn out sm" data-read="${escHtml(d.spec)}">Read</button>
-                  <button class="circle-btn" data-act="dldel" data-i="${i}" aria-label="Delete ${escHtml(d.fname)}">${icon('trash', 's')}</button>
+                  <button class="circle-btn sm" data-act="dlrename" data-i="${origIdx}" aria-label="Rename ${escHtml(d.fname)}" title="Rename file">${icon('tune', 's')}</button>
+                  <button class="circle-btn sm" data-act="dldel" data-i="${origIdx}" aria-label="Delete ${escHtml(d.fname)}" title="Delete">${icon('trash', 's')}</button>
                 </div>`;
             })
             .join('')}

@@ -79,6 +79,24 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
             <h2>Question papers (${subject.papers.length})</h2>
           </div>
           ${papersHtml}
+          <div class="doc-note">
+            ${icon('info', 's')}
+            <span><strong>Assignments omitted:</strong> SGOU revises coursework booklets each academic cycle. Check the official SGOU Student Portal for current semester assignments.</span>
+          </div>
+          ${subject.papers.length <= 1
+            ? (() => {
+                const peers = prog.courses.filter((c) => c.sem === subject.sem && c.code !== subject.code).slice(0, 4);
+                if (!peers.length) return '';
+                return `
+                  <div class="subj-related-card">
+                    <div class="sec-head" style="margin-top:0">
+                      <h2>More in Semester ${subject.sem}</h2>
+                      <button class="text-link" data-nav="/programme/${encodeURIComponent(prog.id)}?sem=${subject.sem}">All courses</button>
+                    </div>
+                    <div class="card-grid">${peers.map((p) => `<button class="prog-row" data-nav="/course/${encodeURIComponent(p.code)}?prog=${encodeURIComponent(prog.id)}"><span class="prog-mono">${escHtml(p.code.slice(-4))}</span><span class="prog-main"><span><b>${escHtml(p.name)}</b><small>${escHtml(p.code)}</small></span></span><span style="color:var(--sg-ink-3)">${icon('chev', 's')}</span></button>`).join('')}</div>
+                  </div>`;
+              })()
+            : ''}
         </div>
       </div>
     </div>

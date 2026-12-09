@@ -6,7 +6,8 @@ import { renderSubject } from '../../src/screens/subject';
 import { renderSearch } from '../../src/screens/search';
 import { renderProgramme } from '../../src/screens/browse';
 import { renderMe } from '../../src/screens/me';
-import { RAIL_NAV_ITEMS } from '../../src/ui/shell';
+import { programmeRow } from '../../src/screens/shared';
+import { MOBILE_NAV_ITEMS, RAIL_NAV_ITEMS } from '../../src/ui/shell';
 import type { RawProgramme } from '../../src/types/catalogue';
 
 const FIXTURE: RawProgramme[] = [
@@ -45,14 +46,27 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('home-browse-slot');
     expect(html).not.toContain('No PYQs');
     expect(html.toLowerCase()).not.toContain('assignment');
+
+    // Unpinned desktop Home renders Browse-by-degree grid in .home-sem-slot (no blank void)
+    const unpinnedStore = createStore();
+    unpinnedStore.setMine(null);
+    const unpinnedHtml = renderHome({ index: idx, store: unpinnedStore, installAvailable: false });
+    expect(unpinnedHtml).toContain('Browse by degree');
+    expect(unpinnedHtml).toContain('desk-unpinned-degrees');
   });
 
-  it('Tablet navigation rail uses Programmes label consistently', () => {
-    const browseItem = RAIL_NAV_ITEMS.find(([id]) => id === 'browse');
-    expect(browseItem?.[2]).toBe('Programmes');
+  it('Unified navigation exposes all 5 tabs consistently on mobile and rail, and cards label courses', () => {
+    expect(MOBILE_NAV_ITEMS).toHaveLength(5);
+    expect(RAIL_NAV_ITEMS).toHaveLength(5);
+    expect(MOBILE_NAV_ITEMS.map((x) => x[2])).toEqual(['Home', 'Programmes', 'Search', 'Library', 'More']);
+    expect(RAIL_NAV_ITEMS.map((x) => x[2])).toEqual(['Home', 'Programmes', 'Search', 'Library', 'More']);
+
+    const idx = buildCatalogueIndex(FIXTURE);
+    const cardHtml = programmeRow(idx.programmes[0]!, createStore());
+    expect(cardHtml).toContain('2 courses');
   });
 
-  it('Subject screen groups papers newest-first, flags mismatches, and omits assignments', () => {
+  it('Subject screen groups papers newest-first, flags mismatches, and shows assignment omission note', () => {
     const idx = buildCatalogueIndex(FIXTURE);
     const store = createStore();
     const subj = idx.byCode.get('M21EG01DC')!;
@@ -61,7 +75,8 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('Question papers (2)');
     expect(html).toContain('Wrong file on university site');
     expect(html.indexOf('November 2025')).toBeLessThan(html.indexOf('May 2024'));
-    expect(html.toLowerCase()).not.toContain('assignment');
+    expect(html).toContain('Assignments omitted:');
+    expect(html).not.toContain('badge asg');
   });
 
   it('Search default view lists only textbooks and question papers', () => {

@@ -65,10 +65,12 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await expect(page.locator('.subj-grid')).toBeVisible();
     await expect(page.getByText('Textbook', { exact: true }).first()).toBeVisible();
 
-    // Pop back from pushed Subject screen preserves Search query, then open More/Me
+    // Pop back from pushed Subject screen preserves Search query, then open More via visible 5th bottom tab
     await page.getByRole('button', { name: 'Back', exact: true }).first().click();
     await expect(page).toHaveURL(/\/search\?q=B21EG01LC/);
-    await page.getByRole('button', { name: 'More and Settings' }).click();
+    await expect(page.locator('#navBottom a')).toHaveCount(5);
+    await expect(page.locator('.mob-top [data-nav="/me"]')).toHaveCount(0);
+    await page.locator('#navBottom').getByRole('link', { name: 'More', exact: true }).click();
     await expect(page.getByText(/Maintainer Console/i)).toHaveCount(0);
     await expect(page.locator('.desk-top [data-act="keys"]')).toBeHidden();
     await expect(page.locator('.prog-row[data-act="keys"]')).toBeHidden();
@@ -120,10 +122,19 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     const step1Overflow = await page.locator('.screen').evaluate((el) => el.scrollHeight > el.clientHeight);
     expect(step1Overflow).toBe(false);
 
+    // Skip onboarding -> Unpinned Desktop Home renders Browse-by-degree cards in left column (no blank void under hero)
+    await page.locator('[data-act="obskip"]').click();
+    await expect(page.locator('#appRoot')).toHaveAttribute('data-wsc', 'expanded');
+    await expect(page.locator('.desk-unpinned-degrees')).toBeVisible();
+    await page.emulateMedia({ contrast: 'more' });
+    expect(await page.locator('.desk-top').evaluate((el) => getComputedStyle(el).backdropFilter)).toBe('none');
+    await page.emulateMedia({ contrast: 'no-preference' });
+
     await page.goto('/?type=assignment');
     await expect(page).toHaveURL(/\/search$/);
     await expect(page.locator('#appRoot')).toHaveAttribute('data-wsc', 'expanded');
     await expect(page.locator('.desk-top')).toBeVisible();
+    await expect(page.locator('#deskNav a')).toHaveCount(5);
     await expect(page.locator('#navRail')).toBeHidden();
     await expect(page.locator('#navBottom')).toBeHidden();
 

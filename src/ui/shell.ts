@@ -122,14 +122,9 @@ export async function copyToClipboard(text: string, okMessage: string): Promise<
   showSnack(ok ? okMessage : 'Could not copy');
 }
 
-export const MOBILE_NAV_ITEMS: [tab: 'home' | 'browse' | 'search' | 'library', icon: IconName, label: string, path: string][] = [
-  ['home', 'home', 'Home', '/'],
-  ['browse', 'grid', 'Programmes', '/browse'],
-  ['search', 'search', 'Search', '/search'],
-  ['library', 'mark', 'Library', '/library']
-];
+export type NavItemTuple = [tab: 'home' | 'browse' | 'search' | 'library' | 'me', icon: IconName, label: string, path: string];
 
-export const RAIL_NAV_ITEMS: [tab: 'home' | 'browse' | 'search' | 'library' | 'me', icon: IconName, label: string, path: string][] = [
+export const PRIMARY_NAV_ITEMS: NavItemTuple[] = [
   ['home', 'home', 'Home', '/'],
   ['browse', 'grid', 'Programmes', '/browse'],
   ['search', 'search', 'Search', '/search'],
@@ -137,10 +132,12 @@ export const RAIL_NAV_ITEMS: [tab: 'home' | 'browse' | 'search' | 'library' | 'm
   ['me', 'user', 'More', '/me']
 ];
 
+export const MOBILE_NAV_ITEMS: NavItemTuple[] = PRIMARY_NAV_ITEMS;
+export const RAIL_NAV_ITEMS: NavItemTuple[] = PRIMARY_NAV_ITEMS;
+
 export function renderNavItems(activeTab: string, railMode = false): string {
-  const items = railMode ? RAIL_NAV_ITEMS : MOBILE_NAV_ITEMS;
   const cls = railMode ? 'nav-item' : '';
-  return items
+  return PRIMARY_NAV_ITEMS
     .map(
       ([tab, ic, label, href]) =>
         `<a href="${href}" data-nav="${href}" class="${cls}"${tab === activeTab ? ' aria-current="page"' : ''}><span class="pill">${icon(ic)}</span><span>${label}</span></a>`

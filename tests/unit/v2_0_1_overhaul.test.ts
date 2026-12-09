@@ -123,4 +123,50 @@ describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
     expect(dashJs).toContain('openSectionPromptModal');
     expect(dashJs).toContain('openStorageMaintenanceModal');
   });
+
+  it('enforces WCAG AA contrast ratios across Light & Dark tokens and IndexedDB offline metadata store', async () => {
+    const tokensCss = fs.readFileSync(path.join(ROOT, 'src/styles/tokens.css'), 'utf8');
+    const appCss = fs.readFileSync(path.join(ROOT, 'src/styles/app.css'), 'utf8');
+
+    const lum = (hex: string): number => {
+      const m = hex.replace('#', '');
+      const rgb = [0, 2, 4].map((i) => {
+        const c = parseInt(m.slice(i, i + 2), 16) / 255;
+        return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+      });
+      return 0.2126 * rgb[0]! + 0.7152 * rgb[1]! + 0.0722 * rgb[2]!;
+    };
+    const contrast = (a: string, b: string): number => {
+      const [la, lb] = [lum(a), lum(b)];
+      return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
+    };
+
+    const readBlockVars = (blockText: string) => {
+      const out: Record<string, string> = {};
+      for (const m of blockText.matchAll(/(--sg-[a-z0-9-]+):\s*(#[0-9A-Fa-f]{6})/g)) {
+        out[m[1]!] = m[2]!;
+      }
+      return out;
+    };
+
+    const lightText = tokensCss.slice(tokensCss.indexOf(':root {'), tokensCss.indexOf('@media (prefers-color-scheme: dark)'));
+    const darkText = tokensCss.slice(tokensCss.indexOf(':root[data-theme="dark"]'), tokensCss.indexOf('@media (prefers-reduced-motion: reduce)'));
+    const light = readBlockVars(lightText);
+    const dark = readBlockVars(darkText);
+
+    expect(contrast(light['--sg-ink']!, light['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(light['--sg-ink-2']!, light['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(light['--sg-ink-3']!, light['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(light['--sg-brass-ink']!, light['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(dark['--sg-ink']!, dark['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(dark['--sg-ink-3']!, dark['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(dark['--sg-brass-ink']!, dark['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
+
+    // Ensure decorative brass is never used as small foreground text color
+    expect(appCss).not.toMatch(/(?<![-\w])color:\s*var\(--sg-brass\)/);
+
+    const dlMod = await import('../../src/offline/downloads');
+    expect(dlMod.OFFLINE_META_DB).toBe('sgou-offline-meta');
+    expect(typeof dlMod.renameOfflineDownload).toBe('function');
+  });
 });

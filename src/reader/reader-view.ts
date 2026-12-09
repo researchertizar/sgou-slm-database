@@ -66,6 +66,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   root.className = 'reader';
   root.setAttribute('role', 'dialog');
   root.setAttribute('aria-modal', 'true');
+  root.setAttribute('aria-label', docs[docIndex]?.name || 'PDF Reader');
   root.dataset.comfort = store.getComfort();
   document.body.appendChild(root);
 
