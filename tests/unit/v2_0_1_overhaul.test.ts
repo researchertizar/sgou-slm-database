@@ -93,6 +93,8 @@ describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
   it('implements D1 rollup ledgers, signal-first breadcrumbs, and section-wise Prompt Studio', () => {
     const schemaSql = fs.readFileSync(path.join(ROOT, 'cloudflare-worker/schema.sql'), 'utf8');
     const resetSql = fs.readFileSync(path.join(ROOT, 'cloudflare-worker/reset.sql'), 'utf8');
+    const migrateSql = fs.readFileSync(path.join(ROOT, 'cloudflare-worker/migrate.sql'), 'utf8');
+    const workerJs = fs.readFileSync(path.join(ROOT, 'cloudflare-worker/worker.js'), 'utf8');
     const analyticsTs = fs.readFileSync(path.join(ROOT, 'src/telemetry/analytics.ts'), 'utf8');
     const dashHtml = fs.readFileSync(path.join(ROOT, 'admin/dashboard.html'), 'utf8');
     const dashJs = fs.readFileSync(path.join(ROOT, 'admin/dashboard.js'), 'utf8');
@@ -102,6 +104,9 @@ describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
     expect(schemaSql).toContain('ui_attention_ledger');
     expect(schemaSql).toContain('total_events INTEGER');
     expect(schemaSql).toContain('idx_evt_uid_id');
+    expect(migrateSql).toContain('ADD COLUMN total_events');
+    expect(workerJs).toContain('ensureD1Schema');
+    expect(workerJs).toContain('PRAGMA table_info(telemetry_users)');
     expect(resetSql).toContain('DELETE FROM programme_ledger');
     expect(resetSql).toContain('DELETE FROM ui_attention_ledger');
 

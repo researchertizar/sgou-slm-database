@@ -603,3 +603,72 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     try { fs.unlinkSync(process.env.SGOU_TELEMETRY_DB); } catch (_) {}
   }
 });
+
+test('Edge Worker D1 Auto-Migration: upgrades legacy telemetry_users without total_events or ledger tables', async () => {
+  const { DatabaseSync } = require('node:sqlite');
+  const { pathToFileURL } = require('node:url');
+  const legacyDb = new DatabaseSync(':memory:');
+  legacyDb.exec(`
+    CREATE TABLE telemetry_sessions (
+      session_id TEXT PRIMARY KEY, user_id TEXT, is_returning INTEGER DEFAULT 0, visit_count INTEGER DEFAULT 1,
+      is_active INTEGER DEFAULT 0, country TEXT, region TEXT, city TEXT, postal_code TEXT,
+      latitude REAL, longitude REAL, isp TEXT, colo TEXT, device_type TEXT, screen_res TEXT, viewport TEXT,
+      dpr REAL, ram_gb REAL, cpu_cores INTEGER, touch INTEGER DEFAULT 0, is_pwa INTEGER DEFAULT 0,
+      network_type TEXT, downlink_mbps REAL, rtt_ms INTEGER, save_data INTEGER DEFAULT 0, theme TEXT,
+      start_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP, last_active TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    );
+    CREATE TABLE telemetry_users (
+      user_id TEXT PRIMARY KEY, first_seen TIMESTAMP DEFAULT CURRENT_TIMESTAMP, last_seen TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+      total_sessions INTEGER DEFAULT 1, total_downloads INTEGER DEFAULT 0, total_reads INTEGER DEFAULT 0,
+      country TEXT, region TEXT, city TEXT, device_type TEXT, preferred_programme TEXT
+    );
+    CREATE TABLE telemetry_events (
+      id INTEGER PRIMARY KEY AUTOINCREMENT, session_id TEXT NOT NULL, user_id TEXT, event_type TEXT NOT NULL,
+      page_url TEXT, time_offset_ms INTEGER, selector TEXT, text_snippet TEXT, details_json TEXT,
+      created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    );
+    INSERT INTO telemetry_users (user_id, total_sessions, total_reads, city, device_type) VALUES ('usr_legacy_1', 2, 1, 'Kochi', 'mobile');
+    INSERT INTO telemetry_events (session_id, user_id, event_type, page_url) VALUES ('s_old', 'usr_legacy_1', 'js_error', '/');
+  `);
+
+  function wrapStmt(sql, boundArgs = []) {
+    const stmt = legacyDb.prepare(sql);
+    const makeOps = (args) => ({
+      bind: (...nextArgs) => makeOps(nextArgs),
+      async all() { return { results: stmt.all(...args), success: true }; },
+      async first() { return stmt.get(...args) || null; },
+      async run() {
+        const res = stmt.run(...args);
+        return { success: true, meta: { changes: Number(res.changes) || 0, last_row_id: Number(res.lastInsertRowid) || 0 } };
+      },
+      _execRaw() {
+        const isQuery = /^\s*(SELECT|PRAGMA|WITH)\b/i.test(sql);
+        if (isQuery) return { results: stmt.all(...args), success: true };
+        const res = stmt.run(...args);
+        return { results: [], success: true, meta: { changes: Number(res.changes) || 0 } };
+      }
+    });
+    return makeOps(boundArgs);
+  }
+
+  const fakeD1 = {
+    prepare: (sql) => wrapStmt(sql),
+    async batch(stmts) { return stmts.map(s => s._execRaw()); }
+  };
+
+  const mod = await import(pathToFileURL(path.join(REPO_ROOT, 'cloudflare-worker', 'worker.js')).href);
+  const worker = mod.default;
+  const env = { DB: fakeD1, ADMIN_SECRET: 'test_worker_secret_d1' };
+  const headers = { Authorization: 'Bearer test_worker_secret_d1' };
+
+  const usersResp = await worker.fetch(new Request('https://sgou-pdf-proxy.researcher-tizar.workers.dev/api/analytics/query?action=users&filter=all', { headers }), env, {});
+  assert.strictEqual(usersResp.status, 200, 'Worker ?action=users on legacy D1 should auto-migrate and return 200');
+  const usersJson = await usersResp.json();
+  const migratedUser = usersJson.users.list.find(u => u.user_id === 'usr_legacy_1');
+  assert.ok(migratedUser, 'Legacy user should appear after auto-migration');
+  assert.strictEqual(migratedUser.events_count, 1, 'Migration backfill should populate total_events from existing events');
+  assert.strictEqual(migratedUser.error_count, 1, 'Migration backfill should populate total_errors from existing events');
+
+  const lbResp = await worker.fetch(new Request('https://sgou-pdf-proxy.researcher-tizar.workers.dev/api/analytics/query?action=programme_leaderboard', { headers }), env, {});
+  assert.strictEqual(lbResp.status, 200, 'Worker ?action=programme_leaderboard should succeed with newly created ledger table');
+});
