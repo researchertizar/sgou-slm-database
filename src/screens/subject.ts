@@ -1,9 +1,17 @@
 import { escHtml, LEVEL_INFO } from '../data/client';
+import { uiLabel } from '../i18n/labels';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Subject } from '../types/catalogue';
 import { icon } from '../ui/icons';
 import { topBarHtml } from '../ui/shell';
 import { docRow, emptyState, isDownloaded } from './shared';
+
+function formatVerifiedLabel(iso?: string): string {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return '';
+  return d.toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' });
+}
 
 export interface SubjectRenderParams {
   index: CatalogueIndex;
@@ -13,11 +21,13 @@ export interface SubjectRenderParams {
 }
 
 export function renderSubject({ index, store, subject, backPath }: SubjectRenderParams): string {
+  const lang = store.getLang();
   const prog = index.programmes[subject.pi]!;
   const docs = index.docsOf(subject);
   const saved = store.getSaved().includes(subject.key);
   const bookDoc = docs[0]!;
   const bookDl = isDownloaded(store, bookDoc.url);
+  const verifiedLabel = formatVerifiedLabel(index.verifiedAt);
 
   const recent = store.getRecent().filter((r) => r.k !== subject.key);
   recent.unshift({ k: subject.key, t: Date.now() });
@@ -38,15 +48,18 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
     });
   }
 
-  const saveBtn = `<button class="btn ${saved ? 'tonal' : 'out'} sm" data-act="save" data-k="${escHtml(subject.key)}" aria-pressed="${saved}">${saved ? 'Saved' : 'Save'}</button>`;
+  const shareBtn = `<button class="circle-btn sm" data-act="share-subj" data-k="${escHtml(subject.key)}" aria-label="${escHtml(uiLabel('Share', lang))} ${escHtml(subject.code)}" title="${escHtml(uiLabel('Share', lang))}">${icon('share', 's')}</button>`;
+  const saveLabel = saved ? uiLabel('Saved', lang) : uiLabel('Save', lang);
+  const saveBtn = `<button class="btn ${saved ? 'tonal' : 'out'} sm" data-act="save" data-k="${escHtml(subject.key)}" aria-pressed="${saved}">${saveLabel}</button>`;
+  const splitCloseBtn = `<button class="circle-btn sm split-close-btn" data-act="splitclose" aria-label="Close detail pane" title="Close detail pane">${icon('x', 's')}</button>`;
 
   return `
     <div class="mob-push-only">
-      ${topBarHtml(escHtml(subject.code), backPath || `/programme/${encodeURIComponent(prog.id)}`, saveBtn)}
+      ${topBarHtml(escHtml(subject.code), backPath || `/programme/${encodeURIComponent(prog.id)}`, `<div style="display:flex;align-items:center;gap:6px">${shareBtn}${saveBtn}</div>`)}
     </div>
     <div class="px" style="padding-top:14px">
       <div class="crumb desk-crumb">
-        <button data-nav="/browse">Programmes</button> <span>/</span>
+        <button data-nav="/browse">${escHtml(uiLabel('Programmes', lang))}</button> <span>/</span>
         <button data-nav="/programme/${encodeURIComponent(prog.id)}?sem=${subject.sem}">${escHtml(prog.s)}</button> <span>/</span>
         <span>Semester ${subject.sem}</span>
       </div>
@@ -55,20 +68,20 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
         <div class="subj-card">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
             <span class="badge soft mono">${escHtml(subject.code)}</span>
-            <span class="desk-crumb">${saveBtn}</span>
+            <span class="desk-crumb" style="display:inline-flex;align-items:center;gap:6px">${shareBtn}${saveBtn}${splitCloseBtn}</span>
           </div>
           <h1 style="font-family:var(--sg-serif);font-weight:400;font-size:1.55rem;line-height:1.18;margin:10px 0 4px">${escHtml(subject.name)}</h1>
-          <p class="sub">${escHtml(prog.s)} \u00b7 ${LEVEL_INFO[prog.l].label} \u00b7 Semester ${subject.sem}</p>
+          <p class="sub">${escHtml(prog.s)} \u00b7 ${LEVEL_INFO[prog.l].label} \u00b7 Semester ${subject.sem}${verifiedLabel ? ` \u00b7 Verified ${escHtml(verifiedLabel)}` : ''}</p>
 
           <div class="slm-box">
             <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px">
-              <span class="badge slm">Textbook</span>
-              ${bookDl ? '<span class="badge ok">Offline</span>' : ''}
+              <span class="badge slm">${escHtml(uiLabel('Textbook', lang))}</span>
+              ${bookDl ? `<span class="badge ok">${escHtml(uiLabel('Offline', lang))}</span>` : ''}
             </div>
             <p style="margin:0 0 12px;font-weight:700;font-size:14px">Official SLM PDF</p>
             <div style="display:flex;gap:8px;flex-wrap:nowrap">
-              <button class="btn" style="flex:1" data-read="${escHtml(bookDoc.spec)}">${icon('book', 's')}Read</button>
-              <button class="btn out" data-dl="${escHtml(bookDoc.spec)}">${icon(bookDl ? 'ok' : 'dl', 's')}${bookDl ? 'Offline' : 'Download'}</button>
+              <button class="btn" style="flex:1" data-read="${escHtml(bookDoc.spec)}">${icon('book', 's')}${escHtml(uiLabel('Read', lang))}</button>
+              <button class="btn out" data-dl="${escHtml(bookDoc.spec)}">${icon(bookDl ? 'ok' : 'dl', 's')}${bookDl ? escHtml(uiLabel('Offline', lang)) : escHtml(uiLabel('Download', lang))}</button>
               <button class="circle-btn" data-rep-spec="${escHtml(bookDoc.spec)}" aria-label="Report textbook issue" title="Report issue">${icon('flag', 's')}</button>
             </div>
           </div>
@@ -76,12 +89,12 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
 
         <div>
           <div class="sec-head" style="margin-top:0">
-            <h2>Question papers (${subject.papers.length})</h2>
+            <h2>${escHtml(uiLabel('Question papers', lang))} (${subject.papers.length})</h2>
           </div>
           ${papersHtml}
           <div class="doc-note">
             ${icon('info', 's')}
-            <span><strong>Assignments omitted:</strong> SGOU revises coursework booklets each academic cycle. Check the official SGOU Student Portal for current semester assignments.</span>
+            <span><strong>Assignments omitted:</strong> SGOU revises coursework booklets each academic cycle. Get current assignments on the <a href="https://sgou.ac.in" target="_blank" rel="noopener" class="text-link">Official SGOU Portal (${escHtml(prog.s)})</a>.</span>
           </div>
           ${subject.papers.length <= 1
             ? (() => {

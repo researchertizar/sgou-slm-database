@@ -4,8 +4,8 @@ import { pushDiagnosticError, trackEvent } from '../telemetry/analytics';
 import type { ComfortMode, Doc } from '../types/catalogue';
 import { openSheet, closeSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
-import { copyToClipboard } from '../ui/shell';
-import { mountPdfDocument, preloadPdfRuntime, type PdfController, type PdfSearchMatch } from './pdf-engine';
+import { copyToClipboard, showSnack } from '../ui/shell';
+import { mountPdfDocument, preloadPdfRuntime, type PdfController, type PdfOutlineItem, type PdfSearchMatch } from './pdf-engine';
 export { preloadPdfRuntime };
 
 export interface ReaderLaunchParams {
@@ -16,6 +16,8 @@ export interface ReaderLaunchParams {
   isDesktop: () => boolean;
   onMoreActions: (doc: Doc) => void;
   onReportDoc: (doc: Doc) => void;
+  onOpenBookForPaper?: (paperDoc: Doc) => void;
+  hasBookForPaper?: (paperDoc: Doc) => boolean;
   onOpenAi: (doc: Doc, page: number, selectedText: string, pageText: string, dockEl: HTMLElement | null) => void;
   onClose: (silent?: boolean) => void;
 }
@@ -36,6 +38,8 @@ export interface ActiveReaderHandle {
   closeFind: () => void;
   isSelectionOpen: () => boolean;
   clearSelection: () => void;
+  toggleBookmark: () => void;
+  openStudyNotes: () => void;
   zoomBy: (delta: number) => void;
   close: (silent?: boolean) => void;
   stepPage: (delta: number) => void;
@@ -43,7 +47,7 @@ export interface ActiveReaderHandle {
 }
 
 export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
-  const { docs, store, isDesktop, onMoreActions, onReportDoc, onOpenAi, onClose } = params;
+  const { docs, store, isDesktop, onMoreActions, onReportDoc, onOpenBookForPaper, hasBookForPaper, onOpenAi, onClose } = params;
   let docIndex = Math.max(0, Math.min(docs.length - 1, params.index));
   let currentPage = Math.max(1, params.initialPage);
   let totalPages = 1;
@@ -199,6 +203,8 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
         <div class="ttl"><b>${escHtml(doc.name)}</b><span>${escHtml(sub)}</span></div>
         ${docs.length > 1 ? `<button class="rdoc-switch tap" id="rDocSwitch" aria-label="Switch file (${docIndex + 1} of ${docs.length})">File ${docIndex + 1}/${docs.length} \u25be</button>` : ''}
         <button class="pgchip tap" id="rPageChip" aria-label="Jump to page">1 / 1</button>
+        <button class="ib" id="rOutline" aria-label="Contents, bookmarks &amp; highlights" title="Contents &amp; Bookmarks (O)">${icon('list')}</button>
+        <button class="ib" id="rBookmark" aria-label="Bookmark this page" title="Bookmark page (B)" aria-pressed="${store.getDocBookmarks(doc.spec).includes(currentPage)}">${icon('mark')}</button>
         <button class="ib" id="rSearchToggle" aria-label="Search words in PDF" title="Find in PDF (Ctrl+F)">${icon('search')}</button>
         <button class="ib" id="rFull" aria-label="Full screen">${icon('full')}</button>
         <button class="ib" id="rMore" aria-label="More actions">${icon('dots')}</button>
@@ -226,6 +232,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
           <button class="ib" id="rZoomIn" aria-label="Zoom in">${icon('plus')}</button>
         </span>
         <div style="display:flex;align-items:center;gap:6px">
+          ${doc.kind === 'paper' && hasBookForPaper?.(doc) ? `<button class="btn tonal sm" id="rOpenBook" style="min-height:34px">${icon('book', 's')}<span>Open Textbook</span></button>` : ''}
           <button class="ib" id="rComfort" aria-label="Reading colours">${icon('palette')}</button>
           ${aiEnabled ? `<button class="ai" id="rAiBtn" aria-label="Study Companion AI">${icon('spark')}<span class="ai-lbl">Ask AI</span></button>` : ''}
         </div>
@@ -234,6 +241,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
       <div class="selpill" id="rSelPill" hidden>
         <button data-sel="copy" aria-label="Copy text">${icon('copy', 's')}<span>Copy</span></button>
         <button data-sel="quote" aria-label="Copy with citation">${icon('quote', 's')}<span>Quote</span></button>
+        <button data-sel="highlight" aria-label="Save highlight offline">${icon('spark', 's')}<span>Highlight</span></button>
         <button data-sel="web" aria-label="Search web">${icon('web', 's')}<span>Search</span></button>
         ${aiEnabled ? `<button data-sel="ai" aria-label="Explain with AI">${icon('spark', 's')}<span>Explain</span></button>` : ''}
       </div>`;
@@ -286,6 +294,8 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
           totalPages = total;
           pageChip.textContent = `${page} / ${total}`;
           progBar.style.width = `${(page / Math.max(1, total)) * 100}%`;
+          const bmBtn = root.querySelector('#rBookmark');
+          if (bmBtn) bmBtn.setAttribute('aria-pressed', String(store.getDocBookmarks(doc.spec).includes(page)));
           const kindLabel = doc.kind === 'book' ? 'Textbook' : 'Question paper';
           store.setDocPage(doc.spec, page);
           store.setContinueReading({
@@ -438,9 +448,113 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
   };
   root.addEventListener('keydown', onTrapFocus);
 
+  const syncBookmarkBtn = (doc: Doc) => {
+    const bmBtn = root.querySelector('#rBookmark');
+    if (bmBtn) bmBtn.setAttribute('aria-pressed', String(store.getDocBookmarks(doc.spec).includes(currentPage)));
+  };
+
+  const toggleCurrentBookmark = () => {
+    const doc = docs[docIndex];
+    if (!doc) return;
+    const { added } = store.toggleDocBookmark(doc.spec, currentPage);
+    syncBookmarkBtn(doc);
+    showSnack(added ? `Bookmarked page ${currentPage}` : `Removed bookmark on page ${currentPage}`);
+    trackEvent('reader_bookmark_toggle', { spec: doc.spec, page: currentPage, added });
+  };
+
+  const openStudyDrawer = async (activeTab: 'toc' | 'bm' | 'hl' = 'toc', keep = false) => {
+    const doc = docs[docIndex];
+    if (!doc) return;
+    const bookmarks = store.getDocBookmarks(doc.spec);
+    const highlights = store.getDocHighlights(doc.spec);
+    const outline: PdfOutlineItem[] = activeTab === 'toc' && controller ? await controller.getOutline() : [];
+
+    let listHtml = '';
+    if (activeTab === 'toc') {
+      listHtml = outline.length
+        ? outline
+            .map(
+              (item) =>
+                `<button class="doc-row" style="width:100%;text-align:left;padding-left:${12 + Math.min(3, item.level) * 14}px" data-rjump="${item.page ?? 1}">
+                  <div class="doc-main"><b>${escHtml(item.title)}</b><small>${item.page ? `Page ${item.page}` : 'Section'}</small></div>
+                </button>`
+            )
+            .join('')
+        : '<p class="sub" style="padding:14px 2px">No embedded Table of Contents found in this PDF. Use Bookmarks or Go to page.</p>';
+    } else if (activeTab === 'bm') {
+      listHtml = bookmarks.length
+        ? bookmarks
+            .map(
+              (p) =>
+                `<div class="doc-row">
+                  <button class="doc-main" style="text-align:left" data-rjump="${p}"><b>Page ${p}</b><small>Saved offline bookmark</small></button>
+                  <button class="circle-btn sm" data-rbmdel="${p}" aria-label="Remove page ${p} bookmark">${icon('trash', 's')}</button>
+                </div>`
+            )
+            .join('')
+        : '<p class="sub" style="padding:14px 2px">Tap the bookmark ribbon in the top bar (or press B) to save exam pages offline.</p>';
+    } else {
+      listHtml = highlights.length
+        ? highlights
+            .map(
+              (h) =>
+                `<div class="doc-row">
+                  <button class="doc-main" style="text-align:left" data-rjump="${h.page}"><b>p. ${h.page}</b><small style="white-space:normal;line-height:1.4">\u201c${escHtml(h.text)}\u201d</small></button>
+                  <button class="circle-btn sm" data-rhldel="${escHtml(h.id)}" aria-label="Delete highlight">${icon('trash', 's')}</button>
+                </div>`
+            )
+            .join('')
+        : '<p class="sub" style="padding:14px 2px">Select any text in the PDF and tap Highlight to save quotes offline.</p>';
+    }
+
+    const sh = openSheet(
+      `<div class="modal-head">
+         <div class="modal-head-l"><div><h2>Study Notes &amp; Contents</h2><p>${escHtml(doc.name)}</p></div></div>
+         <button class="circle-btn" id="rNotesClose" aria-label="Close">${icon('x', 's')}</button>
+       </div>
+       <div class="tabs" role="tablist" style="margin:6px 0 10px">
+         <button role="tab" data-rntab="toc" aria-selected="${activeTab === 'toc'}">Contents</button>
+         <button role="tab" data-rntab="bm" aria-selected="${activeTab === 'bm'}">Bookmarks (${bookmarks.length})</button>
+         <button role="tab" data-rntab="hl" aria-selected="${activeTab === 'hl'}">Highlights (${highlights.length})</button>
+       </div>
+       <div style="max-height:52vh;overflow:auto">${listHtml}</div>`,
+      keep,
+      'Study Notes & Contents'
+    );
+    sh.querySelector('#rNotesClose')?.addEventListener('click', () => closeSheet());
+    sh.querySelectorAll('[data-rntab]').forEach((b) =>
+      b.addEventListener('click', () => void openStudyDrawer((b as HTMLElement).dataset.rntab as 'toc' | 'bm' | 'hl', true))
+    );
+    sh.querySelectorAll('[data-rjump]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const p = Number((b as HTMLElement).dataset.rjump) || 1;
+        closeSheet();
+        controller?.gotoPage(p);
+      })
+    );
+    sh.querySelectorAll('[data-rbmdel]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const p = Number((b as HTMLElement).dataset.rbmdel);
+        store.toggleDocBookmark(doc.spec, p);
+        syncBookmarkBtn(doc);
+        void openStudyDrawer('bm', true);
+      })
+    );
+    sh.querySelectorAll('[data-rhldel]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const hid = (b as HTMLElement).dataset.rhldel || '';
+        store.removeDocHighlight(doc.spec, hid);
+        void openStudyDrawer('hl', true);
+      })
+    );
+  };
+
   const wireChromeEvents = (doc: Doc) => {
     root.querySelector('#rClose')?.addEventListener('click', () => close(false));
     root.querySelector('#rDocSwitch')?.addEventListener('click', openFileSwitcherSheet);
+    root.querySelector('#rOutline')?.addEventListener('click', () => void openStudyDrawer('toc'));
+    root.querySelector('#rBookmark')?.addEventListener('click', toggleCurrentBookmark);
+    root.querySelector('#rOpenBook')?.addEventListener('click', () => onOpenBookForPaper?.(doc));
     root.querySelector('#rFull')?.addEventListener('click', () => toggleFullscreen());
     root.querySelector('#rExitFs')?.addEventListener('click', () => toggleFullscreen(false));
     root.querySelector('#rMore')?.addEventListener('click', () => onMoreActions(doc));
@@ -542,6 +656,9 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
         } else if (action === 'quote') {
           const quote = `\u201c${text}\u201d\n\u2014 ${formatApa(doc)} (p. ${currentPage})`;
           void copyToClipboard(quote, 'Quote & citation copied');
+        } else if (action === 'highlight') {
+          store.addDocHighlight(doc.spec, currentPage, text);
+          showSnack(`Saved highlight from p. ${currentPage}`);
         } else if (action === 'web') {
           window.open(`https://www.google.com/search?q=${encodeURIComponent(text)}`, '_blank', 'noopener');
         } else if (action === 'ai') {
@@ -584,6 +701,8 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     closeFind: () => toggleFindBar(false),
     isSelectionOpen: () => Boolean(selectedText),
     clearSelection,
+    toggleBookmark: toggleCurrentBookmark,
+    openStudyNotes: () => void openStudyDrawer('toc'),
     zoomBy: (delta: number) => {
       if (!controller) return;
       controller.setScale(controller.getScale() + delta);

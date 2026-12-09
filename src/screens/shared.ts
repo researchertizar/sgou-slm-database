@@ -95,7 +95,10 @@ export function emptyState(ic: IconName, title: string, body: string, topPad = 4
   return `<div class="empty" style="padding-top:${topPad}px">${icon(ic)}<b>${escHtml(title)}</b><p class="sub" style="margin-top:4px">${escHtml(body)}</p></div>`;
 }
 
-export function extraPaperRow(paper: { code: string; title: string; session: string; batch: string; path: string; bad: string; pi: number; xi: number }): string {
+export function extraPaperRow(
+  paper: { code: string; title: string; session: string; batch: string; path: string; bad: string; pi: number; xi: number },
+  matchingBookSpec?: string
+): string {
   const spec = `x|${paper.pi}|${paper.xi}`;
   const cleanBatch = normalizeBatch(paper.batch);
   const cleanTitle = paper.title && paper.title.trim().toUpperCase() !== 'N/A' ? paper.title.trim() : '';
@@ -110,6 +113,7 @@ export function extraPaperRow(paper: { code: string; title: string; session: str
         ${paper.bad ? `<span class="badge err" style="margin-top:4px">Wrong file on university site</span>` : ''}
       </div>
       <div class="doc-acts">
+        ${matchingBookSpec ? `<button class="btn out sm" data-read="${escHtml(matchingBookSpec)}">Textbook</button>` : ''}
         <button class="btn out sm" data-read="${escHtml(spec)}">Read</button>
       </div>
     </div>`;

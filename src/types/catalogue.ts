@@ -4,6 +4,15 @@ export type WindowClass = 'compact' | 'medium' | 'expanded';
 export type ThemeMode = 'system' | 'light' | 'dark';
 export type ComfortMode = 'normal' | 'sepia' | 'dark' | 'contrast';
 export type AiMode = 'malayalam' | 'english' | 'questions' | 'revision';
+export type UiLang = 'en' | 'ml';
+
+export interface ReaderHighlight {
+  id: string;
+  spec: string;
+  page: number;
+  text: string;
+  t: number;
+}
 
 export type RawCourseTuple = [name: string, code: string, path: string];
 export type RawPaperTuple = [
@@ -101,6 +110,7 @@ export interface CatalogueIndex {
   byKey: Map<string, Subject>;
   byCode: Map<string, Subject>;
   byProgId: Map<string, Programme>;
+  verifiedAt?: string;
   counts: {
     programmes: number;
     books: number;

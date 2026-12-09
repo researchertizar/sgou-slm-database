@@ -222,6 +222,7 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
 // Edge Rate Limiting Maps (Sliding 60-second window per client IP)
 const telemetryRateLimitMap = new Map();
 const queryRateLimitMap = new Map();
+const adminResetRateLimitMap = new Map();
 const aiTutorRateLimitMap = new Map();
 
 function isClientRateLimited(map, clientIp, maxPerMinute) {
@@ -282,7 +283,8 @@ async function ensureD1Schema(db, force = false) {
       db.prepare(`CREATE TABLE IF NOT EXISTS programme_ledger (programme TEXT PRIMARY KEY, level_tier TEXT, session_count INTEGER DEFAULT 0, read_count INTEGER DEFAULT 0, download_count INTEGER DEFAULT 0, search_count INTEGER DEFAULT 0, total_dwell_sec REAL DEFAULT 0, last_active TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
       db.prepare(`CREATE TABLE IF NOT EXISTS daily_stats_ledger (day_ist TEXT PRIMARY KEY, sessions INTEGER DEFAULT 0, reads INTEGER DEFAULT 0, downloads INTEGER DEFAULT 0, searches INTEGER DEFAULT 0, errors INTEGER DEFAULT 0, lags INTEGER DEFAULT 0, rages INTEGER DEFAULT 0, deads INTEGER DEFAULT 0)`),
       db.prepare(`CREATE TABLE IF NOT EXISTS ui_attention_ledger (selector_zone TEXT PRIMARY KEY, selector TEXT NOT NULL, zone TEXT NOT NULL, text_sample TEXT, click_count INTEGER DEFAULT 0, x_sum INTEGER DEFAULT 0, y_sum INTEGER DEFAULT 0, samples INTEGER DEFAULT 0, last_clicked TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
-      db.prepare(`CREATE TABLE IF NOT EXISTS feedback_ledger (id INTEGER PRIMARY KEY AUTOINCREMENT, session_id TEXT, user_id TEXT, kind TEXT NOT NULL DEFAULT 'feedback', category TEXT NOT NULL, sentiment TEXT, message TEXT NOT NULL, doc_spec TEXT, doc_title TEXT, contact TEXT, diagnostics_json TEXT, status TEXT NOT NULL DEFAULT 'new', created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`)
+      db.prepare(`CREATE TABLE IF NOT EXISTS feedback_ledger (id INTEGER PRIMARY KEY AUTOINCREMENT, session_id TEXT, user_id TEXT, kind TEXT NOT NULL DEFAULT 'feedback', category TEXT NOT NULL, sentiment TEXT, message TEXT NOT NULL, doc_spec TEXT, doc_title TEXT, contact TEXT, diagnostics_json TEXT, status TEXT NOT NULL DEFAULT 'new', created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS ai_quota_usage (quota_key TEXT NOT NULL, day_ist TEXT NOT NULL, used_count INTEGER DEFAULT 0, updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY (quota_key, day_ist))`)
     ]);
 
     const [sessInfo, evtInfo, usrInfo] = await db.batch([
@@ -756,7 +758,9 @@ export default {
       }
 
       const authHeader = request.headers.get('Authorization') || '';
-      const token = (authHeader.replace(/^Bearer\s+/i, '') || urlObj.searchParams.get('token') || '').trim();
+      const token = (authHeader.startsWith('Bearer ') || /^bearer\s+/i.test(authHeader)
+        ? authHeader.replace(/^Bearer\s+/i, '')
+        : '').trim();
 
       if (!token || !timingSafeEqual(token, configuredSecret)) {
         return new Response(JSON.stringify({ error: 'Unauthorized: Invalid or missing token' }), {
@@ -2071,6 +2075,12 @@ export default {
         }
 
         if (action === 'reset_telemetry' && request.method === 'POST') {
+          if (isClientRateLimited(adminResetRateLimitMap, clientIp, 5)) {
+            return new Response(JSON.stringify({ error: 'Rate limit exceeded for destructive reset action.' }), {
+              status: 429,
+              headers: { ...corsHeaders, 'Content-Type': 'application/json', 'Retry-After': '60' }
+            });
+          }
           const body = await request.json().catch(() => ({}));
           if (body.confirm !== 'RESET_ALL_TELEMETRY') {
             return new Response(JSON.stringify({ error: 'Confirmation required: send { "confirm": "RESET_ALL_TELEMETRY" }' }), {
@@ -2353,12 +2363,30 @@ export default {
           if (pass) isPassActive = true;
         }
 
-        // If no active pass, enforce IP rate limiting (Max 5 generations per minute as guard)
-        if (!isPassActive && isClientRateLimited(aiTutorRateLimitMap, clientIp, 10)) {
-          return new Response(JSON.stringify({ error: 'Rate limit exceeded: Please wait a moment.' }), {
-            status: 429,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json', 'Retry-After': '60' }
-          });
+        // If no active verified Study Pass, enforce IP burst limit + server-side daily D1 quota (5/day per device/IP)
+        if (!isPassActive) {
+          if (isClientRateLimited(aiTutorRateLimitMap, clientIp, 10)) {
+            return new Response(JSON.stringify({ error: 'Rate limit exceeded: Please wait a moment.' }), {
+              status: 429,
+              headers: { ...corsHeaders, 'Content-Type': 'application/json', 'Retry-After': '60' }
+            });
+          }
+          if (env.DB) {
+            const quotaKey = `dev:${String(user_id || 'anon').slice(0, 48)}:${clientIp || 'unknown'}`;
+            const dayIst = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+            const row = await env.DB.prepare('SELECT used_count FROM ai_quota_usage WHERE quota_key = ? AND day_ist = ?').bind(quotaKey, dayIst).first();
+            if ((Number(row?.used_count) || 0) >= 5) {
+              return new Response(JSON.stringify({ error: 'Daily AI generation quota reached. Please upgrade to a Study Pass or try again tomorrow.', code: 'QUOTA_EXCEEDED' }), {
+                status: 429,
+                headers: { ...corsHeaders, 'Content-Type': 'application/json' }
+              });
+            }
+            await env.DB.prepare(`
+              INSERT INTO ai_quota_usage (quota_key, day_ist, used_count, updated_at)
+              VALUES (?, ?, 1, CURRENT_TIMESTAMP)
+              ON CONFLICT(quota_key, day_ist) DO UPDATE SET used_count = ai_quota_usage.used_count + 1, updated_at = CURRENT_TIMESTAMP
+            `).bind(quotaKey, dayIst).run();
+          }
         }
 
         const apiKey = env.GEMINI_API_KEY || (typeof process !== 'undefined' && process.env ? process.env.GEMINI_API_KEY : '');

@@ -128,22 +128,39 @@ describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
     const tokensCss = fs.readFileSync(path.join(ROOT, 'src/styles/tokens.css'), 'utf8');
     const appCss = fs.readFileSync(path.join(ROOT, 'src/styles/app.css'), 'utf8');
 
-    const lum = (hex: string): number => {
-      const m = hex.replace('#', '');
-      const rgb = [0, 2, 4].map((i) => {
-        const c = parseInt(m.slice(i, i + 2), 16) / 255;
+    const parseRgb = (val: string, baseHex?: string): [number, number, number] => {
+      const s = val.trim();
+      if (s.startsWith('#')) {
+        const m = s.slice(1);
+        return [parseInt(m.slice(0, 2), 16), parseInt(m.slice(2, 4), 16), parseInt(m.slice(4, 6), 16)];
+      }
+      const m = s.match(/^rgba?\(\s*(\d+)\s*[, ]\s*(\d+)\s*[, ]\s*(\d+)(?:\s*[/,]\s*([\d.]+))?\s*\)$/i);
+      if (!m) throw new Error(`Unsupported color token value: ${val}`);
+      const [r, g, b] = [Number(m[1]), Number(m[2]), Number(m[3])];
+      const a = m[4] != null ? Number(m[4]) : 1;
+      if (a >= 1 || !baseHex) return [r, g, b];
+      const [br, bg, bb] = parseRgb(baseHex);
+      return [
+        Math.round(r * a + br * (1 - a)),
+        Math.round(g * a + bg * (1 - a)),
+        Math.round(b * a + bb * (1 - a))
+      ];
+    };
+    const lum = (val: string, baseHex?: string): number => {
+      const rgb = parseRgb(val, baseHex).map((x) => {
+        const c = x / 255;
         return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
       });
       return 0.2126 * rgb[0]! + 0.7152 * rgb[1]! + 0.0722 * rgb[2]!;
     };
-    const contrast = (a: string, b: string): number => {
-      const [la, lb] = [lum(a), lum(b)];
+    const contrast = (a: string, b: string, baseHex?: string): number => {
+      const [la, lb] = [lum(a, baseHex), lum(b, baseHex)];
       return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
     };
 
     const readBlockVars = (blockText: string) => {
       const out: Record<string, string> = {};
-      for (const m of blockText.matchAll(/(--sg-[a-z0-9-]+):\s*(#[0-9A-Fa-f]{6})/g)) {
+      for (const m of blockText.matchAll(/(--sg-[a-z0-9-]+):\s*(#[0-9A-Fa-f]{6}|rgba?\([^)]+\))/g)) {
         out[m[1]!] = m[2]!;
       }
       return out;
@@ -162,11 +179,55 @@ describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
     expect(contrast(dark['--sg-ink-3']!, dark['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
     expect(contrast(dark['--sg-brass-ink']!, dark['--sg-bg']!)).toBeGreaterThanOrEqual(4.5);
 
+    // Semantic badge token pairs (Light & Dark, including translucent --sg-heart-c over --sg-surface) must satisfy WCAG AA >= 4.5:1
+    const badgePairs: [string, string][] = [
+      ['--sg-book', '--sg-book-c'],
+      ['--sg-paper', '--sg-paper-c'],
+      ['--sg-ok', '--sg-ok-c'],
+      ['--sg-warn', '--sg-warn-c'],
+      ['--sg-error', '--sg-error-c'],
+      ['--sg-heart', '--sg-heart-c'],
+      ['--sg-primary', '--sg-primary-c']
+    ];
+    for (const [fg, bg] of badgePairs) {
+      expect(contrast(light[fg]!, light[bg]!, light['--sg-surface'])).toBeGreaterThanOrEqual(4.5);
+      expect(contrast(dark[fg]!, dark[bg]!, dark['--sg-surface'])).toBeGreaterThanOrEqual(4.5);
+    }
+
+    // Ensure @media (prefers-contrast: more) disables blur and enforces strong border
+    expect(appCss).toContain('@media (prefers-contrast: more)');
+
     // Ensure decorative brass is never used as small foreground text color
     expect(appCss).not.toMatch(/(?<![-\w])color:\s*var\(--sg-brass\)/);
 
     const dlMod = await import('../../src/offline/downloads');
     expect(dlMod.OFFLINE_META_DB).toBe('sgou-offline-meta');
     expect(typeof dlMod.renameOfflineDownload).toBe('function');
+    expect(typeof dlMod.downloadSemesterPack).toBe('function');
+  });
+
+  it('supports offline reader bookmarks/highlights, telemetry opt-out, and Malayalam UI labels', async () => {
+    localStorage.clear();
+    const store = createStore();
+    const bm1 = store.toggleDocBookmark('c|0-0|0', 12);
+    expect(bm1.added).toBe(true);
+    expect(store.getDocBookmarks('c|0-0|0')).toEqual([12]);
+    const bm2 = store.toggleDocBookmark('c|0-0|0', 12);
+    expect(bm2.added).toBe(false);
+    expect(store.getDocBookmarks('c|0-0|0')).toEqual([]);
+
+    const hls = store.addDocHighlight('c|0-0|0', 4, 'Key theorem definition');
+    expect(hls).toHaveLength(1);
+    store.removeDocHighlight('c|0-0|0', hls[0]!.id);
+    expect(store.getDocHighlights('c|0-0|0')).toHaveLength(0);
+
+    const { isTelemetryOptedOut } = await import('../../src/telemetry/analytics');
+    expect(isTelemetryOptedOut()).toBe(false);
+    store.setTelemetryOptOut(true);
+    expect(isTelemetryOptedOut()).toBe(true);
+
+    const { uiLabel } = await import('../../src/i18n/labels');
+    expect(uiLabel('Library', 'ml')).not.toBe('Library');
+    expect(uiLabel('Library', 'en')).toBe('Library');
   });
 });

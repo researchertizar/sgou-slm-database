@@ -17,7 +17,7 @@ MOJIBAKE_TOKENS = ("â€”", "â€¢", "Ã", "\ufffd")
 
 SHORT_NAMES: dict[str, str] = {
     "BACHELOR OF ARTS (ARABIC)": "B.A. Arabic",
-    "BACHELOR OF ARTS (COMBINATION OF 3 SUBJECTS (AFZAL-UL-ULAMA)": "B.A. Afzal-ul-Ulama (3 subjects)",
+    "BACHELOR OF ARTS (COMBINATION OF 3 SUBJECTS (AFZAL-UL-ULAMA)": "B.A. Afzal-ul-Ulama (Triple Main)",
     "BACHELOR OF ARTS (ECONOMICS)": "B.A. Economics",
     "BACHELOR OF ARTS (HINDI)": "B.A. Hindi",
     "BACHELOR OF ARTS (NANO ENTREPRENEURSHIP)": "B.A. Nano Entrepreneurship",
@@ -71,7 +71,32 @@ MONTHS = {
 }
 
 
-def slugify(text: str, level: str) -> str:
+SLUG_OVERRIDES: dict[str, str] = {
+    "BACHELOR OF ARTS (COMBINATION OF 3 SUBJECTS (AFZAL-UL-ULAMA)": "b-a-afzal-ul-ulama-3-subjects",
+}
+
+SGOU_COURSE_CODE_RE = re.compile(
+    r"^(?:SG[BM]\d{2}[A-Z]{2}\d{2,3}[A-Z]{0,2}|[BM]\d{2}[A-Z]{2}\d{2,3}[A-Z]{0,2})$",
+    re.IGNORECASE,
+)
+
+
+def read_package_version(repo_root: str) -> str:
+    pkg_path = os.path.join(repo_root, "package.json")
+    if os.path.exists(pkg_path):
+        try:
+            with open(pkg_path, encoding="utf-8") as f:
+                ver = str(json.load(f).get("version") or "").strip()
+            if ver:
+                return ver if ver.startswith("v") else f"v{ver}"
+        except Exception:
+            pass
+    return f"v{dt.date.today().strftime('%Y.%m.%d')}.1"
+
+
+def slugify(text: str, level: str, raw_name: str = "") -> str:
+    if raw_name in SLUG_OVERRIDES:
+        return SLUG_OVERRIDES[raw_name]
     base = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
     if level == "FYUG" and not base.endswith("fyug"):
         return f"{base}-fyug"
@@ -146,10 +171,14 @@ def build_catalogue(repo_root: str, write_output: bool = True, version: str | No
         assert_clean_utf8(name, "programme_name")
 
         short = SHORT_NAMES.get(name, name.title())
-        pid = slugify(short, level)
+        pid = slugify(short, level, name)
         if pid in seen_ids:
             pid = f"{pid}-{level.lower()}"
         seen_ids.add(pid)
+
+        exam_dates_map = overrides.get("_exam_dates", {}) if isinstance(overrides.get("_exam_dates"), dict) else {}
+        code_by_pdf = overrides.get("_course_code_by_pdf", {}) if isinstance(overrides.get("_course_code_by_pdf"), dict) else {}
+        code_aliases = overrides.get("_course_code_aliases", {}) if isinstance(overrides.get("_course_code_aliases"), dict) else {}
 
         course_codes: set[str] = set()
         sem_entries: list[list[Any]] = []
@@ -159,11 +188,14 @@ def build_catalogue(repo_root: str, write_output: bool = True, version: str | No
             for c in sem.get("courses", []):
                 cname = (c.get("name") or "").strip()
                 ccode = (c.get("code") or "").strip()
+                if SGOU_COURSE_CODE_RE.match(cname) and not SGOU_COURSE_CODE_RE.match(ccode):
+                    cname, ccode = ccode, cname
+                ccode = ccode.upper()
                 cpath = rel_cdn_path(c.get("pdf_url", ""))
                 assert_clean_utf8(cname, f"{pid} course {ccode}")
                 courses_out.append([cname, ccode, cpath])
                 if ccode:
-                    course_codes.add(ccode.upper())
+                    course_codes.add(ccode)
                 total_books += 1
             sem_entries.append([s_num, courses_out])
         sem_entries.sort(key=lambda item: item[0])
@@ -172,23 +204,28 @@ def build_catalogue(repo_root: str, write_output: bool = True, version: str | No
         q_prog = pyq_by_prog.get(name, {})
         for q in q_prog.get("previous_year_questions", []):
             total_papers += 1
-            q_code = (q.get("course_code") or "").strip()
+            q_url = (q.get("pdf_url") or "").strip()
+            q_path = rel_cdn_path(q_url)
+            q_code = (code_by_pdf.get(q_path) or code_by_pdf.get(q_url) or q.get("course_code") or "").strip().upper()
+            if q_code not in course_codes and q_code in code_aliases:
+                candidate = str(code_aliases[q_code]).strip().upper()
+                if candidate in course_codes:
+                    q_code = candidate
             q_name = (q.get("clean_subject_name") or q.get("subject_name") or "").strip()
             q_sem = parse_sem_num(q.get("semester"))
-            sort_ym, session_label = parse_exam_date(q.get("exam_date"))
+            raw_exam_date = exam_dates_map.get(q_path) or exam_dates_map.get(q_url) or q.get("exam_date")
+            sort_ym, session_label = parse_exam_date(raw_exam_date)
             if sort_ym == 0:
                 undated_papers += 1
             q_batch = (q.get("admission_batch") or "").strip()
-            q_url = (q.get("pdf_url") or "").strip()
-            q_path = rel_cdn_path(q_url)
 
             override = overrides.get(q_url) or overrides.get(CDN_PREFIX + q_path)
             bad_note = ""
-            if override and override.get("type") == "UPSTREAM_MISMATCH":
+            if isinstance(override, dict) and override.get("type") == "UPSTREAM_MISMATCH":
                 bad_note = (override.get("reason") or "Mismatched file on university portal.").strip()
                 flagged_papers += 1
 
-            if q_code and q_code.upper() in course_codes:
+            if q_code and q_code in course_codes:
                 joined_papers += 1
             else:
                 unmatched_papers += 1
@@ -206,7 +243,7 @@ def build_catalogue(repo_root: str, write_output: bool = True, version: str | No
 
     data_bytes = json.dumps(programmes, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     data_hash = hashlib.sha256(data_bytes).hexdigest()[:12]
-    today_ver = version or f"v{dt.date.today().strftime('%Y.%m.%d')}.1"
+    today_ver = version or read_package_version(repo_root)
 
     manifest = {
         "version": today_ver,

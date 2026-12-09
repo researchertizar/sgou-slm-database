@@ -71,27 +71,36 @@ def generate_sitemaps():
     print(f"  [+] Wrote sitemap-main.xml ({len(main_urls)} URLs)")
 
     # -------------------------------------------------------------------------
-    # 2. Programmes Sitemap (sitemap-programmes.xml)
+    # 2. Programmes Sitemap (sitemap-programmes.xml) — Clean SPA /programme/<id> routes
     # -------------------------------------------------------------------------
     urlset_prog = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     prog_count = 0
+    built_data_path = os.path.join(REPO_ROOT, "data", "data.json")
+    built_progs = json.load(open(built_data_path, encoding="utf-8")) if os.path.exists(built_data_path) else []
 
-    for prog in slm_data:
-        p_name = prog.get("programme_name", "").strip()
-        p_level = prog.get("level", "UG").strip().lower()
-        if not p_name:
-            continue
-
-        prog_count += 1
-        # Deep links for programme on main site
-        encoded_name = urllib_quote = p_name.replace(" ", "%20")
-        
-        # Programme landing link
-        url_el = ET.SubElement(urlset_prog, "url")
-        ET.SubElement(url_el, "loc").text = f"{BASE_URL}/?search={encoded_name}"
-        ET.SubElement(url_el, "lastmod").text = TODAY
-        ET.SubElement(url_el, "changefreq").text = "weekly"
-        ET.SubElement(url_el, "priority").text = "0.85"
+    if built_progs:
+        for prog in built_progs:
+            pid = (prog.get("id") or "").strip()
+            if not pid:
+                continue
+            prog_count += 1
+            url_el = ET.SubElement(urlset_prog, "url")
+            ET.SubElement(url_el, "loc").text = f"{BASE_URL}/programme/{pid}"
+            ET.SubElement(url_el, "lastmod").text = TODAY
+            ET.SubElement(url_el, "changefreq").text = "weekly"
+            ET.SubElement(url_el, "priority").text = "0.85"
+    else:
+        for prog in slm_data:
+            p_name = prog.get("programme_name", "").strip()
+            if not p_name:
+                continue
+            prog_count += 1
+            encoded_name = p_name.replace(" ", "%20")
+            url_el = ET.SubElement(urlset_prog, "url")
+            ET.SubElement(url_el, "loc").text = f"{BASE_URL}/browse?q={encoded_name}"
+            ET.SubElement(url_el, "lastmod").text = TODAY
+            ET.SubElement(url_el, "changefreq").text = "weekly"
+            ET.SubElement(url_el, "priority").text = "0.85"
 
     prog_xml_path = os.path.join(REPO_ROOT, "sitemaps", "sitemap-programmes.xml")
     with open(prog_xml_path, "w", encoding="utf-8") as f:
@@ -153,6 +162,35 @@ def generate_sitemaps():
     with open(root_sitemap_path, "w", encoding="utf-8") as f:
         f.write(prettify_xml(sitemapindex))
     print(f"  [+] Wrote root sitemap.xml index pointing to all 3 sub-sitemaps")
+
+    # -------------------------------------------------------------------------
+    # 5. Update <noscript> static programme links inside index.html for crawlers
+    # -------------------------------------------------------------------------
+    if built_progs:
+        import html as _html
+        import re as _re
+        index_path = os.path.join(REPO_ROOT, "index.html")
+        if os.path.exists(index_path):
+            items_html = "".join(
+                f'<li><a href="/programme/{_html.escape(str(p.get("id", "")))}">{_html.escape(str(p.get("s", "")))}</a> ({_html.escape(str(p.get("l", "")))})</li>'
+                for p in built_progs
+            )
+            block = (
+                "  <noscript>\n"
+                '    <main style="max-width:680px;margin:40px auto;padding:0 16px;font-family:system-ui,sans-serif">\n'
+                "      <h1>SGOU Scholar | Textbooks &amp; Question Papers</h1>\n"
+                '      <p>Browse 1,308 SLM textbooks and 1,044 previous year question papers across 37 SGOU FYUG, UG, and PG programmes. Enable JavaScript for offline reading, search, and PDF rendering, or access the machine-readable index at <a href="/llms.txt">/llms.txt</a>.</p>\n'
+                f'      <nav aria-label="Programmes"><h2>Programmes</h2><ul>{items_html}</ul></nav>\n'
+                "    </main>\n"
+                "  </noscript>"
+            )
+            orig_html = open(index_path, encoding="utf-8").read()
+            new_html = _re.sub(r"  <noscript>[\s\S]*?</noscript>", lambda _: block, orig_html, count=1)
+            if new_html != orig_html:
+                with open(index_path, "w", encoding="utf-8") as f:
+                    f.write(new_html)
+                print(f"  [+] Synced <noscript> programme index in index.html ({len(built_progs)} programmes)")
+
     print(f"Total indexed URLs across platform: {len(main_urls) + prog_count + (course_count * 2)}")
 
 if __name__ == "__main__":

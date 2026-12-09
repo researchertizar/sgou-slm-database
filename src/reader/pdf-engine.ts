@@ -42,15 +42,41 @@ export interface PdfSearchMatch {
   snippet: string;
 }
 
+export interface PdfOutlineItem {
+  title: string;
+  page: number | null;
+  level: number;
+}
+
+export function isUnmeteredConnection(
+  conn: { effectiveType?: string; saveData?: boolean } | undefined = typeof navigator !== 'undefined'
+    ? (navigator as unknown as { connection?: { effectiveType?: string; saveData?: boolean } }).connection
+    : undefined
+): boolean {
+  if (!conn) return true;
+  if (conn.saveData) return false;
+  const eff = (conn.effectiveType || '').toLowerCase();
+  return eff !== 'slow-2g' && eff !== '2g';
+}
+
 interface PdfPageProxyLike {
   getViewport(opts: { scale: number }): { width: number; height: number; scale: number };
   render(opts: { canvasContext: CanvasRenderingContext2D; viewport: unknown }): { promise: Promise<void>; cancel?: () => void };
   getTextContent(): Promise<{ items: Array<{ str?: string }> }>;
 }
 
+interface PdfOutlineRawNode {
+  title?: string;
+  dest?: string | unknown[] | null;
+  items?: PdfOutlineRawNode[];
+}
+
 interface PdfDocumentLike {
   numPages: number;
   getPage(num: number): Promise<PdfPageProxyLike>;
+  getOutline?: () => Promise<PdfOutlineRawNode[] | null>;
+  getDestination?: (id: string) => Promise<unknown[] | null>;
+  getPageIndex?: (ref: unknown) => Promise<number>;
   destroy(): Promise<void> | void;
 }
 
@@ -113,6 +139,7 @@ export interface PdfController {
   getFitHeightScale: () => number;
   gotoPage: (pageNum: number) => void;
   getPageText: (pageNum: number) => Promise<string>;
+  getOutline: () => Promise<PdfOutlineItem[]>;
   searchInDocument: (
     query: string,
     signal: AbortSignal,
@@ -446,6 +473,18 @@ export async function mountPdfDocument(params: {
 
   let rerenderTimer: number | undefined;
   let scrollRaf: number | undefined;
+  const prefetchedPages = new Set<number>([1]);
+  const prefetchAhead = (afterPage: number) => {
+    if (destroyed || !pdfDoc || sourceKind === 'offline' || !isUnmeteredConnection()) return;
+    const start = Math.min(totalPages, afterPage + RENDER_OVERSCAN + 1);
+    const end = Math.min(totalPages, start + 1);
+    for (let p = start; p <= end; p++) {
+      if (prefetchedPages.has(p)) continue;
+      prefetchedPages.add(p);
+      void pdfDoc.getPage(p).catch(() => {});
+    }
+  };
+
   const computeVisibleWindow = () => {
     const top = container.scrollTop;
     const height = container.clientHeight || 600;
@@ -483,6 +522,7 @@ export async function mountPdfDocument(params: {
     for (let p = from; p <= to; p++) enqueuePage(p);
     evictFarPages(lastCenterPage);
     pumpQueue();
+    prefetchAhead(lastVisible);
     onPageChange(firstVisible, totalPages);
   };
 
@@ -674,6 +714,41 @@ export async function mountPdfDocument(params: {
     computeVisibleWindow();
   }
 
+  const getOutline = async (): Promise<PdfOutlineItem[]> => {
+    if (!pdfDoc?.getOutline) return [];
+    try {
+      const tree = await pdfDoc.getOutline();
+      if (!tree || !tree.length) return [];
+      const flat: PdfOutlineItem[] = [];
+      const walk = async (nodes: PdfOutlineRawNode[], level: number) => {
+        for (const n of nodes) {
+          if (flat.length >= 120) return;
+          let page: number | null = null;
+          try {
+            let destArr: unknown[] | null = null;
+            if (typeof n.dest === 'string' && pdfDoc?.getDestination) {
+              destArr = await pdfDoc.getDestination(n.dest);
+            } else if (Array.isArray(n.dest)) {
+              destArr = n.dest;
+            }
+            if (destArr?.[0] != null && pdfDoc?.getPageIndex) {
+              const idx = await pdfDoc.getPageIndex(destArr[0]);
+              if (Number.isInteger(idx) && idx >= 0) page = idx + 1;
+            }
+          } catch {
+            // ignore unresolvable outline destination
+          }
+          if (n.title?.trim()) flat.push({ title: n.title.trim(), page, level });
+          if (n.items?.length) await walk(n.items, level + 1);
+        }
+      };
+      await walk(tree, 0);
+      return flat;
+    } catch {
+      return [];
+    }
+  };
+
   return {
     totalPages,
     sourceKind,
@@ -683,6 +758,7 @@ export async function mountPdfDocument(params: {
     getFitHeightScale,
     gotoPage,
     getPageText,
+    getOutline,
     searchInDocument,
     focusMatch,
     clearHighlights,

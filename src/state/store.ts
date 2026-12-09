@@ -1,4 +1,4 @@
-import type { AiMode, ComfortMode, DownloadRecord, ReadingProgress, ThemeMode } from '../types/catalogue';
+import type { AiMode, ComfortMode, DownloadRecord, ReaderHighlight, ReadingProgress, ThemeMode, UiLang } from '../types/catalogue';
 
 const PREFIX = 'sgou-st-';
 const NUDGE_COOLDOWN_MS = 48 * 3600 * 1000;
@@ -146,7 +146,60 @@ export function createStore() {
     getReports: () => get<LocalReport[]>('reports', []),
     setReports: (r: LocalReport[]) => set('reports', r),
     getLeads: () => get<LocalLead[]>('leads', []),
-    setLeads: (l: LocalLead[]) => set('leads', l)
+    setLeads: (l: LocalLead[]) => set('leads', l),
+    getLang: (): UiLang => (get<string>('lang', 'en') === 'ml' ? 'ml' : 'en'),
+    setLang: (lang: UiLang) => set('lang', lang),
+    getExamMode: () => Boolean(get<boolean>('examMode', false)),
+    setExamMode: (on: boolean) => set('examMode', Boolean(on)),
+    getTelemetryOptOut: () => Boolean(get<boolean>('telemetryOptOut', false)),
+    setTelemetryOptOut: (off: boolean) => set('telemetryOptOut', Boolean(off)),
+    getGuideSeen: () => Boolean(get<boolean>('guideSeen', false)),
+    setGuideSeen: (seen: boolean) => set('guideSeen', Boolean(seen)),
+    getDocBookmarks: (spec: string): number[] => {
+      const all = get<Record<string, number[]>>('bookmarks', {});
+      return Array.isArray(all[spec]) ? all[spec]! : [];
+    },
+    toggleDocBookmark: (spec: string, page: number): { pages: number[]; added: boolean } => {
+      const all = get<Record<string, number[]>>('bookmarks', {});
+      const list = Array.isArray(all[spec]) ? [...all[spec]!] : [];
+      const pos = list.indexOf(page);
+      let added = false;
+      if (pos > -1) {
+        list.splice(pos, 1);
+      } else {
+        list.push(page);
+        list.sort((a, b) => a - b);
+        added = true;
+      }
+      if (list.length) all[spec] = list;
+      else delete all[spec];
+      set('bookmarks', all);
+      return { pages: list, added };
+    },
+    getDocHighlights: (spec: string): ReaderHighlight[] => {
+      const all = get<Record<string, ReaderHighlight[]>>('highlights', {});
+      return Array.isArray(all[spec]) ? all[spec]! : [];
+    },
+    addDocHighlight: (spec: string, page: number, text: string): ReaderHighlight[] => {
+      const clean = text.trim().slice(0, 500);
+      if (!spec || !clean) return [];
+      const all = get<Record<string, ReaderHighlight[]>>('highlights', {});
+      const list = Array.isArray(all[spec]) ? [...all[spec]!] : [];
+      if (!list.some((h) => h.page === page && h.text === clean)) {
+        list.unshift({ id: `h_${Date.now().toString(36)}`, spec, page, text: clean, t: Date.now() });
+      }
+      all[spec] = list.slice(0, 40);
+      set('highlights', all);
+      return all[spec]!;
+    },
+    removeDocHighlight: (spec: string, id: string): ReaderHighlight[] => {
+      const all = get<Record<string, ReaderHighlight[]>>('highlights', {});
+      const next = (all[spec] ?? []).filter((h) => h.id !== id);
+      if (next.length) all[spec] = next;
+      else delete all[spec];
+      set('highlights', all);
+      return next;
+    }
   };
 }
 

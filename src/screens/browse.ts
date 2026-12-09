@@ -116,12 +116,19 @@ export function renderProgramme(params: { index: CatalogueIndex; store: AppStore
         ${prog.semNums.map((s) => `<button class="fc" role="tab" data-nav="/programme/${encodeURIComponent(prog.id)}?sem=${s}" data-nav-replace="1"${s === sem ? ' aria-current="true"' : ''}>Semester ${s}</button>`).join('')}
       </div>
 
-      <div class="sec-head" style="margin-top:6px"><h2>Semester ${sem} subjects (${courses.length})</h2></div>
+      <div class="sec-head" style="margin-top:6px">
+        <h2>Semester ${sem} subjects (${courses.length})</h2>
+        <button class="btn out sm" data-act="dlpack" data-pi="${prog.index}" data-sem="${sem}">${icon('dl', 's')}Save Sem ${sem}</button>
+      </div>
       <div class="card-grid">${courses.map((c) => subjectRow(index, c)).join('')}</div>
 
       ${extra.length ? `
         <div class="sec-head"><h2>Other question papers (${extra.length})</h2></div>
-        <div>${extra.map((p) => extraPaperRow(p)).join('')}</div>` : ''}
+        <div>${extra.map((p) => {
+          const matchSubj = p.code ? index.byCode.get(p.code.trim().toUpperCase()) : undefined;
+          const bookSpec = matchSubj ? `c|${matchSubj.key}|0` : undefined;
+          return extraPaperRow(p, bookSpec);
+        }).join('')}</div>` : ''}
     </div>
     <div class="pad-b"></div>`;
 }

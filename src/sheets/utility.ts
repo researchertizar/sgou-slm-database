@@ -464,3 +464,75 @@ export function openSwitchProgrammeSheet(params: {
     onBrowse();
   });
 }
+
+export function openQuickGuideSheet(step = 1, onDone?: () => void): void {
+  const slides: Array<{ title: string; body: string }> = [
+    {
+      title: '1. Pin your programme & semester',
+      body: 'Choose your degree and active semester once so Home focuses on the subjects and latest PYQs you are studying right now.'
+    },
+    {
+      title: '2. Read, bookmark & save offline',
+      body: 'Open any textbook or paper to jump chapters via Contents, bookmark exam pages, highlight quotes offline, or download an entire semester pack.'
+    },
+    {
+      title: '3. Exam-Time Mode & WhatsApp share',
+      body: 'Toggle Exam Mode before exams to see only current-semester books + recent papers, and share any subject directly via course link.'
+    }
+  ];
+  const cur = slides[Math.max(0, Math.min(slides.length - 1, step - 1))]!;
+  const sh = openSheet(
+    `<div class="modal-head">
+       <div class="modal-head-l"><div><h2>How to use SGOU Scholar</h2><p>Quick student tour (${step} of ${slides.length})</p></div></div>
+       <button class="circle-btn" id="gdClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div style="padding:10px 0 14px">
+       <h3 style="margin:0 0 6px;font-size:15.5px">${cur.title}</h3>
+       <p class="sub" style="line-height:1.55;margin:0">${cur.body}</p>
+     </div>
+     <div class="modal-foot">
+       ${step > 1 ? '<button class="btn out sm" id="gdPrev">Back</button>' : '<span></span>'}
+       ${step < slides.length ? '<button class="btn sm" id="gdNext">Next</button>' : '<button class="btn sm" id="gdDone">Start studying</button>'}
+     </div>`,
+    step > 1,
+    'How to use SGOU Scholar'
+  );
+  sh.querySelector('#gdClose')?.addEventListener('click', () => {
+    closeSheet();
+    onDone?.();
+  });
+  sh.querySelector('#gdPrev')?.addEventListener('click', () => openQuickGuideSheet(step - 1, onDone));
+  sh.querySelector('#gdNext')?.addEventListener('click', () => openQuickGuideSheet(step + 1, onDone));
+  sh.querySelector('#gdDone')?.addEventListener('click', () => {
+    closeSheet();
+    onDone?.();
+  });
+}
+
+export function openLanguageSheet(store: AppStore, onChanged: () => void): void {
+  const cur = store.getLang();
+  const opts: ['en' | 'ml', string][] = [
+    ['en', 'English'],
+    ['ml', 'Malayalam UI Labels (\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02)']
+  ];
+  const sh = openSheet(
+    `<div class="modal-head">
+       <div class="modal-head-l"><div><h2>Interface Language</h2><p>Navigation &amp; study action labels</p></div></div>
+       <button class="circle-btn" id="lgClose" aria-label="Close">${icon('x', 's')}</button>
+     </div>
+     <div role="radiogroup">${opts.map(([id, label]) => `<button class="rope" role="radio" aria-checked="${cur === id}" data-lang="${id}"><span class="rad"></span><span>${label}</span></button>`).join('')}</div>`,
+    false,
+    'Language'
+  );
+  sh.querySelector('#lgClose')?.addEventListener('click', () => closeSheet());
+  sh.querySelectorAll('[data-lang]').forEach((b) =>
+    b.addEventListener('click', () => {
+      const next = ((b as HTMLElement).dataset.lang === 'ml' ? 'ml' : 'en') as 'en' | 'ml';
+      store.setLang(next);
+      document.documentElement.lang = next === 'ml' ? 'ml' : 'en';
+      closeSheet();
+      onChanged();
+      showSnack(next === 'ml' ? 'Malayalam labels enabled' : 'English labels enabled');
+    })
+  );
+}

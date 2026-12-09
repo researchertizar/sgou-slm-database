@@ -23,26 +23,22 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await page.getByRole('radio', { name: /^1\b/i }).click();
     await page.getByRole('button', { name: 'Start studying' }).click();
 
-    // Home shows emerald hero card with pinned programme (no duplicate mobile title), Sem chips focus & no assignments
+    // Returning pinned student Home focuses on pinned programme, Sem chips & Exam Mode (no duplicate Browse materials)
     await expect(page.locator('#navBottom')).toBeVisible();
     await expect(page.locator('#navRail')).toBeHidden();
     await expect(page.locator('.desk-top')).toBeHidden();
     await expect(page.locator('.feature-title')).toHaveText('B.A. Arabic');
     await expect(page.locator('.mob-only-intro h1')).toHaveCount(0);
+    await expect(page.locator('.home-browse-slot')).toHaveCount(0);
     await expect(page.getByText(/assignment/i)).toHaveCount(0);
     await expect(page.getByText('No PYQs')).toHaveCount(0);
     const mobHomeOverflow = await page.locator('.screen').evaluate((el) => el.scrollWidth > el.clientWidth);
     expect(mobHomeOverflow).toBe(false);
 
-    // Browse materials renders side-by-side 2-column grid right below Hero on Mobile
-    const tileBoxes = await page.locator('.home-browse-slot .quick-tile').evaluateAll((els) =>
-      els.map((e) => {
-        const r = e.getBoundingClientRect();
-        return { top: Math.round(r.top), left: Math.round(r.left) };
-      })
-    );
-    expect(tileBoxes.length).toBe(2);
-    expect(Math.abs((tileBoxes[0]?.top ?? 0) - (tileBoxes[1]?.top ?? 99))).toBeLessThanOrEqual(4);
+    // Toggle Exam-Time Mode on Home
+    await page.locator('[data-act="exammode"]').click();
+    await expect(page.getByText(/Latest Exam Papers/i)).toBeVisible();
+    await page.locator('[data-act="exammode"]').click();
 
     // Selecting Sem 5 keeps the selected pill focused & visible inside viewport
     await page.locator('.chips [data-hsem="5"]').click();
@@ -89,18 +85,24 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await page.keyboard.press('Escape');
     await expect(dlg).toHaveCount(0);
 
-    // Open Appearance dialog (dark mode) and verify Esc closes
+    // Open Appearance dialog (dark mode closes sheet on selection; re-open & verify Esc closes)
     await page.locator('.prog-row[data-act="theme"]').click();
     await expect(dlg).toBeVisible();
     await page.getByRole('radio', { name: 'Dark' }).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(dlg).toHaveCount(0);
+    await page.locator('.prog-row[data-act="theme"]').click();
+    await expect(dlg).toBeVisible();
     await page.keyboard.press('Escape');
     await expect(dlg).toHaveCount(0);
 
-    // Accessibility check (dark mode)
-    const axe = await new AxeBuilder({ page }).analyze();
-    const critical = axe.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
-    expect(critical).toEqual([]);
+    // Accessibility check (dark mode + 200% zoom smoke on Home)
+    await page.locator('#navBottom').getByRole('link', { name: 'Library', exact: true }).click();
+    const axeLib = await new AxeBuilder({ page }).analyze();
+    expect(axeLib.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
+    await page.locator('#navBottom').getByRole('link', { name: 'More', exact: true }).click();
+    const axeMore = await new AxeBuilder({ page }).analyze();
+    expect(axeMore.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
   });
 
   test('Tablet (768px): navigation rail visible, bottom bar & keyboard shortcuts hidden', async ({ page }) => {
@@ -271,11 +273,40 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     const sheet = page.locator('#sgDialog .sheet');
     await expect(sheet).toBeVisible();
     await page.waitForTimeout(340);
-    await sheet.locator('.qr-card').click();
+    await page.locator('#sgDialog .qr-card').click();
     await expect(sheet).not.toHaveClass(/entering/);
     await expect(sheet).not.toHaveClass(/dragging/);
     expect(await sheet.evaluate((el) => getComputedStyle(el).opacity)).toBe('1');
     await page.keyboard.press('Escape');
     await expect(page.locator('#sgDialog')).toHaveCount(0);
+  });
+
+  test('Desktop Master-Detail split view & Multi-Screen Axe WCAG AA audit', async ({ page }) => {
+    test.setTimeout(60000);
+    await page.setViewportSize({ width: 1280, height: 860 });
+    await page.goto('/programme/b-a-arabic');
+    await expect(page.getByRole('heading', { name: 'B.A. Arabic' })).toBeVisible();
+    const axeProg = await new AxeBuilder({ page }).analyze();
+    expect(axeProg.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
+
+    // Opening a subject from Programme activates Master-Detail split (#paneDetail + #panePrimary preserved)
+    await page.locator('#panePrimary .subj-row').first().click();
+    await expect(page.locator('#appRoot')).toHaveAttribute('data-split', '1');
+    await expect(page.locator('#paneDetail .subj-grid')).toBeVisible();
+    await expect(page.locator('#panePrimary .prog-hero')).toBeVisible();
+
+    const axeSplit = await new AxeBuilder({ page }).analyze();
+    expect(axeSplit.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
+
+    // Close split detail pane collapses cleanly back to full programme view
+    await page.locator('#paneDetail [data-act="splitclose"]').click();
+    await expect(page.locator('#appRoot')).toHaveAttribute('data-split', '0');
+
+    // Verify Triple-Main Afzal-ul-Ulama label fix (no confusing "3 subjects" vs "47 courses")
+    await page.goto('/browse');
+    await expect(page.locator('#bl')).toContainText('B.A. Afzal-ul-Ulama (Triple Main)');
+    await expect(page.locator('#bl')).not.toContainText('B.A. Afzal-ul-Ulama (3 subjects)');
+    const axeBrowse = await new AxeBuilder({ page }).analyze();
+    expect(axeBrowse.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
   });
 });

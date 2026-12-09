@@ -154,8 +154,24 @@ function buildPayload(events: TelemetryEventRecord[], syncUser = 0, syncSession 
   });
 }
 
+export function isTelemetryOptedOut(): boolean {
+  try {
+    const raw = localStorage.getItem('sgou-st-telemetryOptOut');
+    return Boolean(raw && JSON.parse(raw) === true);
+  } catch {
+    return false;
+  }
+}
+
+export function setTelemetryOptOutFlag(off: boolean): void {
+  if (off) {
+    eventQueue.length = 0;
+    uiClickAgg.clear();
+  }
+}
+
 function postBatch(events: TelemetryEventRecord[], preferBeacon = false, syncUser = 0): void {
-  if (!events.length) return;
+  if (!events.length || isTelemetryOptedOut()) return;
   try {
     const endpoint = resolveApiEndpoint('/api/telemetry');
     const now = Date.now();
@@ -256,6 +272,7 @@ export function trackEvent(eventName: string, meta: Record<string, unknown> = {}
   // Hear everything in local breadcrumbs first (zero network/D1 cost)
   const crumbTarget = String(meta.route || meta.code || meta.prog || meta.q || meta.selector || '').slice(0, 80);
   recordLocalBreadcrumb(eventName, crumbTarget);
+  if (isTelemetryOptedOut()) return;
 
   const enrichedMeta: Record<string, unknown> = PROBLEM_EVENTS.has(eventName)
     ? { ...meta, breadcrumbs: recentBreadcrumbs.slice(-8) }
