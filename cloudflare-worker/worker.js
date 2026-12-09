@@ -266,6 +266,88 @@ function getCorsOrigin(request) {
   return null; // Disallowed origin
 }
 
+let d1SchemaReadyPromise = null;
+
+async function ensureD1Schema(db, force = false) {
+  if (!db) return;
+  if (!force && d1SchemaReadyPromise) return d1SchemaReadyPromise;
+  d1SchemaReadyPromise = (async () => {
+    await db.batch([
+      db.prepare(`CREATE TABLE IF NOT EXISTS telemetry_sessions (session_id TEXT PRIMARY KEY, user_id TEXT, is_returning INTEGER DEFAULT 0, visit_count INTEGER DEFAULT 1, is_active INTEGER DEFAULT 0, country TEXT, region TEXT, city TEXT, postal_code TEXT, latitude REAL, longitude REAL, isp TEXT, colo TEXT, device_type TEXT, screen_res TEXT, viewport TEXT, dpr REAL, ram_gb REAL, cpu_cores INTEGER, touch INTEGER DEFAULT 0, is_pwa INTEGER DEFAULT 0, network_type TEXT, downlink_mbps REAL, rtt_ms INTEGER, save_data INTEGER DEFAULT 0, theme TEXT, start_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP, last_active TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS telemetry_users (user_id TEXT PRIMARY KEY, first_seen TIMESTAMP DEFAULT CURRENT_TIMESTAMP, last_seen TIMESTAMP DEFAULT CURRENT_TIMESTAMP, total_sessions INTEGER DEFAULT 1, total_downloads INTEGER DEFAULT 0, total_reads INTEGER DEFAULT 0, total_events INTEGER DEFAULT 0, total_errors INTEGER DEFAULT 0, total_lags INTEGER DEFAULT 0, total_rages INTEGER DEFAULT 0, total_dwell_sec REAL DEFAULT 0, country TEXT, region TEXT, city TEXT, device_type TEXT, preferred_programme TEXT)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS telemetry_events (id INTEGER PRIMARY KEY AUTOINCREMENT, session_id TEXT NOT NULL, user_id TEXT, event_type TEXT NOT NULL, page_url TEXT, time_offset_ms INTEGER, selector TEXT, text_snippet TEXT, details_json TEXT, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS zero_search_ledger (query TEXT PRIMARY KEY, category TEXT, hit_count INTEGER DEFAULT 1, last_searched TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS rage_click_ledger (element_selector TEXT PRIMARY KEY, text_sample TEXT, rage_count INTEGER DEFAULT 1, last_rage TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS reading_dwell_ledger (id INTEGER PRIMARY KEY AUTOINCREMENT, session_id TEXT, course_code TEXT NOT NULL, page_number INTEGER DEFAULT 1, dwell_seconds REAL NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS programme_ledger (programme TEXT PRIMARY KEY, level_tier TEXT, session_count INTEGER DEFAULT 0, read_count INTEGER DEFAULT 0, download_count INTEGER DEFAULT 0, search_count INTEGER DEFAULT 0, total_dwell_sec REAL DEFAULT 0, last_active TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS daily_stats_ledger (day_ist TEXT PRIMARY KEY, sessions INTEGER DEFAULT 0, reads INTEGER DEFAULT 0, downloads INTEGER DEFAULT 0, searches INTEGER DEFAULT 0, errors INTEGER DEFAULT 0, lags INTEGER DEFAULT 0, rages INTEGER DEFAULT 0, deads INTEGER DEFAULT 0)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS ui_attention_ledger (selector_zone TEXT PRIMARY KEY, selector TEXT NOT NULL, zone TEXT NOT NULL, text_sample TEXT, click_count INTEGER DEFAULT 0, x_sum INTEGER DEFAULT 0, y_sum INTEGER DEFAULT 0, samples INTEGER DEFAULT 0, last_clicked TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS feedback_ledger (id INTEGER PRIMARY KEY AUTOINCREMENT, session_id TEXT, user_id TEXT, kind TEXT NOT NULL DEFAULT 'feedback', category TEXT NOT NULL, sentiment TEXT, message TEXT NOT NULL, doc_spec TEXT, doc_title TEXT, contact TEXT, diagnostics_json TEXT, status TEXT NOT NULL DEFAULT 'new', created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`)
+    ]);
+
+    const [sessInfo, evtInfo, usrInfo] = await db.batch([
+      db.prepare('PRAGMA table_info(telemetry_sessions)'),
+      db.prepare('PRAGMA table_info(telemetry_events)'),
+      db.prepare('PRAGMA table_info(telemetry_users)')
+    ]);
+
+    const sessCols = new Set((sessInfo.results || []).map(c => c.name));
+    const evtCols = new Set((evtInfo.results || []).map(c => c.name));
+    const usrCols = new Set((usrInfo.results || []).map(c => c.name));
+
+    const alterStmts = [];
+    if (!sessCols.has('user_id')) alterStmts.push(db.prepare('ALTER TABLE telemetry_sessions ADD COLUMN user_id TEXT'));
+    if (!sessCols.has('is_returning')) alterStmts.push(db.prepare('ALTER TABLE telemetry_sessions ADD COLUMN is_returning INTEGER DEFAULT 0'));
+    if (!sessCols.has('visit_count')) alterStmts.push(db.prepare('ALTER TABLE telemetry_sessions ADD COLUMN visit_count INTEGER DEFAULT 1'));
+    if (!sessCols.has('is_active')) alterStmts.push(db.prepare('ALTER TABLE telemetry_sessions ADD COLUMN is_active INTEGER DEFAULT 0'));
+
+    if (!evtCols.has('user_id')) alterStmts.push(db.prepare('ALTER TABLE telemetry_events ADD COLUMN user_id TEXT'));
+
+    const needUserBackfill = !usrCols.has('total_events');
+    if (!usrCols.has('total_events')) alterStmts.push(db.prepare('ALTER TABLE telemetry_users ADD COLUMN total_events INTEGER DEFAULT 0'));
+    if (!usrCols.has('total_errors')) alterStmts.push(db.prepare('ALTER TABLE telemetry_users ADD COLUMN total_errors INTEGER DEFAULT 0'));
+    if (!usrCols.has('total_lags')) alterStmts.push(db.prepare('ALTER TABLE telemetry_users ADD COLUMN total_lags INTEGER DEFAULT 0'));
+    if (!usrCols.has('total_rages')) alterStmts.push(db.prepare('ALTER TABLE telemetry_users ADD COLUMN total_rages INTEGER DEFAULT 0'));
+    if (!usrCols.has('total_dwell_sec')) alterStmts.push(db.prepare('ALTER TABLE telemetry_users ADD COLUMN total_dwell_sec REAL DEFAULT 0'));
+
+    if (alterStmts.length) {
+      await db.batch(alterStmts);
+    }
+
+    await db.batch([
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_sess_user ON telemetry_sessions(user_id)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_sess_active_user ON telemetry_sessions(last_active, user_id)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_sess_time_user ON telemetry_sessions(start_time, user_id, is_returning, visit_count)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_usr_last_seen ON telemetry_users(last_seen DESC)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_evt_type_time ON telemetry_events(event_type, created_at)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_evt_uid_id ON telemetry_events(user_id, id DESC)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_evt_sess_type ON telemetry_events(session_id, event_type, id)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_evt_created ON telemetry_events(created_at)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_dwell_time_sess ON reading_dwell_ledger(created_at, session_id, dwell_seconds)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_ui_att_clicks ON ui_attention_ledger(click_count DESC)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_fb_kind ON feedback_ledger(kind)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_fb_status ON feedback_ledger(status)'),
+      db.prepare('CREATE INDEX IF NOT EXISTS idx_fb_created ON feedback_ledger(created_at DESC)')
+    ]);
+
+    if (needUserBackfill) {
+      try {
+        await db.prepare(`
+          UPDATE telemetry_users SET
+            total_events = COALESCE((SELECT COUNT(*) FROM telemetry_events WHERE telemetry_events.user_id = telemetry_users.user_id), 0),
+            total_errors = COALESCE((SELECT COUNT(*) FROM telemetry_events WHERE telemetry_events.user_id = telemetry_users.user_id AND event_type IN ('reader_error', 'js_error', 'promise_rejection', 'asset_error', 'api_error')), 0),
+            total_lags = COALESCE((SELECT COUNT(*) FROM telemetry_events WHERE telemetry_events.user_id = telemetry_users.user_id AND event_type IN ('ui_lag', 'pdf_slow_load')), 0),
+            total_rages = COALESCE((SELECT COUNT(*) FROM telemetry_events WHERE telemetry_events.user_id = telemetry_users.user_id AND event_type = 'rage_click'), 0)
+        `).run();
+      } catch (_) {}
+    }
+  })().catch(err => {
+    d1SchemaReadyPromise = null;
+    throw err;
+  });
+  return d1SchemaReadyPromise;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const corsOrigin = getCorsOrigin(request);
@@ -324,8 +406,9 @@ export default {
 
         const cf = request.cf || {};
 
-        // If Cloudflare D1 is bound, execute lean batch writes + atomic rollups
+        // If Cloudflare D1 is bound, ensure schema & execute lean batch writes + atomic rollups
         if (env && env.DB) {
+          await ensureD1Schema(env.DB);
           const dbBatch = [];
           const shouldSyncSession = payload.sync_session !== 0;
 
@@ -624,6 +707,7 @@ export default {
 
         let insertedId = Date.now();
         if (env && env.DB) {
+          await ensureD1Schema(env.DB);
           const info = await env.DB.prepare(`
             INSERT INTO feedback_ledger (
               session_id, user_id, kind, category, sentiment, message,
@@ -700,6 +784,8 @@ export default {
           headers: { ...corsHeaders, 'Content-Type': 'application/json' }
         });
       }
+
+      await ensureD1Schema(env.DB);
 
       const IST_OFFSET = '+330 minutes';
 
