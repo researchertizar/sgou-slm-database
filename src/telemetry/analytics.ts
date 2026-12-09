@@ -2,8 +2,9 @@ import { getWorkerBase } from '../data/client';
 
 const UID_KEY = 'sgou_telemetry_uid';
 const VISITS_KEY = 'sgou_telemetry_visits';
-const FLUSH_INTERVAL_MS = 8000;
-const BATCH_FLUSH_THRESHOLD = 8;
+const FLUSH_INTERVAL_MS = 15000;
+const BATCH_FLUSH_THRESHOLD = 16;
+const SESSION_HEARTBEAT_MS = 60000;
 
 export interface TelemetryEventRecord {
   t: string;
@@ -54,7 +55,10 @@ export function getTelemetryUserId(): string {
 }
 const eventQueue: TelemetryEventRecord[] = [];
 const recentErrors: DiagnosticErrorEntry[] = [];
+const recentBreadcrumbs: Array<{ t: string; ts: number; target?: string }> = [];
+const uiClickAgg = new Map<string, { selector: string; zone: string; text: string; count: number; xSum: number; ySum: number }>();
 let flushTimer: number | undefined;
+let lastSessionSyncAt = 0;
 let contextProvider: () => { appVersion: string; theme: string; wsc: string; route: string } = () => ({
   appVersion: 'v2.0.1',
   theme: 'system',
@@ -109,7 +113,7 @@ function compactSelector(el: Element): string {
   return cls ? `${tag}.${cls}` : tag;
 }
 
-function buildPayload(events: TelemetryEventRecord[], syncUser = 0): string {
+function buildPayload(events: TelemetryEventRecord[], syncUser = 0, syncSession = 1): string {
   const nav = navigator as Navigator & {
     deviceMemory?: number;
     standalone?: boolean;
@@ -128,6 +132,7 @@ function buildPayload(events: TelemetryEventRecord[], syncUser = 0): string {
     is_returning: identity.isReturning,
     visit_count: identity.visitCount,
     sync_user: syncUser,
+    sync_session: syncSession,
     is_active: 1,
     profile: {
       touch: 'ontouchstart' in window || navigator.maxTouchPoints > 0,
@@ -153,7 +158,12 @@ function postBatch(events: TelemetryEventRecord[], preferBeacon = false, syncUse
   if (!events.length) return;
   try {
     const endpoint = resolveApiEndpoint('/api/telemetry');
-    const payload = buildPayload(events, syncUser);
+    const now = Date.now();
+    const hasProblem = events.some((e) => PROBLEM_EVENTS.has(e.t));
+    const syncSession = syncUser === 1 || lastSessionSyncAt === 0 || now - lastSessionSyncAt >= SESSION_HEARTBEAT_MS || hasProblem ? 1 : 0;
+    if (syncSession) lastSessionSyncAt = now;
+
+    const payload = buildPayload(events, syncUser, syncSession);
     const isSameOrigin = endpoint.startsWith('/') || endpoint.startsWith(location.origin);
 
     if (preferBeacon && isSameOrigin && navigator.sendBeacon) {
@@ -172,12 +182,49 @@ function postBatch(events: TelemetryEventRecord[], preferBeacon = false, syncUse
   }
 }
 
+function appendUiSummaryEvent(): void {
+  if (!uiClickAgg.size) return;
+  const items = Array.from(uiClickAgg.values())
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 12)
+    .map((x) => ({
+      selector: x.selector,
+      zone: x.zone,
+      text: x.text,
+      count: x.count,
+      avg_x_pct: Math.round(x.xSum / x.count),
+      avg_y_pct: Math.round(x.ySum / x.count)
+    }));
+  uiClickAgg.clear();
+  if (!items.length) return;
+  eventQueue.push({
+    t: 'ui_attention_summary',
+    ts: Date.now(),
+    url: typeof location !== 'undefined' ? location.pathname + location.search : '/',
+    d: { items }
+  });
+}
+
 export function flushQueuedTelemetry(preferBeacon = false): void {
+  if (preferBeacon) appendUiSummaryEvent();
   if (!eventQueue.length) return;
   const batch = eventQueue.splice(0, 20);
-  const hasMilestone = batch.some((e) => e.t === 'document_download' || e.t === 'reader_page_dwell' || e.t === 'app_boot');
+  const hasMilestone = batch.some((e) => e.t === 'document_download' || e.t === 'reader_page_dwell' || e.t === 'app_boot' || e.t === 'reader_load');
   postBatch(batch, preferBeacon, hasMilestone ? 1 : 0);
 }
+
+const PROBLEM_EVENTS = new Set([
+  'rage_click',
+  'dead_click',
+  'ui_lag',
+  'pdf_slow_load',
+  'reader_error',
+  'js_error',
+  'promise_rejection',
+  'asset_error',
+  'api_error',
+  'not_found_hit'
+]);
 
 const URGENT_EVENTS = new Set([
   'app_boot',
@@ -194,12 +241,31 @@ const URGENT_EVENTS = new Set([
   'support_upi_click'
 ]);
 
+export function recordLocalBreadcrumb(actionName: string, target?: string): void {
+  recentBreadcrumbs.push({
+    t: actionName,
+    ts: Date.now(),
+    ...(target ? { target: target.slice(0, 80) } : {})
+  });
+  if (recentBreadcrumbs.length > 20) {
+    recentBreadcrumbs.splice(0, recentBreadcrumbs.length - 20);
+  }
+}
+
 export function trackEvent(eventName: string, meta: Record<string, unknown> = {}): void {
+  // Hear everything in local breadcrumbs first (zero network/D1 cost)
+  const crumbTarget = String(meta.route || meta.code || meta.prog || meta.q || meta.selector || '').slice(0, 80);
+  recordLocalBreadcrumb(eventName, crumbTarget);
+
+  const enrichedMeta: Record<string, unknown> = PROBLEM_EVENTS.has(eventName)
+    ? { ...meta, breadcrumbs: recentBreadcrumbs.slice(-8) }
+    : meta;
+
   const evt: TelemetryEventRecord = {
     t: eventName,
     ts: Date.now(),
     url: typeof location !== 'undefined' ? location.pathname + location.search : '/',
-    d: meta
+    d: enrichedMeta
   };
 
   if (URGENT_EVENTS.has(eventName)) {
@@ -245,7 +311,8 @@ export function getRecentDiagnostics(): Record<string, unknown> {
     pwa: isPwa,
     online: typeof navigator !== 'undefined' ? navigator.onLine : true,
     viewport: typeof window !== 'undefined' ? `${window.innerWidth}x${window.innerHeight}` : 'unknown',
-    recent_errors: recentErrors.slice(0, 5)
+    recent_errors: recentErrors.slice(0, 5),
+    recent_breadcrumbs: recentBreadcrumbs.slice(-8)
   };
 }
 
@@ -324,7 +391,17 @@ export function initAnalyticsCollectors(
         return;
       }
 
-      trackEvent('ui_click', { selector: sel, text, zone, x_pct: xPct, y_pct: yPct });
+      // Keep every tap in local breadcrumbs & aggregate clicks in-memory instead of spamming raw ui_click writes
+      recordLocalBreadcrumb('ui_click', `${zone}:${sel}`);
+      const aggKey = `${zone}|${sel}`;
+      const curAgg = uiClickAgg.get(aggKey);
+      if (curAgg) {
+        curAgg.count++;
+        curAgg.xSum += xPct;
+        curAgg.ySum += yPct;
+      } else if (uiClickAgg.size < 40) {
+        uiClickAgg.set(aggKey, { selector: sel, zone, text, count: 1, xSum: xPct, ySum: yPct });
+      }
     },
     { capture: true, passive: true }
   );
@@ -404,9 +481,10 @@ export function initAnalyticsCollectors(
       });
       lcpObs.observe({ type: 'largest-contentful-paint', buffered: true });
 
+      let fcpMs = 0;
       const fcpObs = new PerformanceObserver((list) => {
         const fcp = list.getEntriesByName('first-contentful-paint')[0];
-        if (fcp) trackEvent('web_vital', { metric: 'FCP', value: Math.round(fcp.startTime) });
+        if (fcp) fcpMs = Math.round(fcp.startTime);
       });
       fcpObs.observe({ type: 'paint', buffered: true });
 
@@ -414,8 +492,13 @@ export function initAnalyticsCollectors(
       const flushVitals = () => {
         if (sentVitals) return;
         sentVitals = true;
-        if (lcpMs > 0) trackEvent('web_vital', { metric: 'LCP', value: lcpMs });
-        if (clsTotal > 0) trackEvent('web_vital', { metric: 'CLS', value: Math.round(clsTotal * 1000) / 1000 });
+        if (fcpMs > 0 || lcpMs > 0 || clsTotal > 0) {
+          trackEvent('web_vital', {
+            ...(fcpMs > 0 ? { fcp_ms: fcpMs } : {}),
+            ...(lcpMs > 0 ? { lcp_ms: lcpMs } : {}),
+            ...(clsTotal > 0 ? { cls: Math.round(clsTotal * 1000) / 1000 } : {})
+          });
+        }
         flushQueuedTelemetry(true);
       };
       window.addEventListener('pagehide', flushVitals, { once: true });

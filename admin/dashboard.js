@@ -13,8 +13,9 @@
     let activeFeedbackKind = 'all';
     let activeFeedbackStatus = 'all';
     let activeUserFilter = 'all';
-    let pollIntervalMs = 30000;
+    let pollIntervalMs = 60000;
     let pollTimer = null;
+    let lastAdminActivity = Date.now();
 
     let lastOverviewData = {};
     let lastDeviceData = [];
@@ -25,12 +26,25 @@
     let lastFeedbackSummary = {};
     let lastPerfErrors = [];
     let lastUsersList = [];
+    let lastFunnelData = {};
+    let lastTimeseriesData = {};
+    let lastGeoData = [];
+    let lastLeaderboardData = {};
+    let lastSearchClusterData = {};
+    let lastPerfData = {};
+    let lastUiAttentionData = {};
+    let lastPossibilitiesData = [];
+    let lastMonetizationData = {};
+    let lastPartnerData = {};
+    let lastHeuristicsData = {};
+    let lastComparisonData = {};
     let lastLatencyMs = 0;
     let cacheHits = 0;
     let cacheTotal = 0;
     let lastTriggerEl = null;
 
-    const QUERY_CACHE_TTL_MS = 15000;
+    const QUERY_CACHE_TTL_MS = 45000;
+    const IDLE_PAUSE_MS = 15 * 60 * 1000;
     const queryClientCache = new Map();
 
     // Header & Auth elements
@@ -180,7 +194,8 @@
       }
 
       const method = (opts.method || 'GET').toUpperCase();
-      const skipCache = Boolean(opts.skipCache || method !== 'GET');
+      const forceFresh = Boolean(opts.forceFresh);
+      const skipCache = Boolean(opts.skipCache || forceFresh || method !== 'GET');
       const cacheKey = getApiBase() + '|' + action + '|' + extraParams;
 
       if (!skipCache) {
@@ -193,7 +208,8 @@
         }
       }
 
-      const url = getApiBase() + '/api/analytics/query?action=' + encodeURIComponent(action) + extraParams;
+      const freshSuffix = (forceFresh && method === 'GET' && !extraParams.includes('fresh=')) ? '&fresh=1' : '';
+      const url = getApiBase() + '/api/analytics/query?action=' + encodeURIComponent(action) + extraParams + freshSuffix;
       const t0 = performance.now();
       const res = await fetch(url, {
         method,
@@ -1075,63 +1091,75 @@
       });
     }
 
-    async function loadTabData(tabId) {
+    async function loadTabData(tabId, forceFresh = false) {
       const tf = '&timeframe=' + encodeURIComponent(currentPeriod) + '&period=' + encodeURIComponent(currentPeriod);
+      const reqOpts = forceFresh ? { skipCache: true, forceFresh: true } : {};
       try {
         if (tabId === 'tabPulse') {
           const [ts, dev, fn, geo, hm] = await Promise.all([
-            fetchApi('timeseries', tf),
-            fetchApi('devices', tf),
-            fetchApi('funnel', tf),
-            fetchApi('geo', tf),
-            fetchApi('heatmatrix', tf)
+            fetchApi('timeseries', tf, reqOpts),
+            fetchApi('devices', tf, reqOpts),
+            fetchApi('funnel', tf, reqOpts),
+            fetchApi('geo', tf, reqOpts),
+            fetchApi('heatmatrix', tf, reqOpts)
           ]);
+          lastTimeseriesData = ts || {};
+          lastFunnelData = fn || {};
+          lastGeoData = geo?.geo || [];
           renderTimeSeriesChart(ts);
           renderHourlyStudyHeatmap(ts);
           renderDeviceDonut(dev);
           renderFunnel(fn);
-          renderGeo(geo?.geo || []);
+          renderGeo(lastGeoData);
           renderHeatMatrix(hm?.heatmatrix || []);
         } else if (tabId === 'tabUsers') {
           const uq = (document.getElementById('userSearchInput')?.value || '').trim();
           const uParams = '&filter=' + encodeURIComponent(activeUserFilter) + (uq ? '&q=' + encodeURIComponent(uq) : '');
-          const us = await fetchApi('users', uParams, { skipCache: true });
+          const us = await fetchApi('users', uParams, { skipCache: true, forceFresh });
           renderUsersTab(us);
         } else if (tabId === 'tabSearches') {
           const [zs, cl, lb] = await Promise.all([
-            fetchApi('zero_searches', tf),
-            fetchApi('search_clustering', tf),
-            fetchApi('programme_leaderboard', tf)
+            fetchApi('zero_searches', tf, reqOpts),
+            fetchApi('search_clustering', tf, reqOpts),
+            fetchApi('programme_leaderboard', tf, reqOpts)
           ]);
+          lastSearchClusterData = cl || {};
+          lastLeaderboardData = lb || {};
           renderSearchClustering(cl);
           renderZeroSearches(zs?.zero_searches || []);
           renderProgrammeSponsorship(lb);
         } else if (tabId === 'tabPerf') {
-          const pf = await fetchApi('reader_perf', tf);
+          const pf = await fetchApi('reader_perf', tf, reqOpts);
+          lastPerfData = pf || {};
           renderPerfTab(pf);
         } else if (tabId === 'tabFriction') {
           const [fr, att, ps] = await Promise.all([
-            fetchApi('frictions', tf),
-            fetchApi('ui_attention', tf),
-            fetchApi('possibilities')
+            fetchApi('frictions', tf, reqOpts),
+            fetchApi('ui_attention', tf, reqOpts),
+            fetchApi('possibilities', '', reqOpts)
           ]);
+          lastUiAttentionData = att || {};
+          lastPossibilitiesData = ps?.possibilities || [];
           renderFrictionIndex(lastOverviewData?.overview || {});
           renderRageClicks(fr?.rage_clicks || []);
           renderUiAttention(att);
-          renderPossibilities(ps?.possibilities || []);
+          renderPossibilities(lastPossibilitiesData);
         } else if (tabId === 'tabFeedback') {
-          const fb = await fetchApi('feedback', '&kind=' + encodeURIComponent(activeFeedbackKind), { skipCache: true });
+          const fb = await fetchApi('feedback', '&kind=' + encodeURIComponent(activeFeedbackKind), { skipCache: true, forceFresh });
           renderFeedbackTab(fb);
         } else if (tabId === 'tabMonetization') {
           const [mon, leads, heur] = await Promise.all([
-            fetchApi('monetization', tf),
-            fetchApi('partner_inquiries'),
-            fetchApi('ui_heuristics')
+            fetchApi('monetization', tf, reqOpts),
+            fetchApi('partner_inquiries', '', reqOpts),
+            fetchApi('ui_heuristics', '', reqOpts)
           ]);
+          lastMonetizationData = mon || {};
+          lastPartnerData = leads || {};
+          lastHeuristicsData = heur || {};
           renderMonetization(mon, leads);
           renderMonetizationHeuristics(heur);
         } else if (tabId === 'tabEvents') {
-          const ev = await fetchApi('recent_events', tf);
+          const ev = await fetchApi('recent_events', tf, reqOpts);
           renderRecentEvents(ev?.recent_events || ev?.events || []);
         }
       } catch (err) {
@@ -1142,16 +1170,18 @@
     async function loadAllData(forceFresh = false) {
       if (forceFresh) queryClientCache.clear();
       const tf = '&timeframe=' + encodeURIComponent(currentPeriod) + '&period=' + encodeURIComponent(currentPeriod);
+      const reqOpts = forceFresh ? { skipCache: true, forceFresh: true } : {};
       try {
         const [ov, rt, comp] = await Promise.all([
-          fetchApi('overview', tf),
+          fetchApi('overview', tf, reqOpts),
           fetchApi('realtime', '', { skipCache: true }),
-          fetchApi('comparison', '&period=' + encodeURIComponent(currentPeriod))
+          fetchApi('comparison', '&period=' + encodeURIComponent(currentPeriod), reqOpts)
         ]);
+        lastComparisonData = comp || {};
         renderOverview(ov);
         renderRealtime(rt);
         renderDeltas(comp);
-        await loadTabData(activeTab);
+        await loadTabData(activeTab, forceFresh);
         if (lastUpdatedTimestamp) {
           lastUpdatedTimestamp.textContent = 'Synced ' + new Date().toLocaleTimeString('en-IN');
         }
@@ -1160,9 +1190,13 @@
       }
     }
 
-    async function runExport(format, filename, actionType) {
+    async function runExport(format, filename, actionType, section = 'all') {
       try {
-        const url = getApiBase() + '/api/analytics/query?action=export&format=' + encodeURIComponent(format);
+        const url = getApiBase() + '/api/analytics/query?action=export&format=' + encodeURIComponent(format) +
+          '&timeframe=' + encodeURIComponent(currentPeriod) +
+          '&period=' + encodeURIComponent(currentPeriod) +
+          '&section=' + encodeURIComponent(section) +
+          '&fresh=1';
         const res = await fetch(url, { headers: { 'Authorization': 'Bearer ' + currentToken } });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const text = await res.text();
@@ -1183,6 +1217,230 @@
         showToast('Downloaded ' + filename);
       } catch (err) {
         showToast('Export failed: ' + err.message);
+      }
+    }
+
+    const SECTION_PROMPT_META = [
+      { key: 'tabPulse', serverSection: 'overview', label: 'Overview', files: ['src/main.ts', 'src/screens/home.ts', 'src/pwa/updates.ts', 'sw.js'] },
+      { key: 'tabUsers', serverSection: 'users', label: 'Users & Flows', files: ['src/main.ts', 'src/telemetry/analytics.ts', 'src/router/routes.ts'] },
+      { key: 'tabSearches', serverSection: 'demand', label: 'Search & Demand', files: ['src/search/search.ts', 'src/data/programmes.ts', 'public/data/'] },
+      { key: 'tabPerf', serverSection: 'perf', label: 'Reader & Errors', files: ['src/reader/reader-view.ts', 'src/reader/pdf-engine.ts', 'src/main.ts'] },
+      { key: 'tabFriction', serverSection: 'friction', label: 'UX Friction', files: ['src/components/sheets.ts', 'src/styles/', 'src/telemetry/analytics.ts'] },
+      { key: 'tabFeedback', serverSection: 'feedback', label: 'Feedback & Docs', files: ['src/screens/me.ts', 'src/components/feedback-sheet.ts', 'public/data/'] },
+      { key: 'tabMonetization', serverSection: 'monetization', label: 'Support & Savings', files: ['src/components/support-modal.ts', 'src/main.ts'] },
+      { key: 'tabEvents', serverSection: 'events', label: 'Live Stream', files: ['src/telemetry/analytics.ts', 'cloudflare-worker/worker.js'] },
+      { key: 'all', serverSection: 'all', label: 'All Sections', files: ['src/main.ts', 'src/reader/reader-view.ts', 'src/telemetry/analytics.ts', 'cloudflare-worker/worker.js'] }
+    ];
+
+    function buildSectionPrompt(sectionKey) {
+      const meta = SECTION_PROMPT_META.find(m => m.key === sectionKey) || SECTION_PROMPT_META[0];
+      const ov = lastOverviewData?.overview || {};
+      const fn = lastFunnelData?.funnel || {};
+      const pf = lastPerfData?.reader_perf || {};
+      const fbSum = lastFeedbackSummary || {};
+      const mon = lastMonetizationData?.monetization || {};
+      const fi = ov.friction_index || {};
+      const sourceLabel = (isLocalHost && activeDataSource === 'local') ? 'Local SQLite' : 'Cloudflare D1 Edge';
+      const lines = [];
+
+      lines.push('# SGOU Scholar — AI Engineering Fix Prompt (' + meta.label + ' · ' + currentPeriod.toUpperCase() + ')');
+      lines.push('Data Source: ' + sourceLabel + ' | Generated: ' + new Date().toISOString() + ' | App Version: v2.0.1');
+      lines.push('');
+      lines.push('## Observed Telemetry Context');
+
+      if (sectionKey === 'tabPulse' || sectionKey === 'all') {
+        const pwaPct = ov.total_sessions ? Math.round(((ov.pwa_sessions || 0) / ov.total_sessions) * 100) : 0;
+        const retPct = ov.returning_rate_pct ?? (ov.total_users ? Math.round(((ov.returning_users || 0) / ov.total_users) * 100) : 0);
+        lines.push('- **Sessions & Retention:** ' + (ov.total_sessions || 0) + ' sessions, ' + (ov.total_users || 0) + ' tracked users (' + retPct + '% returning), ' + pwaPct + '% PWA standalone, avg dwell ' + formatDuration(ov.avg_dwell_seconds || 0) + '.');
+        lines.push('- **Funnel Conversion:** Landing ' + (fn.landing || 0) + ' -> Search ' + (fn.searched || 0) + ' (' + (fn.pct_searched || 0) + '%) -> Inspect ' + (fn.inspected || 0) + ' (' + (fn.pct_inspected || 0) + '%) -> Read/Save ' + (fn.completed || 0) + ' (' + (fn.overall_conversion || 0) + '% sequential; ' + (fn.any_path_conversion || 0) + '% any-path).');
+        const topGeo = (lastGeoData || []).slice(0, 4).map(g => ([g.city, g.region].filter(Boolean).join(', ') || 'Unknown') + ' (' + (g.count || 0) + ')').join('; ');
+        if (topGeo) lines.push('- **Top Geo:** ' + topGeo);
+      }
+
+      if (sectionKey === 'tabUsers' || sectionKey === 'all') {
+        const errored = (lastUsersList || []).filter(u => (u.error_count || 0) > 0 || (u.lag_count || 0) > 0 || (u.rage_count || 0) > 0);
+        lines.push('- **Tracked User Health:** ' + (lastUsersList || []).length + ' users inspected; ' + errored.length + ' experiencing errors, lag, or rage clicks.');
+        errored.slice(0, 6).forEach((u, i) => {
+          lines.push('  ' + (i + 1) + '. `' + u.user_id + '` (' + (u.city || 'Unknown') + ', ' + (u.device_type || 'unknown') + '): ' + (u.error_count || 0) + ' err, ' + (u.lag_count || 0) + ' lag, ' + (u.rage_count || 0) + ' rage, ' + (u.total_reads || 0) + ' reads');
+        });
+      }
+
+      if (sectionKey === 'tabSearches' || sectionKey === 'all') {
+        const topZero = (lastZeroSearches || []).slice(0, 8);
+        const topLb = (lastLeaderboardData?.leaderboard || []).slice(0, 5);
+        lines.push('- **Unmet Queries:** ' + (ov.zero_searches_count || topZero.length) + ' zero-result queries logged.');
+        if (topZero.length) {
+          topZero.forEach((z, i) => lines.push('  ' + (i + 1) + '. "' + z.query + '" [' + (z.category || 'ALL') + '] — ' + (z.hit_count || 1) + ' hits'));
+        }
+        if (topLb.length) {
+          lines.push('- **Top Programme Demand:** ' + topLb.map(r => r.programme + ' (' + (r.session_count || 0) + ' learners, ' + (r.download_count || 0) + ' saves)').join('; '));
+        }
+      }
+
+      if (sectionKey === 'tabPerf' || sectionKey === 'all') {
+        const vitals = pf.vitals || {};
+        lines.push('- **PDF.js Latency & Vitals:** First-Page p50=' + (pf.first_page_p50_ms || 0) + 'ms, p95=' + (pf.first_page_p95_ms || 0) + 'ms (' + (pf.loads || 0) + ' loads, ' + (pf.lag_events || 0) + ' lag alerts), LCP=' + (vitals.lcp_ms || 0) + 'ms, FCP=' + (vitals.fcp_ms || 0) + 'ms, CLS=' + (vitals.cls ?? 0) + '.');
+        (lastPerfErrors || []).slice(0, 6).forEach((er, i) => {
+          const msg = er.details?.message || er.details?.msg || er.details?.reason || 'Unknown error';
+          lines.push('  ' + (i + 1) + '. [' + er.event_type + '] `' + (er.page_url || '/') + '` — ' + String(msg).slice(0, 140));
+        });
+      }
+
+      if (sectionKey === 'tabFriction' || sectionKey === 'all') {
+        const ui = lastUiAttentionData?.ui_attention || {};
+        lines.push('- **UX Stability:** Score ' + (fi.health_score ?? 100) + '/100 (' + (fi.status || 'LOW') + '), ' + (fi.rages || 0) + ' rage clicks, ' + (fi.deads || 0) + ' dead clicks, ' + (fi.errors || 0) + ' errors.');
+        (lastRageClicks || []).slice(0, 5).forEach((r, i) => {
+          lines.push('  ' + (i + 1) + '. Rage target `' + (r.element_selector || 'unknown') + '` ("' + (r.text_sample || '') + '") — ' + (r.rage_count || 1) + ' hits');
+        });
+        (ui.dead_clicks || []).slice(0, 3).forEach((d, i) => {
+          lines.push('  - Dead click #' + (i + 1) + ': `' + (d.element || 'element') + '` in `' + (d.zone || 'content') + '` at ' + (d.x_pct ?? 50) + '%, ' + (d.y_pct ?? 50) + '%');
+        });
+        (lastPossibilitiesData || []).slice(0, 4).forEach(p => {
+          lines.push('  - Heuristic [' + (p.severity || 'INFO') + '] ' + (p.target || '') + ': ' + (p.recommendation || ''));
+        });
+      }
+
+      if (sectionKey === 'tabFeedback' || sectionKey === 'all') {
+        const openItems = (lastFeedbackItems || []).filter(f => (f.status || 'new') !== 'fixed');
+        lines.push('- **Feedback Queue:** Total ' + (fbSum.total || 0) + ', Unread ' + (fbSum.unread_count || 0) + ', Doc Issues ' + (fbSum.doc_issues || 0) + '.');
+        openItems.slice(0, 6).forEach((f, i) => {
+          lines.push('  ' + (i + 1) + '. [' + (f.kind || 'feedback') + '/' + (f.category || 'general') + '] "' + String(f.message || '').slice(0, 140) + '"' + (f.doc_title ? ' (Doc: ' + f.doc_title + ')' : ''));
+        });
+      }
+
+      if (sectionKey === 'tabMonetization' || sectionKey === 'all') {
+        const dls = ov.total_downloads || 0;
+        lines.push('- **Print Savings & Support:** ₹' + (dls * 280).toLocaleString('en-IN') + ' saved across ' + dls + ' offline PDF saves; Modal impressions=' + (mon.impressions || 0) + ', Intent rate=' + (mon.conversion_rate || 0) + '%, Gross Intent=₹' + (mon.gross_intent_inr || 0) + ', Partner Leads=' + ((lastPartnerData?.inquiries || []).length) + '.');
+      }
+
+      if (sectionKey === 'tabEvents' || sectionKey === 'all') {
+        lines.push('- **Live Stream Sample (Signal-First, 7d/14d TTL):** ' + (lastRecentEvents || []).length + ' recent events inspected.');
+        (lastRecentEvents || []).slice(0, 8).forEach((e, i) => {
+          lines.push('  ' + (i + 1) + '. `' + e.event_type + '` on `' + (e.page_url || '/') + '` — ' + String(e.details_json || e.text_snippet || '').slice(0, 120));
+        });
+      }
+
+      lines.push('');
+      lines.push('## Files to Inspect');
+      meta.files.forEach(f => lines.push('- `' + f + '`'));
+      lines.push('');
+      lines.push('## Engineering Task');
+      lines.push('1. Diagnose root causes for the bottlenecks, friction points, or errors shown above — fix at the producing boundary rather than adding workarounds.');
+      lines.push('2. Preserve `v2.0.1` SemVer, Archival paper/emerald/brass design tokens, paused AI features (no "Ask AI" UI), and strict CSP (`script-src \'self\'`).');
+      lines.push('3. Keep telemetry signal-first (breadcrumbs in memory, critical signals & summaries persisted, 7d/14d TTL).');
+      lines.push('4. Add/update targeted unit or API assertions and run `npm run build && npm test` to verify.');
+      return lines.join('\n');
+    }
+
+    function openSectionPromptModal(initialSectionKey) {
+      let currentKey = SECTION_PROMPT_META.some(m => m.key === initialSectionKey) ? initialSectionKey : (activeTab || 'tabPulse');
+      const renderStudioBody = () => {
+        const meta = SECTION_PROMPT_META.find(m => m.key === currentKey) || SECTION_PROMPT_META[0];
+        const promptText = buildSectionPrompt(currentKey);
+        const pillsHtml = '<div class="prompt-section-pills">' +
+          SECTION_PROMPT_META.map(m =>
+            '<button type="button" class="ds-btn' + (m.key === currentKey ? ' active' : '') + '" data-studio-key="' + escapeHtml(m.key) + '">' + escapeHtml(m.label) + '</button>'
+          ).join('') +
+        '</div>';
+        const previewHtml = '<pre class="prompt-preview-box" id="promptStudioPreview">' + escapeHtml(promptText) + '</pre>';
+        const actionsHtml =
+          '<div class="prompt-studio-actions">' +
+            '<button type="button" class="btn btn-sm" id="btnStudioServerExport">Fetch Fresh Server Brief</button>' +
+            '<button type="button" class="btn btn-sm" id="btnStudioDownloadPrompt">Download .md</button>' +
+            '<button type="button" class="btn btn-sm btn-accent" id="btnStudioCopyPrompt">Copy Fix Prompt</button>' +
+          '</div>';
+
+        openDrilldown(
+          'Section Fix Prompt Studio · ' + meta.label,
+          'Generated locally from loaded Cockpit state (0 extra D1 reads)',
+          pillsHtml + previewHtml + actionsHtml
+        );
+
+        drilldownBody?.querySelectorAll('[data-studio-key]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            currentKey = btn.getAttribute('data-studio-key') || 'tabPulse';
+            renderStudioBody();
+          });
+        });
+
+        document.getElementById('btnStudioCopyPrompt')?.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(buildSectionPrompt(currentKey));
+            showToast(meta.label + ' prompt copied to clipboard');
+          } catch (err) {
+            showToast('Copy failed: ' + err.message);
+          }
+        });
+
+        document.getElementById('btnStudioDownloadPrompt')?.addEventListener('click', () => {
+          const blob = new Blob([buildSectionPrompt(currentKey)], { type: 'text/markdown;charset=utf-8' });
+          const href = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = href;
+          a.download = 'sgou_fix_prompt_' + meta.serverSection + '_' + currentPeriod + '.md';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(href), 2000);
+          showToast('Downloaded ' + meta.label + ' prompt (.md)');
+        });
+
+        document.getElementById('btnStudioServerExport')?.addEventListener('click', async () => {
+          await runExport('ai_prompt', 'sgou_server_brief_' + meta.serverSection + '.md', 'copy', meta.serverSection);
+        });
+      };
+
+      renderStudioBody();
+    }
+
+    async function openStorageMaintenanceModal() {
+      openDrilldown('D1 / SQLite Storage Diagnostics', 'Loading live row inventory & retention buckets…', '<p class="panel-sub">Querying table metrics…</p>');
+      try {
+        const res = await fetchApi('storage_stats', '', { skipCache: true, forceFresh: true });
+        const st = res?.tables || res?.storage_stats || {};
+        const rows = [
+          ['Sessions', st.telemetry_sessions ?? st.sessions ?? 0],
+          ['Tracked Users', st.telemetry_users ?? 0],
+          ['Total Events', st.telemetry_events ?? 0],
+          ['Expired >7d Passive', st.expired_7d_passive ?? 0],
+          ['Expired >14d Raw', st.expired_14d_events ?? 0],
+          ['Page Dwell Rows', st.reading_dwell_ledger ?? 0],
+          ['Programme Rollups', st.programme_ledger ?? 0],
+          ['Daily Stats Rollups', st.daily_stats_ledger ?? 0],
+          ['UI Attention Rollups', st.ui_attention_ledger ?? 0],
+          ['Search Gaps', st.zero_search_ledger ?? 0],
+          ['Rage Clicks', st.rage_click_ledger ?? 0],
+          ['Feedback Submissions', st.feedback_ledger ?? 0]
+        ];
+        const html =
+          '<p class="panel-sub" style="margin-bottom:0.5rem;">Retention policy: passive telemetry pruned after <strong>7 days</strong>; raw events &amp; page dwell pruned after <strong>14 days</strong>; rollup ledgers retained.</p>' +
+          '<div class="storage-stat-grid">' +
+            rows.map(([k, v]) => '<div class="storage-stat-cell"><span>' + escapeHtml(k) + '</span><strong style="font-family:var(--font-mono);">' + escapeHtml(v) + '</strong></div>').join('') +
+          '</div>' +
+          '<div class="prompt-studio-actions">' +
+            '<button type="button" class="btn btn-sm" id="btnRefreshStorageStats">Refresh Counts</button>' +
+            '<button type="button" class="btn btn-sm btn-accent" id="btnConfirmPrune">Prune Expired Rows (7d / 14d)</button>' +
+          '</div>';
+        if (drilldownBody) drilldownBody.innerHTML = html;
+
+        document.getElementById('btnRefreshStorageStats')?.addEventListener('click', () => openStorageMaintenanceModal());
+        document.getElementById('btnConfirmPrune')?.addEventListener('click', async () => {
+          const btn = document.getElementById('btnConfirmPrune');
+          if (btn) { btn.disabled = true; btn.textContent = 'Pruning…'; }
+          try {
+            const pRes = await fetchApi('prune_telemetry', '', { method: 'POST', body: { confirm: 'PRUNE' }, skipCache: true });
+            const prunedCount = pRes?.deleted_rows ?? 0;
+            showToast('Pruned ' + prunedCount + ' expired rows');
+            queryClientCache.clear();
+            await loadAllData(true);
+            await openStorageMaintenanceModal();
+          } catch (err) {
+            showToast('Prune failed: ' + err.message);
+            if (btn) { btn.disabled = false; btn.textContent = 'Prune Expired Rows (7d / 14d)'; }
+          }
+        });
+      } catch (err) {
+        if (drilldownBody) drilldownBody.innerHTML = '<p class="panel-sub" style="color:var(--danger);">Storage query failed: ' + escapeHtml(err.message) + '</p>';
       }
     }
 
@@ -1336,11 +1594,20 @@
     document.getElementById('eventsFilterInput')?.addEventListener('input', () => renderRecentEvents(lastRecentEvents));
     document.getElementById('eventsTypeFilter')?.addEventListener('change', () => renderRecentEvents(lastRecentEvents));
 
-    // Export actions
-    document.getElementById('btnExportJson')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('json', 'sgou-analytics.json', 'download'); });
-    document.getElementById('btnExportCsv')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('csv', 'sgou-analytics.csv', 'download'); });
-    document.getElementById('btnCopyAiPrompt')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('ai_prompt', 'sgou-ai-brief.md', 'copy'); });
-    document.getElementById('btnDownloadAiPrompt')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('ai_prompt', 'sgou-ai-brief.md', 'download'); });
+    // Export & Studio actions
+    document.getElementById('btnExportJson')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('json', 'sgou-analytics-' + currentPeriod + '.json', 'download'); });
+    document.getElementById('btnExportCsv')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('csv', 'sgou-analytics-' + currentPeriod + '.csv', 'download'); });
+    document.getElementById('btnCopyAiPrompt')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('ai_prompt', 'sgou-ai-brief.md', 'copy', 'all'); });
+    document.getElementById('btnDownloadAiPrompt')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); runExport('ai_prompt', 'sgou-ai-brief-' + currentPeriod + '.md', 'download', 'all'); });
+    document.getElementById('btnOpenPromptStudio')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); openSectionPromptModal(activeTab); });
+    document.getElementById('btnStoragePrune')?.addEventListener('click', () => { exportDropdown?.classList.remove('open'); openStorageMaintenanceModal(); });
+    healthD1Database?.addEventListener('click', () => openStorageMaintenanceModal());
+
+    document.querySelectorAll('[data-prompt-section]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        openSectionPromptModal(btn.getAttribute('data-prompt-section') || activeTab);
+      });
+    });
 
     // KPI drilldowns
     document.getElementById('cardTotalSessions')?.addEventListener('click', () => {
@@ -1370,23 +1637,28 @@
       }
     });
 
-    // Auto-pulse polling
+    // Auto-pulse polling (60s economy default + idle auto-pause after 15m inactivity)
+    ['pointerdown', 'keydown', 'scroll'].forEach(evtName => {
+      window.addEventListener(evtName, () => { lastAdminActivity = Date.now(); }, { passive: true });
+    });
     function startPolling() {
       if (pollTimer) clearInterval(pollTimer);
       if (pollIntervalMs <= 0) return;
       pollTimer = setInterval(() => {
-        if (!document.hidden && currentToken) {
+        if (!document.hidden && currentToken && (Date.now() - lastAdminActivity < IDLE_PAUSE_MS)) {
           fetchApi('realtime', '', { skipCache: true }).then(renderRealtime).catch(() => {});
         }
       }, pollIntervalMs);
     }
     selectAutoPulse?.addEventListener('change', () => {
       pollIntervalMs = parseInt(selectAutoPulse.value, 10) || 0;
+      lastAdminActivity = Date.now();
       startPolling();
       showToast(pollIntervalMs > 0 ? 'Auto-Pulse: ' + (pollIntervalMs / 1000) + 's' : 'Auto-Pulse paused');
     });
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden && currentToken && pollIntervalMs > 0) {
+        lastAdminActivity = Date.now();
         fetchApi('realtime', '', { skipCache: true }).then(renderRealtime).catch(() => {});
       }
     });

@@ -89,4 +89,33 @@ describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
     expect(store.getDocPage('c|0-0|0')).toBe(14);
     expect(store.getDocPage('c|0-0|1')).toBe(3);
   });
+
+  it('implements D1 rollup ledgers, signal-first breadcrumbs, and section-wise Prompt Studio', () => {
+    const schemaSql = fs.readFileSync(path.join(ROOT, 'cloudflare-worker/schema.sql'), 'utf8');
+    const resetSql = fs.readFileSync(path.join(ROOT, 'cloudflare-worker/reset.sql'), 'utf8');
+    const analyticsTs = fs.readFileSync(path.join(ROOT, 'src/telemetry/analytics.ts'), 'utf8');
+    const dashHtml = fs.readFileSync(path.join(ROOT, 'admin/dashboard.html'), 'utf8');
+    const dashJs = fs.readFileSync(path.join(ROOT, 'admin/dashboard.js'), 'utf8');
+
+    expect(schemaSql).toContain('programme_ledger');
+    expect(schemaSql).toContain('daily_stats_ledger');
+    expect(schemaSql).toContain('ui_attention_ledger');
+    expect(schemaSql).toContain('total_events INTEGER');
+    expect(schemaSql).toContain('idx_evt_uid_id');
+    expect(resetSql).toContain('DELETE FROM programme_ledger');
+    expect(resetSql).toContain('DELETE FROM ui_attention_ledger');
+
+    expect(analyticsTs).toContain('recordLocalBreadcrumb');
+    expect(analyticsTs).toContain('ui_attention_summary');
+    expect(analyticsTs).toContain('sync_session');
+
+    for (const tab of ['tabPulse', 'tabUsers', 'tabSearches', 'tabPerf', 'tabFriction', 'tabFeedback', 'tabMonetization', 'tabEvents']) {
+      expect(dashHtml).toContain(`data-prompt-section="${tab}"`);
+    }
+    expect(dashHtml).toContain('id="btnOpenPromptStudio"');
+    expect(dashHtml).toContain('id="btnStoragePrune"');
+    expect(dashHtml).not.toMatch(/\bonclick\s*=/i);
+    expect(dashJs).toContain('openSectionPromptModal');
+    expect(dashJs).toContain('openStorageMaintenanceModal');
+  });
 });
