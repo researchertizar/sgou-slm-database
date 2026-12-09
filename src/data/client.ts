@@ -101,7 +101,7 @@ export function subjectMeta(subject: Subject): string {
 }
 
 /** Build indexed lookup structures from raw compacted `data.json` records (assignments excluded). */
-export function buildCatalogueIndex(raw: RawProgramme[]): CatalogueIndex {
+export function buildCatalogueIndex(raw: RawProgramme[], verifiedAt?: string): CatalogueIndex {
   const programmes: Programme[] = [];
   const subjects: Subject[] = [];
   const byKey = new Map<string, Subject>();
@@ -279,6 +279,7 @@ export function buildCatalogueIndex(raw: RawProgramme[]): CatalogueIndex {
     byKey,
     byCode,
     byProgId,
+    verifiedAt,
     counts: {
       programmes: programmes.length,
       books: totalBooks,
@@ -410,6 +411,22 @@ export function getWorkerBase(): string {
   return (proxy ?? '').replace(/\/+$/, '');
 }
 
+/** Find matching textbook Doc for any question paper (via spec or course code). */
+export function findBookDocForPaper(index: CatalogueIndex, doc: Doc): Doc | null {
+  if (doc.kind !== 'paper') return null;
+  const parts = doc.spec.split('|');
+  if (parts[0] === 'c') {
+    const subj = index.byKey.get(parts[1] ?? '');
+    if (subj) return index.docsOf(subj)[0] ?? null;
+  }
+  const normCode = (doc.code || '').trim().toUpperCase();
+  if (normCode) {
+    const subj = index.byCode.get(normCode);
+    if (subj) return index.docsOf(subj)[0] ?? null;
+  }
+  return null;
+}
+
 export async function loadCatalogue(): Promise<{ index: CatalogueIndex; manifest: CatalogueManifest | null }> {
   const [dataResp, manResp] = await Promise.all([
     fetch('/data/data.json'),
@@ -420,5 +437,5 @@ export async function loadCatalogue(): Promise<{ index: CatalogueIndex; manifest
   }
   const raw = (await dataResp.json()) as RawProgramme[];
   const manifest = manResp && manResp.ok ? ((await manResp.json()) as CatalogueManifest) : null;
-  return { index: buildCatalogueIndex(raw), manifest };
+  return { index: buildCatalogueIndex(raw, manifest?.generatedAt), manifest };
 }

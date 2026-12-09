@@ -1,4 +1,5 @@
 import { escHtml } from '../data/client';
+import { uiLabel } from '../i18n/labels';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex } from '../types/catalogue';
 import { icon, type IconName } from '../ui/icons';
@@ -22,9 +23,12 @@ export function renderMe(
   installState: InstallState = 'help',
   updateAvailable = false
 ): string {
+  const lang = store.getLang();
   const mine = store.getMine();
   const prog = mine != null ? index.programmes[mine] : undefined;
   const stars = store.getStars();
+  const examMode = store.getExamMode();
+  const telemetryOff = store.getTelemetryOptOut();
   const themeLabels = { system: 'Match device', light: 'Light', dark: 'Dark' };
   const themeText = themeLabels[store.getTheme()];
 
@@ -38,19 +42,22 @@ export function renderMe(
   return `
     <div class="px" style="padding-top:18px">
       <p class="over-kicker">Settings &amp; Community</p>
-      <h1 class="hero-h1">More</h1>
+      <h1 class="hero-h1">${escHtml(uiLabel('More', lang))}</h1>
 
       <div class="me-group-title">Study Preferences</div>
       <div class="card-grid">
         ${moreRow('grid', 'Pinned Programme', prog ? `${escHtml(prog.s)} \u00b7 Sem ${currentSemesterFor(index, store, prog.index)}${stars.length > 1 ? ` \u00b7 ${stars.length} starred` : ''}` : 'Choose programme', 'data-act="switch"')}
+        ${moreRow('paper', 'Exam-Time Mode', examMode ? 'On \u2014 focused current semester & latest papers' : 'Off \u2014 tap to focus Home on active semester exam prep', 'data-act="exammode"', examMode ? 'background:var(--sg-primary-c);color:var(--sg-primary)' : '')}
+        ${moreRow('aa', 'Interface Language', lang === 'ml' ? 'Malayalam UI Labels (\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02)' : 'English', 'data-act="lang"')}
         ${moreRow('moon', 'Appearance', themeText, 'data-act="theme"')}
         ${moreRow('kbd', 'Keyboard Shortcuts', 'Desktop navigation &amp; reader keys', 'data-act="keys"', '', 'desk-only')}
       </div>
 
-      <div class="me-group-title">Offline &amp; App</div>
+      <div class="me-group-title">Offline &amp; Privacy</div>
       <div class="card-grid">
         ${installRow}
         ${moreRow('dl', 'Offline Storage &amp; Folders', 'Where files are saved on your device', 'data-act="storage"')}
+        ${moreRow('info', 'Anonymous Error &amp; Usage Reports', telemetryOff ? 'Paused (Opted out) \u2014 tap to re-enable' : 'Enabled \u2014 helps spot broken PDFs &amp; zero searches', 'data-act="telemetrytoggle"')}
         ${moreRow(
           'sync',
           updateAvailable
@@ -62,8 +69,9 @@ export function renderMe(
         )}
       </div>
 
-      <div class="me-group-title">Community</div>
+      <div class="me-group-title">Community &amp; Help</div>
       <div class="card-grid">
+        ${moreRow('book', 'How to Use Guide', '3-step quick walkthrough for new students', 'data-act="guide"')}
         ${moreRow('heart', 'Support SGOU Scholar', 'Voluntary UPI contribution to support free hosting', 'data-act="support"', 'background:var(--sg-heart-c);color:var(--sg-heart)')}
         ${moreRow('org', 'Partner With Us', 'Colleges, tuitions &amp; institutional placements', 'data-act="partner"')}
         ${moreRow('info', 'Feedback', 'Share ideas, UI bugs, or missing PDFs', 'data-act="helpr"', 'background:var(--sg-brass-c);color:var(--sg-brass-ink)')}

@@ -42,17 +42,24 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('Chaucer to the Elizabethan Age');
     expect(html).toContain('/course/M21EG01DC?prog=ma-english');
     expect(html).toContain('2 subjects \u00b7 2 semesters \u00b7 Official SLM &amp; PYQs.');
-    expect(html).toContain('mob-hide-pinned');
-    expect(html).toContain('home-browse-slot');
+    expect(html).toContain('Exam Mode');
+    // Returning pinned student sees focused semester/continue UI without duplicate browse/programmes grid
+    expect(html).not.toContain('home-browse-slot');
     expect(html).not.toContain('No PYQs');
     expect(html.toLowerCase()).not.toContain('assignment');
 
-    // Unpinned desktop Home renders Browse-by-degree grid in .home-sem-slot (no blank void)
+    // Exam-Time Mode renders latest exam papers for active semester
+    store.setExamMode(true);
+    const examHtml = renderHome({ index: idx, store, installAvailable: false });
+    expect(examHtml).toContain('Latest Exam Papers (Sem 1)');
+
+    // Unpinned first-visit Home renders Browse-by-degree grid without redundant Study Library card
     const unpinnedStore = createStore();
     unpinnedStore.setMine(null);
     const unpinnedHtml = renderHome({ index: idx, store: unpinnedStore, installAvailable: false });
     expect(unpinnedHtml).toContain('Browse by degree');
     expect(unpinnedHtml).toContain('desk-unpinned-degrees');
+    expect(unpinnedHtml).not.toContain('Study Library');
   });
 
   it('Unified navigation exposes all 5 tabs consistently on mobile and rail, and cards label courses', () => {
@@ -76,6 +83,8 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('Wrong file on university site');
     expect(html.indexOf('November 2025')).toBeLessThan(html.indexOf('May 2024'));
     expect(html).toContain('Assignments omitted:');
+    expect(html).toContain('https://sgou.ac.in');
+    expect(html).toContain('data-act="share-subj"');
     expect(html).not.toContain('badge asg');
   });
 

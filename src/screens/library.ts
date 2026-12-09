@@ -1,15 +1,27 @@
 import { escHtml } from '../data/client';
+import { uiLabel } from '../i18n/labels';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex } from '../types/catalogue';
 import { icon } from '../ui/icons';
 import { emptyState, subjectRow } from './shared';
 
-export function renderLibrary(index: CatalogueIndex, store: AppStore, activeTab: 'saved' | 'recent' | 'dl'): string {
+export interface StorageQuotaInfo {
+  usage: number;
+  quota: number;
+}
+
+export function renderLibrary(
+  index: CatalogueIndex,
+  store: AppStore,
+  activeTab: 'saved' | 'recent' | 'dl',
+  storageQuota?: StorageQuotaInfo | null
+): string {
+  const lang = store.getLang();
   const downloads = store.getDownloads();
   const tabs: ['saved' | 'recent' | 'dl', string][] = [
-    ['saved', `Saved (${store.getSaved().length})`],
+    ['saved', `${uiLabel('Saved', lang)} (${store.getSaved().length})`],
     ['recent', `Recent (${store.getRecent().length})`],
-    ['dl', `Offline (${downloads.length})`]
+    ['dl', `${uiLabel('Offline', lang)} (${downloads.length})`]
   ];
 
   let body = '';
@@ -22,6 +34,25 @@ export function renderLibrary(index: CatalogueIndex, store: AppStore, activeTab:
       const largestFirst = downloads
         .map((d, origIdx) => ({ d, origIdx }))
         .sort((a, b) => b.d.sizeBytes - a.d.sizeBytes);
+      const quotaBar =
+        storageQuota && storageQuota.quota > 0
+          ? (() => {
+              const pct = Math.min(100, Math.round((storageQuota.usage / storageQuota.quota) * 100));
+              const usedMb = (storageQuota.usage / (1024 * 1024)).toFixed(1);
+              const capGb = (storageQuota.quota / (1024 * 1024 * 1024)).toFixed(1);
+              return `
+                <div class="doc-note" style="margin-top:6px;margin-bottom:10px;align-items:center;justify-content:space-between">
+                  <div style="flex:1;min-width:0">
+                    <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px">
+                      <b>Browser storage (${usedMb} MB of ${capGb} GB)</b>
+                      <span class="sub">${pct}%</span>
+                    </div>
+                    <div class="prog"><i style="width:${pct}%"></i></div>
+                  </div>
+                  <button class="btn out sm" data-act="freespace" style="flex:none">Free up space</button>
+                </div>`;
+            })()
+          : `<div style="display:flex;justify-content:flex-end;margin:4px 0 8px"><button class="btn out sm" data-act="freespace">Free up space</button></div>`;
       body = `
         <div class="sec-head" style="margin-top:4px">
           <h2>${downloads.length} files \u00b7 ${totalMb} MB used</h2>
@@ -30,6 +61,7 @@ export function renderLibrary(index: CatalogueIndex, store: AppStore, activeTab:
             <button class="text-link" data-act="dlclear" style="color:var(--sg-error)">Clear all</button>
           </div>
         </div>
+        ${quotaBar}
         <div>
           ${largestFirst
             .map(({ d, origIdx }) => {
@@ -41,7 +73,7 @@ export function renderLibrary(index: CatalogueIndex, store: AppStore, activeTab:
                     <b>${escHtml(d.fname)}.pdf</b>
                     <small>${escHtml(d.prog)} \u00b7 ${mb} MB</small>
                   </button>
-                  <button class="btn out sm" data-read="${escHtml(d.spec)}">Read</button>
+                  <button class="btn out sm" data-read="${escHtml(d.spec)}">${escHtml(uiLabel('Read', lang))}</button>
                   <button class="circle-btn sm" data-act="dlrename" data-i="${origIdx}" aria-label="Rename ${escHtml(d.fname)}" title="Rename file">${icon('tune', 's')}</button>
                   <button class="circle-btn sm" data-act="dldel" data-i="${origIdx}" aria-label="Delete ${escHtml(d.fname)}" title="Delete">${icon('trash', 's')}</button>
                 </div>`;

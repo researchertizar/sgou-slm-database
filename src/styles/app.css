@@ -1384,6 +1384,11 @@ label.lb { display: flex; justify-content: space-between; font-size: 12px; font-
   :focus-visible { outline-width: 3px; }
 }
 
+.split-close-btn { display: none !important; }
+#appRoot[data-split="1"] .split-close-btn { display: inline-grid !important; }
+.home-resume-mobile { margin-bottom: var(--sg-sp-3); }
+@media (min-width: 1024px) { .home-resume-mobile { display: none; } }
+
 /* Component-Scoped Container Queries for Split Panes & Narrow Sheets */
 .sheet { container-type: inline-size; }
 @container (max-width: 560px) {

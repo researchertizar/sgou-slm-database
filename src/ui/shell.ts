@@ -1,4 +1,5 @@
-import type { ThemeMode, WindowClass } from '../types/catalogue';
+import { uiLabel } from '../i18n/labels';
+import type { ThemeMode, UiLang, WindowClass } from '../types/catalogue';
 import { icon, type IconName } from './icons';
 
 export function computeWindowClass(width: number): WindowClass {
@@ -135,12 +136,12 @@ export const PRIMARY_NAV_ITEMS: NavItemTuple[] = [
 export const MOBILE_NAV_ITEMS: NavItemTuple[] = PRIMARY_NAV_ITEMS;
 export const RAIL_NAV_ITEMS: NavItemTuple[] = PRIMARY_NAV_ITEMS;
 
-export function renderNavItems(activeTab: string, railMode = false): string {
+export function renderNavItems(activeTab: string, railMode = false, lang: UiLang = 'en'): string {
   const cls = railMode ? 'nav-item' : '';
   return PRIMARY_NAV_ITEMS
     .map(
       ([tab, ic, label, href]) =>
-        `<a href="${href}" data-nav="${href}" class="${cls}"${tab === activeTab ? ' aria-current="page"' : ''}><span class="pill">${icon(ic)}</span><span>${label}</span></a>`
+        `<a href="${href}" data-nav="${href}" class="${cls}"${tab === activeTab ? ' aria-current="page"' : ''}><span class="pill">${icon(ic)}</span><span>${uiLabel(label, lang)}</span></a>`
     )
     .join('');
 }

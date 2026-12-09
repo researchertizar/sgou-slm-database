@@ -203,3 +203,12 @@ CREATE TABLE IF NOT EXISTS feedback_ledger (
 CREATE INDEX IF NOT EXISTS idx_fb_kind ON feedback_ledger(kind);
 CREATE INDEX IF NOT EXISTS idx_fb_status ON feedback_ledger(status);
 CREATE INDEX IF NOT EXISTS idx_fb_created ON feedback_ledger(created_at DESC);
+
+-- 9. Per-Device / IP Daily AI Quota Tracking (Server-Side Guard)
+CREATE TABLE IF NOT EXISTS ai_quota_usage (
+    quota_key TEXT NOT NULL,
+    day_ist TEXT NOT NULL,
+    used_count INTEGER DEFAULT 0,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (quota_key, day_ist)
+);

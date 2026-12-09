@@ -173,9 +173,10 @@ export async function downloadForOffline(params: {
   store: AppStore;
   signal: AbortSignal;
   fileHandle?: SaveFileHandle | null;
+  skipBrowserDownload?: boolean;
   onProgress: (loadedBytes: number, totalBytes: number) => void;
 }): Promise<{ sizeBytes: number; savedToPickedFile: boolean }> {
-  const { doc, fname, store, signal, fileHandle, onProgress } = params;
+  const { doc, fname, store, signal, fileHandle, skipBrowserDownload, onProgress } = params;
 
   if (navigator.storage?.persist) {
     try {
@@ -294,7 +295,7 @@ export async function downloadForOffline(params: {
     await writable.write(blob);
     await writable.close();
     savedToPickedFile = true;
-  } else {
+  } else if (!skipBrowserDownload) {
     try {
       const blobUrl = URL.createObjectURL(blob);
       const a = document.createElement('a');
@@ -354,4 +355,32 @@ export async function clearAllOfflineDownloads(store: AppStore): Promise<void> {
   }
   await clearOfflineMeta();
   store.setDownloads([]);
+}
+
+export async function downloadSemesterPack(params: {
+  docs: Doc[];
+  store: AppStore;
+  signal: AbortSignal;
+  onItemProgress: (completed: number, total: number, currentDoc: Doc) => void;
+}): Promise<{ downloaded: number; skipped: number }> {
+  const { docs, store, signal, onItemProgress } = params;
+  const cachedUrls = new Set(store.getDownloads().map((d) => d.url));
+  const pending = docs.filter((d) => !cachedUrls.has(d.url));
+  let downloaded = 0;
+  for (let i = 0; i < pending.length; i++) {
+    if (signal.aborted) break;
+    const doc = pending[i]!;
+    onItemProgress(i, pending.length, doc);
+    await downloadForOffline({
+      doc,
+      fname: doc.fname,
+      store,
+      signal,
+      skipBrowserDownload: true,
+      onProgress: () => {}
+    });
+    downloaded++;
+    onItemProgress(downloaded, pending.length, doc);
+  }
+  return { downloaded, skipped: docs.length - pending.length };
 }

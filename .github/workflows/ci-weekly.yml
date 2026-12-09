@@ -1,0 +1,45 @@
+name: CI & Weekly Catalogue Audit
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  schedule:
+    - cron: '0 3 * * 0'
+  workflow_dispatch:
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: npm ci
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Validate catalogue data & invariants
+        run: python scripts/validate_catalogue.py
+
+      - name: Verify live PDF URLs (weekly / manual dispatch)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python scripts/validate_catalogue.py --check-links
+
+      - name: Run unit & Python tests
+        run: npm test
+
+      - name: Install Playwright Chromium & run E2E + Axe WCAG audit
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e

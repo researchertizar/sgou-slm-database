@@ -1,26 +1,27 @@
 import './styles/tokens.css';
 import './styles/app.css';
 
-import { isAiCompanionEnabled, isSafePdfUrl, loadCatalogue } from './data/client';
+import { findBookDocForPaper, isAiCompanionEnabled, isSafePdfUrl, loadCatalogue } from './data/client';
+import { uiLabel } from './i18n/labels';
 import type { ActiveReaderHandle } from './reader/reader-view';
 import { parseUrl, routeDepth, routeKey, tabForRoute, toPath, type Route } from './router/routes';
 import { bindBrowse, renderBrowse, renderProgramme } from './screens/browse';
 import { renderNotFoundScreen, renderServiceErrorScreen } from './screens/error';
 import { renderHome } from './screens/home';
-import { renderLibrary } from './screens/library';
+import { renderLibrary, type StorageQuotaInfo } from './screens/library';
 import { renderMe, type InstallState } from './screens/me';
 import { renderOnboarding, type OnboardingState } from './screens/onboarding';
 import { bindMaterialList, bindSearch, renderMaterialList, renderSearch } from './screens/search';
 import { renderEmptyDetail, renderSubject } from './screens/subject';
-import { clearAllOfflineDownloads, removeOfflineDownload, renameOfflineDownload } from './offline/downloads';
+import { clearAllOfflineDownloads, downloadSemesterPack, removeOfflineDownload, renameOfflineDownload } from './offline/downloads';
 import { createPwaUpdateController } from './pwa/updates';
 import { migrateLegacyV1State } from './state/migration';
 import { createStore } from './state/store';
-import { initAnalyticsCollectors, pushDiagnosticError, recordLocalBreadcrumb, recordZeroSearch, trackEvent } from './telemetry/analytics';
+import { initAnalyticsCollectors, pushDiagnosticError, recordLocalBreadcrumb, recordZeroSearch, setTelemetryOptOutFlag, trackEvent } from './telemetry/analytics';
 import type { CatalogueIndex, Doc, Level, WindowClass } from './types/catalogue';
 import { closeSheet, isSheetOpen, openSheet, setDialogWindowClassGetter } from './ui/dialog';
 import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
-import { applyTheme, computeWindowClass, dismissUpdateToast, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
+import { applyTheme, computeWindowClass, copyToClipboard, dismissUpdateToast, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
 
 declare const __APP_VERSION__: string;
 const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.0.1';
@@ -206,17 +207,20 @@ function bootstrap(): void {
   };
 
   const deskNavEl = deskNav;
+  let lastQuotaInfo: StorageQuotaInfo | null = null;
   const initChromeBars = () => {
+    const lang = store.getLang();
+    document.documentElement.lang = lang === 'ml' ? 'ml' : 'en';
     deskNavEl.innerHTML = `
-      <a href="/" data-nav="/" data-tab="home">Home</a>
-      <a href="/browse" data-nav="/browse" data-tab="browse">Programmes</a>
-      <a href="/search" data-nav="/search" data-tab="search">Search</a>
-      <a href="/library" data-nav="/library" data-tab="library">Library <span class="nav-pill-cnt" id="deskLibCnt">0</span></a>
-      <a href="/me" data-nav="/me" data-tab="me">More</a>`;
-    navBottom.innerHTML = renderNavItems('home', false);
+      <a href="/" data-nav="/" data-tab="home">${uiLabel('Home', lang)}</a>
+      <a href="/browse" data-nav="/browse" data-tab="browse">${uiLabel('Programmes', lang)}</a>
+      <a href="/search" data-nav="/search" data-tab="search">${uiLabel('Search', lang)}</a>
+      <a href="/library" data-nav="/library" data-tab="library">${uiLabel('Library', lang)} <span class="nav-pill-cnt" id="deskLibCnt">0</span></a>
+      <a href="/me" data-nav="/me" data-tab="me">${uiLabel('More', lang)}</a>`;
+    navBottom.innerHTML = renderNavItems('home', false, lang);
     navRail.innerHTML = `
       <a href="/" data-nav="/" class="brand-mark" style="margin-bottom:8px" aria-label="SGOU Scholar Home">${brandMarkSvg()}</a>
-      ${renderNavItems('home', true)}
+      ${renderNavItems('home', true, lang)}
       <div class="rail-spacer"></div>
       <button class="circle-btn" data-act="support" aria-label="Support" style="color:var(--sg-heart)">${icon('heart', 's')}</button>
       <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>`;
@@ -402,6 +406,11 @@ function bootstrap(): void {
             })
           ),
         onReportDoc: (doc) => openReport(doc),
+        hasBookForPaper: (doc) => Boolean(index && findBookDocForPaper(index, doc)),
+        onOpenBookForPaper: (doc) => {
+          const book = index ? findBookDocForPaper(index, doc) : null;
+          if (book) openDocReader(book.spec);
+        },
         onOpenAi: (doc, page, selectedText, pageText, dockEl) => {
           if (!isAiCompanionEnabled()) return;
           void loadAiMod().then(({ openAiCompanion }) =>
@@ -516,8 +525,17 @@ function bootstrap(): void {
         el.innerHTML = renderMaterialList(route.kind);
         break;
       case 'library':
-        el.innerHTML = renderLibrary(index, store, route.tab ?? 'saved');
+        el.innerHTML = renderLibrary(index, store, route.tab ?? 'saved', lastQuotaInfo);
         schedulePdfRuntimePreload();
+        if ((route.tab ?? 'saved') === 'dl' && navigator.storage?.estimate) {
+          void navigator.storage.estimate().then((est) => {
+            if (typeof est.usage === 'number' && typeof est.quota === 'number') {
+              const changed = !lastQuotaInfo || lastQuotaInfo.usage !== est.usage || lastQuotaInfo.quota !== est.quota;
+              lastQuotaInfo = { usage: est.usage, quota: est.quota };
+              if (changed && curRoute?.name === 'library' && (curRoute.tab ?? 'saved') === 'dl') render(true);
+            }
+          }).catch(() => {});
+        }
         break;
       case 'me':
         el.innerHTML = renderMe(index, store, version, getInstallState(), pwaUpdates.getState().available);
@@ -531,7 +549,7 @@ function bootstrap(): void {
         break;
     }
 
-    paneSwap(panePrimary, el, Boolean(anim));
+    paneSwap(pane, el, Boolean(anim));
     pane.dataset.k = nextKey;
 
     if (route.name === 'browse') {
@@ -1036,6 +1054,109 @@ function bootstrap(): void {
       } else if (act === 'dldel') {
         const dl = store.getDownloads()[Number(actEl.dataset.i)];
         if (dl) void removeOfflineDownload(store, dl.url).then(() => { showSnack('Download deleted'); render(true); });
+      } else if (act === 'freespace') {
+        const list = store.getDownloads().slice().sort((a, b) => a.t - b.t);
+        if (!list.length) return;
+        const largest = list.slice().sort((a, b) => b.sizeBytes - a.sizeBytes).slice(0, 3);
+        const reclaimMb = (largest.reduce((s, d) => s + d.sizeBytes, 0) / (1024 * 1024)).toFixed(1);
+        const sh = openSheet(
+          `<div class="modal-head"><div class="modal-head-l"><div class="modal-ico">${icon('trash', 's')}</div><div><h2>Free up space</h2><p>Remove the ${largest.length} largest cached PDFs (${reclaimMb} MB)</p></div></div><button class="circle-btn" id="fsClose" aria-label="Close">${icon('x', 's')}</button></div>
+           <div style="margin-bottom:10px">${largest.map((d) => `<div class="doc-row"><div class="doc-main"><b>${d.fname}.pdf</b><small>${(d.sizeBytes / (1024 * 1024)).toFixed(1)} MB</small></div></div>`).join('')}</div>
+           <div class="modal-foot"><button class="btn out" id="fsCancel" style="flex:1">Cancel</button><button class="btn" id="fsGo" style="flex:1;background:var(--sg-error);color:#FFF">Remove ${reclaimMb} MB</button></div>`,
+          false,
+          'Free up space'
+        );
+        sh.querySelector('#fsClose')?.addEventListener('click', () => closeSheet());
+        sh.querySelector('#fsCancel')?.addEventListener('click', () => closeSheet());
+        sh.querySelector('#fsGo')?.addEventListener('click', async () => {
+          closeSheet();
+          for (const item of largest) await removeOfflineDownload(store, item.url);
+          lastQuotaInfo = null;
+          showSnack(`Freed ${reclaimMb} MB`);
+          render(true);
+        });
+      } else if (act === 'dlpack') {
+        const pi = Number(actEl.dataset.pi);
+        const sem = Number(actEl.dataset.sem);
+        const prog = index.programmes[pi];
+        if (!prog) return;
+        const docs = prog.courses.filter((c) => c.sem === sem).map((c) => index!.docsOf(c)[0]!);
+        const abortCtrl = new AbortController();
+        const cached = new Set(store.getDownloads().map((d) => d.url));
+        const pendingCount = docs.filter((d) => !cached.has(d.url)).length;
+        if (!pendingCount) {
+          showSnack(`All ${docs.length} Semester ${sem} textbooks are already offline`);
+          return;
+        }
+        const sh = openSheet(
+          `<div class="modal-head"><div class="modal-head-l"><div class="modal-ico">${icon('dl', 's')}</div><div><h2>Download Semester ${sem} Pack</h2><p>${pendingCount} textbooks to save offline (${prog.s})</p></div></div><button class="circle-btn" id="pkClose" aria-label="Cancel">${icon('x', 's')}</button></div>
+           <p class="sub" id="pkStat" style="margin:6px 0 10px">Preparing download queue\u2026</p>
+           <div class="dp-track"><i id="pkBar" style="width:4%"></i></div>
+           <div class="modal-foot"><button class="btn out block" id="pkStop">Cancel</button></div>`,
+          false,
+          'Semester Pack Download'
+        );
+        const stopPack = () => { abortCtrl.abort(); closeSheet(); showSnack('Semester download cancelled'); render(true); };
+        sh.querySelector('#pkClose')?.addEventListener('click', stopPack);
+        sh.querySelector('#pkStop')?.addEventListener('click', stopPack);
+        void downloadSemesterPack({
+          docs,
+          store,
+          signal: abortCtrl.signal,
+          onItemProgress: (done, total, doc) => {
+            const st = sh.querySelector('#pkStat');
+            const bar = sh.querySelector<HTMLElement>('#pkBar');
+            if (st) st.textContent = `Saving ${done}/${total}: ${doc.code} \u2014 ${doc.name}`;
+            if (bar) bar.style.width = `${Math.max(5, Math.round((done / Math.max(1, total)) * 100))}%`;
+          }
+        })
+          .then(({ downloaded, skipped }) => {
+            if (abortCtrl.signal.aborted) return;
+            closeSheet();
+            showSnack(`Saved ${downloaded} textbooks${skipped ? ` (${skipped} already offline)` : ''}`);
+            render(true);
+          })
+          .catch((err) => {
+            if (abortCtrl.signal.aborted) return;
+            closeSheet();
+            showSnack(err instanceof Error ? err.message : 'Semester download failed');
+            render(true);
+          });
+      } else if (act === 'exammode') {
+        const next = !store.getExamMode();
+        store.setExamMode(next);
+        showSnack(next ? 'Exam-Time Mode enabled' : 'Exam-Time Mode turned off');
+        render(true);
+      } else if (act === 'lang') {
+        void loadUtilityMod().then(({ openLanguageSheet }) =>
+          openLanguageSheet(store, () => {
+            initChromeBars();
+            render(true);
+          })
+        );
+      } else if (act === 'guide') {
+        void loadUtilityMod().then(({ openQuickGuideSheet }) =>
+          openQuickGuideSheet(1, () => store.setGuideSeen(true))
+        );
+      } else if (act === 'telemetrytoggle') {
+        const nextOff = !store.getTelemetryOptOut();
+        store.setTelemetryOptOut(nextOff);
+        setTelemetryOptOutFlag(nextOff);
+        showSnack(nextOff ? 'Anonymous telemetry paused' : 'Anonymous telemetry enabled');
+        render(true);
+      } else if (act === 'splitclose') {
+        navigate(lastListRoute, true);
+      } else if (act === 'share-subj') {
+        const subj = index.byKey.get(actEl.dataset.k || '');
+        if (!subj) return;
+        const prog = index.programmes[subj.pi]!;
+        const shareUrl = `${location.origin}/course/${encodeURIComponent(subj.code)}?prog=${encodeURIComponent(prog.id)}`;
+        const shareTitle = `${subj.code} \u2014 ${subj.name} (${prog.s})`;
+        if (navigator.share) {
+          void navigator.share({ title: shareTitle, text: `${shareTitle} on SGOU Scholar`, url: shareUrl }).catch(() => {});
+        } else {
+          void copyToClipboard(shareUrl, 'Course link copied for WhatsApp');
+        }
       }
     }
   });
@@ -1071,6 +1192,19 @@ function bootstrap(): void {
       activeReader.stepPage(1);
     } else if (activeReader && (e.key === 'k' || e.key === 'K' || e.key === 'ArrowLeft')) {
       activeReader.stepPage(-1);
+    } else if (activeReader && (e.key === 'b' || e.key === 'B')) {
+      activeReader.toggleBookmark();
+    } else if (activeReader && (e.key === 'o' || e.key === 'O')) {
+      activeReader.openStudyNotes();
+    } else if (!activeReader && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) {
+      const items = Array.from(panePrimary.querySelectorAll<HTMLElement>('.prog-row .prog-main, .subj-row, .doc-row .doc-main, .prog-row[data-act]'));
+      if (!items.length) return;
+      const curIdx = items.indexOf(document.activeElement as HTMLElement);
+      const nextIdx = e.key === 'ArrowDown'
+        ? (curIdx + 1) % items.length
+        : (curIdx <= 0 ? items.length - 1 : curIdx - 1);
+      e.preventDefault();
+      items[nextIdx]?.focus();
     } else if (activeReader && (e.key === 'f' || e.key === 'F')) {
       activeReader.toggleFullscreen();
     } else if (activeReader && (e.key === '+' || e.key === '=')) {
