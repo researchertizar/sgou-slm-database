@@ -27,6 +27,12 @@ class TestBuildCatalogue(unittest.TestCase):
             self.assertIn(prog["l"], ("FYUG", "UG", "PG"))
             self.assertTrue(prog["s"])
             self.assertTrue(prog["id"])
+            course_count = sum(len(sem[1]) for sem in prog.get("sem", []))
+            self.assertGreater(course_count, 0, f"Programme {prog['s']} has zero courses")
+
+        # Data trust bounds prevent silent drift in unmatched or undated PYQs
+        self.assertLessEqual(manifest["counts"]["unmatchedPapers"], 39)
+        self.assertLessEqual(manifest["counts"]["undatedPapers"], 62)
 
         # Ensure UTF-8 clean with zero mojibake
         serialized = json.dumps(result, ensure_ascii=False)

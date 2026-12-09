@@ -23,11 +23,17 @@ const STATIC_FILES = [
 
 function readBuildVersion(rootDir: string): string {
   try {
+    const pkg = JSON.parse(fs.readFileSync(path.join(rootDir, 'package.json'), 'utf8')) as { version?: string };
+    if (pkg.version) return pkg.version.startsWith('v') ? pkg.version : `v${pkg.version}`;
+  } catch {
+    // fallback to data/manifest.json
+  }
+  try {
     const raw = fs.readFileSync(path.join(rootDir, 'data', 'manifest.json'), 'utf8');
     const parsed = JSON.parse(raw) as { version?: string };
     if (parsed.version) return parsed.version;
   } catch {
-    // fallback if manifest not generated yet
+    // fallback
   }
   return 'v2.0.1';
 }
@@ -89,6 +95,11 @@ function sgouStaticBundlePlugin(version: string): Plugin {
         const adminDir = path.join(targetRoot, 'admin');
         if (fs.existsSync(adminDir)) {
           for (const entry of fs.readdirSync(adminDir, { withFileTypes: true })) {
+            if (entry.isFile() && entry.name === 'dashboard.html') {
+              const p = path.join(adminDir, entry.name);
+              const updatedDash = fs.readFileSync(p, 'utf8').replace(/\?v=2026\d+_\d+/g, `?v=${version}`);
+              fs.writeFileSync(p, updatedDash, 'utf8');
+            }
             if (entry.isFile()) hash.update(fs.readFileSync(path.join(adminDir, entry.name)));
           }
         }
@@ -96,7 +107,7 @@ function sgouStaticBundlePlugin(version: string): Plugin {
         if (fs.existsSync(distHtmlPath)) {
           const distHtml = fs
             .readFileSync(distHtmlPath, 'utf8')
-            .replace(/href="\/assets\/manifest-[^"]+\.json"/g, 'href="/manifest.json?v=20261203_01"');
+            .replace(/href="\/assets\/manifest-[^"]+\.json"/g, `href="/manifest.json?v=${version}"`);
           fs.writeFileSync(distHtmlPath, distHtml, 'utf8');
           hash.update(distHtml);
           for (const match of distHtml.matchAll(/(?:src|href)="(\/assets\/[^"?]+)"/g)) {

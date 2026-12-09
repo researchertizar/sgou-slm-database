@@ -3,6 +3,11 @@ import type { WindowClass } from '../types/catalogue';
 let sheetOpener: HTMLElement | null = null;
 let currentGetWsc: () => WindowClass = () => 'compact';
 
+export function projectDragOffset(curY: number, velocityPxPerSec: number, maxThrow = 400, decel = 0.998): number {
+  const proj = ((velocityPxPerSec / 1000) * decel) / (1 - decel);
+  return curY + Math.max(-maxThrow, Math.min(maxThrow, proj));
+}
+
 export function setDialogWindowClassGetter(fn: () => WindowClass): void {
   currentGetWsc = fn;
 }
@@ -106,8 +111,8 @@ function wireDrag(dlg: HTMLDialogElement): void {
     const last = pts[pts.length - 1];
     const dt = first && last ? last[0] - first[0] : 0;
     const velocity = dt >= 16 ? ((last![1] - first![1]) / dt) * 1000 : 0;
-    const projected = curY + velocity * 0.25;
     const h = sheetEl.offsetHeight || 400;
+    const projected = projectDragOffset(curY, velocity, h);
     const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
     if (curY > 48 && projected > h * 0.42 && typeof sheetEl.animate === 'function') {

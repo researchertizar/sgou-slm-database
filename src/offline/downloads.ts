@@ -3,6 +3,105 @@ import type { AppStore } from '../state/store';
 import type { Doc } from '../types/catalogue';
 
 export const OFFLINE_CACHE_NAME = 'sgou-offline-docs';
+export const OFFLINE_META_DB = 'sgou-offline-meta';
+export const OFFLINE_META_STORE = 'files';
+
+export interface OfflineMetaRecord {
+  url: string;
+  spec: string;
+  fname: string;
+  prog: string;
+  kind: 'book' | 'paper';
+  sizeBytes: number;
+  savedAt: number;
+}
+
+function openOfflineMetaDb(): Promise<IDBDatabase | null> {
+  if (typeof indexedDB === 'undefined') return Promise.resolve(null);
+  return new Promise((resolve) => {
+    try {
+      const req = indexedDB.open(OFFLINE_META_DB, 1);
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains(OFFLINE_META_STORE)) {
+          db.createObjectStore(OFFLINE_META_STORE, { keyPath: 'url' });
+        }
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => resolve(null);
+    } catch {
+      resolve(null);
+    }
+  });
+}
+
+export async function upsertOfflineMeta(record: OfflineMetaRecord): Promise<void> {
+  const db = await openOfflineMetaDb();
+  if (!db) return;
+  await new Promise<void>((resolve) => {
+    try {
+      const tx = db.transaction(OFFLINE_META_STORE, 'readwrite');
+      tx.objectStore(OFFLINE_META_STORE).put(record);
+      tx.oncomplete = () => { db.close(); resolve(); };
+      tx.onerror = () => { db.close(); resolve(); };
+    } catch {
+      db.close();
+      resolve();
+    }
+  });
+}
+
+export async function listOfflineMeta(): Promise<OfflineMetaRecord[]> {
+  const db = await openOfflineMetaDb();
+  if (!db) return [];
+  return new Promise<OfflineMetaRecord[]>((resolve) => {
+    try {
+      const tx = db.transaction(OFFLINE_META_STORE, 'readonly');
+      const req = tx.objectStore(OFFLINE_META_STORE).getAll();
+      req.onsuccess = () => {
+        const rows = Array.isArray(req.result) ? (req.result as OfflineMetaRecord[]) : [];
+        db.close();
+        resolve(rows.sort((a, b) => b.savedAt - a.savedAt));
+      };
+      req.onerror = () => { db.close(); resolve([]); };
+    } catch {
+      db.close();
+      resolve([]);
+    }
+  });
+}
+
+async function deleteOfflineMeta(url: string): Promise<void> {
+  const db = await openOfflineMetaDb();
+  if (!db) return;
+  await new Promise<void>((resolve) => {
+    try {
+      const tx = db.transaction(OFFLINE_META_STORE, 'readwrite');
+      tx.objectStore(OFFLINE_META_STORE).delete(url);
+      tx.oncomplete = () => { db.close(); resolve(); };
+      tx.onerror = () => { db.close(); resolve(); };
+    } catch {
+      db.close();
+      resolve();
+    }
+  });
+}
+
+async function clearOfflineMeta(): Promise<void> {
+  const db = await openOfflineMetaDb();
+  if (!db) return;
+  await new Promise<void>((resolve) => {
+    try {
+      const tx = db.transaction(OFFLINE_META_STORE, 'readwrite');
+      tx.objectStore(OFFLINE_META_STORE).clear();
+      tx.oncomplete = () => { db.close(); resolve(); };
+      tx.onerror = () => { db.close(); resolve(); };
+    } catch {
+      db.close();
+      resolve();
+    }
+  });
+}
 
 export interface SaveFileWritable {
   write(data: Blob): Promise<void>;
@@ -167,6 +266,7 @@ export async function downloadForOffline(params: {
     }
   }
 
+  const savedAt = Date.now();
   const existing = store.getDownloads().filter((d) => d.url !== doc.url);
   existing.unshift({
     url: doc.url,
@@ -175,9 +275,18 @@ export async function downloadForOffline(params: {
     prog: doc.prog,
     kind: doc.kind,
     spec: doc.spec,
-    t: Date.now()
+    t: savedAt
   });
   store.setDownloads(existing);
+  await upsertOfflineMeta({
+    url: doc.url,
+    spec: doc.spec,
+    fname,
+    prog: doc.prog,
+    kind: doc.kind,
+    sizeBytes,
+    savedAt
+  });
 
   let savedToPickedFile = false;
   if (fileHandle) {
@@ -203,6 +312,25 @@ export async function downloadForOffline(params: {
   return { sizeBytes, savedToPickedFile };
 }
 
+export async function renameOfflineDownload(store: AppStore, url: string, newFname: string): Promise<void> {
+  const clean = newFname.replace(/\.pdf$/i, '').replace(/[^a-zA-Z0-9._\-\s]/g, '').trim().slice(0, 120);
+  if (!clean) return;
+  const list = store.getDownloads().map((d) => (d.url === url ? { ...d, fname: clean } : d));
+  store.setDownloads(list);
+  const updated = list.find((d) => d.url === url);
+  if (updated) {
+    await upsertOfflineMeta({
+      url: updated.url,
+      spec: updated.spec,
+      fname: clean,
+      prog: updated.prog,
+      kind: updated.kind,
+      sizeBytes: updated.sizeBytes,
+      savedAt: updated.t
+    });
+  }
+}
+
 export async function removeOfflineDownload(store: AppStore, url: string): Promise<void> {
   if ('caches' in window) {
     try {
@@ -212,6 +340,7 @@ export async function removeOfflineDownload(store: AppStore, url: string): Promi
       // ignore
     }
   }
+  await deleteOfflineMeta(url);
   store.setDownloads(store.getDownloads().filter((d) => d.url !== url));
 }
 
@@ -223,5 +352,6 @@ export async function clearAllOfflineDownloads(store: AppStore): Promise<void> {
       // ignore
     }
   }
+  await clearOfflineMeta();
   store.setDownloads([]);
 }

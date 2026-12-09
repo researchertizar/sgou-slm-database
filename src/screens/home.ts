@@ -96,6 +96,39 @@ export function renderHome({ index, store }: HomeRenderParams): string {
       <div class="card-grid">${courses.map((s) => subjectRow(index, s, false)).join('')}</div>`;
   }
 
+  const degreeCounts = {
+    FYUG: index.programmes.filter((p) => p.l === 'FYUG').length,
+    UG: index.programmes.filter((p) => p.l === 'UG').length,
+    PG: index.programmes.filter((p) => p.l === 'PG').length
+  };
+  const unpinnedDegreesSection = !prog
+    ? `
+      <div class="desk-unpinned-degrees">
+        <div class="sec-head">
+          <h2>Browse by degree</h2>
+          <button class="text-link" data-nav="/browse">All ${c.programmes}</button>
+        </div>
+        <div class="card-grid">
+          <button class="quick-tile" data-nav="/browse?level=FYUG">
+            <span class="q-ico slm">${icon('grid', 's')}</span>
+            <span><b>${LEVEL_INFO.FYUG.full}</b><small>${degreeCounts.FYUG} honours programmes</small></span>
+          </button>
+          <button class="quick-tile" data-nav="/browse?level=UG">
+            <span class="q-ico pyq">${icon('grid', 's')}</span>
+            <span><b>${LEVEL_INFO.UG.full}</b><small>${degreeCounts.UG} undergraduate programmes</small></span>
+          </button>
+          <button class="quick-tile" data-nav="/browse?level=PG">
+            <span class="q-ico slm">${icon('book', 's')}</span>
+            <span><b>${LEVEL_INFO.PG.full}</b><small>${degreeCounts.PG} postgraduate programmes</small></span>
+          </button>
+          <button class="quick-tile" data-nav="/library">
+            <span class="q-ico pyq">${icon('mark', 's')}</span>
+            <span><b>Study Library</b><small>Saved subjects &amp; offline PDFs</small></span>
+          </button>
+        </div>
+      </div>`
+    : '';
+
   const progsPreview = `
     <div class="${prog ? 'mob-hide-pinned' : ''}">
       <div class="sec-head"${!showCr ? ' style="margin-top:0"' : ''}>
@@ -127,7 +160,7 @@ export function renderHome({ index, store }: HomeRenderParams): string {
         <div class="home-browse-slot">
           ${quickTiles}
         </div>
-        ${pinnedSection ? `<div class="home-sem-slot">${pinnedSection}</div>` : ''}
+        <div class="home-sem-slot">${pinnedSection || unpinnedDegreesSection}</div>
         <div class="home-side-slot desk-home-side">
           ${jumpCard}
           ${progsPreview}

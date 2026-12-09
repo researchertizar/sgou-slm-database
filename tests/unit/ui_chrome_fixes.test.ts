@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
-import { openSheet, closeSheet } from '../../src/ui/dialog';
+import { openSheet, closeSheet, projectDragOffset } from '../../src/ui/dialog';
 
 function dispatchPointer(el: EventTarget, type: string, props: { clientX?: number; clientY?: number; pointerId?: number } = {}) {
   const ev = new Event(type, { bubbles: true, cancelable: true }) as PointerEvent;
@@ -64,5 +64,20 @@ describe('Sheet stability & mobile bottom navbar viewport lock', () => {
     dispatchPointer(area, 'pointerup', { clientX: 100, clientY: 175, pointerId: 2 });
     expect(sh.classList.contains('dragging')).toBe(false);
     expect(sh.style.transform).toBe('');
+  });
+
+  it('computes Apple exponential flick projection and includes reduced-transparency/high-contrast/container CSS', () => {
+    expect(projectDragOffset(25, 0, 400)).toBe(25);
+    const flicked = projectDragOffset(40, 1200, 400);
+    expect(flicked).toBeGreaterThan(350);
+    expect(flicked).toBeLessThanOrEqual(440);
+
+    const tokensCss = fs.readFileSync(path.resolve(__dirname, '../../src/styles/tokens.css'), 'utf8');
+    const appCss = fs.readFileSync(path.resolve(__dirname, '../../src/styles/app.css'), 'utf8');
+    expect(tokensCss).toContain('prefers-reduced-transparency: reduce');
+    expect(tokensCss).toContain('prefers-contrast: more');
+    expect(appCss).toContain('grid-template-columns: repeat(5, 1fr)');
+    expect(appCss).toContain('container-type: inline-size');
+    expect(appCss).toContain('min-height: var(--sg-hit)');
   });
 });

@@ -12,7 +12,7 @@ import { renderMe, type InstallState } from './screens/me';
 import { renderOnboarding, type OnboardingState } from './screens/onboarding';
 import { bindMaterialList, bindSearch, renderMaterialList, renderSearch } from './screens/search';
 import { renderEmptyDetail, renderSubject } from './screens/subject';
-import { clearAllOfflineDownloads, removeOfflineDownload } from './offline/downloads';
+import { clearAllOfflineDownloads, removeOfflineDownload, renameOfflineDownload } from './offline/downloads';
 import { createPwaUpdateController } from './pwa/updates';
 import { migrateLegacyV1State } from './state/migration';
 import { createStore } from './state/store';
@@ -142,7 +142,6 @@ function bootstrap(): void {
           <div class="mob-top-actions">
             <button class="circle-btn heart" data-act="support" aria-label="Support">${icon('heart', 's')}</button>
             <button class="circle-btn" data-act="theme" aria-label="Appearance">${icon('moon', 's')}</button>
-            <button class="circle-btn" data-nav="/me" aria-label="More and Settings">${icon('tune', 's')}</button>
           </div>
         </header>
 
@@ -211,6 +210,7 @@ function bootstrap(): void {
     deskNavEl.innerHTML = `
       <a href="/" data-nav="/" data-tab="home">Home</a>
       <a href="/browse" data-nav="/browse" data-tab="browse">Programmes</a>
+      <a href="/search" data-nav="/search" data-tab="search">Search</a>
       <a href="/library" data-nav="/library" data-tab="library">Library <span class="nav-pill-cnt" id="deskLibCnt">0</span></a>
       <a href="/me" data-nav="/me" data-tab="me">More</a>`;
     navBottom.innerHTML = renderNavItems('home', false);
@@ -594,7 +594,11 @@ function bootstrap(): void {
     const isOnb = parsed.name === 'setup';
     appRoot.dataset.onb = isOnb ? '1' : '0';
     appRoot.classList.toggle('push-depth', parsed.name === 'programme' || parsed.name === 'subject');
-    appRoot.dataset.split = '0';
+    const canSplit =
+      window.innerWidth >= 840 &&
+      parsed.name === 'subject' &&
+      (lastListRoute.name === 'programme' || lastListRoute.name === 'library');
+    appRoot.dataset.split = canSplit ? '1' : '0';
 
     if (parsed.name !== 'subject' && !isOnb && parsed.name !== 'reader' && parsed.name !== 'notFound') {
       lastListRoute = parsed;
@@ -615,15 +619,45 @@ function bootstrap(): void {
     }
 
     const savedScroll = !force && !isPush ? scrollCache.get(curHistIdx()) : undefined;
-    if (force || panePrimary.dataset.k !== routeKey(parsed)) {
-      mountPane(panePrimary, parsed, anim, savedScroll);
-    }
-    paneDetail.replaceChildren();
-    paneDetail.dataset.k = '';
+    const applyDomUpdate = () => {
+      if (canSplit) {
+        if (force || panePrimary.dataset.k !== routeKey(lastListRoute)) {
+          mountPane(panePrimary, lastListRoute, '', savedScroll);
+        }
+        if (force || paneDetail.dataset.k !== routeKey(parsed)) {
+          mountPane(paneDetail, parsed, 'fade');
+        }
+      } else {
+        if (force || panePrimary.dataset.k !== routeKey(parsed)) {
+          mountPane(panePrimary, parsed, anim, savedScroll);
+        }
+        paneDetail.replaceChildren();
+        paneDetail.dataset.k = '';
+      }
+      const activeTab = tabForRoute(parsed, tabForRoute(lastListRoute));
+      const libCount = store.getSaved().length + store.getDownloads().length;
+      syncNavChrome(activeTab, libCount);
+    };
 
-    const activeTab = tabForRoute(parsed, tabForRoute(lastListRoute));
-    const libCount = store.getSaved().length + store.getDownloads().length;
-    syncNavChrome(activeTab, libCount);
+    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    const docWithVt = document as Document & { startViewTransition?: (cb: () => void) => unknown };
+    const useViewTransition =
+      !force &&
+      !reducedMotion &&
+      wsc !== 'compact' &&
+      Boolean(curRoute) &&
+      curRoute?.name !== parsed.name &&
+      typeof docWithVt.startViewTransition === 'function';
+
+    if (useViewTransition) {
+      try {
+        docWithVt.startViewTransition!(applyDomUpdate);
+      } catch {
+        applyDomUpdate();
+      }
+    } else {
+      applyDomUpdate();
+    }
 
     if (curRoute?.name !== parsed.name || force) {
       const nowMs = Date.now();
@@ -979,6 +1013,26 @@ function bootstrap(): void {
             render(true);
           });
         });
+      } else if (act === 'dlrename') {
+        const dl = store.getDownloads()[Number(actEl.dataset.i)];
+        if (dl) {
+          const sh = openSheet(
+            `<div class="modal-head"><div class="modal-head-l"><div class="modal-ico">${icon('tune', 's')}</div><div><h2>Rename Offline PDF</h2><p>Updates display title in your offline library</p></div></div><button class="circle-btn" id="dlRenClose" aria-label="Close">${icon('x', 's')}</button></div><label class="lb" for="dlRenInp">File name</label><div class="fname-wrap"><input id="dlRenInp" value="${dl.fname.replace(/"/g, '&quot;')}" maxlength="120" autocomplete="off"><span class="fname-ext">.pdf</span></div><div class="modal-foot"><button class="btn out" id="dlRenCancel" style="flex:1">Cancel</button><button class="btn" id="dlRenSave" style="flex:1">Save Name</button></div>`,
+            false,
+            'Rename Offline PDF'
+          );
+          sh.querySelector('#dlRenClose')?.addEventListener('click', () => closeSheet());
+          sh.querySelector('#dlRenCancel')?.addEventListener('click', () => closeSheet());
+          sh.querySelector('#dlRenSave')?.addEventListener('click', () => {
+            const val = (sh.querySelector('#dlRenInp') as HTMLInputElement | null)?.value || '';
+            if (!val.trim()) return;
+            closeSheet();
+            void renameOfflineDownload(store, dl.url, val).then(() => {
+              showSnack('Filename updated');
+              render(true);
+            });
+          });
+        }
       } else if (act === 'dldel') {
         const dl = store.getDownloads()[Number(actEl.dataset.i)];
         if (dl) void removeOfflineDownload(store, dl.url).then(() => { showSnack('Download deleted'); render(true); });

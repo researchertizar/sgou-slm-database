@@ -52,7 +52,7 @@ export function programmeRow(prog: Programme, store: AppStore): string {
         <span class="prog-mono">${escHtml(progMonogram(prog))}</span>
         <span>
           <b>${escHtml(prog.s)}${mine === prog.index ? ' <span class="badge ok" style="margin-left:4px">Pinned</span>' : ''}</b>
-          <small>${LEVEL_INFO[prog.l].full} \u00b7 ${prog.courses.length} subjects</small>
+          <small>${LEVEL_INFO[prog.l].full} \u00b7 ${prog.courses.length} courses</small>
         </span>
       </button>
       <button class="star-btn" data-act="star" data-pi="${prog.index}" aria-pressed="${starred}" aria-label="${starred ? 'Remove star from ' : 'Star '}${escHtml(prog.s)}">
