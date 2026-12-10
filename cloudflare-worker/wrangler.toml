@@ -2,6 +2,9 @@ name = "sgou-pdf-proxy"
 main = "worker.js"
 compatibility_date = "2026-11-04"
 
+[triggers]
+crons = ["17 2 * * *"]
+
 # ==============================================================================
 # Cloudflare Worker Configuration — SGOU Academic Database Edge Gateway
 # Provides:

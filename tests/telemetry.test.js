@@ -23,8 +23,9 @@ test('Client Sensor: src/telemetry/analytics.ts integrity & capabilities', () =>
   assert.ok(content.includes('trackEvent'), 'Must expose trackEvent API');
   assert.ok(content.includes('recordZeroSearch'), 'Must expose recordZeroSearch API');
   assert.ok(content.includes('sendBeacon'), 'Must use navigator.sendBeacon for zero-bloat delivery');
-  assert.ok(content.includes('sgou_telemetry_uid'), 'Must generate and store persistent user ID');
-  assert.ok(content.includes('isReturning'), 'Must track returning learner identification');
+  assert.ok(!content.includes('getOrCreateUid'), 'Must not create a persistent telemetry user ID');
+  assert.ok(content.includes('sanitizeTelemetryEvent'), 'Must bound event metadata and omit raw searches');
+  assert.ok(content.includes('aggregate_only'), 'Must retain unlinked aggregate counts after opt-out');
   assert.ok(content.includes('/api/telemetry'), 'Must post telemetry batches to /api/telemetry');
 });
 
@@ -37,8 +38,8 @@ test('Edge Worker: Cloudflare Worker telemetry and query endpoints', () => {
   assert.ok(content.includes('/api/analytics/query'), 'Must handle /api/analytics/query route');
   assert.ok(content.includes('zero_search_ledger'), 'Must update zero_search_ledger in D1');
   assert.ok(content.includes('rage_click_ledger'), 'Must update rage_click_ledger in D1');
-  assert.ok(content.includes('cf.city'), 'Must extract Cloudflare edge geolocation');
-  assert.ok(content.includes('telemetry_users'), 'Must update telemetry_users in D1');
+  assert.ok(!content.includes('cf.city'), 'Must not persist precise edge geolocation');
+  assert.ok(content.includes('telemetry_aggregate_ledger'), 'Must store unlinked aggregate counts');
 });
 
 test('Database Schema: Cloudflare D1 SQL schema completeness', () => {
@@ -125,6 +126,21 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     assert.strictEqual(postRes.status, 200, 'POST /api/telemetry should return 200');
     assert.strictEqual(postRes.data.ok, true, 'Telemetry response should indicate ok: true');
 
+    const anonymousPayload = JSON.stringify({ aggregate_only: true, aggregates: [{ event_type: 'search', route_category: 'search', count: 3 }] });
+    const aggregateRes = await new Promise((resolve, reject) => {
+      const req = http.request({ hostname: 'localhost', port, path: '/api/telemetry', method: 'POST', headers: { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(anonymousPayload) } }, res => {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => resolve({ status: res.statusCode, data: JSON.parse(data) }));
+      });
+      req.on('error', reject);
+      req.write(anonymousPayload);
+      req.end();
+    });
+    assert.strictEqual(aggregateRes.status, 200, 'Unlinked aggregate ingestion should not require a session ID');
+    assert.strictEqual(aggregateRes.data.aggregate_only, true);
+    assert.strictEqual(aggregateRes.data.accepted, 1);
+
     // 2. Test GET /api/analytics/query without token (should be 401 Unauthorized)
     const unauthRes = await new Promise((resolve, reject) => {
       http.get(`http://localhost:${port}/api/analytics/query?action=overview`, res => {
@@ -151,6 +167,7 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     assert.ok('active_sessions' in getRes.data.overview, 'Should return active_sessions in overview');
     assert.ok('total_users' in getRes.data.overview, 'Should return total_users in overview');
     assert.ok('returning_users' in getRes.data.overview, 'Should return returning_users in overview');
+    assert.strictEqual(getRes.data.overview.unlinked_aggregate_events, 3, 'Should expose opt-out aggregate funnel volume');
     assert.ok(getRes.data.overview.zero_searches_count >= 1, 'Should reflect zero searches');
 
     // 4. Test GET /api/analytics/query?action=funnel with token
@@ -377,8 +394,7 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     });
     assert.strictEqual(usersRes.status, 200, 'GET action=users should return 200');
     const trackedFlowUser = usersRes.data.users.list.find(u => u.user_id === 'test_user_flow_99');
-    assert.ok(trackedFlowUser, 'Tracked user test_user_flow_99 should appear in users list');
-    assert.strictEqual(trackedFlowUser.health_status, 'Slow / Lag', 'User with ui_lag should be marked Slow / Lag');
+    assert.strictEqual(trackedFlowUser, undefined, 'Cross-visit user profiles must not be persisted');
 
     const timelineRes = await new Promise((resolve, reject) => {
       http.get(`http://localhost:${port}/api/analytics/query?action=user_timeline&uid=test_user_flow_99`, {
@@ -390,7 +406,7 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
       }).on('error', reject);
     });
     assert.strictEqual(timelineRes.status, 200, 'GET action=user_timeline should return 200');
-    assert.ok(timelineRes.data.timeline.length >= 8, 'Timeline should preserve chronological events');
+    assert.strictEqual(timelineRes.data.timeline.length, 0, 'User-linked timelines must not be retained');
 
     const seqFunnelRes = await new Promise((resolve, reject) => {
       http.get(`http://localhost:${port}/api/analytics/query?action=funnel`, {
@@ -475,7 +491,7 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
       }).on('error', reject);
     });
     assert.strictEqual(lbCheck.status, 200, 'GET action=programme_leaderboard should return 200');
-    assert.ok(lbCheck.data.leaderboard.some(r => r.programme === 'BCA'), 'programme_leaderboard should reflect BCA from rollup ledger');
+    assert.ok(!lbCheck.data.leaderboard.some(r => r.programme === 'BCA'), 'Course and programme detail must not be retained in event telemetry');
 
     const csvRes = await new Promise((resolve, reject) => {
       http.get(`http://localhost:${port}/api/analytics/query?action=export&format=csv&timeframe=all`, {
@@ -488,7 +504,7 @@ test('Local Dev Server: Telemetry Ingestion & Query APIs', async () => {
     });
     assert.strictEqual(csvRes.status, 200, 'Export CSV should return 200');
     assert.ok(csvRes.data.includes('PROGRAMME DEMAND LEADERBOARD'), 'CSV export should contain multi-section headings');
-    assert.ok(csvRes.data.includes("'=CMD"), 'CSV export should neutralize formula-injection payloads');
+    assert.ok(!csvRes.data.includes('=CMD'), 'Free-text telemetry payloads must be removed before any export');
 
     const perfPromptRes = await new Promise((resolve, reject) => {
       http.get(`http://localhost:${port}/api/analytics/query?action=export&format=ai_prompt&section=perf&timeframe=30d`, {

@@ -105,9 +105,10 @@ export function openDownloadSheet(params: {
   doc: Doc;
   onOpenDoc: (spec: string) => void;
   onAfterChange: () => void;
+  onSuccessfulDownload?: () => void;
   onSupportNudge: () => void;
 }): void {
-  const { store, doc, onOpenDoc, onAfterChange, onSupportNudge } = params;
+  const { store, doc, onOpenDoc, onAfterChange, onSuccessfulDownload, onSupportNudge } = params;
   const existing = store.getDownloads().find((d) => d.url === doc.url);
 
   if (existing) {
@@ -252,6 +253,7 @@ export function openDownloadSheet(params: {
         duration_ms: Math.round(performance.now() - dlStart),
         ok: true
       });
+      onSuccessfulDownload?.();
       showFloatingProgressCard({
         fname,
         pct: 100,

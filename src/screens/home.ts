@@ -1,6 +1,7 @@
 import { escHtml, fullUrl, LEVEL_INFO } from '../data/client';
 import { uiLabel } from '../i18n/labels';
 import type { AppStore } from '../state/store';
+import { deriveNextAction, type StudyActionCandidate } from '../state/recommendations';
 import type { CatalogueIndex } from '../types/catalogue';
 import { icon } from '../ui/icons';
 import { docRow, emptyState, programmeRow, subjectRow } from './shared';
@@ -26,7 +27,75 @@ export function renderHome({ index, store }: HomeRenderParams): string {
   const cr = store.getContinueReading();
   const crDismissed = store.getCrDismissedSpec();
   const showCr = Boolean(cr && cr.spec !== crDismissed);
-  const isReturning = Boolean(prog || showCr);
+  const recentSubjects = store.getRecent();
+  const savedMaterials = store.getSaved();
+  const isReturning = Boolean(prog || showCr || recentSubjects.length || savedMaterials.length);
+
+  const readingCandidate: StudyActionCandidate | undefined = showCr && cr
+    ? { spec: cr.spec, title: cr.title, href: '/reader', updatedAt: Date.now(), page: cr.page, total: cr.total }
+    : undefined;
+  const recentCandidates: StudyActionCandidate[] = recentSubjects
+    .slice()
+    .sort((a, b) => b.t - a.t)
+    .flatMap(({ k, t }) => {
+      const subject = index.byKey.get(k);
+      const doc = subject ? index.docsOf(subject)[0] : null;
+      if (!subject || !doc) return [];
+      return [{ spec: doc.spec, title: doc.title, href: `/course/${encodeURIComponent(subject.code)}`, updatedAt: t }];
+    });
+  const savedCandidates: StudyActionCandidate[] = savedMaterials.flatMap((spec) => {
+    const savedSubject = index.byKey.get(spec);
+    const doc = index.docFromSpec(spec) ?? (savedSubject ? index.docsOf(savedSubject)[0] : null);
+    if (!doc) return [];
+    const subject = doc.code ? index.byCode.get(doc.code) : null;
+    const href = subject ? `/course/${encodeURIComponent(subject.code)}` : '/library';
+    return [{ spec: doc.spec, title: doc.title, href, updatedAt: 0 }];
+  });
+  const initialSem = prog ? currentSemesterFor(index, store, prog.index) : undefined;
+  const examCandidates = prog && initialSem != null
+    ? prog.courses.filter((s) => s.sem === initialSem).flatMap((s) => s.papers
+      .map((paper, paperIndex) => ({ paper, doc: index.docsOf(s)[paperIndex + 1] }))
+      .filter((item) => Boolean(item.doc) && !item.paper.bad)
+      .map(({ paper, doc }) => ({ spec: doc!.spec, title: doc!.title, href: `/course/${encodeURIComponent(doc!.code)}`, updatedAt: paper.sortYm })))
+    : [];
+  const nextAction = deriveNextAction({
+    reading: readingCandidate,
+    examMode,
+    examPapers: examCandidates,
+    recent: recentCandidates,
+    saved: savedCandidates
+  });
+  const nextActionReason = {
+    'unfinished-reading': `Continue from page ${cr?.page ?? 1} of ${cr?.total ?? 1}.`,
+    'exam-mode': 'Exam Mode is on: a recent paper from your selected semester.',
+    'recent-activity': 'Based on a subject you opened recently.',
+    'saved-material': 'A saved item from your Library.',
+    discovery: 'Search by course name, title or code.'
+  }[nextAction.reason];
+  const nextActionSnoozed = store.getNextActionSnoozedUntil() > Date.now();
+  const nextActionCard = nextActionSnoozed ? `
+    <div class="next-action-card" role="status">Suggestion hidden for one day. <button class="text-link" data-act="nextaction-undo">Undo</button></div>` : `
+    <section class="next-action-card" aria-labelledby="nextActionHeading">
+      <div class="sec-head" style="margin:0 0 8px"><h2 id="nextActionHeading">Your next step</h2>
+        <button class="text-link" data-act="nextaction-snooze" aria-label="Hide this suggestion for one day">Not now</button>
+      </div>
+      <p class="sub" style="margin:0 0 10px">${escHtml(nextActionReason)}</p>
+      ${nextAction.type === 'discover'
+        ? `<button class="btn-primary" data-nav="${escHtml(nextAction.href)}">${escHtml(nextAction.title)} →</button>`
+        : `<button class="quick-tile" data-read="${escHtml(nextAction.spec)}"${nextAction.type === 'resume' ? ` data-read-page="${Math.max(1, cr?.page ?? 1)}"` : ''}>
+            <span><b>${escHtml(nextAction.title)}</b><small>${escHtml(nextAction.type === 'resume' ? `Page ${cr?.page}/${cr?.total}` : 'Open material')}</small></span>
+          </button>`}
+    </section>`;
+  const weeklyGoal = store.getWeeklyGoalMinutes();
+  const weekSeconds = store.getStudyWeekSeconds();
+  const weeklyGoalCard = weeklyGoal > 0 ? `
+    <section class="next-action-card" aria-label="Optional weekly study goal">
+      <div style="display:flex;justify-content:space-between;gap:12px;align-items:baseline">
+        <b>Weekly study goal</b><span class="badge ${weekSeconds >= weeklyGoal * 60 ? 'ok' : 'soft'}">${weekSeconds >= weeklyGoal * 60 ? 'Goal met' : 'Optional'}</span>
+      </div>
+      <p class="sub" style="margin:6px 0">${Math.floor(weekSeconds / 60)} of ${weeklyGoal} study minutes this week</p>
+      <progress max="${weeklyGoal * 60}" value="${Math.min(weekSeconds, weeklyGoal * 60)}" aria-label="Weekly study goal progress"></progress>
+    </section>` : '';
 
   const featureHero = prog
     ? `
@@ -66,25 +135,6 @@ export function renderHome({ index, store }: HomeRenderParams): string {
           <span class="q-ico pyq">${icon('paper', 's')}</span>
           <span><b>${escHtml(uiLabel('Past Papers', lang))}</b><small>${c.papers.toLocaleString()} PYQs</small></span>
         </button>
-      </div>`
-    : '';
-
-  const jumpCard = showCr && cr
-    ? `
-      <div class="sec-head" style="${isReturning ? 'margin-top:0' : ''}">
-        <h2>${escHtml(uiLabel('Jump back in', lang))}</h2>
-        <button class="text-link" data-nav="/library">${escHtml(uiLabel('Library', lang))}</button>
-      </div>
-      <div class="resume-card" role="button" tabindex="0" data-resume="1" style="cursor:pointer">
-        <div style="flex:1;min-width:0">
-          <span class="badge soft mono">${escHtml(cr.sub)}</span>
-          <b>${escHtml(cr.title)}</b>
-          <div class="prog"><i style="width:${Math.min(100, Math.round((cr.page / Math.max(1, cr.total)) * 100))}%"></i></div>
-        </div>
-        <div style="display:flex;align-items:center;gap:6px;flex:none">
-          <span class="sub" style="white-space:nowrap">p. ${cr.page}/${cr.total}</span>
-          <button class="ib ghost" data-act="crhide" aria-label="Dismiss">${icon('x', 's')}</button>
-        </div>
       </div>`
     : '';
 
@@ -165,7 +215,7 @@ export function renderHome({ index, store }: HomeRenderParams): string {
       </div>`
     : '';
 
-  const sideSlotHtml = isReturning ? `${jumpCard}${examPapersPanel}` : `${jumpCard}${progsPreview}`;
+  const sideSlotHtml = isReturning ? `${nextActionCard}${examPapersPanel}` : `${nextActionCard}${progsPreview}`;
 
   return `
     <div class="px" style="padding-top:14px;padding-bottom:24px">
@@ -180,8 +230,8 @@ export function renderHome({ index, store }: HomeRenderParams): string {
         </button>
       </div>
 
-      <div class="desk-home-grid">
-        ${isReturning && showCr ? `<div class="home-resume-mobile">${jumpCard}</div>` : ''}
+      <div class="desk-home-grid" data-home-state="${isReturning ? 'returning' : 'new'}">
+        ${weeklyGoalCard ? `<div class="home-browse-slot">${weeklyGoalCard}</div>` : ''}
         <div class="home-hero-slot">
           ${featureHero}
         </div>

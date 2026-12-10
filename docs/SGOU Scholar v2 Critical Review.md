@@ -114,3 +114,6 @@ Do the navigation and accessibility fixes first: they are small and affect every
 - Should I port items marked Now as a patch against `src/`?
 
 Sources: repository `researchertizar/sgou-slm-database` at commit f58fb5f, built and run locally on 9 Dec 2026; design artifacts from this session (prototype v4, design system specimen).
+# Historical audit — superseded by the [Product and UX Charter](platform-specification/sgou-scholar-product-charter.md)
+
+This review records a previous product state. Its screenshots, scores and findings are not current acceptance criteria; re-check the code and deployed experience before relying on them.

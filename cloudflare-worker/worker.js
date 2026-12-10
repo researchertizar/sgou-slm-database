@@ -18,6 +18,44 @@ const ALLOWED_ORIGINS = new Set([
   'https://sgou.ac.in',
   'https://www.sgou.ac.in'
 ]);
+const SAFE_TELEMETRY_EVENTS = new Set(['api_error', 'app_boot', 'asset_error', 'dead_click', 'doc_report', 'document_download', 'feedback_submit', 'js_error', 'not_found_hit', 'partner_inquiry', 'pdf_slow_load', 'programme_open', 'promise_rejection', 'rage_click', 'reader_bookmark_toggle', 'reader_comfort_change', 'reader_doc_switch', 'reader_download', 'reader_error', 'reader_load', 'reader_open', 'reader_page_dwell', 'reader_pdf_search', 'reader_selection_action', 'reader_zoom', 'route_view', 'search', 'subject_open', 'support_copy_upi', 'support_qr_download', 'support_upi_click', 'theme_change', 'ui_attention_summary', 'ui_lag', 'web_vital', 'zero_search', 'other']);
+function telemetryRouteCategory(path) {
+  if (path.startsWith('/programme/')) return 'programme';
+  if (path.startsWith('/course/') || path.startsWith('/subject/')) return 'course';
+  if (path.startsWith('/reader')) return 'reader';
+  if (path.startsWith('/search')) return 'search';
+  if (path.startsWith('/library')) return 'library';
+  if (path.startsWith('/browse')) return 'browse';
+  if (path === '/me') return 'settings';
+  return 'home';
+}
+function sanitizeTelemetryDetails(raw, routeCategory, eventType) {
+  const allowed = new Set(['kind', 'ok', 'status', 'stage', 'resource_category', 'count', 'hits', 'page', 'total', 'duration_ms', 'lcp', 'inp', 'cls', 'rating', 'method', 'mode', 'action', 'scale', 'matches', 'selector', 'zone', 'sem', 'lv', 'app_version', 'amount']);
+  const enums = { kind: ['book', 'paper', 'feedback', 'doc_issue'], status: ['success', 'error', 'offline', 'online', 'ok', 'failed', 'loaded'], stage: ['reader', 'catalogue_boot', 'download', 'search', 'navigation'], resource_category: ['book', 'paper', 'course', 'programme'], rating: ['good', 'needs-improvement', 'poor'], method: ['button', 'keyboard', 'pinch', 'wheel'], mode: ['normal', 'sepia', 'dark', 'contrast', 'english', 'malayalam', 'questions', 'revision'], action: ['dismiss', 'resume', 'read', 'download', 'share', 'highlight', 'bookmark', 'search'], zone: ['content', 'reader_toolbar', 'reader_selpill', 'reader_canvas', 'support_modal', 'feedback_modal', 'sheet', 'header', 'nav', 'home_hero', 'install_banner', 'subject', 'search', 'browse', 'onboarding', 'library'], lv: ['FYUG', 'UG', 'PG'] };
+  const clean = { route_category: routeCategory };
+  if (eventType === 'ui_attention_summary' && Array.isArray(raw?.items)) {
+    clean.items = raw.items.slice(0, 12).flatMap(item => {
+      if (!item || typeof item !== 'object') return [];
+      const selector = String(item.selector || '').slice(0, 48);
+      if (!/^[a-z0-9#._:\[\]=" -]{1,48}$/i.test(selector)) return [];
+      const bounded = (value, fallback) => Number.isFinite(Number(value)) ? Math.max(0, Math.min(100, Math.round(Number(value)))) : fallback;
+      return [{ selector, zone: enums.zone.includes(String(item.zone)) ? String(item.zone) : 'content', count: Math.max(1, Math.min(1000, Math.floor(Number(item.count) || 1))), avg_x_pct: bounded(item.avg_x_pct, 50), avg_y_pct: bounded(item.avg_y_pct, 50) }];
+    });
+  }
+  for (const [key, value] of Object.entries(raw || {}).filter(([key]) => allowed.has(key)).slice(0, 24)) {
+    if (typeof value === 'boolean' && key === 'ok') clean[key] = value;
+    else if (typeof value === 'number' && Number.isFinite(value)) {
+      if (key === 'amount') { if (eventType.startsWith('support_')) clean[key] = Math.max(0, Math.min(10000, Math.round(value))); }
+      else clean[key] = Math.max(-1000000, Math.min(1000000, value));
+    }
+    else if (typeof value === 'string') {
+      const text = value.replace(/[\r\n\u0000-\u001f]/g, '').slice(0, 48);
+      const valid = key === 'selector' ? /^[a-z0-9#._:\[\]=" -]{1,48}$/i.test(text) : key === 'app_version' ? /^v?\d+\.\d+\.\d+$/.test(text) : key === 'sem' ? /^\d{1,2}$/.test(text) : (enums[key] || []).includes(text);
+      if (valid) clean[key] = text;
+    }
+  }
+  return clean;
+}
 
 function timingSafeEqual(a, b) {
   if (typeof a !== 'string' || typeof b !== 'string') return false;
@@ -283,6 +321,7 @@ async function ensureD1Schema(db, force = false) {
       db.prepare(`CREATE TABLE IF NOT EXISTS programme_ledger (programme TEXT PRIMARY KEY, level_tier TEXT, session_count INTEGER DEFAULT 0, read_count INTEGER DEFAULT 0, download_count INTEGER DEFAULT 0, search_count INTEGER DEFAULT 0, total_dwell_sec REAL DEFAULT 0, last_active TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
       db.prepare(`CREATE TABLE IF NOT EXISTS daily_stats_ledger (day_ist TEXT PRIMARY KEY, sessions INTEGER DEFAULT 0, reads INTEGER DEFAULT 0, downloads INTEGER DEFAULT 0, searches INTEGER DEFAULT 0, errors INTEGER DEFAULT 0, lags INTEGER DEFAULT 0, rages INTEGER DEFAULT 0, deads INTEGER DEFAULT 0)`),
       db.prepare(`CREATE TABLE IF NOT EXISTS ui_attention_ledger (selector_zone TEXT PRIMARY KEY, selector TEXT NOT NULL, zone TEXT NOT NULL, text_sample TEXT, click_count INTEGER DEFAULT 0, x_sum INTEGER DEFAULT 0, y_sum INTEGER DEFAULT 0, samples INTEGER DEFAULT 0, last_clicked TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
+      db.prepare(`CREATE TABLE IF NOT EXISTS telemetry_aggregate_ledger (day_ist TEXT NOT NULL, event_type TEXT NOT NULL, route_category TEXT NOT NULL, event_count INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day_ist, event_type, route_category))`),
       db.prepare(`CREATE TABLE IF NOT EXISTS feedback_ledger (id INTEGER PRIMARY KEY AUTOINCREMENT, session_id TEXT, user_id TEXT, kind TEXT NOT NULL DEFAULT 'feedback', category TEXT NOT NULL, sentiment TEXT, message TEXT NOT NULL, doc_spec TEXT, doc_title TEXT, contact TEXT, diagnostics_json TEXT, status TEXT NOT NULL DEFAULT 'new', created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)`),
       db.prepare(`CREATE TABLE IF NOT EXISTS ai_quota_usage (quota_key TEXT NOT NULL, day_ist TEXT NOT NULL, used_count INTEGER DEFAULT 0, updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY (quota_key, day_ist))`)
     ]);
@@ -400,13 +439,55 @@ export default {
       }
 
       try {
-        const payload = await request.json();
-        const { sid, uid = null, is_returning = 0, visit_count = 1, is_active = 0, profile = {}, events = [] } = payload;
-        if (!sid) {
-          return new Response(JSON.stringify({ error: 'Missing session ID' }), { status: 400, headers: corsHeaders });
+        const contentLength = Number(request.headers.get('content-length') || 0);
+        if (contentLength > 32768) return new Response(JSON.stringify({ error: 'Payload too large' }), { status: 413, headers: corsHeaders });
+        const rawPayload = await request.text();
+        if (new TextEncoder().encode(rawPayload).byteLength > 32768) return new Response(JSON.stringify({ error: 'Payload too large' }), { status: 413, headers: corsHeaders });
+        const payload = JSON.parse(rawPayload);
+        if (payload.forget_session === true) {
+          const sessionId = typeof payload.sid === 'string' ? payload.sid : '';
+          const legacyUid = typeof payload.legacy_uid === 'string' ? payload.legacy_uid : '';
+          if (!/^s_[a-z0-9_]{1,40}$/.test(sessionId) || (legacyUid && !/^(?:u|usr)_[a-z0-9_]{1,80}$/i.test(legacyUid)) || !env || !env.DB) return new Response(JSON.stringify({ error: 'Invalid session deletion request' }), { status: 400, headers: corsHeaders });
+          await ensureD1Schema(env.DB);
+          const deletes = [
+            env.DB.prepare('DELETE FROM telemetry_events WHERE session_id = ?').bind(sessionId),
+            env.DB.prepare('DELETE FROM reading_dwell_ledger WHERE session_id = ?').bind(sessionId),
+            env.DB.prepare('DELETE FROM telemetry_sessions WHERE session_id = ?').bind(sessionId)
+          ];
+          if (legacyUid) deletes.push(
+            env.DB.prepare('DELETE FROM reading_dwell_ledger WHERE session_id IN (SELECT session_id FROM telemetry_sessions WHERE user_id = ?)').bind(legacyUid),
+            env.DB.prepare('DELETE FROM telemetry_events WHERE user_id = ?').bind(legacyUid),
+            env.DB.prepare('DELETE FROM telemetry_sessions WHERE user_id = ?').bind(legacyUid),
+            env.DB.prepare('DELETE FROM telemetry_users WHERE user_id = ?').bind(legacyUid),
+            env.DB.prepare('DELETE FROM feedback_ledger WHERE user_id = ?').bind(legacyUid)
+          );
+          await env.DB.batch(deletes);
+          return new Response(JSON.stringify({ ok: true, session_data_deleted: true, legacy_data_deleted: Boolean(legacyUid) }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
         }
-
-        const cf = request.cf || {};
+        if (payload.aggregate_only === true) {
+          const acceptedRoutes = new Set(['home', 'programme', 'course', 'reader', 'search', 'library', 'browse', 'settings']);
+          const aggregates = Array.isArray(payload.aggregates) ? payload.aggregates.slice(0, 24) : [];
+          if (!aggregates.length || !env || !env.DB) return new Response(JSON.stringify({ ok: false, error: 'Aggregate sink unavailable' }), { status: 503, headers: corsHeaders });
+          await ensureD1Schema(env.DB);
+          const batch = [];
+          for (const item of aggregates) {
+            const eventType = String(item.event_type || '');
+            const routeCategory = String(item.route_category || '');
+            const count = Math.floor(Number(item.count));
+            if (!SAFE_TELEMETRY_EVENTS.has(eventType) || !acceptedRoutes.has(routeCategory) || !Number.isFinite(count) || count < 1 || count > 100) continue;
+            batch.push(env.DB.prepare(`INSERT INTO telemetry_aggregate_ledger (day_ist, event_type, route_category, event_count) VALUES (date('now', '+5 hours', '+30 minutes'), ?, ?, ?) ON CONFLICT(day_ist, event_type, route_category) DO UPDATE SET event_count = MIN(1000000, telemetry_aggregate_ledger.event_count + excluded.event_count)`).bind(eventType, routeCategory, count));
+          }
+          if (batch.length) await env.DB.batch(batch);
+          return new Response(JSON.stringify({ ok: true, aggregate_only: true, accepted: batch.length }), { status: 200, headers: { ...corsHeaders, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+        }
+        const { sid, profile = {}, events = [] } = payload;
+        const uid = null;
+        const is_returning = 0;
+        const visit_count = 1;
+        const is_active = 1;
+        if (!sid || typeof sid !== 'string' || sid.length > 48 || !Array.isArray(events) || events.length > 12) {
+          return new Response(JSON.stringify({ error: 'Invalid telemetry batch' }), { status: 400, headers: corsHeaders });
+        }
 
         // If Cloudflare D1 is bound, ensure schema & execute lean batch writes + atomic rollups
         if (env && env.DB) {
@@ -424,13 +505,11 @@ export default {
               ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
               ON CONFLICT(session_id) DO UPDATE SET
                 last_active = CURRENT_TIMESTAMP,
-                user_id = COALESCE(excluded.user_id, telemetry_sessions.user_id),
-                is_returning = MAX(telemetry_sessions.is_returning, excluded.is_returning),
-                visit_count = MAX(telemetry_sessions.visit_count, excluded.visit_count),
-                is_active = MAX(telemetry_sessions.is_active, excluded.is_active),
-                network_type = excluded.network_type,
-                downlink_mbps = excluded.downlink_mbps,
-                rtt_ms = excluded.rtt_ms,
+                user_id = NULL, is_returning = 0, visit_count = 1, is_active = excluded.is_active,
+                country = NULL, region = NULL, city = NULL, postal_code = NULL, latitude = NULL, longitude = NULL,
+                isp = NULL, colo = NULL, device_type = 'unknown', screen_res = NULL, viewport = NULL, dpr = NULL,
+                ram_gb = NULL, cpu_cores = NULL, touch = 0, is_pwa = 0, network_type = NULL,
+                downlink_mbps = NULL, rtt_ms = NULL, save_data = 0,
                 theme = excluded.theme
             `).bind(
               sid,
@@ -438,27 +517,9 @@ export default {
               is_returning ? 1 : 0,
               visit_count,
               is_active ? 1 : 0,
-              cf.country || 'IN',
-              cf.region || 'Unknown',
-              cf.city || 'Unknown',
-              cf.postalCode || null,
-              cf.latitude || null,
-              cf.longitude || null,
-              cf.asOrganization || 'Unknown',
-              cf.colo || 'Unknown',
-              profile.touch ? 'mobile' : 'desktop',
-              profile.screen || null,
-              profile.viewport || null,
-              profile.dpr || 1,
-              profile.ram_gb || null,
-              profile.cores || null,
-              profile.touch ? 1 : 0,
-              profile.pwa ? 1 : 0,
-              profile.net_type || 'unknown',
-              profile.downlink || null,
-              profile.rtt || null,
-              profile.save_data ? 1 : 0,
-              profile.theme || 'dark'
+              null, null, null, null, null, null, null, null,
+              'unknown', null, null, null, null, null, 0, 0,
+              null, null, null, 0, profile.theme === 'light' || profile.theme === 'dark' ? profile.theme : 'system'
             ));
           }
 
@@ -491,9 +552,12 @@ export default {
           const progRollups = new Map();
 
           for (const evt of events) {
-            const t = evt.t || 'generic';
+            const t = SAFE_TELEMETRY_EVENTS.has(evt.t) ? evt.t : 'other';
             if (t === 'section_in_view' || t === 'route_view') continue;
-            const d = evt.d || {};
+            const rawDetails = evt.d && typeof evt.d === 'object' && !Array.isArray(evt.d) ? evt.d : {};
+            const rawPath = String(evt.url || '/').split(/[?#]/, 1)[0];
+            const pathCategory = telemetryRouteCategory(rawPath);
+            const d = sanitizeTelemetryDetails(rawDetails, pathCategory, t);
 
             // Fold UI click summaries into ui_attention_ledger instead of bloating telemetry_events
             if (t === 'ui_attention_summary' && Array.isArray(d.items)) {
@@ -530,8 +594,8 @@ export default {
               sid,
               uid || null,
               t,
-              evt.url || '/',
-              evt.ts || 0,
+              `/${pathCategory}`,
+              0,
               d.selector || d.el || d.tag || null,
               d.text || null,
               JSON.stringify(d)
@@ -550,12 +614,12 @@ export default {
             }
 
             // Track Zero-Searches
-            if (t === 'zero_search' && d.q) {
+            if (t === 'zero_search') {
               dbBatch.push(env.DB.prepare(`
                 INSERT INTO zero_search_ledger (query, category, hit_count, last_searched)
                 VALUES (?, ?, 1, CURRENT_TIMESTAMP)
                 ON CONFLICT(query) DO UPDATE SET hit_count = hit_count + 1, last_searched = CURRENT_TIMESTAMP
-              `).bind(String(d.q).trim().toLowerCase(), d.tab || 'ALL'));
+              `).bind('(query omitted)', d.kind || 'ALL'));
             }
 
             // Track Rage Clicks
@@ -579,46 +643,6 @@ export default {
                 `).bind(sid, d.course_code, d.page || 1, dwellSec));
               }
             }
-          }
-
-          // Upsert denormalized lifetime counters on telemetry_users (eliminates correlated scans on Users & Flows tab)
-          const shouldSyncUser = uid && (payload.sync_user === 1 || eventsAdded > 0 || dwellAdded > 0);
-          if (shouldSyncUser) {
-            dbBatch.push(env.DB.prepare(`
-              INSERT INTO telemetry_users (
-                user_id, first_seen, last_seen, total_sessions, total_downloads, total_reads,
-                total_events, total_errors, total_lags, total_rages, total_dwell_sec,
-                country, region, city, device_type
-              ) VALUES (?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-              ON CONFLICT(user_id) DO UPDATE SET
-                last_seen = CURRENT_TIMESTAMP,
-                total_sessions = MAX(telemetry_users.total_sessions, excluded.total_sessions),
-                total_downloads = telemetry_users.total_downloads + excluded.total_downloads,
-                total_reads = telemetry_users.total_reads + excluded.total_reads,
-                total_events = telemetry_users.total_events + excluded.total_events,
-                total_errors = telemetry_users.total_errors + excluded.total_errors,
-                total_lags = telemetry_users.total_lags + excluded.total_lags,
-                total_rages = telemetry_users.total_rages + excluded.total_rages,
-                total_dwell_sec = telemetry_users.total_dwell_sec + excluded.total_dwell_sec,
-                country = COALESCE(excluded.country, telemetry_users.country),
-                region = COALESCE(excluded.region, telemetry_users.region),
-                city = COALESCE(excluded.city, telemetry_users.city),
-                device_type = COALESCE(excluded.device_type, telemetry_users.device_type)
-            `).bind(
-              uid,
-              visit_count,
-              downloadsAdded,
-              readsAdded,
-              eventsAdded,
-              errorsAdded,
-              lagsAdded,
-              ragesAdded,
-              Math.round(dwellAdded * 10) / 10,
-              cf.country || 'IN',
-              cf.region || 'Unknown',
-              cf.city || 'Unknown',
-              profile.touch ? 'mobile' : 'desktop'
-            ));
           }
 
           for (const [pName, pr] of progRollups.entries()) {
@@ -654,7 +678,9 @@ export default {
 
           // Probabilistic rolling 7d / 14d raw cleanup (~0.5% of batches, bounded <= 400 rows, non-blocking)
           const runBatchWork = async () => {
-            if (dbBatch.length > 35) dbBatch.length = 35;
+            if (dbBatch.length > 35) {
+              return new Response(JSON.stringify({ error: 'Telemetry batch exceeds storage operation limit' }), { status: 413, headers: corsHeaders });
+            }
             if (dbBatch.length) await env.DB.batch(dbBatch);
             if (Math.random() < 0.005) {
               await env.DB.batch([
@@ -972,6 +998,7 @@ export default {
               (SELECT COALESCE(SUM(rage_count), 0) FROM rage_click_ledger WHERE ${rageCond}) as rage_clicks_count,
               (SELECT COUNT(*) FROM feedback_ledger WHERE status = 'new') as feedback_unread
           `).first() || {};
+          const anonymousAgg = await env.DB.prepare(`SELECT COALESCE(SUM(event_count), 0) AS total FROM telemetry_aggregate_ledger WHERE ${getTimeFilter(tf, 'day_ist')}`).first() || {};
 
           // Consolidated Query 4: Bounded latest 1000 study dwell sessions
           const dwellRows = (await env.DB.prepare(`
@@ -1020,6 +1047,7 @@ export default {
               dark_theme_sessions: Number(sessAgg.dark_theme_sessions) || 0,
               light_theme_sessions: Number(sessAgg.light_theme_sessions) || 0,
               total_events: Number(evtAgg.total_events) || 0,
+              unlinked_aggregate_events: Number(anonymousAgg.total) || 0,
               feedback_unread: Number(ledgerAgg.feedback_unread) || 0,
               timezone_label: 'IST (UTC+05:30)',
               server_time_iso: new Date().toISOString(),
@@ -2065,10 +2093,16 @@ export default {
           const res = await env.DB.batch([
             env.DB.prepare("DELETE FROM telemetry_events WHERE event_type IN ('ui_click', 'route_view', 'web_vital', 'reader_zoom', 'reader_comfort_change', 'reader_doc_switch', 'reader_selection_action') AND created_at < datetime('now', '-7 days')"),
             env.DB.prepare("DELETE FROM telemetry_events WHERE created_at < datetime('now', '-14 days')"),
-            env.DB.prepare("DELETE FROM reading_dwell_ledger WHERE created_at < datetime('now', '-14 days')")
+            env.DB.prepare("DELETE FROM reading_dwell_ledger WHERE created_at < datetime('now', '-14 days')"),
+            env.DB.prepare("DELETE FROM telemetry_sessions WHERE last_active < datetime('now', '-14 days')"),
+            env.DB.prepare("DELETE FROM telemetry_users WHERE last_seen < datetime('now', '-14 days')"),
+            env.DB.prepare("DELETE FROM zero_search_ledger WHERE last_searched < datetime('now', '-14 days')"),
+            env.DB.prepare("DELETE FROM telemetry_aggregate_ledger WHERE day_ist < date('now', '+330 minutes', '-13 months')"),
+            env.DB.prepare("DELETE FROM daily_stats_ledger WHERE day_ist < date('now', '+330 minutes', '-13 months')"),
+            env.DB.prepare("DELETE FROM programme_ledger WHERE last_active < datetime('now', '-13 months')")
           ]);
           const deletedRows = res.reduce((sum, r) => sum + (Number(r?.meta?.changes) || 0), 0);
-          return new Response(JSON.stringify({ ok: true, retention: '7d_passive / 14d_raw', deleted_rows: deletedRows, pruned_at: new Date().toISOString() }), {
+          return new Response(JSON.stringify({ ok: true, retention: '7d_passive / 14d_raw / 13mo_aggregate', deleted_rows: deletedRows, pruned_at: new Date().toISOString() }), {
             status: 200,
             headers: { ...corsHeaders, 'Content-Type': 'application/json' }
           });
@@ -2098,6 +2132,7 @@ export default {
             'programme_ledger',
             'daily_stats_ledger',
             'ui_attention_ledger',
+            'telemetry_aggregate_ledger',
             'feedback_ledger',
             'support_claims',
             'ai_cache'
@@ -2547,5 +2582,22 @@ export default {
     } catch (err) {
       return Response.redirect(parsed.href, 302);
     }
+  },
+  async scheduled(controller, env, ctx) {
+    if (!env || !env.DB) return;
+    ctx.waitUntil((async () => {
+      await ensureD1Schema(env.DB);
+      await env.DB.batch([
+        env.DB.prepare("DELETE FROM telemetry_events WHERE event_type IN ('ui_click', 'route_view', 'web_vital', 'reader_zoom', 'reader_comfort_change', 'reader_doc_switch', 'reader_selection_action') AND created_at < datetime('now', '-7 days')"),
+        env.DB.prepare("DELETE FROM telemetry_events WHERE created_at < datetime('now', '-14 days')"),
+        env.DB.prepare("DELETE FROM reading_dwell_ledger WHERE created_at < datetime('now', '-14 days')"),
+        env.DB.prepare("DELETE FROM telemetry_sessions WHERE last_active < datetime('now', '-14 days')"),
+        env.DB.prepare("DELETE FROM telemetry_users WHERE last_seen < datetime('now', '-14 days')"),
+        env.DB.prepare("DELETE FROM zero_search_ledger WHERE last_searched < datetime('now', '-14 days')"),
+        env.DB.prepare("DELETE FROM telemetry_aggregate_ledger WHERE day_ist < date('now', '+330 minutes', '-13 months')"),
+        env.DB.prepare("DELETE FROM daily_stats_ledger WHERE day_ist < date('now', '+330 minutes', '-13 months')"),
+        env.DB.prepare("DELETE FROM programme_ledger WHERE last_active < datetime('now', '-13 months')")
+      ]);
+    })());
   }
 };

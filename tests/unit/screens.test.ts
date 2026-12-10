@@ -62,11 +62,34 @@ describe('Screen renderers (no assignments)', () => {
     expect(unpinnedHtml).not.toContain('Study Library');
   });
 
+  it('Home treats recent study activity as returning and explains its next step', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    store.setRecent([{ k: idx.subjects[0]!.key, t: 100 }]);
+    const html = renderHome({ index: idx, store });
+    expect(html).toContain('Your next step');
+    expect(html).toContain('Based on a subject you opened recently.');
+    expect(html).toContain('data-read=');
+    expect(html).not.toContain('home-browse-slot');
+  });
+
+  it('Home shows optional, activity-based weekly goal progress without a streak', () => {
+    const idx = buildCatalogueIndex(FIXTURE);
+    const store = createStore();
+    const now = new Date(2026, 11, 11, 12).getTime();
+    store.setWeeklyGoalMinutes(60);
+    store.recordStudySeconds(600, now);
+    const html = renderHome({ index: idx, store });
+    expect(html).toContain('Weekly study goal');
+    expect(html).toContain('10 of 60 study minutes this week');
+    expect(html).not.toContain('streak');
+  });
+
   it('Unified navigation exposes all 5 tabs consistently on mobile and rail, and cards label courses', () => {
     expect(MOBILE_NAV_ITEMS).toHaveLength(5);
     expect(RAIL_NAV_ITEMS).toHaveLength(5);
-    expect(MOBILE_NAV_ITEMS.map((x) => x[2])).toEqual(['Home', 'Programmes', 'Search', 'Library', 'More']);
-    expect(RAIL_NAV_ITEMS.map((x) => x[2])).toEqual(['Home', 'Programmes', 'Search', 'Library', 'More']);
+    expect(MOBILE_NAV_ITEMS.map((x) => x[2])).toEqual(['Home', 'Programmes', 'Search', 'Library', 'Settings']);
+    expect(RAIL_NAV_ITEMS.map((x) => x[2])).toEqual(['Home', 'Programmes', 'Search', 'Library', 'Settings']);
 
     const idx = buildCatalogueIndex(FIXTURE);
     const cardHtml = programmeRow(idx.programmes[0]!, createStore());
@@ -103,7 +126,7 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('Unmatched General Paper');
   });
 
-  it('More screen omits Maintainer Console, marks shortcuts desktop-only, and reflects install state', () => {
+  it('Settings screen explains measurement and reflects install state', () => {
     const idx = buildCatalogueIndex(FIXTURE);
     const store = createStore();
     const htmlPrompt = renderMe(idx, store, 'v2.0', 'prompt');
@@ -111,6 +134,8 @@ describe('Screen renderers (no assignments)', () => {
     expect(htmlPrompt).not.toContain('/me/maintainer');
     expect(htmlPrompt).toContain('desk-only');
     expect(htmlPrompt).toContain('One-tap install for offline study');
+    expect(htmlPrompt).toContain('Usage measurement');
+    expect(htmlPrompt).toContain('No account or cross-visit ID is used');
 
     const htmlInstalled = renderMe(idx, store, 'v2.0', 'installed');
     expect(htmlInstalled).toContain('App Installed');

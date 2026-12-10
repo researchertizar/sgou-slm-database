@@ -1,8 +1,13 @@
-import type { AiMode, ComfortMode, DownloadRecord, ReaderHighlight, ReadingProgress, ThemeMode, UiLang } from '../types/catalogue';
+import type { AiMode, ComfortMode, DownloadRecord, ReaderHighlight, ReadingProgress, StudentProfile, StudyProgress, ThemeMode, UiLang } from '../types/catalogue';
 
 const PREFIX = 'sgou-st-';
 const NUDGE_COOLDOWN_MS = 48 * 3600 * 1000;
 const DAILY_FREE_AI_LIMIT = 5;
+
+function localDayKey(timestamp: number): string {
+  const d = new Date(timestamp);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
 
 export interface AiQuotaState {
   used: number;
@@ -55,10 +60,42 @@ export function createStore() {
   function set<T>(key: string, value: T): void {
     try {
       localStorage.setItem(`${PREFIX}${key}`, JSON.stringify(value));
+      if (key === 'mine' || key === 'lang' || key === 'examMode' || key === 'theme' || key === 'comfort' || key === 'reminderSchedule' || /^sem-\d+$/.test(key)) {
+        persistStudentProfile();
+      }
     } catch {
       // ignore storage full/private mode errors
     }
   }
+
+  function buildStudentProfile(): StudentProfile {
+    const programmeIndex = get<number | null>('mine', null);
+    const semester = programmeIndex == null ? null : get<number | null>(`sem-${programmeIndex}`, null);
+    const reminder = get<{ enabled?: boolean; days?: number[]; localTime?: string }>('reminderSchedule', {});
+    return {
+      schemaVersion: 1,
+      programmeIndex: Number.isInteger(programmeIndex) && programmeIndex! >= 0 ? programmeIndex : null,
+      semester: Number.isInteger(semester) && semester! > 0 ? semester : null,
+      language: get<string>('lang', 'en') === 'ml' ? 'ml' : 'en',
+      examMode: Boolean(get<boolean>('examMode', false)),
+      theme: (['system', 'light', 'dark'].includes(get<string>('theme', 'system')) ? get<ThemeMode>('theme', 'system') : 'system'),
+      comfort: (['normal', 'sepia', 'dark', 'contrast'].includes(get<string>('comfort', 'normal')) ? get<ComfortMode>('comfort', 'normal') : 'normal'),
+      reminders: {
+        enabled: Boolean(reminder.enabled),
+        days: Array.isArray(reminder.days) ? reminder.days.filter((day) => Number.isInteger(day) && day >= 0 && day <= 6).slice(0, 7) : [],
+        localTime: typeof reminder.localTime === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(reminder.localTime) ? reminder.localTime : ''
+      }
+    };
+  }
+
+  function persistStudentProfile(): void {
+    try {
+      localStorage.setItem(`${PREFIX}studentProfile.v1`, JSON.stringify(buildStudentProfile()));
+      localStorage.setItem(`${PREFIX}studyStateVersion`, '1');
+    } catch { /* keep legacy preferences usable if storage is unavailable */ }
+  }
+
+  if (get<number>('studyStateVersion', 0) < 1) persistStudentProfile();
 
   function canShowSupportNudge(now = Date.now()): boolean {
     const last = get<number>('nudge', 0);
@@ -111,7 +148,38 @@ export function createStore() {
     getDownloads: () => get<DownloadRecord[]>('dl', []),
     setDownloads: (dl: DownloadRecord[]) => set('dl', dl),
     getContinueReading: () => get<ReadingProgress | null>('cr', null),
-    setContinueReading: (cr: ReadingProgress | null) => set('cr', cr),
+    setContinueReading: (cr: ReadingProgress | null) => set('cr', cr ? { ...cr, updatedAt: Date.now() } : null),
+    getStudentProfile: () => buildStudentProfile(),
+    setStudentProfile: (profile: StudentProfile) => {
+      if (profile.schemaVersion !== 1) return;
+      set('mine', profile.programmeIndex);
+      if (profile.programmeIndex != null && profile.semester != null) set(`sem-${profile.programmeIndex}`, profile.semester);
+      set('lang', profile.language === 'ml' ? 'ml' : 'en');
+      set('examMode', Boolean(profile.examMode));
+      set('theme', profile.theme);
+      set('comfort', profile.comfort);
+      set('reminderSchedule', profile.reminders);
+      persistStudentProfile();
+    },
+    getStudyProgress: (docSpec: string): StudyProgress => {
+      const pages = get<Record<string, number>>('progMap', {});
+      const currentPage = Number.isInteger(pages[docSpec]) && pages[docSpec]! > 0 ? pages[docSpec]! : 1;
+      const reading = get<ReadingProgress | null>('cr', null);
+      const totalPages = reading?.spec === docSpec && Number.isInteger(reading.total) && reading.total > 0 ? reading.total : null;
+      const highlights = get<Record<string, ReaderHighlight[]>>('highlights', {});
+      const bookmarks = get<Record<string, number[]>>('bookmarks', {});
+      const pageUpdated = get<Record<string, number>>('pageUpdatedAt', {});
+      return {
+        schemaVersion: 1,
+        docSpec,
+        currentPage,
+        totalPages,
+        lastUpdatedAt: Math.max(pageUpdated[docSpec] ?? 0, reading?.spec === docSpec ? reading.updatedAt ?? 0 : 0),
+        completion: totalPages != null && currentPage >= totalPages ? 'complete' : 'in_progress',
+        bookmarks: Array.isArray(bookmarks[docSpec]) ? bookmarks[docSpec]! : [],
+        highlights: Array.isArray(highlights[docSpec]) ? highlights[docSpec]! : []
+      };
+    },
     getDocPage: (spec: string): number => {
       const map = get<Record<string, number>>('progMap', {});
       const p = map[spec];
@@ -121,13 +189,14 @@ export function createStore() {
       if (!spec || page < 1) return;
       const map = get<Record<string, number>>('progMap', {});
       map[spec] = page;
+      const updated = get<Record<string, number>>('pageUpdatedAt', {});
+      updated[spec] = Date.now();
       const entries = Object.entries(map);
-      if (entries.length > 60) {
-        const trimmed = Object.fromEntries(entries.slice(-50));
-        set('progMap', trimmed);
-      } else {
-        set('progMap', map);
-      }
+      const retained = entries.length > 60 ? entries.slice(-50) : entries;
+      const retainedKeys = new Set(retained.map(([key]) => key));
+      const trimmed = Object.fromEntries(retained);
+      set('progMap', trimmed);
+      set('pageUpdatedAt', Object.fromEntries(Object.entries(updated).filter(([key]) => retainedKeys.has(key))));
     },
     getCrDismissedSpec: () => get<string>('crDismissedSpec', ''),
     setCrDismissedSpec: (spec: string) => set('crDismissedSpec', spec),
@@ -155,6 +224,38 @@ export function createStore() {
     setTelemetryOptOut: (off: boolean) => set('telemetryOptOut', Boolean(off)),
     getGuideSeen: () => Boolean(get<boolean>('guideSeen', false)),
     setGuideSeen: (seen: boolean) => set('guideSeen', Boolean(seen)),
+    getNextActionSnoozedUntil: () => {
+      const until = get<number>('nextActionSnoozedUntil', 0);
+      return Number.isFinite(until) && until > Date.now() ? until : 0;
+    },
+    setNextActionSnoozedUntil: (until: number) => set('nextActionSnoozedUntil', Math.max(0, Math.floor(until))),
+    getWeeklyGoalMinutes: () => {
+      const n = get<number>('weeklyGoalMinutes', 0);
+      return [0, 60, 90, 150, 300].includes(n) ? n : 0;
+    },
+    setWeeklyGoalMinutes: (minutes: number) => set('weeklyGoalMinutes', [0, 60, 90, 150, 300].includes(minutes) ? minutes : 0),
+    recordStudySeconds: (seconds: number, now = Date.now()): number => {
+      if (!Number.isFinite(seconds) || seconds < 30) return 0;
+      const key = localDayKey(now);
+      const all = get<Record<string, number>>('studySecondsByDay', {});
+      const current = Number.isFinite(all[key]) ? all[key]! : 0;
+      const accepted = Math.min(Math.floor(seconds), Math.max(0, 8 * 3600 - current));
+      if (!accepted) return current;
+      all[key] = current + accepted;
+      const keep = Object.entries(all).sort(([a], [b]) => b.localeCompare(a)).slice(0, 14);
+      set('studySecondsByDay', Object.fromEntries(keep));
+      return current + accepted;
+    },
+    getStudyWeekSeconds: (now = Date.now()): number => {
+      const all = get<Record<string, number>>('studySecondsByDay', {});
+      let total = 0;
+      for (let offset = 0; offset < 7; offset++) {
+        const d = new Date(now);
+        d.setDate(d.getDate() - offset);
+        total += Number(all[localDayKey(d.getTime())]) || 0;
+      }
+      return total;
+    },
     getDocBookmarks: (spec: string): number[] => {
       const all = get<Record<string, number[]>>('bookmarks', {});
       return Array.isArray(all[spec]) ? all[spec]! : [];
