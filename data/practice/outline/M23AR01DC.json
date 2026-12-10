@@ -1,0 +1,97 @@
+{
+  "course": "M23AR01DC",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": null,
+      "role": "block",
+      "title": "M23AR01DC-Print"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 1,
+      "printed": null,
+      "role": "unit",
+      "title": "cover"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": null,
+      "role": "unit",
+      "title": "M23AR01DC-Print"
+    },
+    {
+      "id": "n0004",
+      "level": 0,
+      "parent": null,
+      "pdf": 4,
+      "printed": null,
+      "role": "block",
+      "title": "documentation"
+    },
+    {
+      "id": "n0005",
+      "level": 0,
+      "parent": null,
+      "pdf": 5,
+      "printed": null,
+      "role": "block",
+      "title": "M23AR01DC-Print"
+    },
+    {
+      "id": "n0006",
+      "level": 1,
+      "parent": "n0005",
+      "pdf": 1,
+      "printed": null,
+      "role": "unit",
+      "title": "M23AR01DC-Print"
+    },
+    {
+      "id": "n0007",
+      "level": 2,
+      "parent": "n0006",
+      "pdf": 6,
+      "printed": null,
+      "role": "topic",
+      "title": "Binder1"
+    },
+    {
+      "id": "n0008",
+      "level": 3,
+      "parent": "n0007",
+      "pdf": 235,
+      "printed": null,
+      "role": "subtopic",
+      "title": "documentation"
+    },
+    {
+      "id": "n0009",
+      "level": 2,
+      "parent": "n0006",
+      "pdf": 237,
+      "printed": null,
+      "role": "topic",
+      "title": "documentation"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "bookmarks",
+    "page_offset": 0,
+    "pages": 238,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/9kXJwX7hlGkxjKlxKhCKSQR74zWjFkyq04RDRsMB.pdf",
+    "sha256": "3c30dc4c171379b5b77b973075a2095a78ca6b25a6f2266acd18dc6fb6ae4079"
+  },
+  "title": "Arabic Syntax"
+}

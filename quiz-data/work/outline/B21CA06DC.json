@@ -1,0 +1,286 @@
+{
+  "schema": "outline/1",
+  "course": "B21CA06DC",
+  "title": "Communication and Networking",
+  "language": "en",
+  "source": {
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/cS0CFi2m6ymvV4uJ2zahu3tmk2IofZLGq5HsYq81.pdf",
+    "sha256": "246dded85f3079b0a5dab77d8a9f7428c2f1d2da706d6a786ff6f1620f957de0",
+    "pages": 374,
+    "page_offset": 0,
+    "method": "contents",
+    "font_legacy": false
+  },
+  "nodes": [
+    {
+      "id": "n0001",
+      "parent": null,
+      "title": "Block 01 Data Communication",
+      "level": 0,
+      "role": "block",
+      "pdf": 1,
+      "printed": 1
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "Unit 1 Basic Concepts of Data Communication",
+      "level": 1,
+      "role": "unit",
+      "pdf": 2,
+      "printed": 2
+    },
+    {
+      "id": "n0003",
+      "parent": "n0001",
+      "title": "Unit 2 Digital signals and Transmission modes",
+      "level": 1,
+      "role": "unit",
+      "pdf": 14,
+      "printed": 14
+    },
+    {
+      "id": "n0004",
+      "parent": "n0001",
+      "title": "Unit 3 Digital Transmission Concepts - Digital to Digital Conversion",
+      "level": 1,
+      "role": "unit",
+      "pdf": 24,
+      "printed": 24
+    },
+    {
+      "id": "n0005",
+      "parent": "n0001",
+      "title": "Unit 4 Transmission Media - Guided and Unguided",
+      "level": 1,
+      "role": "unit",
+      "pdf": 38,
+      "printed": 38
+    },
+    {
+      "id": "n0006",
+      "parent": null,
+      "title": "Block 02 Networking Architecture",
+      "level": 0,
+      "role": "block",
+      "pdf": 52,
+      "printed": 52
+    },
+    {
+      "id": "n0007",
+      "parent": "n0006",
+      "title": "Unit 1 Introduction to Networks and Topologies",
+      "level": 1,
+      "role": "unit",
+      "pdf": 53,
+      "printed": 53
+    },
+    {
+      "id": "n0008",
+      "parent": "n0006",
+      "title": "Unit 2 Switching Techniques",
+      "level": 1,
+      "role": "unit",
+      "pdf": 66,
+      "printed": 66
+    },
+    {
+      "id": "n0009",
+      "parent": "n0006",
+      "title": "Unit 3 The OSI Model",
+      "level": 1,
+      "role": "unit",
+      "pdf": 77,
+      "printed": 77
+    },
+    {
+      "id": "n0010",
+      "parent": "n0006",
+      "title": "Unit 4 Error Detection and Correction in OSI Model",
+      "level": 1,
+      "role": "unit",
+      "pdf": 91,
+      "printed": 91
+    },
+    {
+      "id": "n0011",
+      "parent": null,
+      "title": "Block 03 Transmission Control Protocol / Internet Protocol (TCP/IP)",
+      "level": 0,
+      "role": "block",
+      "pdf": 105,
+      "printed": 105
+    },
+    {
+      "id": "n0012",
+      "parent": "n0011",
+      "title": "Unit 1 TCP/IP Protocol Suite",
+      "level": 1,
+      "role": "unit",
+      "pdf": 106,
+      "printed": 106
+    },
+    {
+      "id": "n0013",
+      "parent": "n0011",
+      "title": "Unit 2 Connectionless and Connection Oriented Services",
+      "level": 1,
+      "role": "unit",
+      "pdf": 119,
+      "printed": 119
+    },
+    {
+      "id": "n0014",
+      "parent": "n0011",
+      "title": "Unit 3 Addressing: Classful and Classless",
+      "level": 1,
+      "role": "unit",
+      "pdf": 139,
+      "printed": 139
+    },
+    {
+      "id": "n0015",
+      "parent": "n0011",
+      "title": "Unit 4 Application Layer Protocols",
+      "level": 1,
+      "role": "unit",
+      "pdf": 156,
+      "printed": 156
+    },
+    {
+      "id": "n0016",
+      "parent": null,
+      "title": "Block 04 Internetworking",
+      "level": 0,
+      "role": "block",
+      "pdf": 174,
+      "printed": 174
+    },
+    {
+      "id": "n0017",
+      "parent": "n0016",
+      "title": "Unit 1 Introduction to Internetworking Concepts",
+      "level": 1,
+      "role": "unit",
+      "pdf": 175,
+      "printed": 175
+    },
+    {
+      "id": "n0018",
+      "parent": "n0016",
+      "title": "Unit 2 Internetworking Devices - Routers, Gateway, Switch, Bridge",
+      "level": 1,
+      "role": "unit",
+      "pdf": 194,
+      "printed": 194
+    },
+    {
+      "id": "n0019",
+      "parent": "n0016",
+      "title": "Unit 3 Congestion Control",
+      "level": 1,
+      "role": "unit",
+      "pdf": 205,
+      "printed": 205
+    },
+    {
+      "id": "n0020",
+      "parent": "n0016",
+      "title": "Unit 4 Routing",
+      "level": 1,
+      "role": "unit",
+      "pdf": 219,
+      "printed": 219
+    },
+    {
+      "id": "n0021",
+      "parent": null,
+      "title": "Block 05 Network Security",
+      "level": 0,
+      "role": "block",
+      "pdf": 231,
+      "printed": 231
+    },
+    {
+      "id": "n0022",
+      "parent": "n0021",
+      "title": "Unit 1 Computer Security Concepts",
+      "level": 1,
+      "role": "unit",
+      "pdf": 232,
+      "printed": 232
+    },
+    {
+      "id": "n0023",
+      "parent": "n0021",
+      "title": "Unit 2 OSI Security Architecture",
+      "level": 1,
+      "role": "unit",
+      "pdf": 249,
+      "printed": 249
+    },
+    {
+      "id": "n0024",
+      "parent": "n0021",
+      "title": "Unit 3 Network Security Attacks",
+      "level": 1,
+      "role": "unit",
+      "pdf": 265,
+      "printed": 265
+    },
+    {
+      "id": "n0025",
+      "parent": "n0021",
+      "title": "Unit 4 Potential Security Mechanisms",
+      "level": 1,
+      "role": "unit",
+      "pdf": 284,
+      "printed": 284
+    },
+    {
+      "id": "n0026",
+      "parent": null,
+      "title": "Block 06 Network Administration",
+      "level": 0,
+      "role": "block",
+      "pdf": 306,
+      "printed": 306
+    },
+    {
+      "id": "n0027",
+      "parent": "n0026",
+      "title": "Unit 1 Overview of Network Administration",
+      "level": 1,
+      "role": "unit",
+      "pdf": 307,
+      "printed": 307
+    },
+    {
+      "id": "n0028",
+      "parent": "n0026",
+      "title": "Unit 2 Setting Up Networks",
+      "level": 1,
+      "role": "unit",
+      "pdf": 320,
+      "printed": 320
+    },
+    {
+      "id": "n0029",
+      "parent": "n0026",
+      "title": "Unit 3 Cables and Connectors",
+      "level": 1,
+      "role": "unit",
+      "pdf": 331,
+      "printed": 331
+    },
+    {
+      "id": "n0030",
+      "parent": "n0026",
+      "title": "Unit 4 Network Configuration",
+      "level": 1,
+      "role": "unit",
+      "pdf": 343,
+      "printed": 343
+    }
+  ]
+}

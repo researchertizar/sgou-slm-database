@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sgouscholar.in/schemas/index/1.json",
+  "title": "SGOU Practice & Outline Index v1",
+  "type": "object",
+  "required": ["schema", "dataset_version", "generated_at", "courses"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "index/1" },
+    "dataset_version": { "type": "string", "minLength": 1 },
+    "generated_at": { "type": "string", "minLength": 1 },
+    "courses": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title", "outline_sha", "outline_nodes"],
+        "additionalProperties": true,
+        "properties": {
+          "title": { "type": "string", "minLength": 1 },
+          "outline_sha": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "outline_nodes": { "type": "integer", "minimum": 1 },
+          "questions": { "type": "integer", "minimum": 0 },
+          "status": { "type": "string", "enum": ["outline", "beta", "ready"] }
+        }
+      }
+    }
+  }
+}

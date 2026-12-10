@@ -1,0 +1,295 @@
+{
+  "schema": "outline/1",
+  "course": "B21CA11DE",
+  "title": "Introduction to Information Security",
+  "language": "en",
+  "source": {
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/UAduRxIBH1Byh7pNpVw3rt3TuALa0PUjJRYlUHyu.pdf",
+    "sha256": "79c290655004bdd0b9ea986c13fe4e2d738c4160d4e04cd986efa39b3731a858",
+    "pages": 338,
+    "page_offset": 0,
+    "method": "contents",
+    "font_legacy": false
+  },
+  "nodes": [
+    {
+      "id": "n0001",
+      "parent": null,
+      "title": "BLOCK 1 Introduction to Computer Security",
+      "level": 0,
+      "role": "block",
+      "pdf": 1,
+      "printed": 1
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "UNIT 1 Fundamentals of Computer Security",
+      "level": 1,
+      "role": "unit",
+      "pdf": 2,
+      "printed": 2
+    },
+    {
+      "id": "n0003",
+      "parent": "n0001",
+      "title": "UNIT 2 Overview of Classical Encryption Techniques",
+      "level": 1,
+      "role": "unit",
+      "pdf": 19,
+      "printed": 19
+    },
+    {
+      "id": "n0004",
+      "parent": "n0001",
+      "title": "UNIT 3 Substitution Techniques",
+      "level": 1,
+      "role": "unit",
+      "pdf": 48,
+      "printed": 48
+    },
+    {
+      "id": "n0005",
+      "parent": "n0001",
+      "title": "UNIT 4 Transposition Techniques and Steganography",
+      "level": 1,
+      "role": "unit",
+      "pdf": 59,
+      "printed": 59
+    },
+    {
+      "id": "n0006",
+      "parent": null,
+      "title": "BLOCK 2 Block Ciphers and Key Management",
+      "level": 0,
+      "role": "block",
+      "pdf": 76,
+      "printed": 76
+    },
+    {
+      "id": "n0007",
+      "parent": "n0006",
+      "title": "UNIT 1 Data Encryption Standard",
+      "level": 1,
+      "role": "unit",
+      "pdf": 77,
+      "printed": 77
+    },
+    {
+      "id": "n0008",
+      "parent": "n0006",
+      "title": "UNIT 2 Public-Key Cryptography and RSA",
+      "level": 1,
+      "role": "unit",
+      "pdf": 88,
+      "printed": 88
+    },
+    {
+      "id": "n0009",
+      "parent": "n0006",
+      "title": "UNIT 3 Key Management",
+      "level": 1,
+      "role": "unit",
+      "pdf": 106,
+      "printed": 106
+    },
+    {
+      "id": "n0010",
+      "parent": "n0006",
+      "title": "UNIT 4 Message Authentication and Hash Functions",
+      "level": 1,
+      "role": "unit",
+      "pdf": 116,
+      "printed": 116
+    },
+    {
+      "id": "n0011",
+      "parent": null,
+      "title": "BLOCK 3 Authentication",
+      "level": 0,
+      "role": "block",
+      "pdf": 126,
+      "printed": 126
+    },
+    {
+      "id": "n0012",
+      "parent": "n0011",
+      "title": "UNIT 1 Authentication Requirements and Models",
+      "level": 1,
+      "role": "unit",
+      "pdf": 127,
+      "printed": 127
+    },
+    {
+      "id": "n0013",
+      "parent": "n0011",
+      "title": "UNIT 2 Two-Factor Authentication",
+      "level": 1,
+      "role": "unit",
+      "pdf": 140,
+      "printed": 140
+    },
+    {
+      "id": "n0014",
+      "parent": "n0011",
+      "title": "UNIT 3 Message Authentication Codes",
+      "level": 1,
+      "role": "unit",
+      "pdf": 152,
+      "printed": 152
+    },
+    {
+      "id": "n0015",
+      "parent": "n0011",
+      "title": "UNIT 4 Authentication Protocols",
+      "level": 1,
+      "role": "unit",
+      "pdf": 167,
+      "printed": 167
+    },
+    {
+      "id": "n0016",
+      "parent": null,
+      "title": "BLOCK 4 Digital signature",
+      "level": 0,
+      "role": "block",
+      "pdf": 182,
+      "printed": 182
+    },
+    {
+      "id": "n0017",
+      "parent": "n0016",
+      "title": "UNIT 1 Digital Signature Models",
+      "level": 1,
+      "role": "unit",
+      "pdf": 183,
+      "printed": 183
+    },
+    {
+      "id": "n0018",
+      "parent": "n0016",
+      "title": "UNIT 2 Digital Signature Standard",
+      "level": 1,
+      "role": "unit",
+      "pdf": 194,
+      "printed": 194
+    },
+    {
+      "id": "n0019",
+      "parent": "n0016",
+      "title": "UNIT 3 Network Security Applications",
+      "level": 1,
+      "role": "unit",
+      "pdf": 204,
+      "printed": 204
+    },
+    {
+      "id": "n0020",
+      "parent": "n0016",
+      "title": "UNIT 4 SSL Protocol",
+      "level": 1,
+      "role": "unit",
+      "pdf": 217,
+      "printed": 217
+    },
+    {
+      "id": "n0021",
+      "parent": null,
+      "title": "BLOCK 5 E-Mail Security",
+      "level": 0,
+      "role": "block",
+      "pdf": 229,
+      "printed": 229
+    },
+    {
+      "id": "n0022",
+      "parent": "n0021",
+      "title": "UNIT 1 Pretty Good Privacy",
+      "level": 1,
+      "role": "unit",
+      "pdf": 230,
+      "printed": 230
+    },
+    {
+      "id": "n0023",
+      "parent": "n0021",
+      "title": "UNIT 2 MIME",
+      "level": 1,
+      "role": "unit",
+      "pdf": 239,
+      "printed": 239
+    },
+    {
+      "id": "n0024",
+      "parent": "n0021",
+      "title": "UNIT 3 IP Security",
+      "level": 1,
+      "role": "unit",
+      "pdf": 250,
+      "printed": 250
+    },
+    {
+      "id": "n0025",
+      "parent": "n0021",
+      "title": "UNIT 4 IPsec Services and Components",
+      "level": 1,
+      "role": "unit",
+      "pdf": 262,
+      "printed": 262
+    },
+    {
+      "id": "n0026",
+      "parent": null,
+      "title": "BLOCK 6 Security Protocols",
+      "level": 0,
+      "role": "block",
+      "pdf": 272,
+      "printed": 272
+    },
+    {
+      "id": "n0027",
+      "parent": "n0026",
+      "title": "UNIT 1 Introduction to security protocols",
+      "level": 1,
+      "role": "unit",
+      "pdf": 273,
+      "printed": 273
+    },
+    {
+      "id": "n0028",
+      "parent": "n0026",
+      "title": "UNIT 2 SSL",
+      "level": 1,
+      "role": "unit",
+      "pdf": 283,
+      "printed": 283
+    },
+    {
+      "id": "n0029",
+      "parent": "n0026",
+      "title": "UNIT 3 Kerberos",
+      "level": 1,
+      "role": "unit",
+      "pdf": 297,
+      "printed": 297
+    },
+    {
+      "id": "n0030",
+      "parent": "n0026",
+      "title": "UNIT 4 Internet Security Association and Key Management Protocol (ISAKMP)",
+      "level": 1,
+      "role": "unit",
+      "pdf": 312,
+      "printed": 312
+    },
+    {
+      "id": "n0031",
+      "parent": null,
+      "title": "Model Question Paper Sets",
+      "level": 0,
+      "role": "section",
+      "pdf": 323,
+      "printed": 323
+    }
+  ]
+}

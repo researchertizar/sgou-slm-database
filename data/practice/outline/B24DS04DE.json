@@ -1,0 +1,250 @@
+{
+  "course": "B24DS04DE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 7,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Introduction to NLP"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 8,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Foundations of NLP"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 21,
+      "printed": 15,
+      "role": "unit",
+      "title": "Unit 2 NLP Building Blocks"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 36,
+      "printed": 30,
+      "role": "unit",
+      "title": "Unit 3 Core NLP Tasks"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 50,
+      "printed": 44,
+      "role": "unit",
+      "title": "Unit 4 Approaches to NLP"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 64,
+      "printed": 58,
+      "role": "block",
+      "title": "Block 21 Pre-processing and Representation Models"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 65,
+      "printed": 59,
+      "role": "unit",
+      "title": "Unit 1 NLP System Pipeline"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 82,
+      "printed": 76,
+      "role": "unit",
+      "title": "Unit 2 Text Preprocessing for NLP"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 101,
+      "printed": 95,
+      "role": "unit",
+      "title": "Unit 3 Text Representation"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 115,
+      "printed": 109,
+      "role": "unit",
+      "title": "Unit 4 Text Vectorization"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 137,
+      "printed": 131,
+      "role": "block",
+      "title": "Block 03 Classification and Information Extraction"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 138,
+      "printed": 132,
+      "role": "unit",
+      "title": "Unit 1 Text Classification"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 157,
+      "printed": 151,
+      "role": "unit",
+      "title": "Unit 2 Designing Text Classifiers"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 175,
+      "printed": 169,
+      "role": "unit",
+      "title": "Unit 3 Text Classification Algorithms"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 197,
+      "printed": 191,
+      "role": "unit",
+      "title": "Unit 4 Information Extraction (IE)"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 220,
+      "printed": 214,
+      "role": "block",
+      "title": "Block 04 Data Integration, Data Quality Assessment"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 221,
+      "printed": 215,
+      "role": "unit",
+      "title": "Unit 1 Relation Detection and Classification"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 239,
+      "printed": 233,
+      "role": "unit",
+      "title": "Unit 2 Lightly Supervised Approaches to Relation Analysis"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 256,
+      "printed": 250,
+      "role": "unit",
+      "title": "Unit 3 Evaluation of Relation Analysis Systems"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 273,
+      "printed": 267,
+      "role": "unit",
+      "title": "Unit 4 Information Retrieval"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 295,
+      "printed": 289,
+      "role": "block",
+      "title": "Block 05 Pre-processing and Representation Models"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 296,
+      "printed": 290,
+      "role": "unit",
+      "title": "Unit 1 Question Answering Systems"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 310,
+      "printed": 304,
+      "role": "unit",
+      "title": "Unit 2 Answer Processing"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 331,
+      "printed": 325,
+      "role": "unit",
+      "title": "Unit 3 Translation Techniques"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 349,
+      "printed": 343,
+      "role": "unit",
+      "title": "Unit 4 Symmetrizing Alignments for Phrase-Based MT"
+    },
+    {
+      "id": "n0026",
+      "level": 0,
+      "parent": null,
+      "pdf": 363,
+      "printed": 357,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 6,
+    "pages": 371,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/1OicoUGLHTX3rMdSuBpyf0ZoQFgyqxUIB5I9vOzI.pdf",
+    "sha256": "b653d2e025490c9c66c0e08a4fd601a0c82db4e6108dec710dea0dff7075536c"
+  },
+  "title": "Natural Language Processing (NLP)"
+}

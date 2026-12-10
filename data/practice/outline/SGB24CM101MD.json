@@ -1,0 +1,133 @@
+{
+  "course": "SGB24CM101MD",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 7,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Banking"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 8,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Basics of Banking"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 30,
+      "printed": 24,
+      "role": "unit",
+      "title": "Unit 2 Banker and Customer"
+    },
+    {
+      "id": "n0004",
+      "level": 0,
+      "parent": null,
+      "pdf": 51,
+      "printed": 45,
+      "role": "block",
+      "title": "Block 02 Banking Regulation"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0004",
+      "pdf": 52,
+      "printed": 46,
+      "role": "unit",
+      "title": "Unit 1 Banking Practice"
+    },
+    {
+      "id": "n0006",
+      "level": 1,
+      "parent": "n0004",
+      "pdf": 85,
+      "printed": 79,
+      "role": "unit",
+      "title": "Unit 2 Account Opening Process in Banks"
+    },
+    {
+      "id": "n0007",
+      "level": 0,
+      "parent": null,
+      "pdf": 103,
+      "printed": 97,
+      "role": "block",
+      "title": "Block 03 Insurance"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0007",
+      "pdf": 104,
+      "printed": 98,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Insurance"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0007",
+      "pdf": 120,
+      "printed": 114,
+      "role": "unit",
+      "title": "Unit 2 Types of Insurance"
+    },
+    {
+      "id": "n0010",
+      "level": 0,
+      "parent": null,
+      "pdf": 151,
+      "printed": 145,
+      "role": "block",
+      "title": "Block 04 Insurance Claims and Regulations"
+    },
+    {
+      "id": "n0011",
+      "level": 1,
+      "parent": "n0010",
+      "pdf": 152,
+      "printed": 146,
+      "role": "unit",
+      "title": "Unit 1 Insurance Claims"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0010",
+      "pdf": 168,
+      "printed": 162,
+      "role": "unit",
+      "title": "Unit 2 Insurance Regulations"
+    },
+    {
+      "id": "n0013",
+      "level": 0,
+      "parent": null,
+      "pdf": 184,
+      "printed": 178,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 6,
+    "pages": 190,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/hocs4yw0sORTb1ujULgaMpUBEOhs165B1k8Qurfm.pdf",
+    "sha256": "b00fa8c8c73e35fc0318d46cc8aa5da45c8fb9a27bddcbec7457612e7602ca6d"
+  },
+  "title": "Banking and Insurance"
+}

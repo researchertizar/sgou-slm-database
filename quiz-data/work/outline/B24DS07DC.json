@@ -1,0 +1,295 @@
+{
+  "schema": "outline/1",
+  "course": "B24DS07DC",
+  "title": "Machine Learning",
+  "language": "en",
+  "source": {
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/wIaGEnXgrJBHJk0T8PFuMvIqMkbZZbVE2bxcdwNa.pdf",
+    "sha256": "8dd280da9ee2667509b49a091cf08d16d7cbafe889970607a7b096c2e5f129ae",
+    "pages": 407,
+    "page_offset": 6,
+    "method": "contents",
+    "font_legacy": false
+  },
+  "nodes": [
+    {
+      "id": "n0001",
+      "parent": null,
+      "title": "BLOCK 1 Introduction to Artificial Intelligence",
+      "level": 0,
+      "role": "block",
+      "pdf": 7,
+      "printed": 1
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "Unit 1 Introduction to Artificial Intelligence",
+      "level": 1,
+      "role": "unit",
+      "pdf": 8,
+      "printed": 2
+    },
+    {
+      "id": "n0003",
+      "parent": "n0001",
+      "title": "Unit 2 AI Approaches and Techniques",
+      "level": 1,
+      "role": "unit",
+      "pdf": 26,
+      "printed": 20
+    },
+    {
+      "id": "n0004",
+      "parent": "n0001",
+      "title": "Unit 3 Intelligent Systems",
+      "level": 1,
+      "role": "unit",
+      "pdf": 38,
+      "printed": 32
+    },
+    {
+      "id": "n0005",
+      "parent": "n0001",
+      "title": "Unit 4 Applications of AI",
+      "level": 1,
+      "role": "unit",
+      "pdf": 51,
+      "printed": 45
+    },
+    {
+      "id": "n0006",
+      "parent": null,
+      "title": "BLOCK 2 Introduction to Machine Learning",
+      "level": 0,
+      "role": "block",
+      "pdf": 65,
+      "printed": 59
+    },
+    {
+      "id": "n0007",
+      "parent": "n0006",
+      "title": "Unit 1 Introduction to Machine Learning",
+      "level": 1,
+      "role": "unit",
+      "pdf": 66,
+      "printed": 60
+    },
+    {
+      "id": "n0008",
+      "parent": "n0006",
+      "title": "Unit 2 Mathematical Foundations of Machine Learning",
+      "level": 1,
+      "role": "unit",
+      "pdf": 91,
+      "printed": 85
+    },
+    {
+      "id": "n0009",
+      "parent": "n0006",
+      "title": "Unit 3 Types of Machine Learning",
+      "level": 1,
+      "role": "unit",
+      "pdf": 129,
+      "printed": 123
+    },
+    {
+      "id": "n0010",
+      "parent": "n0006",
+      "title": "Unit 4 Model Building and Evaluation in Machine Learning",
+      "level": 1,
+      "role": "unit",
+      "pdf": 141,
+      "printed": 135
+    },
+    {
+      "id": "n0011",
+      "parent": null,
+      "title": "BLOCK 3 Supervised Learning Methods",
+      "level": 0,
+      "role": "block",
+      "pdf": 161,
+      "printed": 155
+    },
+    {
+      "id": "n0012",
+      "parent": "n0011",
+      "title": "Unit 1 Regression",
+      "level": 1,
+      "role": "unit",
+      "pdf": 162,
+      "printed": 156
+    },
+    {
+      "id": "n0013",
+      "parent": "n0011",
+      "title": "Unit 2 Linear Regression",
+      "level": 1,
+      "role": "unit",
+      "pdf": 171,
+      "printed": 165
+    },
+    {
+      "id": "n0014",
+      "parent": "n0011",
+      "title": "Unit 3 Classification Techniques in Machine Learning",
+      "level": 1,
+      "role": "unit",
+      "pdf": 181,
+      "printed": 175
+    },
+    {
+      "id": "n0015",
+      "parent": "n0011",
+      "title": "Unit 4 Evaluation of Classification Models",
+      "level": 1,
+      "role": "unit",
+      "pdf": 200,
+      "printed": 194
+    },
+    {
+      "id": "n0016",
+      "parent": null,
+      "title": "BLOCK 4 Sophisticated Supervised Learning Techniques",
+      "level": 0,
+      "role": "block",
+      "pdf": 213,
+      "printed": 207
+    },
+    {
+      "id": "n0017",
+      "parent": "n0016",
+      "title": "Unit 1 Support Vector Machines",
+      "level": 1,
+      "role": "unit",
+      "pdf": 214,
+      "printed": 208
+    },
+    {
+      "id": "n0018",
+      "parent": "n0016",
+      "title": "Unit 2 Probability Based Methods",
+      "level": 1,
+      "role": "unit",
+      "pdf": 227,
+      "printed": 221
+    },
+    {
+      "id": "n0019",
+      "parent": "n0016",
+      "title": "Unit 3 Linear Discriminant Analysis (LDA)",
+      "level": 1,
+      "role": "unit",
+      "pdf": 240,
+      "printed": 234
+    },
+    {
+      "id": "n0020",
+      "parent": "n0016",
+      "title": "Unit 4 Principal Component Analysis (PCA)",
+      "level": 1,
+      "role": "unit",
+      "pdf": 258,
+      "printed": 252
+    },
+    {
+      "id": "n0021",
+      "parent": null,
+      "title": "BLOCK 5 Unsupervised Learning",
+      "level": 0,
+      "role": "block",
+      "pdf": 278,
+      "printed": 272
+    },
+    {
+      "id": "n0022",
+      "parent": "n0021",
+      "title": "Unit 1 Introduction to Clustering Techniques",
+      "level": 1,
+      "role": "unit",
+      "pdf": 279,
+      "printed": 273
+    },
+    {
+      "id": "n0023",
+      "parent": "n0021",
+      "title": "Unit 2 Scalable and Density based Clustering",
+      "level": 1,
+      "role": "unit",
+      "pdf": 297,
+      "printed": 291
+    },
+    {
+      "id": "n0024",
+      "parent": "n0021",
+      "title": "Unit 3 Advanced Clustering Methods",
+      "level": 1,
+      "role": "unit",
+      "pdf": 308,
+      "printed": 302
+    },
+    {
+      "id": "n0025",
+      "parent": "n0021",
+      "title": "Unit 4 Evaluation of Clustering Techniques",
+      "level": 1,
+      "role": "unit",
+      "pdf": 325,
+      "printed": 319
+    },
+    {
+      "id": "n0026",
+      "parent": null,
+      "title": "BLOCK 6 Basics of Market Basket Analysis and Reinforced Learning",
+      "level": 0,
+      "role": "block",
+      "pdf": 335,
+      "printed": 329
+    },
+    {
+      "id": "n0027",
+      "parent": "n0026",
+      "title": "Unit 1 Introduction to Market Basket Analysis",
+      "level": 1,
+      "role": "unit",
+      "pdf": 336,
+      "printed": 330
+    },
+    {
+      "id": "n0028",
+      "parent": "n0026",
+      "title": "Unit 2 Introduction to Apriori Algorithm",
+      "level": 1,
+      "role": "unit",
+      "pdf": 357,
+      "printed": 351
+    },
+    {
+      "id": "n0029",
+      "parent": "n0026",
+      "title": "Unit 3 Fundamentals of Reinforcement Learning",
+      "level": 1,
+      "role": "unit",
+      "pdf": 371,
+      "printed": 365
+    },
+    {
+      "id": "n0030",
+      "parent": "n0026",
+      "title": "Unit 4 Model Free Methods",
+      "level": 1,
+      "role": "unit",
+      "pdf": 385,
+      "printed": 379
+    },
+    {
+      "id": "n0031",
+      "parent": null,
+      "title": "Model Question Paper Sets",
+      "level": 0,
+      "role": "section",
+      "pdf": 398,
+      "printed": 392
+    }
+  ]
+}

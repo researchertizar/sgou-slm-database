@@ -1,0 +1,259 @@
+{
+  "course": "B24DS02DC",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 6,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 1 - Introduction to Statistics"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 7,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1- Definition and Importance of Statistics"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 20,
+      "printed": 15,
+      "role": "unit",
+      "title": "Unit 2- Methods of Data Collection and Sampling"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 32,
+      "printed": 27,
+      "role": "unit",
+      "title": "Unit 3- Types of Data"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 45,
+      "printed": 40,
+      "role": "unit",
+      "title": "Unit 4- Descriptive vs. Inferential Statistics"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 50,
+      "printed": 45,
+      "role": "block",
+      "title": "Block-2- Measures of Central Tendency and Dispersion-"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 51,
+      "printed": 46,
+      "role": "unit",
+      "title": "Unit-1 - Concept of Sampling Distributions; Measure of central tendency"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 62,
+      "printed": 57,
+      "role": "unit",
+      "title": "Unit-2- Range, Interquartile Range (IQR), Concept of Boxplot"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 71,
+      "printed": 66,
+      "role": "unit",
+      "title": "Unit-3- Variance and Standard Deviation; Population and Sample variance"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 78,
+      "printed": 73,
+      "role": "unit",
+      "title": "Unit-4- Sampling Distribution of the Sample Mean and Sample Proportion"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 92,
+      "printed": 87,
+      "role": "block",
+      "title": "Block-3 - Probability Theory and Distributions"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 93,
+      "printed": 88,
+      "role": "unit",
+      "title": "Unit-1- Probability Theory"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 103,
+      "printed": 98,
+      "role": "unit",
+      "title": "Unit-2- Rules of Probability: Addition and Multiplication"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 112,
+      "printed": 107,
+      "role": "unit",
+      "title": "Unit-3- Conditional probability and independence-"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 120,
+      "printed": 115,
+      "role": "unit",
+      "title": "Unit-4- Bayes’ Theorem"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 127,
+      "printed": 122,
+      "role": "block",
+      "title": "Block-4 - Discrete and Continuous Probability Distributions"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 145,
+      "printed": 140,
+      "role": "unit",
+      "title": "Unit-1- Discrete Probability Mass Function, Binomial and Poisson distributions 123 Unit-2 - Continuous probability distributions- Normal, Exponential and Uniform Distributions"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 159,
+      "printed": 154,
+      "role": "unit",
+      "title": "Unit-3- Central limit theorem and its applications"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 168,
+      "printed": 163,
+      "role": "unit",
+      "title": "Unit-4- Estimation and Confidence Level"
+    },
+    {
+      "id": "n0020",
+      "level": 0,
+      "parent": null,
+      "pdf": 178,
+      "printed": 173,
+      "role": "block",
+      "title": "Block-5 - Hypothesis Testing"
+    },
+    {
+      "id": "n0021",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 179,
+      "printed": 174,
+      "role": "unit",
+      "title": "Unit-1- Null and Alternative Hypothesis"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 184,
+      "printed": 179,
+      "role": "unit",
+      "title": "Unit-2- Type I and Type II error"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 214,
+      "printed": 209,
+      "role": "unit",
+      "title": "Unit-3-Test Procedure 185 Unit-4- t test and ANOVA 195 Block-6 - Non parametric testing"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 215,
+      "printed": 210,
+      "role": "unit",
+      "title": "Unit-1- Chi-Square Test of Independence Introduction"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 220,
+      "printed": 215,
+      "role": "unit",
+      "title": "Unit-2- Mann-Whitney or U Test"
+    },
+    {
+      "id": "n0026",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 228,
+      "printed": 223,
+      "role": "unit",
+      "title": "Unit-3- Wilcoxon Signed -Rank test"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 233,
+      "printed": 228,
+      "role": "unit",
+      "title": "Unit-4- Kruskal - Wall’s Test or H Test"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 5,
+    "pages": 240,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/2cEIwavc951H1zjQAiaml7ptsPSPmvdHcmXw8YgJ.pdf",
+    "sha256": "cde22b47b6cf5a126be0d45e8ad477eeca408e7a6c15f78b900827722bbdc1f3"
+  },
+  "title": "Computational Foundations for Data Science"
+}

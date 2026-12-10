@@ -1,0 +1,286 @@
+{
+  "course": "B21CA05DE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "BLOCK 1 Introduction to Parallel Computing"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "UNIT 1 High Performance and Parallel Computing Basics"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 14,
+      "printed": 14,
+      "role": "unit",
+      "title": "UNIT 2 Parallel Computer Structures"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 38,
+      "printed": 38,
+      "role": "unit",
+      "title": "UNIT 3 Architectural Classification Schemes"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 55,
+      "printed": 55,
+      "role": "unit",
+      "title": "UNIT 4 Parallel Processing Applications"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 68,
+      "printed": 68,
+      "role": "block",
+      "title": "BLOCK 2 Pipelining and Vector Processing"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 69,
+      "printed": 69,
+      "role": "unit",
+      "title": "UNIT 1 Principles of Pipeline Processors"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 85,
+      "printed": 85,
+      "role": "unit",
+      "title": "UNIT 2 Instruction and Arithmetic Pipelines"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 96,
+      "printed": 96,
+      "role": "unit",
+      "title": "UNIT 3 Principles of Designing Pipeline Processors"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 107,
+      "printed": 107,
+      "role": "unit",
+      "title": "UNIT 4 Principles of Vector Processing"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 118,
+      "printed": 118,
+      "role": "block",
+      "title": "BLOCK 3 Array Processors"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 119,
+      "printed": 119,
+      "role": "unit",
+      "title": "UNIT 1 SIMD Array Processors"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 129,
+      "printed": 129,
+      "role": "unit",
+      "title": "UNIT 2 SIMD Interconnection Networks"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 140,
+      "printed": 140,
+      "role": "unit",
+      "title": "UNIT 3 Parallel Algorithms for Array Processors"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 152,
+      "printed": 152,
+      "role": "unit",
+      "title": "UNIT 4 Associative Array Processing"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 163,
+      "printed": 163,
+      "role": "block",
+      "title": "BLOCK 4 Computer Networks and Internet"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 164,
+      "printed": 164,
+      "role": "unit",
+      "title": "UNIT 1 Functional Structures"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 183,
+      "printed": 183,
+      "role": "unit",
+      "title": "UNIT 2 Interconnection Networks"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 203,
+      "printed": 203,
+      "role": "unit",
+      "title": "UNIT 3 Parallel Memory Organizations"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 221,
+      "printed": 221,
+      "role": "unit",
+      "title": "UNIT 4 Multiprocessor Operating Systems"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 242,
+      "printed": 242,
+      "role": "block",
+      "title": "BLOCK 5 Data Flow Computers, Performance Analysis and Examples 241 UNIT 1 Data-Driven Computing and Languages"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 256,
+      "printed": 256,
+      "role": "unit",
+      "title": "UNIT 2 Data-Flow Computer Architectures"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 276,
+      "printed": 276,
+      "role": "unit",
+      "title": "UNIT 3 Performance Analysis in Multiprocessor and Data-Flow Architectures"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 296,
+      "printed": 296,
+      "role": "unit",
+      "title": "UNIT 4 Case Studies of Multiprocessor and Data-Flow Systems"
+    },
+    {
+      "id": "n0025",
+      "level": 0,
+      "parent": null,
+      "pdf": 314,
+      "printed": 314,
+      "role": "block",
+      "title": "BLOCK 6 GPU Computing"
+    },
+    {
+      "id": "n0026",
+      "level": 1,
+      "parent": "n0025",
+      "pdf": 315,
+      "printed": 315,
+      "role": "unit",
+      "title": "UNIT 1 Heterogeneous Computing and Modern GPU Architectures"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0025",
+      "pdf": 328,
+      "printed": 328,
+      "role": "unit",
+      "title": "UNIT 2 Fundamentals of GPU Computing"
+    },
+    {
+      "id": "n0028",
+      "level": 1,
+      "parent": "n0025",
+      "pdf": 343,
+      "printed": 343,
+      "role": "unit",
+      "title": "UNIT 3 CUDA Programming and Data Parallelism"
+    },
+    {
+      "id": "n0029",
+      "level": 1,
+      "parent": "n0025",
+      "pdf": 355,
+      "printed": 355,
+      "role": "unit",
+      "title": "UNIT 4 Kernel Functions and Threading"
+    },
+    {
+      "id": "n0030",
+      "level": 0,
+      "parent": null,
+      "pdf": 370,
+      "printed": 370,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 385,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/tiGvdPLuMPYuj9aGMbT2V1PRu0iYTaw5SoNz1rml.pdf",
+    "sha256": "7ab7bf660f2fe2d2bd319c89175d347ec6865119d3ab5d4603b64a4b6b56ab76"
+  },
+  "title": "High Performance Computing"
+}

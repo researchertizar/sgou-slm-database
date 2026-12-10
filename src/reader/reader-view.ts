@@ -6,6 +6,7 @@ import { openSheet, closeSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
 import { copyToClipboard, showSnack } from '../ui/shell';
 import { mountPdfDocument, preloadPdfRuntime, type PdfController, type PdfOutlineItem, type PdfSearchMatch } from './pdf-engine';
+import { loadCourseOutline } from '../practice/outline';
 export { preloadPdfRuntime };
 
 export interface ReaderLaunchParams {
@@ -467,7 +468,10 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     if (!doc) return;
     const bookmarks = store.getDocBookmarks(doc.spec);
     const highlights = store.getDocHighlights(doc.spec);
-    const outline: PdfOutlineItem[] = activeTab === 'toc' && controller ? await controller.getOutline() : [];
+    let outline: PdfOutlineItem[] = activeTab === 'toc' && controller ? await controller.getOutline() : [];
+    if (activeTab === 'toc' && !outline.length && doc.kind === 'book' && doc.code) {
+      outline = await loadCourseOutline(doc.code);
+    }
 
     let listHtml = '';
     if (activeTab === 'toc') {

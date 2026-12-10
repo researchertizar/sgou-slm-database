@@ -1,0 +1,241 @@
+{
+  "course": "B24DS02DE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 7,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 1 Introduction to Cloud Computing"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 8,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Foundations of Cloud Computing"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 29,
+      "printed": 23,
+      "role": "unit",
+      "title": "Unit 2 Evolution and Milestones"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 40,
+      "printed": 34,
+      "role": "unit",
+      "title": "Unit 3 Types of Cloud Deployment Models"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 60,
+      "printed": 54,
+      "role": "unit",
+      "title": "Unit 4 Components of Cloud Computing"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 79,
+      "printed": 73,
+      "role": "block",
+      "title": "Block 2 Understanding Cloud based Services"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 80,
+      "printed": 74,
+      "role": "unit",
+      "title": "Unit 1 SPI Service Models"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 93,
+      "printed": 87,
+      "role": "unit",
+      "title": "Unit 2 Cloud Service Models"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 122,
+      "printed": 116,
+      "role": "unit",
+      "title": "Unit 3 Managed High performance Computing and Serverless Cloud services 101 Unit 4 Popular Cloud Computing Service Models"
+    },
+    {
+      "id": "n0010",
+      "level": 0,
+      "parent": null,
+      "pdf": 146,
+      "printed": 140,
+      "role": "block",
+      "title": "Block 3 Managing Cloud Environment"
+    },
+    {
+      "id": "n0011",
+      "level": 1,
+      "parent": "n0010",
+      "pdf": 147,
+      "printed": 141,
+      "role": "unit",
+      "title": "Unit 1 Cloud Administration Portals and User Management"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0010",
+      "pdf": 167,
+      "printed": 161,
+      "role": "unit",
+      "title": "Unit 2 Identity and Access management"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0010",
+      "pdf": 185,
+      "printed": 179,
+      "role": "unit",
+      "title": "Unit 3 Resource Management"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0010",
+      "pdf": 207,
+      "printed": 201,
+      "role": "unit",
+      "title": "Unit 4 Ensuring Performance"
+    },
+    {
+      "id": "n0015",
+      "level": 0,
+      "parent": null,
+      "pdf": 222,
+      "printed": 216,
+      "role": "block",
+      "title": "Block 4 Cloud Migration and Associated Technologies"
+    },
+    {
+      "id": "n0016",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 223,
+      "printed": 217,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Cloud Migration"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 239,
+      "printed": 233,
+      "role": "unit",
+      "title": "Unit 2 Cloud Migration Planning and Assessment"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 257,
+      "printed": 251,
+      "role": "unit",
+      "title": "Unit 3 Cloud Migration Tools and Techniques"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 272,
+      "printed": 266,
+      "role": "unit",
+      "title": "Unit 4 Planning and Managing Cloud Migration"
+    },
+    {
+      "id": "n0020",
+      "level": 0,
+      "parent": null,
+      "pdf": 291,
+      "printed": 285,
+      "role": "block",
+      "title": "Block 5 Cloud Automation Tools"
+    },
+    {
+      "id": "n0021",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 292,
+      "printed": 286,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Cloud Automation"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 310,
+      "printed": 304,
+      "role": "unit",
+      "title": "Unit 2 Infrastructure Automation Tools"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 326,
+      "printed": 320,
+      "role": "unit",
+      "title": "Unit 3 Configuration Management Tools"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 343,
+      "printed": 337,
+      "role": "unit",
+      "title": "Unit 4 CI/CD and Orchestration Tools"
+    },
+    {
+      "id": "n0025",
+      "level": 0,
+      "parent": null,
+      "pdf": 357,
+      "printed": 351,
+      "role": "section",
+      "title": "Model Question Paper sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 6,
+    "pages": 366,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/Z5EJWpxTlrNbFdHcZbvhIIvWTRMtW8OvW9jey9n0.pdf",
+    "sha256": "70237a326825691f9be12fa3ee7a4e418688e71f35cadfa50dd250846e3800d9"
+  },
+  "title": "Introduction to Cloud Computing"
+}

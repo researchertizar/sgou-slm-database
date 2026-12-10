@@ -1,0 +1,70 @@
+{
+  "course": "B23NE01SE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 7,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Website Planning and Analysis"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 8,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Website Planning"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 44,
+      "printed": 38,
+      "role": "unit",
+      "title": "Unit 2 Website Analysis"
+    },
+    {
+      "id": "n0004",
+      "level": 0,
+      "parent": null,
+      "pdf": 66,
+      "printed": 60,
+      "role": "block",
+      "title": "Block 02 Search Engine Optimization"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0004",
+      "pdf": 67,
+      "printed": 61,
+      "role": "unit",
+      "title": "Unit 1 Introduction to SEO"
+    },
+    {
+      "id": "n0006",
+      "level": 1,
+      "parent": "n0004",
+      "pdf": 92,
+      "printed": 86,
+      "role": "unit",
+      "title": "Unit 2 Social Media Marketing"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 6,
+    "pages": 144,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/UpHwEorGGQAayJ7WygQZdqHGu4EHI0zfBCPfUKvd.pdf",
+    "sha256": "e7d38e07aa87780e8e5aee3fc826eee37d2cf387140451ca856cc9b4135d2c00"
+  },
+  "title": "Digital Marketing"
+}
