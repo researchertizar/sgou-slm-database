@@ -96,6 +96,52 @@ function bootstrap(): void {
     void loadPartnerMod().then(({ openPartnerSheet }) => openPartnerSheet(store));
   };
 
+  const syncRouteMetadata = (route: Route) => {
+    if (!index) return;
+    let title = 'SGOU Scholar | Study Materials';
+    let description = 'Find SGOU self-learning materials and previous question papers. Read online or save materials for offline study.';
+    if (route.name === 'programme') {
+      const programme = index.byProgId.get(route.progId);
+      if (programme) {
+        title = `${programme.s} | SGOU Scholar`;
+        description = `${programme.s}: browse semester subjects, self-learning materials and available previous question papers.`;
+      }
+    } else if (route.name === 'subject') {
+      const subject = route.code ? index.byCode.get(route.code.toUpperCase()) : route.key ? index.byKey.get(route.key) : undefined;
+      if (subject) {
+        const programme = index.programmes[subject.pi];
+        title = `${subject.name} (${subject.code}) | SGOU Scholar`;
+        description = `${subject.name} ${subject.code}, ${programme?.s ?? 'SGOU'} Semester ${subject.sem}: open its textbook and available question papers.`;
+      }
+    } else if (route.name === 'reader' && route.spec) {
+      const doc = index.docFromSpec(route.spec);
+      if (doc) {
+        title = `${doc.name} | SGOU Scholar Reader`;
+        description = `${doc.kind === 'book' ? 'Self-learning material' : 'Previous question paper'} for ${doc.name}. Read online or save it for offline study.`;
+      }
+    } else if (route.name === 'search' || route.name === 'materialList') {
+      title = 'Search SGOU study materials | SGOU Scholar';
+      description = 'Search SGOU textbooks and previous question papers by course code, subject, programme or semester.';
+    } else if (route.name === 'library') {
+      title = 'Your Library | SGOU Scholar';
+      description = 'Open saved, recent and offline SGOU study materials on this device.';
+    } else if (route.name === 'me') {
+      title = 'Settings | SGOU Scholar';
+      description = 'Manage your local study preferences, accessibility, privacy and offline experience.';
+    }
+    document.title = title;
+    const canonicalPath = toPath(route).split('?')[0] || '/';
+    const canonical = `${location.origin}${canonicalPath}`;
+    const setContent = (selector: string, value: string) => document.querySelector<HTMLMetaElement>(selector)?.setAttribute('content', value);
+    setContent('meta[name="description"]', description);
+    setContent('meta[property="og:title"]', title);
+    setContent('meta[property="og:description"]', description);
+    setContent('meta[property="og:url"]', canonical);
+    setContent('meta[name="twitter:title"]', title);
+    setContent('meta[name="twitter:description"]', description);
+    document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.setAttribute('href', canonical);
+  };
+
   initAnalyticsCollectors(() => ({
     appVersion: version,
     theme: store.getTheme(),
@@ -184,7 +230,7 @@ function bootstrap(): void {
   const installBanner = document.getElementById('installBanner')!;
 
   const syncInstallBanner = () => {
-    installBanner.hidden = isAppInstalled() || store.get('installHide', false) || !deferredInstall;
+    installBanner.hidden = isAppInstalled() || store.get('installHide', false) || !deferredInstall || !store.get('installInviteEligible', false);
   };
 
   const paneSwap = (pane: HTMLElement, nextEl: HTMLElement, animate: boolean) => {
@@ -401,6 +447,7 @@ function bootstrap(): void {
                   doc,
                   onOpenDoc: (sp) => openDocReader(sp, 1),
                   onAfterChange: () => render(true),
+                  onSuccessfulDownload: () => { store.set('installInviteEligible', true); syncInstallBanner(); },
                   onSupportNudge: () => openSupport(25, 'download')
                 }),
               onReport: () => openReport(doc),
@@ -417,6 +464,10 @@ function bootstrap(): void {
           ),
         onReportDoc: (doc) => openReport(doc),
         hasBookForPaper: (doc) => Boolean(index && findBookDocForPaper(index, doc)),
+        onSuccessfulRead: () => {
+          store.set('installInviteEligible', true);
+          syncInstallBanner();
+        },
         onOpenBookForPaper: (doc) => {
           const book = index ? findBookDocForPaper(index, doc) : null;
           if (book) openDocReader(book.spec);
@@ -619,6 +670,7 @@ function bootstrap(): void {
     const ogMode = new URLSearchParams(location.search).get('og') === '1';
     const needsSetup = !ogMode && store.getMine() === null && !store.get('skip', false);
     const parsed = parseUrl(new URL(location.href), needsSetup);
+    syncRouteMetadata(parsed);
     if (parsed.name === 'search' && parsed.assignmentRemovedNotice) {
       showSnack('Assignments were removed due to unreliable university updates.');
       history.replaceState({ sgIdx: curHistIdx(), sgPath: '/search' }, '', '/search');
@@ -749,6 +801,7 @@ function bootstrap(): void {
                         doc: adHoc,
                         onOpenDoc: () => {},
                         onAfterChange: () => render(true),
+                        onSuccessfulDownload: () => { store.set('installInviteEligible', true); syncInstallBanner(); },
                         onSupportNudge: () => openSupport(25, 'download')
                       }),
                     onReport: () => openReport(adHoc)
@@ -831,6 +884,7 @@ function bootstrap(): void {
             doc,
             onOpenDoc: (sp) => openDocReader(sp, 1),
             onAfterChange: () => render(true),
+            onSuccessfulDownload: () => { store.set('installInviteEligible', true); syncInstallBanner(); },
             onSupportNudge: () => openSupport(25, 'download')
           })
         );
@@ -896,6 +950,14 @@ function bootstrap(): void {
     if (hsem) {
       const mine = store.getMine();
       if (mine != null) store.set(`sem-${mine}`, Number(hsem.dataset.hsem));
+      render(true);
+      return;
+    }
+
+    const weeklyGoal = target.closest<HTMLElement>('[data-goal]');
+    if (weeklyGoal) {
+      store.setWeeklyGoalMinutes(Number(weeklyGoal.dataset.goal));
+      showSnack(Number(weeklyGoal.dataset.goal) > 0 ? 'Weekly study goal updated' : 'Weekly study goal turned off');
       render(true);
       return;
     }
@@ -990,6 +1052,10 @@ function bootstrap(): void {
       } else if (act === 'nextaction-snooze') {
         store.setNextActionSnoozedUntil(Date.now() + 24 * 60 * 60 * 1000);
         showSnack('Suggestion hidden for one day');
+        render(true);
+      } else if (act === 'nextaction-undo') {
+        store.setNextActionSnoozedUntil(0);
+        showSnack('Suggestion restored');
         render(true);
       } else if (act === 'installhide') {
         store.set('installHide', true); syncInstallBanner();
@@ -1163,7 +1229,7 @@ function bootstrap(): void {
         const nextOff = !store.getTelemetryOptOut();
         store.setTelemetryOptOut(nextOff);
         setTelemetryOptOutFlag(nextOff);
-        showSnack(nextOff ? 'Anonymous telemetry paused' : 'Anonymous telemetry enabled');
+        showSnack(nextOff ? 'Detailed measurement paused; aggregate counts continue' : 'Detailed measurement enabled');
         render(true);
       } else if (act === 'splitclose') {
         navigate(lastListRoute, true);

@@ -133,7 +133,7 @@ export const PRIMARY_NAV_ITEMS: NavItemTuple[] = [
   ['browse', 'grid', 'Programmes', '/browse'],
   ['search', 'search', 'Search', '/search'],
   ['library', 'mark', 'Library', '/library'],
-  ['me', 'user', 'More', '/me']
+  ['me', 'user', 'Settings', '/me']
 ];
 
 export const MOBILE_NAV_ITEMS: NavItemTuple[] = PRIMARY_NAV_ITEMS;

@@ -61,12 +61,12 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await expect(page.locator('.subj-grid')).toBeVisible();
     await expect(page.getByText('Textbook', { exact: true }).first()).toBeVisible();
 
-    // Pop back from pushed Subject screen preserves Search query, then open More via visible 5th bottom tab
+    // Pop back from pushed Subject screen preserves Search query, then open Settings via visible 5th bottom tab
     await page.getByRole('button', { name: 'Back', exact: true }).first().click();
     await expect(page).toHaveURL(/\/search\?q=B21EG01LC/);
     await expect(page.locator('#navBottom a')).toHaveCount(5);
     await expect(page.locator('.mob-top [data-nav="/me"]')).toHaveCount(0);
-    await page.locator('#navBottom').getByRole('link', { name: 'More', exact: true }).click();
+    await page.locator('#navBottom').getByRole('link', { name: 'Settings', exact: true }).click();
     await expect(page.getByText(/Maintainer Console/i)).toHaveCount(0);
     await expect(page.locator('.desk-top [data-act="keys"]')).toBeHidden();
     await expect(page.locator('.prog-row[data-act="keys"]')).toBeHidden();
@@ -98,11 +98,13 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
 
     // Accessibility check (dark mode + 200% zoom smoke on Home)
     await page.locator('#navBottom').getByRole('link', { name: 'Library', exact: true }).click();
+    await page.waitForTimeout(300); // wait for the short route transition so contrast is measured at rest
     const axeLib = await new AxeBuilder({ page }).analyze();
     expect(axeLib.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
-    await page.locator('#navBottom').getByRole('link', { name: 'More', exact: true }).click();
-    const axeMore = await new AxeBuilder({ page }).analyze();
-    expect(axeMore.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
+    await page.locator('#navBottom').getByRole('link', { name: 'Settings', exact: true }).click();
+    await page.waitForTimeout(300);
+    const axeSettings = await new AxeBuilder({ page }).analyze();
+    expect(axeSettings.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
   });
 
   test('Tablet (768px): navigation rail visible, bottom bar & keyboard shortcuts hidden', async ({ page }) => {
@@ -170,7 +172,7 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     expect(critical).toEqual([]);
   });
 
-  test('PWA installed detection shows Installed badge on More screen', async ({ page }) => {
+  test('PWA installed detection shows Installed badge on Settings screen', async ({ page }) => {
     await page.addInitScript(() => {
       const orig = window.matchMedia.bind(window);
       window.matchMedia = (q: string) =>
@@ -185,15 +187,19 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await expect(page.locator('#installBanner')).toBeHidden();
   });
 
-  test('Floating glass PWA install banner appears on prompt & dismisses cleanly', async ({ page }) => {
+  test('Floating install invitation waits for a successful study action and dismisses cleanly', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/browse');
     await expect(page.locator('#installBanner')).toBeHidden();
-    await page.evaluate(() => {
+    const dispatchInstallPrompt = () => page.evaluate(() => {
       const ev = new Event('beforeinstallprompt');
       Object.assign(ev, { prompt: () => Promise.resolve(), userChoice: Promise.resolve({ outcome: 'dismissed' }) });
       window.dispatchEvent(ev);
     });
+    await dispatchInstallPrompt();
+    await expect(page.locator('#installBanner')).toBeHidden();
+    await page.evaluate(() => localStorage.setItem('sgou-st-installInviteEligible', 'true'));
+    await dispatchInstallPrompt();
     await expect(page.locator('#installBanner')).toBeVisible();
     await page.locator('#installBannerDismiss').click();
     await expect(page.locator('#installBanner')).toBeHidden();
@@ -236,7 +242,7 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     expect(swErrors).toEqual([]);
   });
 
-  test('App Updates sheet runs real version check on More screen', async ({ page }) => {
+  test('App Updates sheet runs real version check on Settings screen', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/me');
     await page.locator('.prog-row[data-act="upd"]').click();
@@ -286,6 +292,7 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await page.setViewportSize({ width: 1280, height: 860 });
     await page.goto('/programme/b-a-arabic');
     await expect(page.getByRole('heading', { name: 'B.A. Arabic' })).toBeVisible();
+    await page.waitForTimeout(300);
     const axeProg = await new AxeBuilder({ page }).analyze();
     expect(axeProg.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
 
@@ -295,6 +302,7 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await expect(page.locator('#paneDetail .subj-grid')).toBeVisible();
     await expect(page.locator('#panePrimary .prog-hero')).toBeVisible();
 
+    await page.waitForTimeout(300);
     const axeSplit = await new AxeBuilder({ page }).analyze();
     expect(axeSplit.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
 
@@ -306,6 +314,7 @@ test.describe('SGOU Scholar v2 Adaptive PWA', () => {
     await page.goto('/browse');
     await expect(page.locator('#bl')).toContainText('B.A. Afzal-ul-Ulama (Triple Main)');
     await expect(page.locator('#bl')).not.toContainText('B.A. Afzal-ul-Ulama (3 subjects)');
+    await page.waitForTimeout(300);
     const axeBrowse = await new AxeBuilder({ page }).analyze();
     expect(axeBrowse.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
   });

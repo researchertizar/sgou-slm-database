@@ -13,7 +13,7 @@ class TestBuildCatalogue(unittest.TestCase):
         manifest = result["manifest"]
         programmes = result["data"]
 
-        self.assertEqual(manifest["version"], "v2.0.1")
+        self.assertEqual(manifest["version"], "v2.0.2")
         self.assertEqual(manifest["counts"]["programmes"], 37)
         self.assertEqual(manifest["counts"]["books"], 1308)
         self.assertEqual(manifest["counts"]["papers"], 1044)

@@ -14,6 +14,28 @@ export interface ReaderHighlight {
   t: number;
 }
 
+export interface StudentProfile {
+  schemaVersion: 1;
+  programmeIndex: number | null;
+  semester: number | null;
+  language: UiLang;
+  examMode: boolean;
+  theme: ThemeMode;
+  comfort: ComfortMode;
+  reminders: { enabled: boolean; days: number[]; localTime: string };
+}
+
+export interface StudyProgress {
+  schemaVersion: 1;
+  docSpec: string;
+  currentPage: number;
+  totalPages: number | null;
+  lastUpdatedAt: number;
+  completion: 'in_progress' | 'complete';
+  bookmarks: number[];
+  highlights: ReaderHighlight[];
+}
+
 export type RawCourseTuple = [name: string, code: string, path: string];
 export type RawPaperTuple = [
   code: string,
@@ -128,6 +150,7 @@ export interface ReadingProgress {
   sub: string;
   page: number;
   total: number;
+  updatedAt?: number;
 }
 
 export interface DownloadRecord {

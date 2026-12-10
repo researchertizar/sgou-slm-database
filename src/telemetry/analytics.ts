@@ -3,9 +3,17 @@ import { getWorkerBase } from '../data/client';
 declare const __APP_VERSION__: string | undefined;
 
 const FLUSH_INTERVAL_MS = 15000;
-const BATCH_FLUSH_THRESHOLD = 16;
+const BATCH_FLUSH_THRESHOLD = 10;
 const SESSION_HEARTBEAT_MS = 60000;
 const MAX_PAYLOAD_BYTES = 32 * 1024;
+const SAFE_EVENT_TYPES = new Set([
+  'api_error', 'app_boot', 'asset_error', 'dead_click', 'doc_report', 'document_download', 'feedback_submit',
+  'js_error', 'not_found_hit', 'partner_inquiry', 'pdf_slow_load', 'programme_open', 'promise_rejection',
+  'rage_click', 'reader_bookmark_toggle', 'reader_comfort_change', 'reader_doc_switch', 'reader_download',
+  'reader_error', 'reader_load', 'reader_open', 'reader_page_dwell', 'reader_pdf_search', 'reader_selection_action',
+  'reader_zoom', 'route_view', 'search', 'subject_open', 'support_copy_upi', 'support_qr_download', 'support_upi_click', 'theme_change', 'ui_attention_summary',
+  'ui_lag', 'web_vital', 'zero_search', 'other'
+]);
 
 export interface TelemetryEventRecord {
   t: string;
@@ -34,6 +42,12 @@ export interface FeedbackSubmission {
 }
 
 const sid = `s_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
+let legacyTelemetryUid = '';
+try {
+  legacyTelemetryUid = localStorage.getItem('sgou_telemetry_uid') || '';
+  localStorage.removeItem('sgou_telemetry_uid');
+  localStorage.removeItem('sgou_telemetry_visits');
+} catch { /* storage can be unavailable in private browsing */ }
 
 export function getTelemetryUserId(): string {
   // Kept for compatibility with older callers; SGOU Scholar no longer assigns persistent IDs.
@@ -120,6 +134,12 @@ export function setTelemetryOptOutFlag(off: boolean): void {
   if (off) {
     eventQueue.length = 0;
     uiClickAgg.clear();
+    try {
+      const endpoint = resolveApiEndpoint('/api/telemetry');
+      void fetch(endpoint, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, keepalive: true,
+        body: JSON.stringify({ forget_session: true, sid, legacy_uid: legacyTelemetryUid }) }).catch(() => {});
+      legacyTelemetryUid = '';
+    } catch { /* the server's 14-day retention still bounds existing flow data */ }
   }
 }
 
@@ -137,7 +157,19 @@ function postOptOutAggregates(): void {
   } catch { /* optional unlinked aggregate measurement */ }
 }
 
-const SAFE_META_KEYS = new Set(['kind', 'ok', 'status', 'stage', 'route_category', 'resource_category', 'count', 'hits', 'page', 'total', 'duration_ms', 'lcp', 'inp', 'cls', 'rating', 'method', 'mode', 'action', 'scale', 'matches', 'selector', 'zone', 'sem', 'lv', 'app_version']);
+const SAFE_META_KEYS = new Set(['kind', 'ok', 'status', 'stage', 'route_category', 'resource_category', 'count', 'hits', 'page', 'total', 'duration_ms', 'lcp', 'inp', 'cls', 'rating', 'method', 'mode', 'action', 'scale', 'matches', 'selector', 'zone', 'sem', 'lv', 'app_version', 'amount']);
+const SAFE_STRING_VALUES: Record<string, Set<string>> = {
+  kind: new Set(['book', 'paper', 'feedback', 'doc_issue']),
+  status: new Set(['success', 'error', 'offline', 'online', 'ok', 'failed', 'loaded']),
+  stage: new Set(['reader', 'catalogue_boot', 'download', 'search', 'navigation']),
+  resource_category: new Set(['book', 'paper', 'course', 'programme']),
+  rating: new Set(['good', 'needs-improvement', 'poor']),
+  method: new Set(['button', 'keyboard', 'pinch', 'wheel']),
+  mode: new Set(['normal', 'sepia', 'dark', 'contrast', 'english', 'malayalam', 'questions', 'revision']),
+  action: new Set(['dismiss', 'resume', 'read', 'download', 'share', 'highlight', 'bookmark', 'search']),
+  zone: new Set(['content', 'reader_toolbar', 'reader_selpill', 'reader_canvas', 'support_modal', 'feedback_modal', 'sheet', 'header', 'nav', 'home_hero', 'install_banner', 'subject', 'search', 'browse', 'onboarding', 'library']),
+  lv: new Set(['FYUG', 'UG', 'PG'])
+};
 
 function routeCategory(path: string): string {
   if (path.startsWith('/programme/')) return 'programme';
@@ -153,13 +185,33 @@ function routeCategory(path: string): string {
 export function sanitizeTelemetryEvent(event: TelemetryEventRecord): TelemetryEventRecord {
   const pathname = (event.url || '/').split(/[?#]/, 1)[0] || '/';
   const safe: Record<string, unknown> = { route_category: routeCategory(pathname) };
-  for (const [key, raw] of Object.entries(event.d || {}).slice(0, 24)) {
-    if (!SAFE_META_KEYS.has(key) || raw == null) continue;
-    if (typeof raw === 'boolean') safe[key] = raw;
-    else if (typeof raw === 'number' && Number.isFinite(raw)) safe[key] = Math.max(-1_000_000, Math.min(1_000_000, raw));
-    else if (typeof raw === 'string') safe[key] = raw.replace(/[\r\n\u0000-\u001f]/g, '').slice(0, 48);
+  const rawItems = event.d?.items;
+  if (event.t === 'ui_attention_summary' && Array.isArray(rawItems)) {
+    safe.items = rawItems.slice(0, 12).flatMap((item) => {
+      if (!item || typeof item !== 'object') return [];
+      const selector = String((item as Record<string, unknown>).selector || '').slice(0, 48);
+      if (!/^[a-z0-9#._:\[\]=" -]{1,48}$/i.test(selector)) return [];
+      const count = Number((item as Record<string, unknown>).count);
+      const x = Number((item as Record<string, unknown>).avg_x_pct);
+      const y = Number((item as Record<string, unknown>).avg_y_pct);
+      return [{ selector, zone: SAFE_STRING_VALUES.zone?.has(String((item as Record<string, unknown>).zone)) ? String((item as Record<string, unknown>).zone) : 'content', count: Math.max(1, Math.min(1000, Math.floor(Number.isFinite(count) ? count : 1))), avg_x_pct: Math.max(0, Math.min(100, Math.round(Number.isFinite(x) ? x : 50))), avg_y_pct: Math.max(0, Math.min(100, Math.round(Number.isFinite(y) ? y : 50))) }];
+    });
   }
-  return { t: /^[a-z][a-z0-9_]{0,39}$/.test(event.t) ? event.t : 'other', ts: Math.floor(event.ts / 60000) * 60000, url: `/${routeCategory(pathname)}`, d: safe };
+  for (const [key, raw] of Object.entries(event.d || {}).slice(0, 24)) {
+    if (!SAFE_META_KEYS.has(key) || key === 'route_category' || raw == null) continue;
+    if (key === 'amount' && !event.t.startsWith('support_')) continue;
+    if (typeof raw === 'boolean') safe[key] = raw;
+    else if (typeof raw === 'number' && Number.isFinite(raw)) safe[key] = key === 'amount' ? Math.max(0, Math.min(10000, Math.round(raw))) : Math.max(-1_000_000, Math.min(1_000_000, raw));
+    else if (typeof raw === 'string') {
+      const clean = raw.replace(/[\r\n\u0000-\u001f]/g, '').slice(0, 48);
+      const valid = key === 'selector' ? /^[a-z0-9#._:\[\]=" -]{1,48}$/i.test(clean)
+        : key === 'app_version' ? /^v?\d+\.\d+\.\d+$/.test(clean)
+          : key === 'sem' ? /^\d{1,2}$/.test(clean)
+            : Boolean(SAFE_STRING_VALUES[key]?.has(clean));
+      if (valid) safe[key] = clean;
+    }
+  }
+  return { t: SAFE_EVENT_TYPES.has(event.t) ? event.t : 'other', ts: Math.floor((Number.isFinite(event.ts) ? event.ts : Date.now()) / 60000) * 60000, url: `/${routeCategory(pathname)}`, d: safe };
 }
 
 function postBatch(events: TelemetryEventRecord[], preferBeacon = false, syncUser = 0): void {
@@ -214,13 +266,13 @@ function appendUiSummaryEvent(): void {
 }
 
 export function flushQueuedTelemetry(preferBeacon = false): void {
+  postOptOutAggregates();
   if (isTelemetryOptedOut()) {
-    postOptOutAggregates();
     return;
   }
   if (preferBeacon) appendUiSummaryEvent();
   if (!eventQueue.length) return;
-  const batch = eventQueue.splice(0, 20);
+  const batch = eventQueue.splice(0, 10);
   const hasMilestone = batch.some((e) => e.t === 'document_download' || e.t === 'reader_page_dwell' || e.t === 'app_boot' || e.t === 'reader_load');
   postBatch(batch, preferBeacon, hasMilestone ? 1 : 0);
 }
@@ -322,7 +374,7 @@ export function getRecentDiagnostics(): Record<string, unknown> {
       Boolean((navigator as Navigator & { standalone?: boolean }).standalone));
   return {
     app_version: ctx.appVersion,
-    route: ctx.route,
+    route: routeCategory(ctx.route),
     theme: ctx.theme,
     wsc: ctx.wsc,
     pwa: isPwa,

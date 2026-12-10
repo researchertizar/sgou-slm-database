@@ -10,6 +10,44 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { DatabaseSync } = require('node:sqlite');
+const SAFE_TELEMETRY_EVENTS = new Set(['api_error', 'app_boot', 'asset_error', 'dead_click', 'doc_report', 'document_download', 'feedback_submit', 'js_error', 'not_found_hit', 'partner_inquiry', 'pdf_slow_load', 'programme_open', 'promise_rejection', 'rage_click', 'reader_bookmark_toggle', 'reader_comfort_change', 'reader_doc_switch', 'reader_download', 'reader_error', 'reader_load', 'reader_open', 'reader_page_dwell', 'reader_pdf_search', 'reader_selection_action', 'reader_zoom', 'route_view', 'search', 'subject_open', 'support_copy_upi', 'support_qr_download', 'support_upi_click', 'theme_change', 'ui_attention_summary', 'ui_lag', 'web_vital', 'zero_search', 'other']);
+function telemetryRouteCategory(path) {
+  if (path.startsWith('/programme/')) return 'programme';
+  if (path.startsWith('/course/') || path.startsWith('/subject/')) return 'course';
+  if (path.startsWith('/reader')) return 'reader';
+  if (path.startsWith('/search')) return 'search';
+  if (path.startsWith('/library')) return 'library';
+  if (path.startsWith('/browse')) return 'browse';
+  if (path === '/me') return 'settings';
+  return 'home';
+}
+function sanitizeTelemetryDetails(raw, routeCategory, eventType) {
+  const allowed = new Set(['kind', 'ok', 'status', 'stage', 'resource_category', 'count', 'hits', 'page', 'total', 'duration_ms', 'lcp', 'inp', 'cls', 'rating', 'method', 'mode', 'action', 'scale', 'matches', 'selector', 'zone', 'sem', 'lv', 'app_version', 'amount']);
+  const enums = { kind: ['book', 'paper', 'feedback', 'doc_issue'], status: ['success', 'error', 'offline', 'online', 'ok', 'failed', 'loaded'], stage: ['reader', 'catalogue_boot', 'download', 'search', 'navigation'], resource_category: ['book', 'paper', 'course', 'programme'], rating: ['good', 'needs-improvement', 'poor'], method: ['button', 'keyboard', 'pinch', 'wheel'], mode: ['normal', 'sepia', 'dark', 'contrast', 'english', 'malayalam', 'questions', 'revision'], action: ['dismiss', 'resume', 'read', 'download', 'share', 'highlight', 'bookmark', 'search'], zone: ['content', 'reader_toolbar', 'reader_selpill', 'reader_canvas', 'support_modal', 'feedback_modal', 'sheet', 'header', 'nav', 'home_hero', 'install_banner', 'subject', 'search', 'browse', 'onboarding', 'library'], lv: ['FYUG', 'UG', 'PG'] };
+  const clean = { route_category: routeCategory };
+  if (eventType === 'ui_attention_summary' && Array.isArray(raw?.items)) {
+    clean.items = raw.items.slice(0, 12).flatMap(item => {
+      if (!item || typeof item !== 'object') return [];
+      const selector = String(item.selector || '').slice(0, 48);
+      if (!/^[a-z0-9#._:\[\]=" -]{1,48}$/i.test(selector)) return [];
+      const bounded = (value, fallback) => Number.isFinite(Number(value)) ? Math.max(0, Math.min(100, Math.round(Number(value)))) : fallback;
+      return [{ selector, zone: enums.zone.includes(String(item.zone)) ? String(item.zone) : 'content', count: Math.max(1, Math.min(1000, Math.floor(Number(item.count) || 1))), avg_x_pct: bounded(item.avg_x_pct, 50), avg_y_pct: bounded(item.avg_y_pct, 50) }];
+    });
+  }
+  for (const [key, value] of Object.entries(raw || {}).filter(([key]) => allowed.has(key)).slice(0, 24)) {
+    if (typeof value === 'boolean' && key === 'ok') clean[key] = value;
+    else if (typeof value === 'number' && Number.isFinite(value)) {
+      if (key === 'amount') { if (eventType.startsWith('support_')) clean[key] = Math.max(0, Math.min(10000, Math.round(value))); }
+      else clean[key] = Math.max(-1000000, Math.min(1000000, value));
+    }
+    else if (typeof value === 'string') {
+      const text = value.replace(/[\r\n\u0000-\u001f]/g, '').slice(0, 48);
+      const valid = key === 'selector' ? /^[a-z0-9#._:\[\]=" -]{1,48}$/i.test(text) : key === 'app_version' ? /^v?\d+\.\d+\.\d+$/.test(text) : key === 'sem' ? /^\d{1,2}$/.test(text) : (enums[key] || []).includes(text);
+      if (valid) clean[key] = text;
+    }
+  }
+  return clean;
+}
 
 // Load .env configuration for local development environment if present
 const envFilePath = path.join(__dirname, '.env');
@@ -163,19 +201,19 @@ const server = http.createServer((req, res) => {
       return res.end(JSON.stringify({ error: 'Rate limit exceeded: Max 60 telemetry requests per minute.' }));
     }
 
-    // DoS Protection: max 64KB payload
+    // DoS Protection: telemetry payloads are intentionally small and bounded.
     const contentLength = parseInt(req.headers['content-length'] || '0', 10);
-    if (contentLength > 65536) {
+    if (contentLength > 32768) {
       res.writeHead(413, { 'Content-Type': 'application/json' });
       if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-        return res.end(JSON.stringify({ error: 'Payload too large (max 64KB)' }));
+        return res.end(JSON.stringify({ error: 'Payload too large (max 32KB)' }));
     }
 
     let body = '';
     let bytesReceived = 0;
     req.on('data', chunk => {
       bytesReceived += chunk.length;
-      if (bytesReceived > 65536) {
+      if (bytesReceived > 32768) {
         res.writeHead(413, { 'Content-Type': 'application/json' });
         req.destroy();
         return;
@@ -186,8 +224,47 @@ const server = http.createServer((req, res) => {
     req.on('end', () => {
       try {
         const payload = JSON.parse(body);
-        const { sid, uid = null, is_returning = 0, visit_count = 1, is_active = 0, profile = {}, events = [] } = payload;
-        if (!sid) {
+        if (payload.forget_session === true) {
+          const sessionId = typeof payload.sid === 'string' ? payload.sid : '';
+          const legacyUid = typeof payload.legacy_uid === 'string' ? payload.legacy_uid : '';
+          if (!/^s_[a-z0-9_]{1,40}$/.test(sessionId) || (legacyUid && !/^(?:u|usr)_[a-z0-9_]{1,80}$/i.test(legacyUid))) {
+            res.writeHead(400, { 'Content-Type': 'application/json' });
+            return res.end(JSON.stringify({ error: 'Invalid session deletion request' }));
+          }
+          db.prepare('DELETE FROM telemetry_events WHERE session_id = ?').run(sessionId);
+          db.prepare('DELETE FROM reading_dwell_ledger WHERE session_id = ?').run(sessionId);
+          db.prepare('DELETE FROM telemetry_sessions WHERE session_id = ?').run(sessionId);
+          if (legacyUid) {
+            db.prepare('DELETE FROM reading_dwell_ledger WHERE session_id IN (SELECT session_id FROM telemetry_sessions WHERE user_id = ?)').run(legacyUid);
+            db.prepare('DELETE FROM telemetry_events WHERE user_id = ?').run(legacyUid);
+            db.prepare('DELETE FROM telemetry_sessions WHERE user_id = ?').run(legacyUid);
+            db.prepare('DELETE FROM telemetry_users WHERE user_id = ?').run(legacyUid);
+            db.prepare('DELETE FROM feedback_ledger WHERE user_id = ?').run(legacyUid);
+          }
+          res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store' });
+          return res.end(JSON.stringify({ ok: true, session_data_deleted: true, legacy_data_deleted: Boolean(legacyUid) }));
+        }
+        if (payload.aggregate_only === true) {
+          const allowedRoutes = new Set(['home', 'programme', 'course', 'reader', 'search', 'library', 'browse', 'settings']);
+          const insertAggregate = db.prepare(`INSERT INTO telemetry_aggregate_ledger (day_ist, event_type, route_category, event_count) VALUES (date('now', '+5 hours', '+30 minutes'), ?, ?, ?) ON CONFLICT(day_ist, event_type, route_category) DO UPDATE SET event_count = MIN(1000000, telemetry_aggregate_ledger.event_count + excluded.event_count)`);
+          let accepted = 0;
+          for (const item of (Array.isArray(payload.aggregates) ? payload.aggregates.slice(0, 24) : [])) {
+            const eventType = String(item.event_type || '');
+            const routeCategory = String(item.route_category || '');
+            const count = Math.floor(Number(item.count));
+            if (!SAFE_TELEMETRY_EVENTS.has(eventType) || !allowedRoutes.has(routeCategory) || !Number.isFinite(count) || count < 1 || count > 100) continue;
+            insertAggregate.run(eventType, routeCategory, count);
+            accepted++;
+          }
+          res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store' });
+          return res.end(JSON.stringify({ ok: true, aggregate_only: true, accepted }));
+        }
+        const { sid, profile = {}, events = [] } = payload;
+        const uid = null;
+        const is_returning = 0;
+        const visit_count = 1;
+        const is_active = 1;
+        if (typeof sid !== 'string' || sid.length > 48 || !Array.isArray(events) || events.length > 12) {
           res.writeHead(400, { 'Content-Type': 'application/json' });
           if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
           return res.end(JSON.stringify({ error: 'Missing session ID' }));
@@ -204,13 +281,10 @@ const server = http.createServer((req, res) => {
             ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
             ON CONFLICT(session_id) DO UPDATE SET
               last_active = CURRENT_TIMESTAMP,
-              user_id = COALESCE(excluded.user_id, telemetry_sessions.user_id),
-              is_returning = MAX(telemetry_sessions.is_returning, excluded.is_returning),
-              visit_count = MAX(telemetry_sessions.visit_count, excluded.visit_count),
-              is_active = MAX(telemetry_sessions.is_active, excluded.is_active),
-              network_type = excluded.network_type,
-              downlink_mbps = excluded.downlink_mbps,
-              rtt_ms = excluded.rtt_ms,
+              user_id = NULL, is_returning = 0, visit_count = 1, is_active = excluded.is_active,
+              country = NULL, region = NULL, city = NULL, isp = NULL, device_type = 'unknown', screen_res = NULL,
+              viewport = NULL, dpr = NULL, ram_gb = NULL, cpu_cores = NULL, touch = 0, is_pwa = 0,
+              network_type = NULL, downlink_mbps = NULL, rtt_ms = NULL, save_data = 0,
               theme = excluded.theme
           `).run(
             sid,
@@ -218,23 +292,10 @@ const server = http.createServer((req, res) => {
             is_returning ? 1 : 0,
             visit_count,
             is_active ? 1 : 0,
-            'IN',
-            'Kerala',
-            'Kollam',
-            'Local Development Server',
-            profile.touch ? 'mobile' : 'desktop',
-            profile.screen || null,
-            profile.viewport || null,
-            profile.dpr || 1,
-            profile.ram_gb || null,
-            profile.cores || null,
-            profile.touch ? 1 : 0,
-            profile.pwa ? 1 : 0,
-            profile.net_type || 'unknown',
-            profile.downlink || null,
-            profile.rtt || null,
-            profile.save_data ? 1 : 0,
-            profile.theme || 'dark'
+            null, null, null, null,
+            'unknown', null, null, null, null, null, 0, 0,
+            null, null, null, 0,
+            profile.theme === 'light' || profile.theme === 'dark' ? profile.theme : 'system'
           );
         }
 
@@ -281,9 +342,12 @@ const server = http.createServer((req, res) => {
         const progRollups = new Map();
 
         for (const evt of events) {
-          const t = evt.t || 'generic';
+          const t = SAFE_TELEMETRY_EVENTS.has(evt.t) ? evt.t : 'other';
           if (t === 'section_in_view' || t === 'route_view') continue;
-          const d = evt.d || {};
+          const rawDetails = evt.d && typeof evt.d === 'object' && !Array.isArray(evt.d) ? evt.d : {};
+          const rawPath = String(evt.url || '/').split(/[?#]/, 1)[0];
+          const pathCategory = telemetryRouteCategory(rawPath);
+          const d = sanitizeTelemetryDetails(rawDetails, pathCategory, t);
 
           if (t === 'ui_attention_summary' && Array.isArray(d.items)) {
             for (const it of d.items.slice(0, 12)) {
@@ -319,10 +383,10 @@ const server = http.createServer((req, res) => {
             sid,
             uid || null,
             t,
-            evt.url || '/',
-            evt.ts || 0,
-            d.selector || d.el || d.tag || null,
-            d.text || null,
+            `/${pathCategory}`,
+            0,
+            d.selector || null,
+            null,
             JSON.stringify(d)
           );
 
@@ -337,8 +401,8 @@ const server = http.createServer((req, res) => {
             progRollups.set(progName, pr);
           }
 
-          if (t === 'zero_search' && d.q) {
-            insertZero.run(String(d.q).trim().toLowerCase(), d.tab || 'ALL');
+          if (t === 'zero_search') {
+            insertZero.run('(query omitted)', d.kind || 'ALL');
           }
           if (t === 'rage_click' && d.selector) {
             insertRage.run(String(d.selector).slice(0, 100), String(d.text || '').slice(0, 50));
@@ -569,6 +633,7 @@ const server = http.createServer((req, res) => {
             (SELECT COALESCE(SUM(rage_count), 0) FROM rage_click_ledger WHERE ${rageCond}) as rage_clicks_count,
             (SELECT COUNT(*) FROM feedback_ledger WHERE status = 'new') as feedback_unread
         `).get() || {};
+        const anonymousAgg = db.prepare(`SELECT COALESCE(SUM(event_count), 0) AS total FROM telemetry_aggregate_ledger WHERE ${getTimeFilter(tf, 'day_ist')}`).get() || {};
 
         const dwellRows = db.prepare(`
           SELECT SUM(dwell_seconds) as sess_dwell
@@ -614,6 +679,7 @@ const server = http.createServer((req, res) => {
           dark_theme_sessions: Number(sessAgg.dark_theme_sessions) || 0,
           light_theme_sessions: Number(sessAgg.light_theme_sessions) || 0,
           total_events: Number(evtAgg.total_events) || 0,
+          unlinked_aggregate_events: Number(anonymousAgg.total) || 0,
           feedback_unread: Number(ledgerAgg.feedback_unread) || 0,
           timezone_label: 'IST (UTC+05:30)',
           server_time_iso: new Date().toISOString(),
@@ -1726,9 +1792,15 @@ const server = http.createServer((req, res) => {
         const r1 = db.prepare("DELETE FROM telemetry_events WHERE event_type IN ('ui_click', 'route_view', 'web_vital', 'reader_zoom', 'reader_comfort_change', 'reader_doc_switch', 'reader_selection_action') AND created_at < datetime('now', '-7 days')").run();
         const r2 = db.prepare("DELETE FROM telemetry_events WHERE created_at < datetime('now', '-14 days')").run();
         const r3 = db.prepare("DELETE FROM reading_dwell_ledger WHERE created_at < datetime('now', '-14 days')").run();
-        const deletedRows = (Number(r1.changes) || 0) + (Number(r2.changes) || 0) + (Number(r3.changes) || 0);
+        const r4 = db.prepare("DELETE FROM telemetry_sessions WHERE last_active < datetime('now', '-14 days')").run();
+        const r5 = db.prepare("DELETE FROM telemetry_users WHERE last_seen < datetime('now', '-14 days')").run();
+        const r6 = db.prepare("DELETE FROM zero_search_ledger WHERE last_searched < datetime('now', '-14 days')").run();
+        const r7 = db.prepare("DELETE FROM telemetry_aggregate_ledger WHERE day_ist < date('now', '+330 minutes', '-13 months')").run();
+        const r8 = db.prepare("DELETE FROM daily_stats_ledger WHERE day_ist < date('now', '+330 minutes', '-13 months')").run();
+        const r9 = db.prepare("DELETE FROM programme_ledger WHERE last_active < datetime('now', '-13 months')").run();
+        const deletedRows = [r1, r2, r3, r4, r5, r6, r7, r8, r9].reduce((sum, r) => sum + (Number(r.changes) || 0), 0);
         if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-        return res.end(JSON.stringify({ ok: true, retention: '7d_passive / 14d_raw', deleted_rows: deletedRows, pruned_at: new Date().toISOString() }));
+        return res.end(JSON.stringify({ ok: true, retention: '7d_passive / 14d_raw / 13mo_aggregate', deleted_rows: deletedRows, pruned_at: new Date().toISOString() }));
       }
 
       if (action === 'reset_telemetry' && req.method === 'POST') {

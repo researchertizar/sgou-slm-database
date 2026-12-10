@@ -42,7 +42,7 @@ export function renderMe(
   return `
     <div class="px" style="padding-top:18px">
       <p class="over-kicker">Settings &amp; Community</p>
-      <h1 class="hero-h1">${escHtml(uiLabel('More', lang))}</h1>
+      <h1 class="hero-h1">${escHtml(uiLabel('Settings', lang))}</h1>
 
       <div class="me-group-title">Study Preferences</div>
       <div class="card-grid">
@@ -52,12 +52,23 @@ export function renderMe(
         ${moreRow('moon', 'Appearance', themeText, 'data-act="theme"')}
         ${moreRow('kbd', 'Keyboard Shortcuts', 'Desktop navigation &amp; reader keys', 'data-act="keys"', '', 'desk-only')}
       </div>
+      <div class="me-group-title">Study Goals</div>
+      <div class="card-grid">
+        <section class="prog-row" aria-labelledby="weeklyGoalLabel" style="display:block">
+          <b id="weeklyGoalLabel">Optional weekly reading goal</b>
+          <p class="sub" style="margin:5px 0 10px">Time counts only after at least 30 seconds of active reading. There are no streaks or visit rewards.</p>
+          <div role="group" aria-label="Weekly reading goal">
+            ${[0, 60, 90, 150, 300].map((minutes) => `<button class="fc" data-goal="${minutes}" aria-pressed="${store.getWeeklyGoalMinutes() === minutes}">${minutes === 0 ? 'Off' : `${minutes} min`}</button>`).join(' ')}
+          </div>
+        </section>
+      </div>
 
       <div class="me-group-title">Offline &amp; Privacy</div>
       <div class="card-grid">
         ${installRow}
         ${moreRow('dl', 'Offline Storage &amp; Folders', 'Where files are saved on your device', 'data-act="storage"')}
-        ${moreRow('info', 'Anonymous Error &amp; Usage Reports', telemetryOff ? 'Paused (Opted out) \u2014 tap to re-enable' : 'Enabled \u2014 helps spot broken PDFs &amp; zero searches', 'data-act="telemetrytoggle"')}
+        ${moreRow('info', 'Usage measurement', telemetryOff ? 'Detailed events are off; aggregate counts remain. Prior linked data deletion is requested when online.' : 'On by default; short-lived study flow and service-health events', 'data-act="telemetrytoggle"')}
+        <p class="sub" style="margin:8px 2px 0;font-size:12px">No account or cross-visit ID is used. Search text and full query URLs are not sent. When detailed measurement is off, only unlinked event counts by route category are sent; the service may still process connection metadata to deliver the request.</p>
         ${moreRow(
           'sync',
           updateAvailable

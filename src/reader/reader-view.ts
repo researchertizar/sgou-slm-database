@@ -19,6 +19,7 @@ export interface ReaderLaunchParams {
   onReportDoc: (doc: Doc) => void;
   onOpenBookForPaper?: (paperDoc: Doc) => void;
   hasBookForPaper?: (paperDoc: Doc) => boolean;
+  onSuccessfulRead?: () => void;
   onOpenAi: (doc: Doc, page: number, selectedText: string, pageText: string, dockEl: HTMLElement | null) => void;
   onClose: (silent?: boolean) => void;
 }
@@ -48,7 +49,7 @@ export interface ActiveReaderHandle {
 }
 
 export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
-  const { docs, store, isDesktop, onMoreActions, onReportDoc, onOpenBookForPaper, hasBookForPaper, onOpenAi, onClose } = params;
+  const { docs, store, isDesktop, onMoreActions, onReportDoc, onOpenBookForPaper, hasBookForPaper, onSuccessfulRead, onOpenAi, onClose } = params;
   let docIndex = Math.max(0, Math.min(docs.length - 1, params.index));
   let currentPage = Math.max(1, params.initialPage);
   let totalPages = 1;
@@ -92,8 +93,9 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     pageDwellStart = Date.now();
 
     if (commitNow && docDwellAccumSec >= 2) {
-      const totalSec = Math.min(3600, Math.round(docDwellAccumSec * 10) / 10);
+      const totalSec = Math.min(1800, Math.round(docDwellAccumSec * 10) / 10);
       docDwellAccumSec = 0;
+      store.recordStudySeconds(totalSec);
       trackEvent('reader_page_dwell', {
         course_code: doc.code || doc.name,
         prog: doc.prog,
@@ -312,6 +314,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
         }
       });
       statusEl.hidden = true;
+      onSuccessfulRead?.();
       const firstPageMs = Math.round(performance.now() - loadStart);
       trackEvent('reader_load', {
         spec: doc.spec,

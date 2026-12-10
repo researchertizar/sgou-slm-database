@@ -627,6 +627,10 @@ p, .sub, .s { text-wrap: pretty; }
 .desk-home-grid > * { min-width: 0; }
 .home-browse-slot .sec-head { margin-top: 0; }
 .desk-home-side { min-width: 0; }
+#appRoot:not([data-wsc="expanded"]) .home-side-slot { grid-row: 2; }
+#appRoot:not([data-wsc="expanded"]) .home-browse-slot { grid-row: 3; }
+#appRoot:not([data-wsc="expanded"]) .home-sem-slot { grid-row: 4; }
+#appRoot:not([data-wsc="expanded"]) .desk-home-grid[data-home-state="returning"] .home-sem-slot { grid-row: 3; }
 #appRoot[data-wsc="expanded"] .desk-home-grid {
   grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.9fr);
   grid-template-rows: auto auto 1fr;

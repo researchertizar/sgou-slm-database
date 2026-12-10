@@ -143,6 +143,14 @@ CREATE TABLE IF NOT EXISTS ui_attention_ledger (
     samples INTEGER DEFAULT 0,
     last_clicked TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+CREATE TABLE IF NOT EXISTS telemetry_aggregate_ledger (
+    day_ist TEXT NOT NULL,
+    event_type TEXT NOT NULL,
+    route_category TEXT NOT NULL,
+    event_count INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (day_ist, event_type, route_category)
+);
+CREATE INDEX IF NOT EXISTS idx_telemetry_aggregate_day ON telemetry_aggregate_ledger(day_ist DESC);
 CREATE INDEX IF NOT EXISTS idx_ui_att_clicks ON ui_attention_ledger(click_count DESC);
 
 -- 6. AI Study Companion Zero-Token Cache (15-Day Server TTL, Passive Lookup)
