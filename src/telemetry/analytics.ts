@@ -54,6 +54,7 @@ export function getTelemetryUserId(): string {
   return '';
 }
 const eventQueue: TelemetryEventRecord[] = [];
+const pendingDetailedPosts = new Set<Promise<void>>();
 const optedOutAggregates = new Map<string, number>();
 const recentErrors: DiagnosticErrorEntry[] = [];
 const recentBreadcrumbs: Array<{ t: string; ts: number; target?: string }> = [];
@@ -134,11 +135,14 @@ export function setTelemetryOptOutFlag(off: boolean): void {
   if (off) {
     eventQueue.length = 0;
     uiClickAgg.clear();
+    const uidToForget = legacyTelemetryUid;
+    legacyTelemetryUid = '';
     try {
       const endpoint = resolveApiEndpoint('/api/telemetry');
-      void fetch(endpoint, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, keepalive: true,
-        body: JSON.stringify({ forget_session: true, sid, legacy_uid: legacyTelemetryUid }) }).catch(() => {});
-      legacyTelemetryUid = '';
+      void Promise.allSettled(Array.from(pendingDetailedPosts)).then(() => fetch(endpoint, {
+        method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, keepalive: true,
+        body: JSON.stringify({ forget_session: true, sid, legacy_uid: uidToForget })
+      })).catch(() => {});
     } catch { /* the server's 14-day retention still bounds existing flow data */ }
   }
 }
@@ -230,13 +234,15 @@ function postBatch(events: TelemetryEventRecord[], preferBeacon = false, syncUse
       const ok = navigator.sendBeacon(endpoint, new Blob([payload], { type: 'application/json' }));
       if (ok) return;
     }
-    void fetch(endpoint, {
+    const request = fetch(endpoint, {
       method: 'POST',
       credentials: isSameOrigin ? 'same-origin' : 'omit',
       headers: { 'Content-Type': isSameOrigin ? 'application/json' : 'text/plain;charset=UTF-8' },
       keepalive: true,
       body: payload
-    }).catch(() => {});
+    }).then(() => {}).catch(() => {});
+    pendingDetailedPosts.add(request);
+    void request.finally(() => pendingDetailedPosts.delete(request));
   } catch {
     // non-fatal telemetry failure
   }

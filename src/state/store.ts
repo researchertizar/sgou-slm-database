@@ -188,8 +188,10 @@ export function createStore() {
     setDocPage: (spec: string, page: number): void => {
       if (!spec || page < 1) return;
       const map = get<Record<string, number>>('progMap', {});
+      delete map[spec];
       map[spec] = page;
       const updated = get<Record<string, number>>('pageUpdatedAt', {});
+      delete updated[spec];
       updated[spec] = Date.now();
       const entries = Object.entries(map);
       const retained = entries.length > 60 ? entries.slice(-50) : entries;
