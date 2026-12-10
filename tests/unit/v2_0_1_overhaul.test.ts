@@ -13,9 +13,9 @@ describe('v2.0.1 Archival Scholar, SemVer & Brand Integrity', () => {
     const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
     const dataManifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/manifest.json'), 'utf8'));
     const mainTs = fs.readFileSync(path.join(ROOT, 'src/main.ts'), 'utf8');
-    expect(pkg.version).toBe('2.0.1');
-    expect(dataManifest.version).toBe('v2.0.1');
-    expect(mainTs).toContain("'v2.0.1'");
+    expect(pkg.version).toMatch(/^\d+\.\d+\.\d+$/);
+    expect(dataManifest.version).toBe(`v${pkg.version}`);
+    expect(mainTs).toContain(`'v${pkg.version}'`);
   });
 
   it('renders self-contained brandMarkSvg() without duplicate SVG defs or neon mint', () => {

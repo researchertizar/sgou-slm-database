@@ -25,7 +25,7 @@ import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
 import { applyTheme, computeWindowClass, copyToClipboard, dismissUpdateToast, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
 
 declare const __APP_VERSION__: string;
-const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.0.1';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.0.2';
 
 const loadReaderMod = () => import('./reader/reader-view');
 const loadSupportMod = () => import('./sheets/support');
@@ -217,7 +217,7 @@ function bootstrap(): void {
       <a href="/browse" data-nav="/browse" data-tab="browse">${uiLabel('Programmes', lang)}</a>
       <a href="/search" data-nav="/search" data-tab="search">${uiLabel('Search', lang)}</a>
       <a href="/library" data-nav="/library" data-tab="library">${uiLabel('Library', lang)} <span class="nav-pill-cnt" id="deskLibCnt">0</span></a>
-      <a href="/me" data-nav="/me" data-tab="me">${uiLabel('More', lang)}</a>`;
+      <a href="/me" data-nav="/me" data-tab="me">${uiLabel('Settings', lang)}</a>`;
     navBottom.innerHTML = renderNavItems('home', false, lang);
     navRail.innerHTML = `
       <a href="/" data-nav="/" class="brand-mark" style="margin-bottom:8px" aria-label="SGOU Scholar Home">${brandMarkSvg()}</a>
@@ -986,6 +986,10 @@ function bootstrap(): void {
       } else if (act === 'crhide') {
         const cr = store.getContinueReading();
         if (cr) store.setCrDismissedSpec(cr.spec);
+        render(true);
+      } else if (act === 'nextaction-snooze') {
+        store.setNextActionSnoozedUntil(Date.now() + 24 * 60 * 60 * 1000);
+        showSnack('Suggestion hidden for one day');
         render(true);
       } else if (act === 'installhide') {
         store.set('installHide', true); syncInstallBanner();

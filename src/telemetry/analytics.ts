@@ -1,10 +1,11 @@
 import { getWorkerBase } from '../data/client';
 
-const UID_KEY = 'sgou_telemetry_uid';
-const VISITS_KEY = 'sgou_telemetry_visits';
+declare const __APP_VERSION__: string | undefined;
+
 const FLUSH_INTERVAL_MS = 15000;
 const BATCH_FLUSH_THRESHOLD = 16;
 const SESSION_HEARTBEAT_MS = 60000;
+const MAX_PAYLOAD_BYTES = 32 * 1024;
 
 export interface TelemetryEventRecord {
   t: string;
@@ -32,35 +33,21 @@ export interface FeedbackSubmission {
   diagnostics?: Record<string, unknown>;
 }
 
-function getOrCreateUid(): { uid: string; isReturning: number; visitCount: number } {
-  try {
-    const existing = localStorage.getItem(UID_KEY);
-    const prevVisits = Number(localStorage.getItem(VISITS_KEY) || '0');
-    const isReturning = existing ? 1 : 0;
-    const uid = existing || `u_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 9)}`;
-    const visitCount = prevVisits + 1;
-    localStorage.setItem(UID_KEY, uid);
-    localStorage.setItem(VISITS_KEY, String(visitCount));
-    return { uid, isReturning, visitCount };
-  } catch {
-    return { uid: `u_anon_${Date.now().toString(36)}`, isReturning: 0, visitCount: 1 };
-  }
-}
-
 const sid = `s_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
-const identity = getOrCreateUid();
 
 export function getTelemetryUserId(): string {
-  return identity.uid;
+  // Kept for compatibility with older callers; SGOU Scholar no longer assigns persistent IDs.
+  return '';
 }
 const eventQueue: TelemetryEventRecord[] = [];
+const optedOutAggregates = new Map<string, number>();
 const recentErrors: DiagnosticErrorEntry[] = [];
 const recentBreadcrumbs: Array<{ t: string; ts: number; target?: string }> = [];
 const uiClickAgg = new Map<string, { selector: string; zone: string; text: string; count: number; xSum: number; ySum: number }>();
 let flushTimer: number | undefined;
 let lastSessionSyncAt = 0;
 let contextProvider: () => { appVersion: string; theme: string; wsc: string; route: string } = () => ({
-  appVersion: 'v2.0.1',
+  appVersion: typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.0.2',
   theme: 'system',
   wsc: 'compact',
   route: '/'
@@ -114,44 +101,10 @@ function compactSelector(el: Element): string {
 }
 
 function buildPayload(events: TelemetryEventRecord[], syncUser = 0, syncSession = 1): string {
-  const nav = navigator as Navigator & {
-    deviceMemory?: number;
-    standalone?: boolean;
-    connection?: { effectiveType?: string; downlink?: number; rtt?: number; saveData?: boolean };
-  };
-  const isPwa =
-    Boolean(window.matchMedia?.('(display-mode: standalone)')?.matches) ||
-    Boolean(window.matchMedia?.('(display-mode: window-controls-overlay)')?.matches) ||
-    Boolean(nav.standalone);
   const ctx = contextProvider();
-  const conn = nav.connection;
-
-  return JSON.stringify({
-    sid,
-    uid: identity.uid,
-    is_returning: identity.isReturning,
-    visit_count: identity.visitCount,
-    sync_user: syncUser,
-    sync_session: syncSession,
-    is_active: 1,
-    profile: {
-      touch: 'ontouchstart' in window || navigator.maxTouchPoints > 0,
-      screen: `${window.screen?.width || window.innerWidth}x${window.screen?.height || window.innerHeight}`,
-      viewport: `${window.innerWidth}x${window.innerHeight}`,
-      dpr: window.devicePixelRatio || 1,
-      cores: navigator.hardwareConcurrency || null,
-      ram_gb: nav.deviceMemory || null,
-      pwa: isPwa,
-      theme: ctx.theme,
-      wsc: ctx.wsc,
-      app_version: ctx.appVersion,
-      net_type: conn?.effectiveType || 'unknown',
-      downlink: typeof conn?.downlink === 'number' ? conn.downlink : null,
-      rtt: typeof conn?.rtt === 'number' ? conn.rtt : null,
-      save_data: Boolean(conn?.saveData)
-    },
-    events
-  });
+  const payload = JSON.stringify({ sid, sync_user: 0, sync_session: syncSession, is_active: 1,
+    profile: { theme: ctx.theme, app_version: ctx.appVersion, wsc: ctx.wsc }, events });
+  return payload.length <= MAX_PAYLOAD_BYTES ? payload : JSON.stringify({ sid, sync_user: 0, sync_session: 0, is_active: 0, events: events.slice(0, 4) });
 }
 
 export function isTelemetryOptedOut(): boolean {
@@ -170,6 +123,45 @@ export function setTelemetryOptOutFlag(off: boolean): void {
   }
 }
 
+function postOptOutAggregates(): void {
+  if (!optedOutAggregates.size) return;
+  const aggregates = Array.from(optedOutAggregates.entries()).slice(0, 24).map(([key, count]) => {
+    const [event_type, route_category] = key.split('|');
+    return { event_type, route_category, count: Math.min(100, count) };
+  });
+  optedOutAggregates.clear();
+  try {
+    const endpoint = resolveApiEndpoint('/api/telemetry');
+    const payload = JSON.stringify({ aggregate_only: true, aggregates });
+    void fetch(endpoint, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, keepalive: true, body: payload }).catch(() => {});
+  } catch { /* optional unlinked aggregate measurement */ }
+}
+
+const SAFE_META_KEYS = new Set(['kind', 'ok', 'status', 'stage', 'route_category', 'resource_category', 'count', 'hits', 'page', 'total', 'duration_ms', 'lcp', 'inp', 'cls', 'rating', 'method', 'mode', 'action', 'scale', 'matches', 'selector', 'zone', 'sem', 'lv', 'app_version']);
+
+function routeCategory(path: string): string {
+  if (path.startsWith('/programme/')) return 'programme';
+  if (path.startsWith('/course/') || path.startsWith('/subject/')) return 'course';
+  if (path.startsWith('/reader')) return 'reader';
+  if (path.startsWith('/search')) return 'search';
+  if (path.startsWith('/library')) return 'library';
+  if (path.startsWith('/browse')) return 'browse';
+  if (path === '/me') return 'settings';
+  return 'home';
+}
+
+export function sanitizeTelemetryEvent(event: TelemetryEventRecord): TelemetryEventRecord {
+  const pathname = (event.url || '/').split(/[?#]/, 1)[0] || '/';
+  const safe: Record<string, unknown> = { route_category: routeCategory(pathname) };
+  for (const [key, raw] of Object.entries(event.d || {}).slice(0, 24)) {
+    if (!SAFE_META_KEYS.has(key) || raw == null) continue;
+    if (typeof raw === 'boolean') safe[key] = raw;
+    else if (typeof raw === 'number' && Number.isFinite(raw)) safe[key] = Math.max(-1_000_000, Math.min(1_000_000, raw));
+    else if (typeof raw === 'string') safe[key] = raw.replace(/[\r\n\u0000-\u001f]/g, '').slice(0, 48);
+  }
+  return { t: /^[a-z][a-z0-9_]{0,39}$/.test(event.t) ? event.t : 'other', ts: Math.floor(event.ts / 60000) * 60000, url: `/${routeCategory(pathname)}`, d: safe };
+}
+
 function postBatch(events: TelemetryEventRecord[], preferBeacon = false, syncUser = 0): void {
   if (!events.length || isTelemetryOptedOut()) return;
   try {
@@ -179,7 +171,7 @@ function postBatch(events: TelemetryEventRecord[], preferBeacon = false, syncUse
     const syncSession = syncUser === 1 || lastSessionSyncAt === 0 || now - lastSessionSyncAt >= SESSION_HEARTBEAT_MS || hasProblem ? 1 : 0;
     if (syncSession) lastSessionSyncAt = now;
 
-    const payload = buildPayload(events, syncUser, syncSession);
+    const payload = buildPayload(events.map(sanitizeTelemetryEvent), 0, syncSession);
     const isSameOrigin = endpoint.startsWith('/') || endpoint.startsWith(location.origin);
 
     if (preferBeacon && isSameOrigin && navigator.sendBeacon) {
@@ -222,6 +214,10 @@ function appendUiSummaryEvent(): void {
 }
 
 export function flushQueuedTelemetry(preferBeacon = false): void {
+  if (isTelemetryOptedOut()) {
+    postOptOutAggregates();
+    return;
+  }
   if (preferBeacon) appendUiSummaryEvent();
   if (!eventQueue.length) return;
   const batch = eventQueue.splice(0, 20);
@@ -260,8 +256,7 @@ const URGENT_EVENTS = new Set([
 export function recordLocalBreadcrumb(actionName: string, target?: string): void {
   recentBreadcrumbs.push({
     t: actionName,
-    ts: Date.now(),
-    ...(target ? { target: target.slice(0, 80) } : {})
+    ts: Date.now()
   });
   if (recentBreadcrumbs.length > 20) {
     recentBreadcrumbs.splice(0, recentBreadcrumbs.length - 20);
@@ -270,20 +265,24 @@ export function recordLocalBreadcrumb(actionName: string, target?: string): void
 
 export function trackEvent(eventName: string, meta: Record<string, unknown> = {}): void {
   // Hear everything in local breadcrumbs first (zero network/D1 cost)
-  const crumbTarget = String(meta.route || meta.code || meta.prog || meta.q || meta.selector || '').slice(0, 80);
-  recordLocalBreadcrumb(eventName, crumbTarget);
-  if (isTelemetryOptedOut()) return;
+  recordLocalBreadcrumb(eventName);
+  const event = sanitizeTelemetryEvent({
+    t: eventName,
+    ts: Date.now(),
+    url: typeof location !== 'undefined' ? location.pathname : '/',
+    d: meta
+  });
+  if (isTelemetryOptedOut()) {
+    const key = `${event.t}|${String(event.d.route_category || 'home')}`;
+    optedOutAggregates.set(key, Math.min(100, (optedOutAggregates.get(key) ?? 0) + 1));
+    return;
+  }
 
   const enrichedMeta: Record<string, unknown> = PROBLEM_EVENTS.has(eventName)
     ? { ...meta, breadcrumbs: recentBreadcrumbs.slice(-8) }
     : meta;
 
-  const evt: TelemetryEventRecord = {
-    t: eventName,
-    ts: Date.now(),
-    url: typeof location !== 'undefined' ? location.pathname + location.search : '/',
-    d: enrichedMeta
-  };
+  const evt = sanitizeTelemetryEvent({ ...event, d: enrichedMeta });
 
   if (URGENT_EVENTS.has(eventName)) {
     const batch = eventQueue.splice(0, 10);
@@ -299,7 +298,8 @@ export function trackEvent(eventName: string, meta: Record<string, unknown> = {}
 }
 
 export function recordZeroSearch(query: string, level = 'ALL'): void {
-  trackEvent('zero_search', { q: query, tab: level });
+  // Query contents and exact length are omitted; retain only the selected search scope.
+  trackEvent('zero_search', { kind: level });
 }
 
 export function pushDiagnosticError(kind: string, message: string, source?: string): void {
@@ -342,8 +342,6 @@ export async function submitFeedback(sub: FeedbackSubmission): Promise<{ ok: boo
       credentials: isSameOrigin ? 'same-origin' : 'omit',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        sid,
-        uid: identity.uid,
         ...sub
       })
     });
