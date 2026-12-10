@@ -1,0 +1,106 @@
+{
+  "course": "B24DS02SE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "BLOCK-1 Introduction to Data Engineering and Working Data in Python"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "UNIT 1 Introduction to Data Engineering"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 15,
+      "printed": 15,
+      "role": "unit",
+      "title": "UNIT 2 Foundations of Data Engineering and Python for Data Workflows"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 28,
+      "printed": 28,
+      "role": "unit",
+      "title": "UNIT 3 Data Manipulation with Libraries"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 45,
+      "printed": 45,
+      "role": "unit",
+      "title": "UNIT 4 File I/O Operations"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 56,
+      "printed": 56,
+      "role": "block",
+      "title": "BLOCK-2 Data Processing and Transformation, Data Integration and ETL"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 57,
+      "printed": 57,
+      "role": "unit",
+      "title": "UNIT 1 Cleaning and Preprocessing Data using Python"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 71,
+      "printed": 71,
+      "role": "unit",
+      "title": "UNIT 2 Data Normalization and Standardization"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 82,
+      "printed": 82,
+      "role": "unit",
+      "title": "UNIT 3 Introduction to ETL Processes"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 91,
+      "printed": 91,
+      "role": "unit",
+      "title": "UNIT 4 Transforming Data using Python, Loading Data, and Security Measures"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 119,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/7tvSljsqYt1vr1sHTeWdgeX0JvDQbQifpqXvcfkx.pdf",
+    "sha256": "9d3224babb0500c7ce4a78facd2ab485cc54d932ad47ef87027a6ff26d363047"
+  },
+  "title": "Data Engineering with Python"
+}

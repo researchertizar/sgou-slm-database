@@ -1,0 +1,97 @@
+{
+  "course": "B21CA01SE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Fundamentals of Java Programming"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 32,
+      "printed": 32,
+      "role": "unit",
+      "title": "Unit 1 Understanding Java, Data Types and Setting up Java Environment 2 Unit 2 Class, Objects and Methods"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 72,
+      "printed": 72,
+      "role": "unit",
+      "title": "Unit 3 Packages, I/O stream and Arrays"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 110,
+      "printed": 110,
+      "role": "unit",
+      "title": "Unit 4 Abstraction Inheritance Overriding and Overloading"
+    },
+    {
+      "id": "n0005",
+      "level": 0,
+      "parent": null,
+      "pdf": 146,
+      "printed": 146,
+      "role": "block",
+      "title": "Block 02 Specific Features of Java Programming"
+    },
+    {
+      "id": "n0006",
+      "level": 1,
+      "parent": "n0005",
+      "pdf": 147,
+      "printed": 147,
+      "role": "unit",
+      "title": "Unit 1 String and String Buffer Class, Exception Handling"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0005",
+      "pdf": 172,
+      "printed": 172,
+      "role": "unit",
+      "title": "Unit 2 Multithreading"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0005",
+      "pdf": 183,
+      "printed": 183,
+      "role": "unit",
+      "title": "Unit 3 Applets and Event Handling"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0005",
+      "pdf": 200,
+      "printed": 200,
+      "role": "unit",
+      "title": "Unit 4 Java Database Connectivity"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 226,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/QceIVyspMk5JIzKXkmwxJ1M5xAj30HFWlgACbAm0.pdf",
+    "sha256": "930c46f4ee3d8344763990c5620bcdc5323c34004649ef8d71e57615adb13fb9"
+  },
+  "title": "Programming in Java"
+}

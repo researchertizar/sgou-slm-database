@@ -12,7 +12,8 @@ import { renderLibrary, type StorageQuotaInfo } from './screens/library';
 import { renderMe, type InstallState } from './screens/me';
 import { renderOnboarding, type OnboardingState } from './screens/onboarding';
 import { bindMaterialList, bindSearch, renderMaterialList, renderSearch } from './screens/search';
-import { renderEmptyDetail, renderSubject } from './screens/subject';
+import { bindSubject, renderEmptyDetail, renderSubject } from './screens/subject';
+import type { Subject } from './types/catalogue';
 import { clearAllOfflineDownloads, downloadSemesterPack, removeOfflineDownload, renameOfflineDownload } from './offline/downloads';
 import { createPwaUpdateController } from './pwa/updates';
 import { migrateLegacyV1State } from './state/migration';
@@ -24,7 +25,7 @@ import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
 import { applyTheme, computeWindowClass, copyToClipboard, dismissUpdateToast, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
 
 declare const __APP_VERSION__: string;
-const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.0.1';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.0.2';
 
 const loadReaderMod = () => import('./reader/reader-view');
 const loadSupportMod = () => import('./sheets/support');
@@ -216,7 +217,7 @@ function bootstrap(): void {
       <a href="/browse" data-nav="/browse" data-tab="browse">${uiLabel('Programmes', lang)}</a>
       <a href="/search" data-nav="/search" data-tab="search">${uiLabel('Search', lang)}</a>
       <a href="/library" data-nav="/library" data-tab="library">${uiLabel('Library', lang)} <span class="nav-pill-cnt" id="deskLibCnt">0</span></a>
-      <a href="/me" data-nav="/me" data-tab="me">${uiLabel('More', lang)}</a>`;
+      <a href="/me" data-nav="/me" data-tab="me">${uiLabel('Settings', lang)}</a>`;
     navBottom.innerHTML = renderNavItems('home', false, lang);
     navRail.innerHTML = `
       <a href="/" data-nav="/" class="brand-mark" style="margin-bottom:8px" aria-label="SGOU Scholar Home">${brandMarkSvg()}</a>
@@ -402,7 +403,16 @@ function bootstrap(): void {
                   onAfterChange: () => render(true),
                   onSupportNudge: () => openSupport(25, 'download')
                 }),
-              onReport: () => openReport(doc)
+              onReport: () => openReport(doc),
+              isFullscreen: activeReader?.isFullscreen(),
+              onToggleFullscreen: () => activeReader?.toggleFullscreen(),
+              onOpenBook:
+                doc.kind === 'paper' && index && findBookDocForPaper(index, doc)
+                  ? () => {
+                      const book = index ? findBookDocForPaper(index, doc) : null;
+                      if (book) openDocReader(book.spec);
+                    }
+                  : undefined
             })
           ),
         onReportDoc: (doc) => openReport(doc),
@@ -466,6 +476,7 @@ function bootstrap(): void {
       return;
     }
 
+    let mountedSubject: Subject | null = null;
     switch (route.name) {
       case 'setup':
         el.innerHTML = renderOnboarding(index, obState);
@@ -506,6 +517,7 @@ function bootstrap(): void {
           el.innerHTML = renderNotFoundScreen(`/course/${route.code ?? route.key ?? ''}`);
           trackEvent('not_found_hit', { path: `/course/${route.code ?? route.key ?? ''}`, kind: 'subject' });
         } else {
+          mountedSubject = subj;
           const backPath = toPath(lastListRoute);
           el.innerHTML = renderSubject({ index, store, subject: subj, backPath });
           trackEvent('subject_open', {
@@ -576,6 +588,9 @@ function bootstrap(): void {
       );
     }
     if (route.name === 'materialList') bindMaterialList(el, index, route.kind, () => {});
+    if (route.name === 'subject' && mountedSubject) {
+      bindSubject(el, mountedSubject.code, index.docsOf(mountedSubject)[0]!.spec);
+    }
 
     if (restoreScroll != null && restoreScroll > 0) {
       el.scrollTop = restoreScroll;
@@ -794,7 +809,9 @@ function bootstrap(): void {
 
     const readEl = target.closest<HTMLElement>('[data-read]');
     if (readEl) {
-      openDocReader(readEl.dataset.read || '');
+      const p = Number(readEl.dataset.readPage);
+      const pageOverride = Number.isInteger(p) && p > 0 ? p : undefined;
+      openDocReader(readEl.dataset.read || '', pageOverride);
       return;
     }
 
@@ -969,6 +986,10 @@ function bootstrap(): void {
       } else if (act === 'crhide') {
         const cr = store.getContinueReading();
         if (cr) store.setCrDismissedSpec(cr.spec);
+        render(true);
+      } else if (act === 'nextaction-snooze') {
+        store.setNextActionSnoozedUntil(Date.now() + 24 * 60 * 60 * 1000);
+        showSnack('Suggestion hidden for one day');
         render(true);
       } else if (act === 'installhide') {
         store.set('installHide', true); syncInstallBanner();

@@ -1,0 +1,286 @@
+{
+  "course": "B21CA06DC",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Data Communication"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Basic Concepts of Data Communication"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 14,
+      "printed": 14,
+      "role": "unit",
+      "title": "Unit 2 Digital signals and Transmission modes"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 24,
+      "printed": 24,
+      "role": "unit",
+      "title": "Unit 3 Digital Transmission Concepts - Digital to Digital Conversion"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 38,
+      "printed": 38,
+      "role": "unit",
+      "title": "Unit 4 Transmission Media - Guided and Unguided"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 52,
+      "printed": 52,
+      "role": "block",
+      "title": "Block 02 Networking Architecture"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 53,
+      "printed": 53,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Networks and Topologies"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 66,
+      "printed": 66,
+      "role": "unit",
+      "title": "Unit 2 Switching Techniques"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 77,
+      "printed": 77,
+      "role": "unit",
+      "title": "Unit 3 The OSI Model"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 91,
+      "printed": 91,
+      "role": "unit",
+      "title": "Unit 4 Error Detection and Correction in OSI Model"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 105,
+      "printed": 105,
+      "role": "block",
+      "title": "Block 03 Transmission Control Protocol / Internet Protocol (TCP/IP)"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 106,
+      "printed": 106,
+      "role": "unit",
+      "title": "Unit 1 TCP/IP Protocol Suite"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 119,
+      "printed": 119,
+      "role": "unit",
+      "title": "Unit 2 Connectionless and Connection Oriented Services"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 139,
+      "printed": 139,
+      "role": "unit",
+      "title": "Unit 3 Addressing: Classful and Classless"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 156,
+      "printed": 156,
+      "role": "unit",
+      "title": "Unit 4 Application Layer Protocols"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 174,
+      "printed": 174,
+      "role": "block",
+      "title": "Block 04 Internetworking"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 175,
+      "printed": 175,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Internetworking Concepts"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 194,
+      "printed": 194,
+      "role": "unit",
+      "title": "Unit 2 Internetworking Devices - Routers, Gateway, Switch, Bridge"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 205,
+      "printed": 205,
+      "role": "unit",
+      "title": "Unit 3 Congestion Control"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 219,
+      "printed": 219,
+      "role": "unit",
+      "title": "Unit 4 Routing"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 231,
+      "printed": 231,
+      "role": "block",
+      "title": "Block 05 Network Security"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 232,
+      "printed": 232,
+      "role": "unit",
+      "title": "Unit 1 Computer Security Concepts"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 249,
+      "printed": 249,
+      "role": "unit",
+      "title": "Unit 2 OSI Security Architecture"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 265,
+      "printed": 265,
+      "role": "unit",
+      "title": "Unit 3 Network Security Attacks"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 284,
+      "printed": 284,
+      "role": "unit",
+      "title": "Unit 4 Potential Security Mechanisms"
+    },
+    {
+      "id": "n0026",
+      "level": 0,
+      "parent": null,
+      "pdf": 306,
+      "printed": 306,
+      "role": "block",
+      "title": "Block 06 Network Administration"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 307,
+      "printed": 307,
+      "role": "unit",
+      "title": "Unit 1 Overview of Network Administration"
+    },
+    {
+      "id": "n0028",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 320,
+      "printed": 320,
+      "role": "unit",
+      "title": "Unit 2 Setting Up Networks"
+    },
+    {
+      "id": "n0029",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 331,
+      "printed": 331,
+      "role": "unit",
+      "title": "Unit 3 Cables and Connectors"
+    },
+    {
+      "id": "n0030",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 343,
+      "printed": 343,
+      "role": "unit",
+      "title": "Unit 4 Network Configuration"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 374,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/cS0CFi2m6ymvV4uJ2zahu3tmk2IofZLGq5HsYq81.pdf",
+    "sha256": "246dded85f3079b0a5dab77d8a9f7428c2f1d2da706d6a786ff6f1620f957de0"
+  },
+  "title": "Communication and Networking"
+}

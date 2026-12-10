@@ -1,0 +1,133 @@
+{
+  "course": "SGB24CA201SE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "BLOCK 1 Mathematical Foundations of Data Analytics"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "UNIT 1 Statistical Foundations"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 25,
+      "printed": 25,
+      "role": "unit",
+      "title": "UNIT 2 Probability for Exploratory Data Analysis"
+    },
+    {
+      "id": "n0004",
+      "level": 0,
+      "parent": null,
+      "pdf": 43,
+      "printed": 43,
+      "role": "block",
+      "title": "BLOCK 2 Introduction to Data Analytics"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0004",
+      "pdf": 44,
+      "printed": 44,
+      "role": "unit",
+      "title": "UNIT 1 Concepts of Data Analytics"
+    },
+    {
+      "id": "n0006",
+      "level": 1,
+      "parent": "n0004",
+      "pdf": 64,
+      "printed": 64,
+      "role": "unit",
+      "title": "UNIT 2 Familiarisation of Different Algorithms for Data Analytics"
+    },
+    {
+      "id": "n0007",
+      "level": 0,
+      "parent": null,
+      "pdf": 79,
+      "printed": 79,
+      "role": "block",
+      "title": "BLOCK 3 Data Visualisation and Techniques"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0007",
+      "pdf": 80,
+      "printed": 80,
+      "role": "unit",
+      "title": "UNIT 1 Data Visualisation Concepts"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0007",
+      "pdf": 128,
+      "printed": 128,
+      "role": "unit",
+      "title": "UNIT 2 Data Visualisation Methods"
+    },
+    {
+      "id": "n0010",
+      "level": 0,
+      "parent": null,
+      "pdf": 143,
+      "printed": 143,
+      "role": "block",
+      "title": "BLOCK 4 Familiarisation of Data Analysis Tools"
+    },
+    {
+      "id": "n0011",
+      "level": 1,
+      "parent": "n0010",
+      "pdf": 144,
+      "printed": 144,
+      "role": "unit",
+      "title": "UNIT 1 Introduction to Data Analysis Using R"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0010",
+      "pdf": 206,
+      "printed": 206,
+      "role": "unit",
+      "title": "UNIT 2 Familiarisation of Data Analytics tool – WEKA"
+    },
+    {
+      "id": "n0013",
+      "level": 0,
+      "parent": null,
+      "pdf": 246,
+      "printed": 246,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 259,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/H8KlgzG9fghSFjaZXVVslAuCB74szrhCAKYEdsa5.pdf",
+    "sha256": "69f630c651f239047fe8e110c5377ee0368465c0a4d7ae0dfef069566d7ceaa3"
+  },
+  "title": "Data Analytics"
+}

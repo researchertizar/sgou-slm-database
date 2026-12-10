@@ -1,0 +1,295 @@
+{
+  "course": "B24DS03DC",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 1,
+      "parent": null,
+      "pdf": 7,
+      "printed": 1,
+      "role": "unit",
+      "title": "Part - 1 Block 01 Data Science Basics"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": null,
+      "pdf": 8,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Data Science"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": null,
+      "pdf": 26,
+      "printed": 20,
+      "role": "unit",
+      "title": "Unit 2 Data Science Project Cycle"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": null,
+      "pdf": 36,
+      "printed": 30,
+      "role": "unit",
+      "title": "Unit 3 Data Types in Data Analytics"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": null,
+      "pdf": 46,
+      "printed": 40,
+      "role": "unit",
+      "title": "Unit 4 Data Attributes"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 57,
+      "printed": 51,
+      "role": "block",
+      "title": "Block 02 Understanding Data Science Project and Data Quality"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 58,
+      "printed": 52,
+      "role": "unit",
+      "title": "Unit 1 Data Quality"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 64,
+      "printed": 58,
+      "role": "unit",
+      "title": "Unit 2 Data Cleaning"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 71,
+      "printed": 65,
+      "role": "unit",
+      "title": "Unit 3 Data Transformation"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 80,
+      "printed": 74,
+      "role": "unit",
+      "title": "Unit 4 Data Discretization and Aggregation"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 86,
+      "printed": 80,
+      "role": "block",
+      "title": "Block 03 Feature Engineering"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 87,
+      "printed": 81,
+      "role": "unit",
+      "title": "Unit 1 Importance of feature engineering, Creating new features"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 97,
+      "printed": 91,
+      "role": "unit",
+      "title": "Unit 2 Data Summarization and Anomalies"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 112,
+      "printed": 106,
+      "role": "unit",
+      "title": "Unit 3 Data Reduction Techniques: PCA, Wavelet analysis"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 123,
+      "printed": 117,
+      "role": "unit",
+      "title": "Unit 4 Parametric Data Reduction, Sampling Techniques for Data Reduction"
+    },
+    {
+      "id": "n0016",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 131,
+      "printed": 125,
+      "role": "unit",
+      "title": "Part - 2 Block 04 Exploratory Data Analytics"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 132,
+      "printed": 126,
+      "role": "unit",
+      "title": "Unit 1 Introductory EDA"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 147,
+      "printed": 141,
+      "role": "unit",
+      "title": "Unit 2 Statistical Foundations of Exploratory Data Analysis"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 160,
+      "printed": 154,
+      "role": "unit",
+      "title": "Unit 3 Working with Text data"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 176,
+      "printed": 170,
+      "role": "unit",
+      "title": "Unit 4 Storytelling with Data"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 188,
+      "printed": 182,
+      "role": "block",
+      "title": "Block 05 Data Warehousing"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 189,
+      "printed": 183,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Data Warehousing"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 206,
+      "printed": 200,
+      "role": "unit",
+      "title": "Unit 2 Design, Dimension, Star Schema, Snowflake Schema"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 218,
+      "printed": 212,
+      "role": "unit",
+      "title": "Unit 3 Extract, Transform and Load Concepts"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 227,
+      "printed": 221,
+      "role": "unit",
+      "title": "Unit 4 Administration and Management of Data Warehousing"
+    },
+    {
+      "id": "n0026",
+      "level": 0,
+      "parent": null,
+      "pdf": 234,
+      "printed": 228,
+      "role": "block",
+      "title": "Block 05 Data Responsibility Framework"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 235,
+      "printed": 229,
+      "role": "unit",
+      "title": "Unit 1 Data Ethics"
+    },
+    {
+      "id": "n0028",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 243,
+      "printed": 237,
+      "role": "unit",
+      "title": "Unit 2 Data Security and Privacy"
+    },
+    {
+      "id": "n0029",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 250,
+      "printed": 244,
+      "role": "unit",
+      "title": "Unit 3 Data Governance"
+    },
+    {
+      "id": "n0030",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 259,
+      "printed": 253,
+      "role": "unit",
+      "title": "Unit 4 Data Sharing and Management"
+    },
+    {
+      "id": "n0031",
+      "level": 0,
+      "parent": null,
+      "pdf": 267,
+      "printed": 261,
+      "role": "section",
+      "title": "Model Question Paper Set"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 6,
+    "pages": 275,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/UYjKwUGErjy6BsxpZr82CZZbyACHA84FhcshVDqN.pdf",
+    "sha256": "aee74ad1d684177b0012b2d1d1bc8f4ab84162caf321a530cb07d497f3b47634"
+  },
+  "title": "Introduction to Data Science and Analytics Course Code"
+}

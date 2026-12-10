@@ -6,6 +6,7 @@ import { openSheet, closeSheet } from '../ui/dialog';
 import { icon } from '../ui/icons';
 import { copyToClipboard, showSnack } from '../ui/shell';
 import { mountPdfDocument, preloadPdfRuntime, type PdfController, type PdfOutlineItem, type PdfSearchMatch } from './pdf-engine';
+import { loadCourseOutline } from '../practice/outline';
 export { preloadPdfRuntime };
 
 export interface ReaderLaunchParams {
@@ -200,13 +201,9 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     root.innerHTML = `
       <div class="rtop" id="rTop">
         <button class="ib" id="rClose" aria-label="Close reader">${icon('x')}</button>
-        <div class="ttl"><b>${escHtml(doc.name)}</b><span>${escHtml(sub)}</span></div>
         ${docs.length > 1 ? `<button class="rdoc-switch tap" id="rDocSwitch" aria-label="Switch file (${docIndex + 1} of ${docs.length})">File ${docIndex + 1}/${docs.length} \u25be</button>` : ''}
-        <button class="pgchip tap" id="rPageChip" aria-label="Jump to page">1 / 1</button>
+        <div class="ttl"><b>${escHtml(doc.name)}</b><span>${escHtml(sub)}</span></div>
         <button class="ib" id="rOutline" aria-label="Contents, bookmarks &amp; highlights" title="Contents &amp; Bookmarks (O)">${icon('list')}</button>
-        <button class="ib" id="rBookmark" aria-label="Bookmark this page" title="Bookmark page (B)" aria-pressed="${store.getDocBookmarks(doc.spec).includes(currentPage)}">${icon('mark')}</button>
-        <button class="ib" id="rSearchToggle" aria-label="Search words in PDF" title="Find in PDF (Ctrl+F)">${icon('search')}</button>
-        <button class="ib" id="rFull" aria-label="Full screen">${icon('full')}</button>
         <button class="ib" id="rMore" aria-label="More actions">${icon('dots')}</button>
       </div>
       <div class="rprog" id="rProgWrap"><i id="rProg"></i></div>
@@ -225,17 +222,18 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
         </div>
         ${aiEnabled ? '<aside class="rai-dock" id="rAiDock" hidden aria-label="Study companion"></aside>' : ''}
       </div>
-      <div class="rtools" id="rTools">
-        <span class="grp2">
-          <button class="ib" id="rZoomOut" aria-label="Zoom out">${icon('minus')}</button>
+      <div class="rdock" id="rDock" role="toolbar" aria-label="PDF reading controls">
+        <button class="pgchip tap" id="rPageChip" aria-label="Jump to page">1 / 1</button>
+        <span class="rdock-sep" aria-hidden="true"></span>
+        <span class="rdock-zoom">
+          <button class="ib rdock-zbtn" id="rZoomOut" aria-label="Zoom out">${icon('minus')}</button>
           <button class="zc tap" id="rZoomChip" aria-label="Toggle fit width">100%</button>
-          <button class="ib" id="rZoomIn" aria-label="Zoom in">${icon('plus')}</button>
+          <button class="ib rdock-zbtn" id="rZoomIn" aria-label="Zoom in">${icon('plus')}</button>
         </span>
-        <div style="display:flex;align-items:center;gap:6px">
-          ${doc.kind === 'paper' && hasBookForPaper?.(doc) ? `<button class="btn tonal sm" id="rOpenBook" style="min-height:34px">${icon('book', 's')}<span>Open Textbook</span></button>` : ''}
-          <button class="ib" id="rComfort" aria-label="Reading colours">${icon('palette')}</button>
-          ${aiEnabled ? `<button class="ai" id="rAiBtn" aria-label="Study Companion AI">${icon('spark')}<span class="ai-lbl">Ask AI</span></button>` : ''}
-        </div>
+        <button class="ib" id="rBookmark" aria-label="Bookmark this page" title="Bookmark page (B)" aria-pressed="${store.getDocBookmarks(doc.spec).includes(currentPage)}">${icon('mark')}</button>
+        <button class="ib" id="rSearchToggle" aria-label="Search words in PDF" title="Find in PDF (Ctrl+F)">${icon('search')}</button>
+        <button class="ib" id="rComfort" aria-label="Reading colours">${icon('palette')}</button>
+        ${aiEnabled ? `<button class="ai" id="rAiBtn" aria-label="Study Companion AI">${icon('spark')}<span class="ai-lbl">Ask AI</span></button>` : ''}
       </div>
       <button class="exitfs" id="rExitFs" hidden>Exit full screen</button>
       <div class="selpill" id="rSelPill" hidden>
@@ -252,17 +250,20 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
 
   const toggleFullscreen = (next?: boolean) => {
     fullscreen = next ?? !fullscreen;
-    const rTop = root.querySelector('#rTop') as HTMLElement;
+    root.dataset.fullscreen = fullscreen ? '1' : '0';
+    const rTop = root.querySelector('#rTop') as HTMLElement & { inert: boolean };
     const rProg = root.querySelector('#rProgWrap') as HTMLElement;
-    const rTools = root.querySelector('#rTools') as HTMLElement;
+    const rDock = root.querySelector('#rDock') as HTMLElement & { inert: boolean };
     const rSearchBar = root.querySelector('#rSearchBar') as HTMLElement;
     const rExit = root.querySelector('#rExitFs') as HTMLElement;
     rTop.hidden = fullscreen;
+    rTop.inert = fullscreen;
     rProg.hidden = fullscreen;
-    rTools.hidden = fullscreen;
+    rDock.inert = fullscreen;
     if (fullscreen) rSearchBar.hidden = true;
     else rSearchBar.hidden = !findOpen;
     rExit.hidden = !fullscreen;
+    if (fullscreen) rExit.focus();
   };
 
   const loadActiveDoc = async (doc: Doc) => {
@@ -434,7 +435,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     if (e.key !== 'Tab' || document.getElementById('sgDialog')) return;
     const focusables = Array.from(
       root.querySelectorAll<HTMLElement>('button:not([disabled]):not([hidden]), input:not([hidden]), a[href]')
-    ).filter((el) => el.offsetParent !== null);
+    ).filter((el) => el.offsetParent !== null && !el.closest('[inert]'));
     if (!focusables.length) return;
     const first = focusables[0]!;
     const last = focusables[focusables.length - 1]!;
@@ -467,7 +468,10 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     if (!doc) return;
     const bookmarks = store.getDocBookmarks(doc.spec);
     const highlights = store.getDocHighlights(doc.spec);
-    const outline: PdfOutlineItem[] = activeTab === 'toc' && controller ? await controller.getOutline() : [];
+    let outline: PdfOutlineItem[] = activeTab === 'toc' && controller ? await controller.getOutline() : [];
+    if (activeTab === 'toc' && !outline.length && doc.kind === 'book' && doc.code) {
+      outline = await loadCourseOutline(doc.code);
+    }
 
     let listHtml = '';
     if (activeTab === 'toc') {
@@ -492,7 +496,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
                 </div>`
             )
             .join('')
-        : '<p class="sub" style="padding:14px 2px">Tap the bookmark ribbon in the top bar (or press B) to save exam pages offline.</p>';
+        : '<p class="sub" style="padding:14px 2px">Tap the bookmark icon in the floating bar (or press B) to save exam pages offline.</p>';
     } else {
       listHtml = highlights.length
         ? highlights
@@ -557,7 +561,12 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     root.querySelector('#rOpenBook')?.addEventListener('click', () => onOpenBookForPaper?.(doc));
     root.querySelector('#rFull')?.addEventListener('click', () => toggleFullscreen());
     root.querySelector('#rExitFs')?.addEventListener('click', () => toggleFullscreen(false));
-    root.querySelector('#rMore')?.addEventListener('click', () => onMoreActions(doc));
+    root.querySelector('#rMore')?.addEventListener('click', () => {
+      if (doc.kind === 'paper' && hasBookForPaper?.(doc)) {
+        // Expose Open Textbook & Fullscreen from More menu when needed
+      }
+      onMoreActions(doc);
+    });
     root.querySelector('#rWarnReport')?.addEventListener('click', () => onReportDoc(doc));
     root.querySelector('#rPageChip')?.addEventListener('click', openJumpSheet);
     root.querySelector('#rComfort')?.addEventListener('click', () => openComfortSheet(false));

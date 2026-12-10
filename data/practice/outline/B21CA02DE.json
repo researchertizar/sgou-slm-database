@@ -1,0 +1,295 @@
+{
+  "course": "B21CA02DE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Introduction to Data Mining"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Foundations and Functionalities of Data Mining"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 20,
+      "printed": 20,
+      "role": "unit",
+      "title": "Unit 2 Data Mining Systems and Process Flow"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 31,
+      "printed": 31,
+      "role": "unit",
+      "title": "Unit 3 Task Primitives and System Integration"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 44,
+      "printed": 44,
+      "role": "unit",
+      "title": "Unit 4 Applications of Data Mining"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 61,
+      "printed": 61,
+      "role": "block",
+      "title": "Block 02 Data Warehousing"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 62,
+      "printed": 62,
+      "role": "unit",
+      "title": "Unit 1 Data Warehousing"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 79,
+      "printed": 79,
+      "role": "unit",
+      "title": "Unit 2 Data Warehouse Architecture and Multidimensional Modeling"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 101,
+      "printed": 101,
+      "role": "unit",
+      "title": "Unit 3 Data Warehouse Implementation"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 117,
+      "printed": 117,
+      "role": "unit",
+      "title": "Unit 4 Data Cube Concepts and Operations"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 130,
+      "printed": 130,
+      "role": "block",
+      "title": "Block 03 Association Rules"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 131,
+      "printed": 131,
+      "role": "unit",
+      "title": "Unit 1 Fundamentals of Association Rule Mining"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 142,
+      "printed": 142,
+      "role": "unit",
+      "title": "Unit 2 Apriori Algorithm and Frequent Pattern Discovery"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 158,
+      "printed": 158,
+      "role": "unit",
+      "title": "Unit 3 Correlation Analysis in Association Mining"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 166,
+      "printed": 166,
+      "role": "unit",
+      "title": "Unit 4 Constrained-Based Association Mining"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 180,
+      "printed": 180,
+      "role": "block",
+      "title": "Block 04 Classification"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 181,
+      "printed": 181,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Classification"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 196,
+      "printed": 196,
+      "role": "unit",
+      "title": "Unit 2 Decision Based Algorithms"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 211,
+      "printed": 211,
+      "role": "unit",
+      "title": "Unit 3 Neural Network based Algorithms"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 252,
+      "printed": 252,
+      "role": "unit",
+      "title": "Unit 4 Ensemble Methods and Performance Evaluation"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 288,
+      "printed": 288,
+      "role": "block",
+      "title": "Block 05 Clustering"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 289,
+      "printed": 289,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Clustering and Cluster Analysis"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 305,
+      "printed": 305,
+      "role": "unit",
+      "title": "Unit 2 Partitioning and Hierarchical Clustering Techniques"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 325,
+      "printed": 325,
+      "role": "unit",
+      "title": "Unit 3 Density-Based and Grid-Based Clustering"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 345,
+      "printed": 345,
+      "role": "unit",
+      "title": "Unit 4 Model-Based Clustering Methods"
+    },
+    {
+      "id": "n0026",
+      "level": 0,
+      "parent": null,
+      "pdf": 354,
+      "printed": 354,
+      "role": "block",
+      "title": "Block 06 Advanced Mining"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 355,
+      "printed": 355,
+      "role": "unit",
+      "title": "Unit 1 Mining Complex Data Objects"
+    },
+    {
+      "id": "n0028",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 389,
+      "printed": 389,
+      "role": "unit",
+      "title": "Unit 2 Spatial Mining"
+    },
+    {
+      "id": "n0029",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 405,
+      "printed": 405,
+      "role": "unit",
+      "title": "Unit 3 Web Mining"
+    },
+    {
+      "id": "n0030",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 434,
+      "printed": 434,
+      "role": "unit",
+      "title": "Unit 4 Temporal Mining"
+    },
+    {
+      "id": "n0031",
+      "level": 0,
+      "parent": null,
+      "pdf": 472,
+      "printed": 472,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 486,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/AuIftch0E4h62sSXlzaLpJAusoQMFJKjX1CWo1CS.pdf",
+    "sha256": "4c6a2e9779ee67c8f03739244b869398719c49bf272518d40386027935443647"
+  },
+  "title": "Data Mining and Data Warehousing"
+}

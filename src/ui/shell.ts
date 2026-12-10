@@ -24,6 +24,9 @@ function computeBottomToastOffset(includeUpdateToast = false): number | null {
   const nav = document.getElementById('navBottom');
   const reader = document.getElementById('sgReader');
   let offset = nav && getComputedStyle(nav).display !== 'none' && !reader ? nav.offsetHeight + 12 : 16;
+  if (reader && reader.dataset.fullscreen !== '1') {
+    offset = 78;
+  }
   const installBanner = document.getElementById('installBanner');
   if (installBanner && !installBanner.hidden && !reader) {
     offset = Math.max(offset, nav ? nav.offsetHeight + installBanner.offsetHeight + 18 : installBanner.offsetHeight + 24);

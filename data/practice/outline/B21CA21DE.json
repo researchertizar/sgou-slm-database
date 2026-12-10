@@ -1,0 +1,295 @@
+{
+  "course": "B21CA21DE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "BLOCK 1 Introduction to Cloud Computing"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "UNIT 1 Cloud Computing Overview"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 14,
+      "printed": 14,
+      "role": "unit",
+      "title": "UNIT 2 Evolution of Cloud Computing"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 25,
+      "printed": 25,
+      "role": "unit",
+      "title": "UNIT 3 Cloud Computing Deployment Models"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 43,
+      "printed": 43,
+      "role": "unit",
+      "title": "UNIT 4 Components of Cloud Computing"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 57,
+      "printed": 57,
+      "role": "block",
+      "title": "BLOCK 2 Cloud Computing Services"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 58,
+      "printed": 58,
+      "role": "unit",
+      "title": "UNIT 1 SPI Service Models"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 67,
+      "printed": 67,
+      "role": "unit",
+      "title": "UNIT 2 Emerging Cloud Service Models"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 81,
+      "printed": 81,
+      "role": "unit",
+      "title": "UNIT 3 High performance and Serverless Cloud services"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 98,
+      "printed": 98,
+      "role": "unit",
+      "title": "UNIT 4 Popular Cloud Computing Service Models"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 114,
+      "printed": 114,
+      "role": "block",
+      "title": "BLOCK 3 Cloud Administration"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 115,
+      "printed": 115,
+      "role": "unit",
+      "title": "UNIT 1 Cloud Administration Portals and User Management"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 124,
+      "printed": 124,
+      "role": "unit",
+      "title": "UNIT 2 Identity and Access Management"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 133,
+      "printed": 133,
+      "role": "unit",
+      "title": "UNIT 3 Resource Management"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 151,
+      "printed": 151,
+      "role": "unit",
+      "title": "UNIT 4 Load Balancing"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 164,
+      "printed": 164,
+      "role": "block",
+      "title": "BLOCK 4 Related Technologies and Cloud Migration"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 165,
+      "printed": 165,
+      "role": "unit",
+      "title": "UNIT 1 Modern Computing Paradigms"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 180,
+      "printed": 180,
+      "role": "unit",
+      "title": "UNIT 2 Benefits and uses of Cloud"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 192,
+      "printed": 192,
+      "role": "unit",
+      "title": "UNIT 3 Cloud Migration Process"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 201,
+      "printed": 201,
+      "role": "unit",
+      "title": "UNIT 4 Cloud Migration Approaches"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 209,
+      "printed": 209,
+      "role": "block",
+      "title": "BLOCK 5 Cloud Automation Tools"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 210,
+      "printed": 210,
+      "role": "unit",
+      "title": "UNIT 1 Continuous Integration and Deployment (CI/CD) Pipelines"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 230,
+      "printed": 230,
+      "role": "unit",
+      "title": "UNIT 2 Source Code Control Systems and Version Control Tools"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 265,
+      "printed": 265,
+      "role": "unit",
+      "title": "UNIT 3 Survey of Popular CI/CD Tools"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 281,
+      "printed": 281,
+      "role": "unit",
+      "title": "UNIT 4 Containerization and Orchestration"
+    },
+    {
+      "id": "n0026",
+      "level": 0,
+      "parent": null,
+      "pdf": 299,
+      "printed": 299,
+      "role": "block",
+      "title": "BLOCK 6 Mobile Cloud Computing"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 300,
+      "printed": 300,
+      "role": "unit",
+      "title": "UNIT 1 Fundamentals of Mobile Cloud Computing"
+    },
+    {
+      "id": "n0028",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 314,
+      "printed": 314,
+      "role": "unit",
+      "title": "UNIT 2 Challenges in Mobile and Cloud Computing"
+    },
+    {
+      "id": "n0029",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 323,
+      "printed": 323,
+      "role": "unit",
+      "title": "UNIT 3 Mobile Cloud Architecture and Energy Efficiency"
+    },
+    {
+      "id": "n0030",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 334,
+      "printed": 334,
+      "role": "unit",
+      "title": "UNIT 4 Application Developments in Clouds"
+    },
+    {
+      "id": "n0031",
+      "level": 0,
+      "parent": null,
+      "pdf": 343,
+      "printed": 343,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 357,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/Xez3loccZN72gpvqHA2N3P2e47ob1KzcFA3j8eeS.pdf",
+    "sha256": "dbfb072e453673c80861d787a3847ae4b447c52acc5bbd5004ce0df4a096b9f0"
+  },
+  "title": "Introduction to Cloud Computing"
+}

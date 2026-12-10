@@ -1,5 +1,6 @@
 import { escHtml, LEVEL_INFO } from '../data/client';
 import { uiLabel } from '../i18n/labels';
+import { loadCourseOutlineNodes, type OutlineNode } from '../practice/outline';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Subject } from '../types/catalogue';
 import { icon } from '../ui/icons';
@@ -57,7 +58,7 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
     <div class="mob-push-only">
       ${topBarHtml(escHtml(subject.code), backPath || `/programme/${encodeURIComponent(prog.id)}`, `<div style="display:flex;align-items:center;gap:6px">${shareBtn}${saveBtn}</div>`)}
     </div>
-    <div class="px" style="padding-top:14px">
+    <div class="px subj-wrap">
       <div class="crumb desk-crumb">
         <button data-nav="/browse">${escHtml(uiLabel('Programmes', lang))}</button> <span>/</span>
         <button data-nav="/programme/${encodeURIComponent(prog.id)}?sem=${subject.sem}">${escHtml(prog.s)}</button> <span>/</span>
@@ -66,20 +67,19 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
 
       <div class="subj-grid">
         <div class="subj-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+          <div class="subj-desk-head desk-crumb">
             <span class="badge soft mono">${escHtml(subject.code)}</span>
-            <span class="desk-crumb" style="display:inline-flex;align-items:center;gap:6px">${shareBtn}${saveBtn}${splitCloseBtn}</span>
+            <span class="subj-desk-acts">${shareBtn}${saveBtn}${splitCloseBtn}</span>
           </div>
-          <h1 style="font-family:var(--sg-serif);font-weight:400;font-size:1.55rem;line-height:1.18;margin:10px 0 4px">${escHtml(subject.name)}</h1>
+          <h1 class="subj-title">${escHtml(subject.name)}</h1>
           <p class="sub">${escHtml(prog.s)} \u00b7 ${LEVEL_INFO[prog.l].label} \u00b7 Semester ${subject.sem}${verifiedLabel ? ` \u00b7 Verified ${escHtml(verifiedLabel)}` : ''}</p>
 
-          <div class="slm-box">
-            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px">
+          <div class="subj-slm-actions">
+            <div class="subj-slm-meta">
               <span class="badge slm">${escHtml(uiLabel('Textbook', lang))}</span>
               ${bookDl ? `<span class="badge ok">${escHtml(uiLabel('Offline', lang))}</span>` : ''}
             </div>
-            <p style="margin:0 0 12px;font-weight:700;font-size:14px">Official SLM PDF</p>
-            <div style="display:flex;gap:8px;flex-wrap:nowrap">
+            <div class="subj-slm-btns">
               <button class="btn" style="flex:1" data-read="${escHtml(bookDoc.spec)}">${icon('book', 's')}${escHtml(uiLabel('Read', lang))}</button>
               <button class="btn out" data-dl="${escHtml(bookDoc.spec)}">${icon(bookDl ? 'ok' : 'dl', 's')}${bookDl ? escHtml(uiLabel('Offline', lang)) : escHtml(uiLabel('Download', lang))}</button>
               <button class="circle-btn" data-rep-spec="${escHtml(bookDoc.spec)}" aria-label="Report textbook issue" title="Report issue">${icon('flag', 's')}</button>
@@ -92,10 +92,7 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
             <h2>${escHtml(uiLabel('Question papers', lang))} (${subject.papers.length})</h2>
           </div>
           ${papersHtml}
-          <div class="doc-note">
-            ${icon('info', 's')}
-            <span><strong>Assignments omitted:</strong> SGOU revises coursework booklets each academic cycle. Get current assignments on the <a href="https://sgou.ac.in" target="_blank" rel="noopener" class="text-link">Official SGOU Portal (${escHtml(prog.s)})</a>.</span>
-          </div>
+          <div id="subjOutlineMount" class="subj-outline-wrap"></div>
           ${subject.papers.length <= 1
             ? (() => {
                 const peers = prog.courses.filter((c) => c.sem === subject.sem && c.code !== subject.code).slice(0, 4);
@@ -114,6 +111,77 @@ export function renderSubject({ index, store, subject, backPath }: SubjectRender
       </div>
     </div>
     <div class="pad-b"></div>`;
+}
+
+function renderOutlineTree(nodes: OutlineNode[], bookSpec: string): string {
+  const roots = nodes.filter((n) => n.level === 0 || !n.parent);
+  if (!roots.length) {
+    return `<div class="toc-list">${nodes
+      .filter((n) => n.level <= 1)
+      .map(
+        (n) => `<button class="toc-jump" data-read="${escHtml(bookSpec)}" data-read-page="${n.pdf}">
+          <span class="toc-jump-title">${escHtml(n.title)}</span>
+          <span class="toc-pg" aria-label="Page ${n.pdf}">p. ${n.pdf}</span>
+        </button>`
+      )
+      .join('')}</div>`;
+  }
+
+  return roots
+    .map((rootNode) => {
+      const children = nodes.filter((n) => n.parent === rootNode.id || (n.level === 1 && n.parent === rootNode.id));
+      if (!children.length) {
+        return `<button class="toc-jump root" data-read="${escHtml(bookSpec)}" data-read-page="${rootNode.pdf}">
+          <span class="toc-jump-title">${escHtml(rootNode.title)}</span>
+          <span class="toc-pg" aria-label="Page ${rootNode.pdf}">p. ${rootNode.pdf}</span>
+        </button>`;
+      }
+      const panelId = `toc-blk-${escHtml(rootNode.id)}`;
+      return `<div class="toc-block">
+        <button class="toc-block-btn" type="button" aria-expanded="false" aria-controls="${panelId}">
+          <span class="toc-block-main">
+            <b>${escHtml(rootNode.title)}</b>
+            <small>${children.length} ${children.length === 1 ? 'unit' : 'units'} \u00b7 p. ${rootNode.pdf}</small>
+          </span>
+          <span class="toc-chev" aria-hidden="true">${icon('chev', 's')}</span>
+        </button>
+        <div class="toc-units" id="${panelId}" hidden>
+          ${children
+            .map(
+              (u) => `<button class="toc-jump" data-read="${escHtml(bookSpec)}" data-read-page="${u.pdf}">
+                <span class="toc-jump-title">${escHtml(u.title)}</span>
+                <span class="toc-pg" aria-label="Page ${u.pdf}">p. ${u.pdf}</span>
+              </button>`
+            )
+            .join('')}
+        </div>
+      </div>`;
+    })
+    .join('');
+}
+
+export function bindSubject(rootEl: HTMLElement, courseCode: string, bookSpec: string): void {
+  const mount = rootEl.querySelector('#subjOutlineMount') as HTMLElement | null;
+  if (!mount) return;
+  void loadCourseOutlineNodes(courseCode).then((nodes) => {
+    if (!rootEl.isConnected || !nodes.length) return;
+    mount.innerHTML = `
+      <div class="sec-head" style="margin-top:var(--sg-sp-5)">
+        <h2>Contents (${nodes.length})</h2>
+      </div>
+      <div class="toc-accordion">${renderOutlineTree(nodes, bookSpec)}</div>`;
+
+    mount.querySelectorAll<HTMLButtonElement>('.toc-block-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const panelId = btn.getAttribute('aria-controls');
+        const panel = panelId ? mount.querySelector(`#${CSS.escape(panelId)}`) as HTMLElement | null : null;
+        if (!panel) return;
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        panel.hidden = expanded;
+      });
+    });
+  });
 }
 
 export function renderEmptyDetail(): string {

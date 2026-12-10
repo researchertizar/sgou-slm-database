@@ -1,0 +1,205 @@
+{
+  "course": "SGB24CA102MD",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Introduction to Machine Learning"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Machine Learning: Foundations and Concepts"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 15,
+      "printed": 15,
+      "role": "unit",
+      "title": "Unit 2 Types of Machine Learning"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 26,
+      "printed": 26,
+      "role": "unit",
+      "title": "Unit 3 Performance Evaluation Metrics"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 41,
+      "printed": 41,
+      "role": "unit",
+      "title": "Unit 4 Cross Validation Techniques, Bias-Variance Tradeoff"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 50,
+      "printed": 50,
+      "role": "block",
+      "title": "Block 02 Supervised Learning"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 51,
+      "printed": 51,
+      "role": "unit",
+      "title": "Unit 1 Basics of Neural Networks"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 61,
+      "printed": 61,
+      "role": "unit",
+      "title": "Unit 2 Classification"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 72,
+      "printed": 72,
+      "role": "unit",
+      "title": "Unit 3 Regression"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 79,
+      "printed": 79,
+      "role": "unit",
+      "title": "Unit 4 Overfitting, Underfitting and Regularization"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 92,
+      "printed": 92,
+      "role": "block",
+      "title": "Block 03 Unsupervised Learning and Reinforcement Learning"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 93,
+      "printed": 93,
+      "role": "unit",
+      "title": "Unit 1 Partition Clustering: K-means Clustering, K-Medoid"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 106,
+      "printed": 106,
+      "role": "unit",
+      "title": "Unit 2 Hierarchical Clustering"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 117,
+      "printed": 117,
+      "role": "unit",
+      "title": "Unit 3 Dimensionality Reduction – Principal Component Analysis, Singular Value Decomposition"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 129,
+      "printed": 129,
+      "role": "unit",
+      "title": "Unit 4 Introduction to Reinforcement Learning, Markov Decision Processes (MDPs)"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 138,
+      "printed": 138,
+      "role": "block",
+      "title": "Block 04 Advanced Topics and Applications of Machine Learning"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 139,
+      "printed": 139,
+      "role": "unit",
+      "title": "Unit 1 NLP and Computer Vision"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 149,
+      "printed": 149,
+      "role": "unit",
+      "title": "Unit 2 Transformers"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 169,
+      "printed": 169,
+      "role": "unit",
+      "title": "Unit 3 Introduction to Generative AI"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 183,
+      "printed": 183,
+      "role": "unit",
+      "title": "Unit 4 Introduction to Recommender System and Time Series Analysis"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 193,
+      "printed": 193,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 205,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/kXGZoWY8L5ovxlXvPcbuD7UlRA7XEXpSsGVQurEO.pdf",
+    "sha256": "a80c0e36ff33b0653ebed42774517fa14e7c8de297a94a577d498c2409ee7da4"
+  },
+  "title": "Machine Learning for All"
+}

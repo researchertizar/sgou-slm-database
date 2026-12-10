@@ -193,7 +193,7 @@ self.addEventListener('fetch', (event) => {
         if (cached) return cached;
         return fetch(req)
           .then((resp) => {
-            if (resp && resp.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/pdfjs/') || url.pathname.startsWith('/js/'))) {
+            if (resp && resp.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/pdfjs/') || url.pathname.startsWith('/js/') || url.pathname.startsWith('/data/practice/outline/'))) {
               const copy = resp.clone();
               void caches.open(CACHE).then((cache) => cache.put(req, copy));
             }

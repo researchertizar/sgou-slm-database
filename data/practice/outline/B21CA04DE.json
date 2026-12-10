@@ -1,0 +1,295 @@
+{
+  "course": "B21CA04DE",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Introduction to Artificial Intelligence"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Foundations and Goals of Artificial Intelligence"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 14,
+      "printed": 14,
+      "role": "unit",
+      "title": "Unit 2 AI Approaches and Techniques"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 35,
+      "printed": 35,
+      "role": "unit",
+      "title": "Unit 3 Intelligent System"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 51,
+      "printed": 51,
+      "role": "unit",
+      "title": "Unit 4 Applications of AI"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 70,
+      "printed": 70,
+      "role": "block",
+      "title": "Block 02 Introduction to Machine Learning"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 71,
+      "printed": 71,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Machine Learning"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 83,
+      "printed": 83,
+      "role": "unit",
+      "title": "Unit 2 Mathematical and Statistical Foundations of Machine Learning"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 109,
+      "printed": 109,
+      "role": "unit",
+      "title": "Unit 3 Types of Machine Learning"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 123,
+      "printed": 123,
+      "role": "unit",
+      "title": "Unit 4 Steps in Machine Learning"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 137,
+      "printed": 137,
+      "role": "block",
+      "title": "Block 03 Supervised Learning"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 138,
+      "printed": 138,
+      "role": "unit",
+      "title": "Unit 1 Supervised Learning"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 154,
+      "printed": 154,
+      "role": "unit",
+      "title": "Unit 2 Classification Algorithms"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 184,
+      "printed": 184,
+      "role": "unit",
+      "title": "Unit 3 Model Evaluation and Regularization"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 210,
+      "printed": 210,
+      "role": "unit",
+      "title": "Unit 4 Case Study on Classification"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 228,
+      "printed": 228,
+      "role": "block",
+      "title": "Block 04 Unsupervised Learning"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 229,
+      "printed": 229,
+      "role": "unit",
+      "title": "Unit 1 Clustering Techniques"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 254,
+      "printed": 254,
+      "role": "unit",
+      "title": "Unit 2 Dimensionality Reduction Methods"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 275,
+      "printed": 275,
+      "role": "unit",
+      "title": "Unit 3 Performance Evaluation Metrics"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 292,
+      "printed": 292,
+      "role": "unit",
+      "title": "Unit 4 Model Validation and Generalization"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 305,
+      "printed": 305,
+      "role": "block",
+      "title": "Block 05 Reinforcement Learning and Ensemble Methods"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 306,
+      "printed": 306,
+      "role": "unit",
+      "title": "Unit 1 Markov Decision and Monte Carlo Prediction"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 317,
+      "printed": 317,
+      "role": "unit",
+      "title": "Unit 2 Bagging and Boosting"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 330,
+      "printed": 330,
+      "role": "unit",
+      "title": "Unit 3 Random Forest Algorithm"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 337,
+      "printed": 337,
+      "role": "unit",
+      "title": "Unit 4 Case Study on Dynamic Pricing"
+    },
+    {
+      "id": "n0026",
+      "level": 0,
+      "parent": null,
+      "pdf": 345,
+      "printed": 345,
+      "role": "block",
+      "title": "Block 06 Advanced Machine Learning"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 346,
+      "printed": 346,
+      "role": "unit",
+      "title": "Unit 1 Fundamentals of Artificial Neural Networks"
+    },
+    {
+      "id": "n0028",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 383,
+      "printed": 383,
+      "role": "unit",
+      "title": "Unit 2 Deep Learning Architectures"
+    },
+    {
+      "id": "n0029",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 405,
+      "printed": 405,
+      "role": "unit",
+      "title": "Unit 3 Specialized Neural Network Models"
+    },
+    {
+      "id": "n0030",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 460,
+      "printed": 460,
+      "role": "unit",
+      "title": "Unit 4 A Case Study on Face Recognition"
+    },
+    {
+      "id": "n0031",
+      "level": 0,
+      "parent": null,
+      "pdf": 508,
+      "printed": 508,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 520,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/xMW5Xz18vS4iAncPBnMvFVYty2zJ0MBjtydzqhh3.pdf",
+    "sha256": "29dfb1d92e0d8f8c33632404d9b7231360231f3e7c98fd555705b32c0e32563b"
+  },
+  "title": "Machine Learning"
+}

@@ -1,0 +1,268 @@
+{
+  "course": "B21CA05DC",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 1,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "unit",
+      "title": "PART - I Block 01 Introduction to DBMS, ER Model"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": null,
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Introduction to DBMS"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": null,
+      "pdf": 15,
+      "printed": 15,
+      "role": "unit",
+      "title": "Unit 2 Database System Architecture"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": null,
+      "pdf": 30,
+      "printed": 30,
+      "role": "unit",
+      "title": "Unit 3 Digital Transmission Entity-Relationship Model"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": null,
+      "pdf": 51,
+      "printed": 51,
+      "role": "unit",
+      "title": "Unit 4 ER Model to Database Schema"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 68,
+      "printed": 68,
+      "role": "block",
+      "title": "Block 02 Relational Database design and SQL"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 69,
+      "printed": 69,
+      "role": "unit",
+      "title": "Unit 1 Functional Dependency"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 84,
+      "printed": 84,
+      "role": "unit",
+      "title": "Unit 2 SQL Concepts"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 103,
+      "printed": 103,
+      "role": "unit",
+      "title": "Unit 3 Built-in Functions"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 114,
+      "printed": 114,
+      "role": "unit",
+      "title": "Unit 4 Views and Transaction Control Statement"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 127,
+      "printed": 127,
+      "role": "block",
+      "title": "Block 03 PL/SQL"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 128,
+      "printed": 128,
+      "role": "unit",
+      "title": "Unit 1 Introduction to PL/SQL"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 159,
+      "printed": 159,
+      "role": "unit",
+      "title": "Unit 2 Cursors Unit 3 Procedures and Functions"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 172,
+      "printed": 172,
+      "role": "unit",
+      "title": "Unit 4 Triggers"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 181,
+      "printed": 181,
+      "role": "unit",
+      "title": "PART - II Block 04 Transaction Management"
+    },
+    {
+      "id": "n0016",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 182,
+      "printed": 182,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Transaction Management"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 190,
+      "printed": 190,
+      "role": "unit",
+      "title": "Unit 2 Serializability"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 201,
+      "printed": 201,
+      "role": "unit",
+      "title": "Unit 3 Types of Failures and Recovery Outlines"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 213,
+      "printed": 213,
+      "role": "unit",
+      "title": "Unit 4 Deadlocks"
+    },
+    {
+      "id": "n0020",
+      "level": 0,
+      "parent": null,
+      "pdf": 225,
+      "printed": 225,
+      "role": "block",
+      "title": "Block 05 Practicing Basic SQL queries"
+    },
+    {
+      "id": "n0021",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 232,
+      "printed": 232,
+      "role": "unit",
+      "title": "Experiment 1 Implementation of DDL and basic DML Commands"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 242,
+      "printed": 242,
+      "role": "unit",
+      "title": "Experiment 2 Implementation of Basic Queries in SQL"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0020",
+      "pdf": 251,
+      "printed": 251,
+      "role": "unit",
+      "title": "Experiment 3 Using Set Operations, Joins, Nesting of Queries"
+    },
+    {
+      "id": "n0024",
+      "level": 0,
+      "parent": null,
+      "pdf": 266,
+      "printed": 266,
+      "role": "block",
+      "title": "Block 06 Advanced SQL queries and PL/SQL"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0024",
+      "pdf": 267,
+      "printed": 267,
+      "role": "unit",
+      "title": "Experiment 4 Implementing advanced SQL Concepts"
+    },
+    {
+      "id": "n0026",
+      "level": 1,
+      "parent": "n0024",
+      "pdf": 276,
+      "printed": 276,
+      "role": "unit",
+      "title": "Experiment 5 Using GROUP BY, HAVING, and SUBSTRING Functions"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0024",
+      "pdf": 282,
+      "printed": 282,
+      "role": "unit",
+      "title": "Experiment 6 SQL Concepts: Views, Triggers, Procedures, Functions, and Cursors"
+    },
+    {
+      "id": "n0028",
+      "level": 0,
+      "parent": null,
+      "pdf": 295,
+      "printed": 295,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 322,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/5o26pwc1Xn5HIUJbfpanxyrQnkwGJnvKFMAvJwJR.pdf",
+    "sha256": "43c8590c8de7016173a7666b5923a81f4e8d13b69597706f2b1eeb253937cd66"
+  },
+  "title": "Database Management Systems"
+}

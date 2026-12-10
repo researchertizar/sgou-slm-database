@@ -1,0 +1,196 @@
+{
+  "course": "SGB24CA101MD",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 1,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Computer System Fundamentals"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 2,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Fundamentals of Computers"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 23,
+      "printed": 23,
+      "role": "unit",
+      "title": "Unit 2 Hardware Components"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 35,
+      "printed": 35,
+      "role": "unit",
+      "title": "Unit 3 Software Components"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 51,
+      "printed": 51,
+      "role": "unit",
+      "title": "Unit 4 Operating Systems Concept"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 71,
+      "printed": 71,
+      "role": "block",
+      "title": "Block 02 Networking Fundamentals and System Security"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 72,
+      "printed": 72,
+      "role": "unit",
+      "title": "Unit 1 Basics of Networking"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 85,
+      "printed": 85,
+      "role": "unit",
+      "title": "Unit 2 Network Devices and Media"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 106,
+      "printed": 106,
+      "role": "unit",
+      "title": "Unit 3 System Security and Protection"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 132,
+      "printed": 132,
+      "role": "unit",
+      "title": "Unit 4 Cyber Literacy and Etiquette"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 154,
+      "printed": 154,
+      "role": "block",
+      "title": "Block 03 Networking Protocols"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 155,
+      "printed": 155,
+      "role": "unit",
+      "title": "Unit 1 Connectionless Protocol"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 177,
+      "printed": 177,
+      "role": "unit",
+      "title": "Unit 2 Connection Oriented Protocol"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 201,
+      "printed": 201,
+      "role": "unit",
+      "title": "Unit 3 Network Standards:OSI and TCP/IP Protocols"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 220,
+      "printed": 220,
+      "role": "unit",
+      "title": "Unit 4 Network Addressing:IP addressing(IPv4, IPv6),MAC Address"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 240,
+      "printed": 240,
+      "role": "block",
+      "title": "Block 04 Internet Technologies"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 241,
+      "printed": 241,
+      "role": "unit",
+      "title": "Unit 1 Web Technologies and Scripting"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 284,
+      "printed": 284,
+      "role": "unit",
+      "title": "Unit 2 Cloud Computing Concepts"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 306,
+      "printed": 306,
+      "role": "unit",
+      "title": "Unit 3 Wireless and Mobile Technologies"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 329,
+      "printed": 329,
+      "role": "unit",
+      "title": "Unit 4 Web Pages Creation and Hosting"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 0,
+    "pages": 350,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/QzPrznCL2LKe9Ln8I35RDCvgMb2nL8yPBnicQC9K.pdf",
+    "sha256": "32498ce172f0d95dcd62e9a3122bca64d7a1ed3e9f1e46003e9ffa70c2374820"
+  },
+  "title": "Computer System and Internet Technologies"
+}

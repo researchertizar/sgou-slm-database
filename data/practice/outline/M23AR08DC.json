@@ -1,0 +1,79 @@
+{
+  "course": "M23AR08DC",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 6,
+      "printed": null,
+      "role": "block",
+      "title": "Block 1"
+    },
+    {
+      "id": "n0002",
+      "level": 0,
+      "parent": null,
+      "pdf": 6,
+      "printed": null,
+      "role": "block",
+      "title": "Block 2"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0002",
+      "pdf": 6,
+      "printed": null,
+      "role": "unit",
+      "title": "Unit 1"
+    },
+    {
+      "id": "n0004",
+      "level": 0,
+      "parent": null,
+      "pdf": 7,
+      "printed": null,
+      "role": "block",
+      "title": "Block 3"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0004",
+      "pdf": 8,
+      "printed": null,
+      "role": "unit",
+      "title": "Unit 2"
+    },
+    {
+      "id": "n0006",
+      "level": 1,
+      "parent": "n0004",
+      "pdf": 8,
+      "printed": null,
+      "role": "unit",
+      "title": "Unit 3"
+    },
+    {
+      "id": "n0007",
+      "level": 0,
+      "parent": null,
+      "pdf": 9,
+      "printed": null,
+      "role": "block",
+      "title": "Block 4"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "headings",
+    "page_offset": 0,
+    "pages": 133,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/XQ4Xo5YYLVFLSFFE9IkZ17UnaOEUgviQsvylyXil.pdf",
+    "sha256": "2c6e238d1d0c5249172fec59e3a07fdeb4e9df215fd434c118f2d5d8a2960077"
+  },
+  "title": "Appreciating Arabic Drama"
+}

@@ -74,8 +74,9 @@ export function docRow(store: AppStore, doc: Doc): string {
     ? `Official SGOU textbook${offline ? ' \u00b7 Offline' : ''}`
     : `Question paper${offline ? ' \u00b7 Offline' : ''}`;
 
+  const rowCls = doc.kind === 'paper' ? ' pyq-row' : '';
   return `
-    <div class="doc-row${doc.bad ? ' flagged' : ''}">
+    <div class="doc-row${rowCls}${doc.bad ? ' flagged' : ''}">
       <span class="doc-tag ${leadCls}">${doc.kind === 'book' ? 'SLM' : 'PYQ'}</span>
       <div class="doc-main">
         <b>${escHtml(title)}</b>

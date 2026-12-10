@@ -1,0 +1,295 @@
+{
+  "course": "B24DS06DC",
+  "language": "en",
+  "nodes": [
+    {
+      "id": "n0001",
+      "level": 0,
+      "parent": null,
+      "pdf": 7,
+      "printed": 1,
+      "role": "block",
+      "title": "Block 01 Python Fundamentals"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 8,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Python and Setup"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 35,
+      "printed": 29,
+      "role": "unit",
+      "title": "Unit 2 Variables, Data Types, and Basic Input/Output"
+    },
+    {
+      "id": "n0004",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 48,
+      "printed": 42,
+      "role": "unit",
+      "title": "Unit 3 Operators and Expressions"
+    },
+    {
+      "id": "n0005",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 66,
+      "printed": 60,
+      "role": "unit",
+      "title": "Unit 4 Control Structures"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 79,
+      "printed": 73,
+      "role": "block",
+      "title": "Block 02 Data Structures in Python"
+    },
+    {
+      "id": "n0007",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 80,
+      "printed": 74,
+      "role": "unit",
+      "title": "Unit 1 List and Tuples"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 96,
+      "printed": 90,
+      "role": "unit",
+      "title": "Unit 2 Dictionaries and Sets"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 109,
+      "printed": 103,
+      "role": "unit",
+      "title": "Unit 3 Strings and String Manipulation"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0006",
+      "pdf": 122,
+      "printed": 116,
+      "role": "unit",
+      "title": "Unit 4 List Comprehensions and Iterators"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 130,
+      "printed": 124,
+      "role": "block",
+      "title": "Block 03 Functions, Modules, Packages andRegular Expressions"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 131,
+      "printed": 125,
+      "role": "unit",
+      "title": "Unit 1 Functions"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 147,
+      "printed": 141,
+      "role": "unit",
+      "title": "Unit 2 Built-in Functions and Lambda Functions"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 161,
+      "printed": 155,
+      "role": "unit",
+      "title": "Unit 3 Modules and Packages"
+    },
+    {
+      "id": "n0015",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 177,
+      "printed": 171,
+      "role": "unit",
+      "title": "Unit 4 Regular Expression"
+    },
+    {
+      "id": "n0016",
+      "level": 0,
+      "parent": null,
+      "pdf": 190,
+      "printed": 184,
+      "role": "block",
+      "title": "Block 04 File Handling and Object-Oriented Programming"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 191,
+      "printed": 185,
+      "role": "unit",
+      "title": "Unit 1 Introduction to File Handling"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 204,
+      "printed": 198,
+      "role": "unit",
+      "title": "Unit 2 Advanced File Operations"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 228,
+      "printed": 222,
+      "role": "unit",
+      "title": "Unit 3 Basics of Object-Oriented Programming"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0016",
+      "pdf": 244,
+      "printed": 238,
+      "role": "unit",
+      "title": "Unit 4 Core Concepts of OOP in Python"
+    },
+    {
+      "id": "n0021",
+      "level": 0,
+      "parent": null,
+      "pdf": 260,
+      "printed": 254,
+      "role": "block",
+      "title": "Block 05 Exception Handling and Database Programming"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 261,
+      "printed": 255,
+      "role": "unit",
+      "title": "Unit 1 Exception Handling"
+    },
+    {
+      "id": "n0023",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 275,
+      "printed": 269,
+      "role": "unit",
+      "title": "Unit 2 Debugging techniques and tools"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 289,
+      "printed": 283,
+      "role": "unit",
+      "title": "Unit 3 Database Programming in Python"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0021",
+      "pdf": 307,
+      "printed": 301,
+      "role": "unit",
+      "title": "Unit 4 Applications of Database Programming in Python"
+    },
+    {
+      "id": "n0026",
+      "level": 0,
+      "parent": null,
+      "pdf": 324,
+      "printed": 318,
+      "role": "block",
+      "title": "Block 06 Familiarizing NumPy, Matplotlib and Pandas"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 325,
+      "printed": 319,
+      "role": "unit",
+      "title": "Unit 1 Familiarizing NumPy"
+    },
+    {
+      "id": "n0028",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 341,
+      "printed": 335,
+      "role": "unit",
+      "title": "Unit 2 Data Analysis with Pandas"
+    },
+    {
+      "id": "n0029",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 353,
+      "printed": 347,
+      "role": "unit",
+      "title": "Unit 3 Data Visualization with Matplotlib"
+    },
+    {
+      "id": "n0030",
+      "level": 1,
+      "parent": "n0026",
+      "pdf": 368,
+      "printed": 362,
+      "role": "unit",
+      "title": "Unit 4 Data Aggregation and Advanced Visualization"
+    },
+    {
+      "id": "n0031",
+      "level": 0,
+      "parent": null,
+      "pdf": 396,
+      "printed": 390,
+      "role": "section",
+      "title": "Model Question Paper Sets"
+    }
+  ],
+  "schema": "outline/1",
+  "source": {
+    "font_legacy": false,
+    "method": "contents",
+    "page_offset": 6,
+    "pages": 404,
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/7AwC54MranuORJCqfyf3ejHxARWzuL8UVSYaip4C.pdf",
+    "sha256": "aa9480d8065a3c4b0a4261d0ca13f14d4280252d7f1954fde7236d6b81b94a0a"
+  },
+  "title": "Introduction to Python Programming"
+}

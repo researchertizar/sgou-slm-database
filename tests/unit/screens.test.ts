@@ -73,7 +73,7 @@ describe('Screen renderers (no assignments)', () => {
     expect(cardHtml).toContain('2 courses');
   });
 
-  it('Subject screen groups papers newest-first, flags mismatches, and shows assignment omission note', () => {
+  it('Subject screen groups papers newest-first, flags mismatches, omits assignment boilerplate, and includes outline mount', () => {
     const idx = buildCatalogueIndex(FIXTURE);
     const store = createStore();
     const subj = idx.byCode.get('M21EG01DC')!;
@@ -82,8 +82,10 @@ describe('Screen renderers (no assignments)', () => {
     expect(html).toContain('Question papers (2)');
     expect(html).toContain('Wrong file on university site');
     expect(html.indexOf('November 2025')).toBeLessThan(html.indexOf('May 2024'));
-    expect(html).toContain('Assignments omitted:');
-    expect(html).toContain('https://sgou.ac.in');
+    expect(html).not.toContain('Assignments omitted:');
+    expect(html).not.toContain('slm-box');
+    expect(html).toContain('id="subjOutlineMount"');
+    expect(html).toContain('pyq-row');
     expect(html).toContain('data-act="share-subj"');
     expect(html).not.toContain('badge asg');
   });
