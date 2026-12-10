@@ -68,7 +68,7 @@ export function renderMe(
         ${installRow}
         ${moreRow('dl', 'Offline Storage &amp; Folders', 'Where files are saved on your device', 'data-act="storage"')}
         ${moreRow('info', 'Usage measurement', telemetryOff ? 'Detailed events are off; aggregate counts remain. Prior linked data deletion is requested when online.' : 'On by default; short-lived study flow and service-health events', 'data-act="telemetrytoggle"')}
-        <p class="sub" style="margin:8px 2px 0;font-size:12px">No account or cross-visit ID is used. Search text and full query URLs are not sent. When detailed measurement is off, only unlinked event counts by route category are sent; the service may still process connection metadata to deliver the request.</p>
+        <p class="sub me-privacy-note" style="margin:8px 2px 0;font-size:12px">No account or cross-visit ID is used. Search text and full query URLs are not sent. When detailed measurement is off, only unlinked event counts by route category are sent; the service may still process connection metadata to deliver the request.</p>
         ${moreRow(
           'sync',
           updateAvailable

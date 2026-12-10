@@ -63,7 +63,12 @@ export async function loadCourseOutlineNodes(courseCode: string): Promise<Outlin
       if ((doc.schema && doc.schema !== 'outline/1') || doc.source?.font_legacy || !Array.isArray(doc.nodes)) {
         return [];
       }
-      return doc.nodes;
+      return doc.nodes
+        .map((node) => ({
+          ...node,
+          title: node.title.includes('\ufffd') ? node.title.slice(0, node.title.indexOf('\ufffd')).trim() : node.title.trim()
+        }))
+        .filter((node) => node.title.length > 0 && Number.isFinite(node.pdf) && node.pdf > 0);
     } catch {
       return [];
     }

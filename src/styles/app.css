@@ -633,16 +633,17 @@ p, .sub, .s { text-wrap: pretty; }
 #appRoot:not([data-wsc="expanded"]) .desk-home-grid[data-home-state="returning"] .home-sem-slot { grid-row: 3; }
 #appRoot[data-wsc="expanded"] .desk-home-grid {
   grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.9fr);
-  grid-template-rows: auto auto 1fr;
   column-gap: var(--sg-sp-6);
-  row-gap: 0;
+  row-gap: var(--sg-sp-5);
   align-items: start;
 }
 #appRoot[data-wsc="expanded"] .home-hero-slot { grid-column: 1; grid-row: 1; }
-#appRoot[data-wsc="expanded"] .home-sem-slot { grid-column: 1; grid-row: 2 / span 2; }
-#appRoot[data-wsc="expanded"] .home-browse-slot { grid-column: 2; grid-row: 1; margin-bottom: var(--sg-sp-5); }
-#appRoot[data-wsc="expanded"] .home-side-slot { grid-column: 2; grid-row: 2 / span 2; }
+#appRoot[data-wsc="expanded"] .home-sem-slot { grid-column: 1; grid-row: 2; }
+#appRoot[data-wsc="expanded"] .home-browse-slot { grid-column: 2; grid-row: 1; }
+#appRoot[data-wsc="expanded"] .home-side-slot { grid-column: 2; grid-row: 2; }
+#appRoot[data-wsc="expanded"] .desk-home-grid[data-home-state="returning"] .home-side-slot { grid-row: 1 / span 2; }
 #appRoot[data-wsc="expanded"] .desk-home-side .card-grid { grid-template-columns: minmax(0, 1fr); }
+#appRoot[data-wsc="expanded"] .home-next-resource { width: 100%; justify-content: flex-start; text-align: left; }
 
 /* Floating Legacy-Style Glass PWA Install Capsule */
 .install-banner {
@@ -842,6 +843,7 @@ html.og-mode ::-webkit-scrollbar { display: none !important; }
   color: var(--sg-ink-3);
   margin: var(--sg-sec-before) 2px var(--sg-gap-list);
 }
+.me-privacy-note { grid-column: 1 / -1; max-width: 72ch; }
 
 .btn {
   height: 40px;
