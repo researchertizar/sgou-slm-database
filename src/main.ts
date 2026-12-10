@@ -12,7 +12,8 @@ import { renderLibrary, type StorageQuotaInfo } from './screens/library';
 import { renderMe, type InstallState } from './screens/me';
 import { renderOnboarding, type OnboardingState } from './screens/onboarding';
 import { bindMaterialList, bindSearch, renderMaterialList, renderSearch } from './screens/search';
-import { renderEmptyDetail, renderSubject } from './screens/subject';
+import { bindSubject, renderEmptyDetail, renderSubject } from './screens/subject';
+import type { Subject } from './types/catalogue';
 import { clearAllOfflineDownloads, downloadSemesterPack, removeOfflineDownload, renameOfflineDownload } from './offline/downloads';
 import { createPwaUpdateController } from './pwa/updates';
 import { migrateLegacyV1State } from './state/migration';
@@ -402,7 +403,16 @@ function bootstrap(): void {
                   onAfterChange: () => render(true),
                   onSupportNudge: () => openSupport(25, 'download')
                 }),
-              onReport: () => openReport(doc)
+              onReport: () => openReport(doc),
+              isFullscreen: activeReader?.isFullscreen(),
+              onToggleFullscreen: () => activeReader?.toggleFullscreen(),
+              onOpenBook:
+                doc.kind === 'paper' && index && findBookDocForPaper(index, doc)
+                  ? () => {
+                      const book = index ? findBookDocForPaper(index, doc) : null;
+                      if (book) openDocReader(book.spec);
+                    }
+                  : undefined
             })
           ),
         onReportDoc: (doc) => openReport(doc),
@@ -466,6 +476,7 @@ function bootstrap(): void {
       return;
     }
 
+    let mountedSubject: Subject | null = null;
     switch (route.name) {
       case 'setup':
         el.innerHTML = renderOnboarding(index, obState);
@@ -506,6 +517,7 @@ function bootstrap(): void {
           el.innerHTML = renderNotFoundScreen(`/course/${route.code ?? route.key ?? ''}`);
           trackEvent('not_found_hit', { path: `/course/${route.code ?? route.key ?? ''}`, kind: 'subject' });
         } else {
+          mountedSubject = subj;
           const backPath = toPath(lastListRoute);
           el.innerHTML = renderSubject({ index, store, subject: subj, backPath });
           trackEvent('subject_open', {
@@ -576,6 +588,9 @@ function bootstrap(): void {
       );
     }
     if (route.name === 'materialList') bindMaterialList(el, index, route.kind, () => {});
+    if (route.name === 'subject' && mountedSubject) {
+      bindSubject(el, mountedSubject.code, index.docsOf(mountedSubject)[0]!.spec);
+    }
 
     if (restoreScroll != null && restoreScroll > 0) {
       el.scrollTop = restoreScroll;
@@ -794,7 +809,9 @@ function bootstrap(): void {
 
     const readEl = target.closest<HTMLElement>('[data-read]');
     if (readEl) {
-      openDocReader(readEl.dataset.read || '');
+      const p = Number(readEl.dataset.readPage);
+      const pageOverride = Number.isInteger(p) && p > 0 ? p : undefined;
+      openDocReader(readEl.dataset.read || '', pageOverride);
       return;
     }
 

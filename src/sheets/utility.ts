@@ -46,8 +46,11 @@ export function openDocActionsSheet(params: {
   doc: Doc;
   onDownload: () => void;
   onReport: () => void;
+  isFullscreen?: boolean;
+  onToggleFullscreen?: () => void;
+  onOpenBook?: () => void;
 }): void {
-  const { store, doc, onDownload, onReport } = params;
+  const { store, doc, onDownload, onReport, isFullscreen, onToggleFullscreen, onOpenBook } = params;
   const isDl = store.getDownloads().some((d) => d.url === doc.url);
   const kindLabel = doc.kind === 'book' ? 'Textbook' : 'Question paper';
 
@@ -63,6 +66,8 @@ export function openDocActionsSheet(params: {
       </div>
     </div>
     <div style="display:grid;gap:8px">
+      ${onOpenBook ? `<button class="prog-row" id="daOpenBook"><span class="prog-mono">${icon('book', 's')}</span><span class="prog-main"><span><b>Open Textbook</b><small>Jump to matching SLM textbook</small></span></span></button>` : ''}
+      ${onToggleFullscreen ? `<button class="prog-row" id="daFull"><span class="prog-mono">${icon('full', 's')}</span><span class="prog-main"><span><b>${isFullscreen ? 'Exit Full Screen' : 'Full Screen'}</b><small>Hide toolbars while reading (F)</small></span></span></button>` : ''}
       <button class="prog-row" id="daDl"><span class="prog-mono">${icon(isDl ? 'ok' : 'dl', 's')}</span><span class="prog-main"><span><b>${isDl ? 'Manage Offline Copy' : 'Download PDF'}</b><small>Save offline in Library</small></span></span></button>
       <button class="prog-row" id="daShare"><span class="prog-mono">${icon('share', 's')}</span><span class="prog-main"><span><b>Share Link</b><small>Copy or send document URL</small></span></span></button>
       <button class="prog-row" id="daCite"><span class="prog-mono">${icon('quote', 's')}</span><span class="prog-main"><span><b>Copy Citation</b><small>APA reference format</small></span></span></button>
@@ -71,6 +76,14 @@ export function openDocActionsSheet(params: {
 
   const sh = openSheet(html, false, 'File actions');
   sh.querySelector('#daClose')?.addEventListener('click', () => closeSheet());
+  sh.querySelector('#daOpenBook')?.addEventListener('click', () => {
+    closeSheet();
+    onOpenBook?.();
+  });
+  sh.querySelector('#daFull')?.addEventListener('click', () => {
+    closeSheet();
+    onToggleFullscreen?.();
+  });
   sh.querySelector('#daDl')?.addEventListener('click', onDownload);
   sh.querySelector('#daShare')?.addEventListener('click', () => {
     if (navigator.share) {

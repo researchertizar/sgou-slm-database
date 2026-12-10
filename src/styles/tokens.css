@@ -258,8 +258,10 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+    transition-duration: 140ms !important;
   }
+  .shim, .splash-bar i { animation: none !important; }
+  .rdock, .sheet, .screen, .screen-exit { transform: none !important; }
 }
 
 @media (prefers-reduced-transparency: reduce) {
