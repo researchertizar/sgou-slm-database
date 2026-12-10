@@ -83,5 +83,9 @@ describe('versioned local study profile and progress compatibility', () => {
     const timestampMap = store.get<Record<string, number>>('pageUpdatedAt', {});
     expect(Object.keys(pageMap).length).toBeLessThanOrEqual(60);
     expect(Object.keys(timestampMap).sort()).toEqual(Object.keys(pageMap).sort());
+    store.setDocPage('slm/doc-10.pdf', 99);
+    for (let index = 61; index <= 70; index++) store.setDocPage(`slm/doc-${index}.pdf`, index + 1);
+    expect(store.getDocPage('slm/doc-10.pdf')).toBe(99);
+    expect(store.get<Record<string, number>>('progMap', {})['slm/doc-10.pdf']).toBe(99);
   });
 });
