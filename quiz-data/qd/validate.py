@@ -25,6 +25,8 @@ def validate_outline_doc(doc: dict[str, Any], schemas_dir: Path) -> list[str]:
     seen_ids: set[str] = set()
     for node in doc.get("nodes", []):
         nid = node.get("id", "")
+        if "\ufffd" in str(node.get("title", "")):
+            errors.append(f"node {nid} title contains an undecodable replacement character")
         if nid in seen_ids:
             errors.append(f"duplicate node id: {nid}")
         seen_ids.add(nid)

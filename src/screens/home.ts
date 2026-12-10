@@ -82,7 +82,7 @@ export function renderHome({ index, store }: HomeRenderParams): string {
       <p class="sub" style="margin:0 0 10px">${escHtml(nextActionReason)}</p>
       ${nextAction.type === 'discover'
         ? `<button class="btn-primary" data-nav="${escHtml(nextAction.href)}">${escHtml(nextAction.title)} →</button>`
-        : `<button class="quick-tile" data-read="${escHtml(nextAction.spec)}"${nextAction.type === 'resume' ? ` data-read-page="${Math.max(1, cr?.page ?? 1)}"` : ''}>
+        : `<button class="quick-tile home-next-resource" data-read="${escHtml(nextAction.spec)}"${nextAction.type === 'resume' ? ` data-read-page="${Math.max(1, cr?.page ?? 1)}"` : ''}>
             <span><b>${escHtml(nextAction.title)}</b><small>${escHtml(nextAction.type === 'resume' ? `Page ${cr?.page}/${cr?.total}` : 'Open material')}</small></span>
           </button>`}
     </section>`;
@@ -215,7 +215,9 @@ export function renderHome({ index, store }: HomeRenderParams): string {
       </div>`
     : '';
 
-  const sideSlotHtml = isReturning ? `${nextActionCard}${examPapersPanel}` : `${nextActionCard}${progsPreview}`;
+  const sideSlotHtml = isReturning
+    ? `${weeklyGoalCard}${nextActionCard}${examPapersPanel}`
+    : `${weeklyGoalCard}${nextActionCard}${progsPreview}`;
 
   return `
     <div class="px" style="padding-top:14px;padding-bottom:24px">
@@ -231,7 +233,6 @@ export function renderHome({ index, store }: HomeRenderParams): string {
       </div>
 
       <div class="desk-home-grid" data-home-state="${isReturning ? 'returning' : 'new'}">
-        ${weeklyGoalCard ? `<div class="home-browse-slot">${weeklyGoalCard}</div>` : ''}
         <div class="home-hero-slot">
           ${featureHero}
         </div>

@@ -15,7 +15,7 @@ HEADING_RE = re.compile(
     r"^(Block|Unit|Module|Chapter|Section)\s*[-–:]?\s*([0-9IVX]+(?:[.-][0-9]+)*)\s*[:\-–.]?\s*(.*)$"
 )
 TOC_INLINE_RE = re.compile(
-    r"^\s*(.+?)\s*(?:\.{2,}\s*|\s{2,}|\t+|(?<=[\u0600-\u06FF\u0D00-\u0D7F])\s*)([1-9][0-9]{0,3})\s*$"
+    r"^\s*(.+?)[\s.\u00b7\u2026\ufffd\x08-]+(0?[1-9][0-9]{0,3})\s*$"
 )
 STANDALONE_PAGE_RE = re.compile(r"^\s*([1-9][0-9]{0,3})\s*$")
 NUMBERED_SUBTOPIC_RE = re.compile(r"^(\d+(?:\.\d+){1,3})\b")
@@ -25,6 +25,20 @@ MALAYALAM_RANGE_RE = re.compile(r"[\u0D00-\u0D7F]")
 
 def _clean_text(s: str) -> str:
     return " ".join(re.sub(r"[\x00-\x1f\x7f]+", " ", s).split())
+
+
+def _clean_contents_title(s: str) -> str:
+    """Remove broken leader glyphs and PDF control marks from extracted TOC labels."""
+    title = s.replace("\ufffd", " ").replace("\x08", " ").replace("\xad", " ")
+    title = re.sub(r"(?:\.\s*){2,}", " ", title)
+    title = re.sub(r"[\u00b7\u2026]{2,}", " ", title)
+    return _clean_text(title).strip(" .")
+
+
+def _clean_extracted_title(s: str) -> str:
+    """Keep readable heading text when PDF fonts emit replacement glyph runs."""
+    source = s.split("\ufffd", 1)[0] if "\ufffd" in s else s
+    return _clean_contents_title(source)
 
 
 def _infer_level_and_role(title: str, default_level: int = 1) -> tuple[int, str]:
@@ -91,7 +105,7 @@ def _extract_from_bookmarks(doc: pymupdf.Document) -> list[dict[str, Any]]:
 
     nodes: list[dict[str, Any]] = []
     for raw_level, title, page in toc:
-        clean = _clean_text(str(title))
+        clean = _clean_extracted_title(str(title))
         if not clean:
             continue
         lvl = max(0, min(4, int(raw_level) - 1))
@@ -141,7 +155,7 @@ def _extract_from_contents_pages(doc: pymupdf.Document, max_scan: int = 15) -> t
             if m_standalone:
                 printed = int(m_standalone.group(1))
                 if buf and 1 <= printed <= len(doc):
-                    title = " ".join(buf)
+                    title = _clean_contents_title(" ".join(buf))
                     if len(title) >= 3:
                         candidates.append((title, printed))
                 buf.clear()
@@ -149,9 +163,9 @@ def _extract_from_contents_pages(doc: pymupdf.Document, max_scan: int = 15) -> t
             m_inline = TOC_INLINE_RE.match(ln)
             if m_inline:
                 printed = int(m_inline.group(2))
-                title = _clean_text(m_inline.group(1))
+                title = _clean_contents_title(m_inline.group(1))
                 if printed <= len(doc):
-                    full_title = " ".join(buf + [title]) if buf else title
+                    full_title = _clean_contents_title(" ".join(buf + [title])) if buf else title
                     if len(full_title) >= 3:
                         candidates.append((full_title, printed))
                     buf.clear()
@@ -206,11 +220,12 @@ def _extract_from_headings(doc: pymupdf.Document) -> list[dict[str, Any]]:
             m = HEADING_RE.match(ln)
             if not m:
                 continue
-            if ln.lower() in seen_titles:
+            clean = _clean_extracted_title(ln)
+            if not clean or clean.lower() in seen_titles:
                 continue
-            seen_titles.add(ln.lower())
-            lvl, role = _infer_level_and_role(ln)
-            nodes.append({"title": ln, "level": lvl, "role": role, "pdf": pdf_page, "printed": None})
+            seen_titles.add(clean.lower())
+            lvl, role = _infer_level_and_role(clean)
+            nodes.append({"title": clean, "level": lvl, "role": role, "pdf": pdf_page, "printed": None})
     return nodes
 
 

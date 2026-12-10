@@ -15,14 +15,23 @@
     {
       "id": "n0001",
       "parent": null,
-      "title": "BLOCK - 01. Philosophy of the Constitution �.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��1 Unit 1 Legacy of National Movement and Making of the Constitution",
+      "title": "BLOCK - 01. Philosophy of the Constitution",
       "level": 0,
       "role": "block",
+      "pdf": 7,
+      "printed": 1
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "Unit 1 Legacy of National Movement and Making of the Constitution",
+      "level": 1,
+      "role": "unit",
       "pdf": 8,
       "printed": 2
     },
     {
-      "id": "n0002",
+      "id": "n0003",
       "parent": "n0001",
       "title": "Unit 2 Salient Features of the Indian Constitution",
       "level": 1,
@@ -31,7 +40,7 @@
       "printed": 25
     },
     {
-      "id": "n0003",
+      "id": "n0004",
       "parent": "n0001",
       "title": "Unit 3 The Preamble to the Indian Constitution- Philosophical basis",
       "level": 1,
@@ -40,7 +49,7 @@
       "printed": 36
     },
     {
-      "id": "n0004",
+      "id": "n0005",
       "parent": "n0001",
       "title": "Unit 4 Indian Multiculturalism and the Idea of ‘Unity in Diversity’",
       "level": 1,
@@ -49,17 +58,26 @@
       "printed": 44
     },
     {
-      "id": "n0005",
+      "id": "n0006",
       "parent": null,
-      "title": "BLOCK - 02. Rights of Individuals and Directives to the State �.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��58 Unit 1 Fundamental Rights and its Role in Strengthening the Indian Democracy",
+      "title": "BLOCK - 02. Rights of Individuals and Directives to the State",
       "level": 0,
       "role": "block",
+      "pdf": 64,
+      "printed": 58
+    },
+    {
+      "id": "n0007",
+      "parent": "n0006",
+      "title": "Unit 1 Fundamental Rights and its Role in Strengthening the Indian Democracy",
+      "level": 1,
+      "role": "unit",
       "pdf": 65,
       "printed": 59
     },
     {
-      "id": "n0006",
-      "parent": "n0005",
+      "id": "n0008",
+      "parent": "n0006",
       "title": "Unit 2 Fundamental Duties",
       "level": 1,
       "role": "unit",
@@ -67,8 +85,8 @@
       "printed": 78
     },
     {
-      "id": "n0007",
-      "parent": "n0005",
+      "id": "n0009",
+      "parent": "n0006",
       "title": "Unit 3 Directive Principles of State Policy (DPSP)",
       "level": 1,
       "role": "unit",
@@ -76,8 +94,8 @@
       "printed": 86
     },
     {
-      "id": "n0008",
-      "parent": "n0005",
+      "id": "n0010",
+      "parent": "n0006",
       "title": "Unit 4 Human Rights and National Human Right Commission",
       "level": 1,
       "role": "unit",
@@ -85,17 +103,26 @@
       "printed": 96
     },
     {
-      "id": "n0009",
+      "id": "n0011",
       "parent": null,
-      "title": "BLOCK - 03. Political Institutions and the Indian Political System .��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.110 Unit 1 The Parliament of India: Structure and Functions",
+      "title": "BLOCK - 03. Political Institutions and the Indian Political System",
       "level": 0,
       "role": "block",
+      "pdf": 116,
+      "printed": 110
+    },
+    {
+      "id": "n0012",
+      "parent": "n0011",
+      "title": "Unit 1 The Parliament of India: Structure and Functions",
+      "level": 1,
+      "role": "unit",
       "pdf": 117,
       "printed": 111
     },
     {
-      "id": "n0010",
-      "parent": "n0009",
+      "id": "n0013",
+      "parent": "n0011",
       "title": "Unit 2 The Executive in Indian Parliamentary System",
       "level": 1,
       "role": "unit",
@@ -103,8 +130,8 @@
       "printed": 122
     },
     {
-      "id": "n0011",
-      "parent": "n0009",
+      "id": "n0014",
+      "parent": "n0011",
       "title": "Unit 3 The Judiciary of India",
       "level": 1,
       "role": "unit",
@@ -112,8 +139,8 @@
       "printed": 131
     },
     {
-      "id": "n0012",
-      "parent": "n0009",
+      "id": "n0015",
+      "parent": "n0011",
       "title": "Unit 4 Judicial Review and Judicial Activism",
       "level": 1,
       "role": "unit",
@@ -121,17 +148,26 @@
       "printed": 140
     },
     {
-      "id": "n0013",
+      "id": "n0016",
       "parent": null,
-      "title": "BLOCK - 04. Political Process and the Indian Political System �.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.147 Unit 1 .The Party System in India: Features and Recent Trends",
+      "title": "BLOCK - 04. Political Process and the Indian Political System",
       "level": 0,
       "role": "block",
+      "pdf": 153,
+      "printed": 147
+    },
+    {
+      "id": "n0017",
+      "parent": "n0016",
+      "title": "Unit 1 .The Party System in India: Features and Recent Trends",
+      "level": 1,
+      "role": "unit",
       "pdf": 154,
       "printed": 148
     },
     {
-      "id": "n0014",
-      "parent": "n0013",
+      "id": "n0018",
+      "parent": "n0016",
       "title": "Unit 2 Role of Interest Groups and Pressure Groups",
       "level": 1,
       "role": "unit",
@@ -139,8 +175,8 @@
       "printed": 156
     },
     {
-      "id": "n0015",
-      "parent": "n0013",
+      "id": "n0019",
+      "parent": "n0016",
       "title": "Unit 3 New Social Movements and Non-Political Mobilisations",
       "level": 1,
       "role": "unit",
@@ -148,8 +184,8 @@
       "printed": 163
     },
     {
-      "id": "n0016",
-      "parent": "n0013",
+      "id": "n0020",
+      "parent": "n0016",
       "title": "Unit 4 Coalition Politics and the Representation of Regional Aspirations",
       "level": 1,
       "role": "unit",
@@ -157,17 +193,26 @@
       "printed": 172
     },
     {
-      "id": "n0017",
+      "id": "n0021",
       "parent": null,
-      "title": "BLOCK - 05. Understanding the Dimensions of Indian Federal System �.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.180 Unit 1 Indian Federalism: Features and Meaning",
+      "title": "BLOCK - 05. Understanding the Dimensions of Indian Federal System",
       "level": 0,
       "role": "block",
+      "pdf": 186,
+      "printed": 180
+    },
+    {
+      "id": "n0022",
+      "parent": "n0021",
+      "title": "Unit 1 Indian Federalism: Features and Meaning",
+      "level": 1,
+      "role": "unit",
       "pdf": 187,
       "printed": 181
     },
     {
-      "id": "n0018",
-      "parent": "n0017",
+      "id": "n0023",
+      "parent": "n0021",
       "title": "Unit 2 Division of Powers and Co-operative Federalism",
       "level": 1,
       "role": "unit",
@@ -175,8 +220,8 @@
       "printed": 188
     },
     {
-      "id": "n0019",
-      "parent": "n0017",
+      "id": "n0024",
+      "parent": "n0021",
       "title": "Unit 3 Centre-State Relations: Legislative, Administrative and Financial",
       "level": 1,
       "role": "unit",
@@ -184,8 +229,8 @@
       "printed": 197
     },
     {
-      "id": "n0020",
-      "parent": "n0017",
+      "id": "n0025",
+      "parent": "n0021",
       "title": "Unit 4 Challenges to Indian Federalism",
       "level": 1,
       "role": "unit",
@@ -193,17 +238,26 @@
       "printed": 207
     },
     {
-      "id": "n0021",
+      "id": "n0026",
       "parent": null,
-      "title": "BLOCK - 06. India and the Issues of Global Relevance .��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.213 Unit 1 Major Determinants of India’s Foreign Policy",
+      "title": "BLOCK - 06. India and the Issues of Global Relevance",
       "level": 0,
       "role": "block",
+      "pdf": 219,
+      "printed": 213
+    },
+    {
+      "id": "n0027",
+      "parent": "n0026",
+      "title": "Unit 1 Major Determinants of India’s Foreign Policy",
+      "level": 1,
+      "role": "unit",
       "pdf": 220,
       "printed": 214
     },
     {
-      "id": "n0022",
-      "parent": "n0021",
+      "id": "n0028",
+      "parent": "n0026",
       "title": "Unit 2 Changing Trends in India’s Foreign Policy",
       "level": 1,
       "role": "unit",
@@ -211,8 +265,8 @@
       "printed": 222
     },
     {
-      "id": "n0023",
-      "parent": "n0021",
+      "id": "n0029",
+      "parent": "n0026",
       "title": "Unit 3 India’s Initiatives in Maintaining International Peace",
       "level": 1,
       "role": "unit",
@@ -220,8 +274,8 @@
       "printed": 228
     },
     {
-      "id": "n0024",
-      "parent": "n0021",
+      "id": "n0030",
+      "parent": "n0026",
       "title": "Unit 4 India’s Commitment to Global Environment",
       "level": 1,
       "role": "unit",

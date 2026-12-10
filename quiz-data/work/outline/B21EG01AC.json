@@ -15,14 +15,23 @@
     {
       "id": "n0001",
       "parent": null,
-      "title": "BLOCK - 01. Communication and Language .��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.�1 Unit- 1. Introduction to Communication",
+      "title": "BLOCK - 01. Communication and Language",
       "level": 0,
       "role": "block",
+      "pdf": 7,
+      "printed": 1
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "Unit- 1. Introduction to Communication",
+      "level": 1,
+      "role": "unit",
       "pdf": 8,
       "printed": 2
     },
     {
-      "id": "n0002",
+      "id": "n0003",
       "parent": "n0001",
       "title": "Unit- 2. Barriers of Communication",
       "level": 1,
@@ -31,7 +40,7 @@
       "printed": 12
     },
     {
-      "id": "n0003",
+      "id": "n0004",
       "parent": "n0001",
       "title": "Unit- 3. Four Skills of Communication",
       "level": 1,
@@ -40,7 +49,7 @@
       "printed": 20
     },
     {
-      "id": "n0004",
+      "id": "n0005",
       "parent": "n0001",
       "title": "Unit- 4. Significance of English as a Global Language",
       "level": 1,
@@ -49,17 +58,26 @@
       "printed": 38
     },
     {
-      "id": "n0005",
+      "id": "n0006",
       "parent": null,
-      "title": "BLOCK - 02. Receptive or Passive Skills .��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.�46 Unit- 1. Learning to Listen",
+      "title": "BLOCK - 02. Receptive or Passive Skills",
       "level": 0,
       "role": "block",
+      "pdf": 52,
+      "printed": 46
+    },
+    {
+      "id": "n0007",
+      "parent": "n0006",
+      "title": "Unit- 1. Learning to Listen",
+      "level": 1,
+      "role": "unit",
       "pdf": 53,
       "printed": 47
     },
     {
-      "id": "n0006",
-      "parent": "n0005",
+      "id": "n0008",
+      "parent": "n0006",
       "title": "Unit- 2. Listening Skills and the Media",
       "level": 1,
       "role": "unit",
@@ -67,8 +85,8 @@
       "printed": 59
     },
     {
-      "id": "n0007",
-      "parent": "n0005",
+      "id": "n0009",
+      "parent": "n0006",
       "title": "Unit- 3. Ready to Read",
       "level": 1,
       "role": "unit",
@@ -76,8 +94,8 @@
       "printed": 66
     },
     {
-      "id": "n0008",
-      "parent": "n0005",
+      "id": "n0010",
+      "parent": "n0006",
       "title": "Unit- 4. Print Reading and Online Reading",
       "level": 1,
       "role": "unit",
@@ -85,17 +103,26 @@
       "printed": 78
     },
     {
-      "id": "n0009",
+      "id": "n0011",
       "parent": null,
-      "title": "BLOCK - 03. Productive or Active Skills .��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.�87 Unit- 1. Speaking",
+      "title": "BLOCK - 03. Productive or Active Skills",
       "level": 0,
       "role": "block",
+      "pdf": 93,
+      "printed": 87
+    },
+    {
+      "id": "n0012",
+      "parent": "n0011",
+      "title": "Unit- 1. Speaking",
+      "level": 1,
+      "role": "unit",
       "pdf": 94,
       "printed": 88
     },
     {
-      "id": "n0010",
-      "parent": "n0009",
+      "id": "n0013",
+      "parent": "n0011",
       "title": "Unit- 2. Audio Chats to Enhance Speaking",
       "level": 1,
       "role": "unit",
@@ -103,8 +130,8 @@
       "printed": 103
     },
     {
-      "id": "n0011",
-      "parent": "n0009",
+      "id": "n0014",
+      "parent": "n0011",
       "title": "Unit- 3. The Written Word",
       "level": 1,
       "role": "unit",
@@ -112,8 +139,8 @@
       "printed": 114
     },
     {
-      "id": "n0012",
-      "parent": "n0009",
+      "id": "n0015",
+      "parent": "n0011",
       "title": "Unit- 4. Conventions of Social Media Writing",
       "level": 1,
       "role": "unit",
@@ -121,17 +148,26 @@
       "printed": 127
     },
     {
-      "id": "n0013",
+      "id": "n0016",
       "parent": null,
-      "title": "BLOCK - 04. Communication and Technology .��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��137 Unit- 1. Evolution of Printing and Language Technologies",
+      "title": "BLOCK - 04. Communication and Technology",
       "level": 0,
       "role": "block",
+      "pdf": 143,
+      "printed": 137
+    },
+    {
+      "id": "n0017",
+      "parent": "n0016",
+      "title": "Unit- 1. Evolution of Printing and Language Technologies",
+      "level": 1,
+      "role": "unit",
       "pdf": 144,
       "printed": 138
     },
     {
-      "id": "n0014",
-      "parent": "n0013",
+      "id": "n0018",
+      "parent": "n0016",
       "title": "Unit- 2. The Intersection of Language and Technology",
       "level": 1,
       "role": "unit",
@@ -139,8 +175,8 @@
       "printed": 155
     },
     {
-      "id": "n0015",
-      "parent": "n0013",
+      "id": "n0019",
+      "parent": "n0016",
       "title": "Unit- 3. Authenticity, Linguistic Errors, Laws and Misuse in Social Media",
       "level": 1,
       "role": "unit",
@@ -148,8 +184,8 @@
       "printed": 170
     },
     {
-      "id": "n0016",
-      "parent": "n0013",
+      "id": "n0020",
+      "parent": "n0016",
       "title": "Unit- 4. Best Practices in Social Media",
       "level": 1,
       "role": "unit",
@@ -157,7 +193,7 @@
       "printed": 183
     },
     {
-      "id": "n0017",
+      "id": "n0021",
       "parent": null,
       "title": "Model Question Paper Set - 1",
       "level": 0,
@@ -166,7 +202,7 @@
       "printed": 191
     },
     {
-      "id": "n0018",
+      "id": "n0022",
       "parent": null,
       "title": "Model Question Paper Set - 2",
       "level": 0,

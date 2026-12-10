@@ -472,6 +472,7 @@ export function launchReader(params: ReaderLaunchParams): ActiveReaderHandle {
     const bookmarks = store.getDocBookmarks(doc.spec);
     const highlights = store.getDocHighlights(doc.spec);
     let outline: PdfOutlineItem[] = activeTab === 'toc' && controller ? await controller.getOutline() : [];
+    if (outline.some((item) => /[\ufffd\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(item.title))) outline = [];
     if (activeTab === 'toc' && !outline.length && doc.kind === 'book' && doc.code) {
       outline = await loadCourseOutline(doc.code);
     }

@@ -4,109 +4,379 @@
   "nodes": [
     {
       "id": "n0001",
-      "level": 1,
+      "level": 0,
       "parent": null,
-      "pdf": 6,
-      "printed": null,
-      "role": "unit",
-      "title": "Unit 6 Resolution and Independence: William Wordsworth ���������������������������������������������������48"
+      "pdf": 9,
+      "printed": 1,
+      "role": "block",
+      "title": "BLOCK - 01 Understanding Poetry"
     },
     {
       "id": "n0002",
       "level": 1,
-      "parent": null,
-      "pdf": 6,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 10,
+      "printed": 2,
       "role": "unit",
-      "title": "Unit 5 Questions from a Worker Who Reads: Bertolt Brecht ������������������������������������������������116"
+      "title": "Unit 1 Understanding Poetry: How to Read a Poem?"
     },
     {
       "id": "n0003",
       "level": 1,
-      "parent": null,
-      "pdf": 6,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 17,
+      "printed": 9,
       "role": "unit",
-      "title": "Unit 6 Tonight I can Write the Saddest Lines: Pablo Neruda ������������������������������������������������120"
+      "title": "Unit 2 Types of Poetry, Poetic Diction, Devices and Metre"
     },
     {
       "id": "n0004",
       "level": 1,
-      "parent": null,
-      "pdf": 10,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 36,
+      "printed": 28,
       "role": "unit",
-      "title": "Unit 1"
+      "title": "Unit 3 Sonnet 116: William Shakespeare"
     },
     {
       "id": "n0005",
       "level": 1,
-      "parent": null,
-      "pdf": 17,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 41,
+      "printed": 33,
       "role": "unit",
-      "title": "Unit 2"
+      "title": "Unit 4 Lycidas: John Milton"
     },
     {
       "id": "n0006",
       "level": 1,
-      "parent": null,
-      "pdf": 36,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 50,
+      "printed": 42,
       "role": "unit",
-      "title": "Unit 3"
+      "title": "Unit 5 A Valediction: Forbidding Mourning: John Donne"
     },
     {
       "id": "n0007",
       "level": 1,
-      "parent": null,
-      "pdf": 41,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 56,
+      "printed": 48,
       "role": "unit",
-      "title": "Unit 4"
+      "title": "Unit 6 Resolution and Independence: William Wordsworth"
     },
     {
       "id": "n0008",
       "level": 1,
-      "parent": null,
-      "pdf": 50,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 62,
+      "printed": 54,
       "role": "unit",
-      "title": "Unit 5"
+      "title": "Unit 7 Ode to the West Wind: P. B. Shelley"
     },
     {
       "id": "n0009",
-      "level": 1,
+      "level": 0,
       "parent": null,
-      "pdf": 56,
-      "printed": null,
-      "role": "unit",
-      "title": "Unit 6"
+      "pdf": 69,
+      "printed": 61,
+      "role": "block",
+      "title": "BLOCK - 02 British Poetry II"
     },
     {
       "id": "n0010",
       "level": 1,
-      "parent": null,
-      "pdf": 62,
-      "printed": null,
+      "parent": "n0009",
+      "pdf": 70,
+      "printed": 62,
       "role": "unit",
-      "title": "Unit 7"
+      "title": "Unit 1 My Last Duchess: Robert Browning"
     },
     {
       "id": "n0011",
       "level": 1,
-      "parent": null,
-      "pdf": 183,
-      "printed": null,
+      "parent": "n0009",
+      "pdf": 77,
+      "printed": 69,
       "role": "unit",
-      "title": "Unit- 2"
+      "title": "Unit 2 Journey of the Magi: T.S. Eliot"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0009",
+      "pdf": 84,
+      "printed": 76,
+      "role": "unit",
+      "title": "Unit 3 A Prayer for My Daughter: W.B. Yeats"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0009",
+      "pdf": 91,
+      "printed": 83,
+      "role": "unit",
+      "title": "Unit 4: The Thought-Fox: Ted Hughes"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0009",
+      "pdf": 96,
+      "printed": 88,
+      "role": "unit",
+      "title": "Unit 5 Text: Carol Ann Duffy"
+    },
+    {
+      "id": "n0015",
+      "level": 0,
+      "parent": null,
+      "pdf": 100,
+      "printed": 92,
+      "role": "block",
+      "title": "BLOCK - 03 Representative Poetry from Different Countries"
+    },
+    {
+      "id": "n0016",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 101,
+      "printed": 93,
+      "role": "unit",
+      "title": "Unit 1 Mending Wall: Robert Frost"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 107,
+      "printed": 99,
+      "role": "unit",
+      "title": "Unit 2 Telephone Conversation: Wole Soyinka"
+    },
+    {
+      "id": "n0018",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 113,
+      "printed": 105,
+      "role": "unit",
+      "title": "Unit 3 My Grand Mother’s House: Kamala Das"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 119,
+      "printed": 111,
+      "role": "unit",
+      "title": "Unit 4 The Death of the Bird: A. D. Hope"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 124,
+      "printed": 116,
+      "role": "unit",
+      "title": "Unit 5 Questions from a Worker Who Reads: Bertolt Brecht"
+    },
+    {
+      "id": "n0021",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 128,
+      "printed": 120,
+      "role": "unit",
+      "title": "Unit 6 Tonight I can Write the Saddest Lines: Pablo Neruda"
+    },
+    {
+      "id": "n0022",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 134,
+      "printed": 126,
+      "role": "unit",
+      "title": "Unit 7 Possibilities: Wisława Szymborska"
+    },
+    {
+      "id": "n0023",
+      "level": 0,
+      "parent": null,
+      "pdf": 139,
+      "printed": 131,
+      "role": "block",
+      "title": "BLOCK - 04 Reading Drama"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0023",
+      "pdf": 140,
+      "printed": 132,
+      "role": "unit",
+      "title": "Unit 1 Drama: Origins and Early Forms"
+    },
+    {
+      "id": "n0025",
+      "level": 1,
+      "parent": "n0023",
+      "pdf": 148,
+      "printed": 140,
+      "role": "unit",
+      "title": "Unit 2 Major Dramatic Genres"
+    },
+    {
+      "id": "n0026",
+      "level": 1,
+      "parent": "n0023",
+      "pdf": 154,
+      "printed": 146,
+      "role": "unit",
+      "title": "Unit 3 Types of Comedy"
+    },
+    {
+      "id": "n0027",
+      "level": 1,
+      "parent": "n0023",
+      "pdf": 160,
+      "printed": 152,
+      "role": "unit",
+      "title": "Unit 4 Types of Tragedy"
+    },
+    {
+      "id": "n0028",
+      "level": 1,
+      "parent": "n0023",
+      "pdf": 164,
+      "printed": 156,
+      "role": "unit",
+      "title": "Unit 5 One Act Plays"
+    },
+    {
+      "id": "n0029",
+      "level": 1,
+      "parent": "n0023",
+      "pdf": 168,
+      "printed": 160,
+      "role": "unit",
+      "title": "Unit 6 Dramatic Devices"
+    },
+    {
+      "id": "n0030",
+      "level": 0,
+      "parent": null,
+      "pdf": 173,
+      "printed": 165,
+      "role": "block",
+      "title": "BLOCK - 05 Shakespearean Drama"
+    },
+    {
+      "id": "n0031",
+      "level": 1,
+      "parent": "n0030",
+      "pdf": 174,
+      "printed": 166,
+      "role": "unit",
+      "title": "Unit 1 William Shakespeare: Life and Works"
+    },
+    {
+      "id": "n0032",
+      "level": 1,
+      "parent": "n0030",
+      "pdf": 183,
+      "printed": 175,
+      "role": "unit",
+      "title": "Unit 2 Julius Caesar: William Shakespeare"
+    },
+    {
+      "id": "n0033",
+      "level": 1,
+      "parent": "n0030",
+      "pdf": 193,
+      "printed": 185,
+      "role": "unit",
+      "title": "Unit 3 Julius Caesar –Theme and Characterisation"
+    },
+    {
+      "id": "n0034",
+      "level": 1,
+      "parent": "n0030",
+      "pdf": 201,
+      "printed": 193,
+      "role": "unit",
+      "title": "Unit 4 Julius Caesar – Structure and Style"
+    },
+    {
+      "id": "n0035",
+      "level": 1,
+      "parent": "n0030",
+      "pdf": 206,
+      "printed": 198,
+      "role": "unit",
+      "title": "Unit 5 Julius Caesar – Critical Perspectives"
+    },
+    {
+      "id": "n0036",
+      "level": 0,
+      "parent": null,
+      "pdf": 213,
+      "printed": 205,
+      "role": "block",
+      "title": "BLOCK - 06 Modern Drama"
+    },
+    {
+      "id": "n0037",
+      "level": 1,
+      "parent": "n0036",
+      "pdf": 214,
+      "printed": 206,
+      "role": "unit",
+      "title": "Unit 1 Introduction to Modern Drama"
+    },
+    {
+      "id": "n0038",
+      "level": 1,
+      "parent": "n0036",
+      "pdf": 224,
+      "printed": 216,
+      "role": "unit",
+      "title": "Unit 2 A Doll’s House: Henrik Ibsen"
+    },
+    {
+      "id": "n0039",
+      "level": 1,
+      "parent": "n0036",
+      "pdf": 231,
+      "printed": 223,
+      "role": "unit",
+      "title": "Unit 3 A Doll’s House – Themes and Characterisation"
+    },
+    {
+      "id": "n0040",
+      "level": 1,
+      "parent": "n0036",
+      "pdf": 238,
+      "printed": 230,
+      "role": "unit",
+      "title": "Unit 4 A Doll’s House – Structure and Style"
+    },
+    {
+      "id": "n0041",
+      "level": 1,
+      "parent": "n0036",
+      "pdf": 244,
+      "printed": 236,
+      "role": "unit",
+      "title": "Unit 5 A Doll’s House – Critical Perspectives on the Play"
     }
   ],
   "schema": "outline/1",
   "source": {
     "font_legacy": false,
-    "method": "headings",
-    "page_offset": 0,
+    "method": "contents",
+    "page_offset": 8,
     "pages": 250,
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/MKi5hmt83XAJJ4st27sP53z8Xp2N88zX6wp9hezC.pdf",
     "sha256": "3461a244607af4e61c121e48f4f38440d124bb59695a52927a824ce6c4776f38"

@@ -6,13 +6,31 @@
       "id": "n0001",
       "level": 0,
       "parent": null,
-      "pdf": 17,
-      "printed": 10,
+      "pdf": 8,
+      "printed": 1,
       "role": "block",
-      "title": "BLOCK - 01 Environment and Natural Resources �.��.��.��.��.��.��.��.��.��.01 Unit 1 Environmental Segments ....................................................................................02 Unit 2 Natural Resources"
+      "title": "BLOCK - 01 Environment and Natural Resources"
     },
     {
       "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 9,
+      "printed": 2,
+      "role": "unit",
+      "title": "Unit 1 Environmental Segments"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 17,
+      "printed": 10,
+      "role": "unit",
+      "title": "Unit 2 Natural Resources"
+    },
+    {
+      "id": "n0004",
       "level": 1,
       "parent": "n0001",
       "pdf": 22,
@@ -21,7 +39,7 @@
       "title": "Unit 3 Forest Resources"
     },
     {
-      "id": "n0003",
+      "id": "n0005",
       "level": 1,
       "parent": "n0001",
       "pdf": 39,
@@ -30,7 +48,7 @@
       "title": "Unit 4 Water Resources"
     },
     {
-      "id": "n0004",
+      "id": "n0006",
       "level": 1,
       "parent": "n0001",
       "pdf": 54,
@@ -39,7 +57,7 @@
       "title": "Unit 5 Land and Mineral Resources"
     },
     {
-      "id": "n0005",
+      "id": "n0007",
       "level": 1,
       "parent": "n0001",
       "pdf": 61,
@@ -48,162 +66,189 @@
       "title": "Unit 6 Energy Resources"
     },
     {
-      "id": "n0006",
+      "id": "n0008",
       "level": 0,
       "parent": null,
-      "pdf": 72,
-      "printed": 65,
+      "pdf": 71,
+      "printed": 64,
       "role": "block",
-      "title": "BLOCK - 02 Ecosystems, Biodiversity and Conservation �.��.��.��.��.�64 Unit 1 Concept, Structure and Function of an Ecosystem"
+      "title": "BLOCK - 02 Ecosystems, Biodiversity and Conservation"
     },
     {
-      "id": "n0007",
+      "id": "n0009",
       "level": 1,
-      "parent": "n0006",
+      "parent": "n0008",
+      "pdf": 72,
+      "printed": 65,
+      "role": "unit",
+      "title": "Unit 1 Concept, Structure and Function of an Ecosystem"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0008",
       "pdf": 80,
       "printed": 73,
       "role": "unit",
       "title": "Unit 2 Basic Awareness on Various Ecosystems"
     },
     {
-      "id": "n0008",
+      "id": "n0011",
       "level": 1,
-      "parent": "n0006",
+      "parent": "n0008",
       "pdf": 86,
       "printed": 79,
       "role": "unit",
       "title": "Unit 3 Definition and Levels of Biodiversity"
     },
     {
-      "id": "n0009",
+      "id": "n0012",
       "level": 1,
-      "parent": "n0006",
+      "parent": "n0008",
       "pdf": 94,
       "printed": 87,
       "role": "unit",
       "title": "Unit 4 India as a Mega Diversity Nation"
     },
     {
-      "id": "n0010",
+      "id": "n0013",
       "level": 1,
-      "parent": "n0006",
+      "parent": "n0008",
       "pdf": 100,
       "printed": 93,
       "role": "unit",
       "title": "Unit 5 Threats to Biodiversity"
     },
     {
-      "id": "n0011",
+      "id": "n0014",
       "level": 1,
-      "parent": "n0006",
+      "parent": "n0008",
       "pdf": 108,
       "printed": 101,
       "role": "unit",
       "title": "Unit 6 Biodiversity Conservation at Global, National and Local Levels"
     },
     {
-      "id": "n0012",
+      "id": "n0015",
       "level": 0,
       "parent": null,
-      "pdf": 122,
-      "printed": 115,
+      "pdf": 121,
+      "printed": 114,
       "role": "block",
-      "title": "BLOCK - 03 Social Issues and Sustainable Development �.��.��.��.��114 Unit 1 Environment and Human Health"
+      "title": "BLOCK - 03 Social Issues and Sustainable Development"
     },
     {
-      "id": "n0013",
+      "id": "n0016",
       "level": 1,
-      "parent": "n0012",
+      "parent": "n0015",
+      "pdf": 122,
+      "printed": 115,
+      "role": "unit",
+      "title": "Unit 1 Environment and Human Health"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0015",
       "pdf": 131,
       "printed": 124,
       "role": "unit",
       "title": "Unit 2 Epidemiological Issues in Health"
     },
     {
-      "id": "n0014",
+      "id": "n0018",
       "level": 1,
-      "parent": "n0012",
+      "parent": "n0015",
       "pdf": 140,
       "printed": 133,
       "role": "unit",
       "title": "Unit 3 Need for Public Awareness on Aspects Related to Environment"
     },
     {
-      "id": "n0015",
+      "id": "n0019",
       "level": 1,
-      "parent": "n0012",
+      "parent": "n0015",
       "pdf": 146,
       "printed": 139,
       "role": "unit",
       "title": "Unit 4 Current Environment Conservation Activities"
     },
     {
-      "id": "n0016",
+      "id": "n0020",
       "level": 1,
-      "parent": "n0012",
+      "parent": "n0015",
       "pdf": 153,
       "printed": 146,
       "role": "unit",
       "title": "Unit 5 Population Growth, Population Explosion and Associated Issues"
     },
     {
-      "id": "n0017",
+      "id": "n0021",
       "level": 1,
-      "parent": "n0012",
+      "parent": "n0015",
       "pdf": 160,
       "printed": 153,
       "role": "unit",
       "title": "Unit 6 Sustainable Development"
     },
     {
-      "id": "n0018",
+      "id": "n0022",
       "level": 0,
       "parent": null,
-      "pdf": 172,
-      "printed": 165,
+      "pdf": 171,
+      "printed": 164,
       "role": "block",
-      "title": "BLOCK - 04 Environmental Ethics and Contemporary Environ­ mental Issues �.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.��.�164 Unit 1 Concept of Environmental Ethics"
+      "title": "BLOCK - 04 Environmental Ethics and Contemporary Environ mental Issues"
     },
     {
-      "id": "n0019",
+      "id": "n0023",
       "level": 1,
-      "parent": "n0018",
+      "parent": "n0022",
+      "pdf": 172,
+      "printed": 165,
+      "role": "unit",
+      "title": "Unit 1 Concept of Environmental Ethics"
+    },
+    {
+      "id": "n0024",
+      "level": 1,
+      "parent": "n0022",
       "pdf": 181,
       "printed": 174,
       "role": "unit",
       "title": "Unit 2 Overview of Solid Waste Segregation and Management"
     },
     {
-      "id": "n0020",
+      "id": "n0025",
       "level": 1,
-      "parent": "n0018",
+      "parent": "n0022",
       "pdf": 190,
       "printed": 183,
       "role": "unit",
       "title": "Unit 3 Concept of Global Warming and Climate"
     },
     {
-      "id": "n0021",
+      "id": "n0026",
       "level": 1,
-      "parent": "n0018",
+      "parent": "n0022",
       "pdf": 205,
       "printed": 198,
       "role": "unit",
       "title": "Unit 4 Concept and Definition of Carbon Usage"
     },
     {
-      "id": "n0022",
+      "id": "n0027",
       "level": 1,
-      "parent": "n0018",
+      "parent": "n0022",
       "pdf": 226,
       "printed": 219,
       "role": "unit",
       "title": "Unit 5 A Brief Overview of Prominent Natural Disasters in India"
     },
     {
-      "id": "n0023",
+      "id": "n0028",
       "level": 1,
-      "parent": "n0018",
+      "parent": "n0022",
       "pdf": 237,
       "printed": 230,
       "role": "unit",

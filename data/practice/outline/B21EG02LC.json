@@ -4,64 +4,190 @@
   "nodes": [
     {
       "id": "n0001",
-      "level": 1,
+      "level": 0,
       "parent": null,
-      "pdf": 6,
-      "printed": null,
-      "role": "unit",
-      "title": "Unit 2 .“Almost Everything is Black and White” (Speech at Parliament Square,"
+      "pdf": 7,
+      "printed": 1,
+      "role": "block",
+      "title": "BLOCK - 01 Climate Change"
     },
     {
       "id": "n0002",
       "level": 1,
-      "parent": null,
-      "pdf": 6,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 8,
+      "printed": 2,
       "role": "unit",
-      "title": "Unit 1 The United Fruit Company - Pablo Neruda �����������������������������������������������������������84"
+      "title": "Unit 1 .The Moment - Margaret Atwood"
     },
     {
       "id": "n0003",
       "level": 1,
-      "parent": null,
-      "pdf": 6,
-      "printed": null,
+      "parent": "n0001",
+      "pdf": 13,
+      "printed": 7,
       "role": "unit",
-      "title": "Unit 2 .Globalisation and the Human Imagination - Shashi Tharoor ��������������������������������90"
+      "title": "Unit 2 .“Almost Everything is Black and White” (Speech at Parliament Square, London, 31 October, 2018) - Greta Thunberg"
     },
     {
       "id": "n0004",
-      "level": 1,
+      "level": 0,
       "parent": null,
-      "pdf": 8,
-      "printed": null,
-      "role": "unit",
-      "title": "Unit 1"
+      "pdf": 18,
+      "printed": 12,
+      "role": "block",
+      "title": "BLOCK - 02 Technology and Human Life"
     },
     {
       "id": "n0005",
       "level": 1,
-      "parent": null,
-      "pdf": 13,
-      "printed": null,
+      "parent": "n0004",
+      "pdf": 19,
+      "printed": 13,
       "role": "unit",
-      "title": "Unit 2"
+      "title": "Unit 1 .Artificial Intelligence - Gareth Southwell"
     },
     {
       "id": "n0006",
       "level": 1,
-      "parent": null,
-      "pdf": 46,
-      "printed": null,
+      "parent": "n0004",
+      "pdf": 25,
+      "printed": 19,
       "role": "unit",
-      "title": "Unit 3"
+      "title": "Unit 2 .Moxon’s Master - Ambrose Bierce"
+    },
+    {
+      "id": "n0007",
+      "level": 0,
+      "parent": null,
+      "pdf": 30,
+      "printed": 24,
+      "role": "block",
+      "title": "BLOCK - 03 Gender"
+    },
+    {
+      "id": "n0008",
+      "level": 1,
+      "parent": "n0007",
+      "pdf": 31,
+      "printed": 25,
+      "role": "unit",
+      "title": "Unit 1 Still I Rise - Maya Angelou"
+    },
+    {
+      "id": "n0009",
+      "level": 1,
+      "parent": "n0007",
+      "pdf": 39,
+      "printed": 33,
+      "role": "unit",
+      "title": "Unit 2 The Masculine of Virgin - Sarah Joseph"
+    },
+    {
+      "id": "n0010",
+      "level": 1,
+      "parent": "n0007",
+      "pdf": 46,
+      "printed": 40,
+      "role": "unit",
+      "title": "Unit 3 A Daughter is Born - Malala Yousafzai"
+    },
+    {
+      "id": "n0011",
+      "level": 0,
+      "parent": null,
+      "pdf": 54,
+      "printed": 48,
+      "role": "block",
+      "title": "BLOCK - 04 Human Rights"
+    },
+    {
+      "id": "n0012",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 55,
+      "printed": 49,
+      "role": "unit",
+      "title": "Unit 1 .Injuries - Vijayarajamallika"
+    },
+    {
+      "id": "n0013",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 61,
+      "printed": 55,
+      "role": "unit",
+      "title": "Unit 2 .Blackout - Roger Mais"
+    },
+    {
+      "id": "n0014",
+      "level": 1,
+      "parent": "n0011",
+      "pdf": 69,
+      "printed": 63,
+      "role": "unit",
+      "title": "Unit 3 .A Tryst with Destiny - Jawaharlal Nehru"
+    },
+    {
+      "id": "n0015",
+      "level": 0,
+      "parent": null,
+      "pdf": 76,
+      "printed": 70,
+      "role": "block",
+      "title": "BLOCK - 05 Ethics and Culture"
+    },
+    {
+      "id": "n0016",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 77,
+      "printed": 71,
+      "role": "unit",
+      "title": "Unit 1 .Imagine - John Lennon"
+    },
+    {
+      "id": "n0017",
+      "level": 1,
+      "parent": "n0015",
+      "pdf": 83,
+      "printed": 77,
+      "role": "unit",
+      "title": "Unit 2 .Housewife - Rabindranath Tagore"
+    },
+    {
+      "id": "n0018",
+      "level": 0,
+      "parent": null,
+      "pdf": 89,
+      "printed": 83,
+      "role": "block",
+      "title": "BLOCK - 06 Globalised Society"
+    },
+    {
+      "id": "n0019",
+      "level": 1,
+      "parent": "n0018",
+      "pdf": 90,
+      "printed": 84,
+      "role": "unit",
+      "title": "Unit 1 The United Fruit Company - Pablo Neruda"
+    },
+    {
+      "id": "n0020",
+      "level": 1,
+      "parent": "n0018",
+      "pdf": 96,
+      "printed": 90,
+      "role": "unit",
+      "title": "Unit 2 .Globalisation and the Human Imagination - Shashi Tharoor"
     }
   ],
   "schema": "outline/1",
   "source": {
     "font_legacy": false,
-    "method": "headings",
-    "page_offset": 0,
+    "method": "contents",
+    "page_offset": 6,
     "pages": 103,
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/YJSXbQQ9A8NO97S8u2fvAldOsZGwspuQ2Wsla6D6.pdf",
     "sha256": "f37d45d2a60e4013c6b081655311035b8f955db1fa415961fad67b141bb4530a"
