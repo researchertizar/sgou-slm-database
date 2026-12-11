@@ -1,3 +1,4 @@
+/** Ensures legacy browser state upgrades without losing valid student preferences and progress. */
 import { describe, it, expect, beforeEach } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';

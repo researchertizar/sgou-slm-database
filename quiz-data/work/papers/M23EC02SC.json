@@ -1,0 +1,1029 @@
+{
+  "schema": "papers/1",
+  "course": "M23EC02SC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "89a4b6299c85fcd7fdc97cb2eee343ed7d8dcc41320a80a04c12f9a3c4a0baca",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/m7UdT3zfjLZUlC8kYveMtcCjoMwutdqpXWybYgeK.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/SkgAR52B2mw7RjCMTMM9Ua8MPWQyumBfR3daUPwc.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "UNIT 3 Basics of AI and ML",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 51,
+      "avg_marks": 51.0,
+      "mark_share_pct": 22.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "UNIT 3 Data Visualisation in Python",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 39,
+      "avg_marks": 39.0,
+      "mark_share_pct": 17.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "UNIT 4 Exploratory Data Analysis with Statistics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 35,
+      "avg_marks": 35.0,
+      "mark_share_pct": 15.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "UNIT 2 Data Pre-processing and Exploratory Data Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 31,
+      "avg_marks": 31.0,
+      "mark_share_pct": 13.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "UNIT 2 Decision Making, Loops and Modules",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 30,
+      "avg_marks": 30.0,
+      "mark_share_pct": 13.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "UNIT 1 Python Basics and Data Structures",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 23,
+      "avg_marks": 23.0,
+      "mark_share_pct": 10.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "UNIT 4 Evaluation Metrics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23EC02SC_202603_89a4b629_A01",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "artificial",
+        "intelligence"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Artificial Intelligence."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A02",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "eda"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is EDA?"
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A03",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "classification",
+        "machine",
+        "learning",
+        "system"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.562,
+      "match_state": "suggested",
+      "stem": "What is classification in Machine Learning system?"
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A04",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "evaluation",
+        "matrix"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define Evaluation Matrix."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A05",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "advantages",
+        "python"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "stem": "Mention any two advantages of python."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A06",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "built",
+        "module",
+        "python"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Name a built-in module in Python."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A07",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "data",
+        "visualization",
+        "library",
+        "python"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "stem": "Name a data visualization library in python."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A08",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "primary",
+        "goal",
+        "eda"
+      ],
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "Mention the primary goal of EDA."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A09",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "machine",
+        "learning",
+        "subset",
+        "substantiate"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.326,
+      "match_state": "suggested",
+      "stem": "“Machine Learning is a subset of AI”- Substantiate it."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A10",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "graphs",
+        "used",
+        "eda"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "Name any two graphs used in EDA."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A11",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "classification",
+        "algorithms"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.348,
+      "match_state": "suggested",
+      "stem": "Mention any two classification algorithms."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A12",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "accuracy",
+        "evaluation",
+        "matrices",
+        "computed"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How is accuracy of Evaluation Matrices computed?"
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A13",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "example",
+        "mutable",
+        "datatype"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Give an example of a mutable datatype."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A14",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "package"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define a package."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_A15",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "module",
+        "used",
+        "create",
+        "contingency",
+        "table"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.393,
+      "match_state": "suggested",
+      "stem": "Name the module used to create contingency table. (1X10=10)"
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B16",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "categories"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain any two categories of AI."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B17",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "outlier",
+        "detection"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What is outlier detection?"
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B18",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "means",
+        "clustering"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe K Means clustering."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B19",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "auc"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain AUC."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B20",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "interactive",
+        "mode",
+        "python",
+        "programming"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.757,
+      "match_state": "suggested",
+      "stem": "Describe the interactive mode of python programming."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B21",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "break",
+        "statement",
+        "example"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.55,
+      "match_state": "suggested",
+      "stem": "Explain break statement with an example."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B22",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "matplotlib",
+        "data",
+        "visualization",
+        "its",
+        "economic",
+        "analysis"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.512,
+      "match_state": "suggested",
+      "stem": "Explain the role of Matplotlib in Data Visualization and its role in Economic Data Analysis."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B23",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "descriptive",
+        "statistics",
+        "python"
+      ],
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "Explain Descriptive Statistics with Python."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B24",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "hypothesis",
+        "testing",
+        "inferential",
+        "statistics"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.659,
+      "match_state": "suggested",
+      "stem": "Explain hypothesis testing in Inferential Statistics."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_B25",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "data",
+        "algorithm",
+        "context",
+        "machine",
+        "learning"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.349,
+      "match_state": "suggested",
+      "stem": "Define data and algorithm in context of Machine Learning. (2X5=10)"
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_C26",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "processes",
+        "machine",
+        "learning"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "Explain the basic processes of Machine Learning."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_C27",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "steps",
+        "data",
+        "cleaning"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.747,
+      "match_state": "suggested",
+      "stem": "Describe the main steps in data cleaning."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_C28",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "linear",
+        "regression",
+        "model",
+        "machine",
+        "learning"
+      ],
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.619,
+      "match_state": "suggested",
+      "stem": "Explain Linear Regression model in Machine Learning."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_C29",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "instances",
+        "accuracy",
+        "alone",
+        "cannot",
+        "relied"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain any two instances where accuracy alone cannot be relied on."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_C30",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "keywords",
+        "python",
+        "identifiers"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.668,
+      "match_state": "suggested",
+      "stem": "Describe a) Keywords in Python b) Identifiers in Python"
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_C31",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "decision",
+        "statements",
+        "python"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.826,
+      "match_state": "suggested",
+      "stem": "Explain the decision statements in Python."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_C32",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "bar",
+        "graphs"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe the different types of bar graphs."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_C33",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "descriptive",
+        "inferential",
+        "statistics"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.761,
+      "match_state": "suggested",
+      "stem": "Compare Descriptive and Inferential Statistics. (4X5=20)"
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_D34",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "machine",
+        "learning",
+        "algorithms"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the types of Machine Learning algorithms."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_D35",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "stages",
+        "data",
+        "preprocessing"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.416,
+      "match_state": "suggested",
+      "stem": "Describe the main stages of data preprocessing."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_D36",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "dimensionality",
+        "reduction",
+        "machine",
+        "learning"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Explain the concept of Dimensionality reduction in Machine Learning."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_D37",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "python",
+        "operators"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "Explain Python Operators."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_D38",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "create",
+        "user",
+        "defined",
+        "module",
+        "python"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "stem": "Describe the steps to create a user defined module in Python."
+    },
+    {
+      "id": "M23EC02SC_202603_89a4b629_D39",
+      "paper_id": "M23EC02SC_202603_89a4b629",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "contingency",
+        "tables",
+        "python"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.745,
+      "match_state": "suggested",
+      "stem": "Explain the Contingency tables in Python. (10X3=30)"
+    }
+  ]
+}

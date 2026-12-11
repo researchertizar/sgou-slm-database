@@ -1,0 +1,2183 @@
+{
+  "course": "B21CA06DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "f2fe735ca4304c805ada5574d3071061a47ec583d7509467dab2863678ab06a3",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/LdxUWh7n82c2ZTiYqbx7S96UnSEtSPqija9ylGcb.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "6cbc88b2d38a63ace603bba44ab1fd07f394638f2a381f10950d58bdb2f3a3dd",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/dqafqVWgSMj4yP1y44HaggxcLXufjNFTfKcKdwD3.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A01",
+      "keywords": [
+        "data",
+        "communication"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A02",
+      "keywords": [
+        "digital",
+        "signal"
+      ],
+      "marks": 1,
+      "match_score": 0.851,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A03",
+      "keywords": [
+        "mention",
+        "feature",
+        "network",
+        "topology"
+      ],
+      "marks": 1,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A04",
+      "keywords": [
+        "packet"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A05",
+      "keywords": [
+        "expand",
+        "tcp"
+      ],
+      "marks": 1,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "nodes": [
+        "n0028",
+        "n0014"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A06",
+      "keywords": [
+        "purpose",
+        "parity",
+        "detection"
+      ],
+      "marks": 1,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A07",
+      "keywords": [
+        "function",
+        "dns"
+      ],
+      "marks": 1,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "nodes": [
+        "n0028",
+        "n0015"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A08",
+      "keywords": [
+        "use",
+        "router"
+      ],
+      "marks": 1,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0029"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A09",
+      "keywords": [
+        "bridge"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A10",
+      "keywords": [
+        "concept",
+        "congestion"
+      ],
+      "marks": 1,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0014"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A11",
+      "keywords": [
+        "term",
+        "confidentiality"
+      ],
+      "marks": 1,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0022"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A12",
+      "keywords": [
+        "concept",
+        "encipherment"
+      ],
+      "marks": 1,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "nodes": [
+        "n0025"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A13",
+      "keywords": [
+        "notarization"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A14",
+      "keywords": [
+        "need",
+        "network",
+        "administrator"
+      ],
+      "marks": 1,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0027"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_A15",
+      "keywords": [
+        "purpose",
+        "connector"
+      ],
+      "marks": 1,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0030"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B16",
+      "keywords": [
+        "key",
+        "components",
+        "data",
+        "communication",
+        "system"
+      ],
+      "marks": 2,
+      "match_score": 0.853,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B17",
+      "keywords": [
+        "use",
+        "ping",
+        "command"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B18",
+      "keywords": [
+        "burst",
+        "error"
+      ],
+      "marks": 2,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B19",
+      "keywords": [
+        "briefly",
+        "error",
+        "correction"
+      ],
+      "marks": 2,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B20",
+      "keywords": [
+        "compare",
+        "connectionless",
+        "connection",
+        "oriented",
+        "services"
+      ],
+      "marks": 2,
+      "match_score": 0.701,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B21",
+      "keywords": [
+        "traffic",
+        "padding"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B22",
+      "keywords": [
+        "main",
+        "functionality",
+        "switch",
+        "data",
+        "communication"
+      ],
+      "marks": 2,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B23",
+      "keywords": [
+        "need",
+        "congestion",
+        "control",
+        "mechanisms"
+      ],
+      "marks": 2,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B24",
+      "keywords": [
+        "types",
+        "network",
+        "security",
+        "attacks"
+      ],
+      "marks": 2,
+      "match_score": 0.945,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_B25",
+      "keywords": [
+        "briefly",
+        "network",
+        "configuration"
+      ],
+      "marks": 2,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0007"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C26",
+      "keywords": [
+        "physical",
+        "structure",
+        "attributes",
+        "network"
+      ],
+      "marks": 4,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0022"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C27",
+      "keywords": [
+        "briefly",
+        "different",
+        "categories",
+        "utp",
+        "cable"
+      ],
+      "marks": 4,
+      "match_score": 0.337,
+      "match_state": "suggested",
+      "nodes": [
+        "n0029",
+        "n0005"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C28",
+      "keywords": [
+        "meant",
+        "digital",
+        "signature"
+      ],
+      "marks": 4,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "nodes": [
+        "n0025",
+        "n0022"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C29",
+      "keywords": [
+        "differentiate",
+        "active",
+        "attack",
+        "passive"
+      ],
+      "marks": 4,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C30",
+      "keywords": [
+        "connectors",
+        "used",
+        "fiber",
+        "optic",
+        "cable"
+      ],
+      "marks": 4,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0029"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C31",
+      "keywords": [
+        "briefly",
+        "ftp",
+        "http"
+      ],
+      "marks": 4,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C32",
+      "keywords": [
+        "briefly",
+        "ieee",
+        "standards"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C33",
+      "keywords": [
+        "static",
+        "dynamic"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C34",
+      "keywords": [
+        "principles",
+        "network",
+        "security"
+      ],
+      "marks": 4,
+      "match_score": 0.674,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0024"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_C35",
+      "keywords": [
+        "osi",
+        "security",
+        "architecture"
+      ],
+      "marks": 4,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_D36",
+      "keywords": [
+        "detail",
+        "basics",
+        "concepts",
+        "data",
+        "communication",
+        "network",
+        "models"
+      ],
+      "marks": 15,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_D37",
+      "keywords": [
+        "osi",
+        "model",
+        "functions",
+        "layer"
+      ],
+      "marks": 15,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0012"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_D38",
+      "keywords": [
+        "various",
+        "application",
+        "layer",
+        "protocols"
+      ],
+      "marks": 15,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202603_f2fe735c_D39",
+      "keywords": [
+        "various",
+        "routing",
+        "protocols"
+      ],
+      "marks": 15,
+      "match_score": 0.696,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A01",
+      "keywords": [
+        "gateway"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A02",
+      "keywords": [
+        "write",
+        "limitations",
+        "ppp"
+      ],
+      "marks": 1,
+      "match_score": 0.348,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A03",
+      "keywords": [
+        "encipherment"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0025",
+        "n0027"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A04",
+      "keywords": [
+        "sql",
+        "injection",
+        "attack"
+      ],
+      "marks": 1,
+      "match_score": 0.587,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A05",
+      "keywords": [
+        "frame",
+        "relay"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A06",
+      "keywords": [
+        "name",
+        "category",
+        "coaxial",
+        "cable",
+        "impedance"
+      ],
+      "marks": 1,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0029"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A07",
+      "keywords": [
+        "firewall"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0029"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A08",
+      "keywords": [
+        "write",
+        "bridge"
+      ],
+      "marks": 1,
+      "match_score": 0.256,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0030"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A09",
+      "keywords": [
+        "term",
+        "protocol"
+      ],
+      "marks": 1,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0029"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A10",
+      "keywords": [
+        "ieee"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0028",
+        "n0027"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A11",
+      "keywords": [
+        "interior",
+        "gateway",
+        "routing",
+        "protocol"
+      ],
+      "marks": 1,
+      "match_score": 0.814,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0017"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A12",
+      "keywords": [
+        "write",
+        "ping"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A13",
+      "keywords": [
+        "does",
+        "bit",
+        "rate",
+        "differ",
+        "signal"
+      ],
+      "marks": 1,
+      "match_score": 0.383,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A14",
+      "keywords": [
+        "write",
+        "disadvantages",
+        "tcp",
+        "protocol",
+        "suit"
+      ],
+      "marks": 1,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0013"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_A15",
+      "keywords": [
+        "redundancy",
+        "bit"
+      ],
+      "marks": 1,
+      "match_score": 0.348,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0012"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B16",
+      "keywords": [
+        "data",
+        "segmentation",
+        "its",
+        "use"
+      ],
+      "marks": 2,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0017"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B17",
+      "keywords": [
+        "write",
+        "dhcp"
+      ],
+      "marks": 2,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B18",
+      "keywords": [
+        "write",
+        "way",
+        "hand",
+        "shake"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B19",
+      "keywords": [
+        "subnetting",
+        "its",
+        "use"
+      ],
+      "marks": 2,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0029"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B20",
+      "keywords": [
+        "different",
+        "types",
+        "networks",
+        "based",
+        "geographical",
+        "area"
+      ],
+      "marks": 2,
+      "match_score": 0.532,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B21",
+      "keywords": [
+        "propagation",
+        "modes",
+        "used",
+        "transmitting",
+        "light",
+        "through",
+        "optical",
+        "fibres"
+      ],
+      "marks": 2,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B22",
+      "keywords": [
+        "write",
+        "ftp"
+      ],
+      "marks": 2,
+      "match_score": 0.26,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B23",
+      "keywords": [
+        "address",
+        "mac"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0008"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B24",
+      "keywords": [
+        "symmetric",
+        "encryption"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_B25",
+      "keywords": [
+        "write",
+        "caching",
+        "dns",
+        "servers"
+      ],
+      "marks": 2,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0015"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C26",
+      "keywords": [
+        "write",
+        "role",
+        "network",
+        "administrator"
+      ],
+      "marks": 4,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0027"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C27",
+      "keywords": [
+        "name",
+        "connectors",
+        "used",
+        "fiber",
+        "optic",
+        "cables",
+        "are",
+        "important"
+      ],
+      "marks": 4,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "nodes": [
+        "n0029",
+        "n0005"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C28",
+      "keywords": [
+        "network",
+        "address",
+        "translation",
+        "nat",
+        "its",
+        "types"
+      ],
+      "marks": 4,
+      "match_score": 0.701,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0019"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C29",
+      "keywords": [
+        "different",
+        "serial",
+        "data",
+        "transmission",
+        "methods"
+      ],
+      "marks": 4,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0010"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C30",
+      "keywords": [
+        "protocols",
+        "internet",
+        "layer"
+      ],
+      "marks": 4,
+      "match_score": 0.51,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C31",
+      "keywords": [
+        "bus",
+        "ring",
+        "network",
+        "topologies",
+        "configuration",
+        "advantage",
+        "disadvantage"
+      ],
+      "marks": 4,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C32",
+      "keywords": [
+        "write",
+        "cia",
+        "triad",
+        "model"
+      ],
+      "marks": 4,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C33",
+      "keywords": [
+        "features",
+        "http"
+      ],
+      "marks": 4,
+      "match_score": 0.632,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C34",
+      "keywords": [
+        "key",
+        "concepts",
+        "remote",
+        "login"
+      ],
+      "marks": 4,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_C35",
+      "keywords": [
+        "message",
+        "switching",
+        "its",
+        "advantages",
+        "disadvantages"
+      ],
+      "marks": 4,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_D36",
+      "keywords": [
+        "osi",
+        "model",
+        "its",
+        "role",
+        "data",
+        "communication"
+      ],
+      "marks": 15,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_D37",
+      "keywords": [
+        "different",
+        "conjunction",
+        "control",
+        "methods",
+        "detail"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_D38",
+      "keywords": [
+        "detail",
+        "techniques",
+        "used",
+        "error",
+        "detection",
+        "data",
+        "communication"
+      ],
+      "marks": 15,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0013"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA06DC_202507_6cbc88b2_D39",
+      "keywords": [
+        "routing",
+        "control",
+        "its",
+        "types",
+        "advantages",
+        "disadvantages"
+      ],
+      "marks": 15,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0030"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 270,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 33.0,
+      "mark_share_pct": 13.9,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 The OSI Model",
+      "total_marks": 66
+    },
+    {
+      "avg_marks": 22.0,
+      "mark_share_pct": 9.3,
+      "node_id": "n0030",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Network Configuration",
+      "total_marks": 44
+    },
+    {
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.4,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Basic Concepts of Data Communication",
+      "total_marks": 40
+    },
+    {
+      "avg_marks": 16.5,
+      "mark_share_pct": 6.9,
+      "node_id": "n0022",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Computer Security Concepts",
+      "total_marks": 33
+    },
+    {
+      "avg_marks": 14.5,
+      "mark_share_pct": 6.1,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Application Layer Protocols",
+      "total_marks": 29
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 5.9,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Introduction to Internetworking Concepts",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 12.5,
+      "mark_share_pct": 5.3,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 TCP/IP Protocol Suite",
+      "total_marks": 25
+    },
+    {
+      "avg_marks": 11.5,
+      "mark_share_pct": 4.8,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Connectionless and Connection Oriented Services",
+      "total_marks": 23
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.2,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Digital signals and Transmission modes",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.2,
+      "node_id": "n0020",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Routing",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 3.8,
+      "node_id": "n0029",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Cables and Connectors",
+      "total_marks": 18
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.6,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Transmission Media - Guided and Unguided",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.6,
+      "node_id": "n0023",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 OSI Security Architecture",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.6,
+      "node_id": "n0024",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Network Security Attacks",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Switching Techniques",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Addressing: Classful and Classless",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "node_id": "n0027",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Overview of Network Administration",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 5.5,
+      "mark_share_pct": 2.3,
+      "node_id": "n0025",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Potential Security Mechanisms",
+      "total_marks": 11
+    },
+    {
+      "avg_marks": 4.5,
+      "mark_share_pct": 1.9,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Congestion Control",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 3.5,
+      "mark_share_pct": 1.5,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Error Detection and Correction in OSI Model",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.3,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Introduction to Networks and Topologies",
+      "total_marks": 6
+    },
+    {
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.8,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Internetworking Devices - Routers, Gateway, Switch, Bridge",
+      "total_marks": 4
+    },
+    {
+      "avg_marks": 1.5,
+      "mark_share_pct": 0.6,
+      "node_id": "n0028",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Setting Up Networks",
+      "total_marks": 3
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Digital Transmission Concepts - Digital to Digital Conversion",
+      "total_marks": 2
+    }
+  ]
+}

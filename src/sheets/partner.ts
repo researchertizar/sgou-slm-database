@@ -1,3 +1,4 @@
+/** Partner inquiry sheet and safe WhatsApp deep-link construction. */
 import { escHtml } from '../data/client';
 import type { AppStore } from '../state/store';
 import { trackEvent } from '../telemetry/analytics';

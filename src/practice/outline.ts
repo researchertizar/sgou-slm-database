@@ -1,15 +1,6 @@
+/** Loads the published practice index and turns course outlines into a reader-compatible fallback tree. */
 import type { PdfOutlineItem } from '../reader/pdf-engine';
-
-interface PracticeIndexCourse {
-  title: string;
-  outline_sha: string;
-  outline_nodes: number;
-}
-
-interface PracticeIndex {
-  schema: string;
-  courses: Record<string, PracticeIndexCourse>;
-}
+import { loadPracticeIndex } from './index-client';
 
 export interface OutlineNode {
   id: string;
@@ -30,17 +21,7 @@ interface OutlineDoc {
   nodes: OutlineNode[];
 }
 
-let indexPromise: Promise<PracticeIndex | null> | null = null;
 const outlineNodesCache = new Map<string, Promise<OutlineNode[]>>();
-
-async function loadPracticeIndex(): Promise<PracticeIndex | null> {
-  if (!indexPromise) {
-    indexPromise = fetch('/data/practice/index.json')
-      .then((res) => (res.ok ? (res.json() as Promise<PracticeIndex>) : null))
-      .catch(() => null);
-  }
-  return indexPromise;
-}
 
 /**
  * Load verified Block/Unit/Topic outline nodes for a course code.

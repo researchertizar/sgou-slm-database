@@ -1,3 +1,4 @@
+/** Central SVG icon vocabulary and markup helpers used by navigation and feature controls. */
 export type IconName =
   | 'home' | 'grid' | 'mark' | 'user' | 'search' | 'book' | 'paper'
   | 'back' | 'chev' | 'x' | 'dl' | 'save' | 'ok' | 'dots' | 'tune'

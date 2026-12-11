@@ -1,3 +1,4 @@
+/** Backward-compatible importer for legacy local state; migration should be safe to retry and preserve recoverable data. */
 import { safeFilename } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, ComfortMode, Doc, DownloadRecord } from '../types/catalogue';

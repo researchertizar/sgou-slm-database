@@ -1,0 +1,2228 @@
+{
+  "schema": "papers/1",
+  "course": "M21SO06DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 254,
+  "papers": [
+    {
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "634fcb30ecf1dded8fd0541cca09a459c6e3a40464c4fbd6f79043d0dd86efef",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Olb72pRKe56IKX62fuN6eoOJ8VYnM5m0IfRy0D8s.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "aaceffbd1f97b5495426bdcba02fe659e9682d9173d5e748e0d95f2cbb914f72",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/nuMOnW4GHzbYFmg1pnddaSs2YY2t05ltIw7sYSkS.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Scaling Techniques",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 45,
+      "avg_marks": 22.5,
+      "mark_share_pct": 13.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 2 Qualitative Data Analysis",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 40,
+      "avg_marks": 20.0,
+      "mark_share_pct": 12.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Sampling",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 30,
+      "avg_marks": 15.0,
+      "mark_share_pct": 9.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 3 Complementarities of the Various Research Methods",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 28,
+      "avg_marks": 14.0,
+      "mark_share_pct": 8.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Field Research in India",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 27,
+      "avg_marks": 13.5,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Basic Aspects",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 26,
+      "avg_marks": 13.0,
+      "mark_share_pct": 7.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Aspects of Data",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 21,
+      "avg_marks": 10.5,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Measures of Distribution",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 21,
+      "avg_marks": 10.5,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Computer Applications in Social Research",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 21,
+      "avg_marks": 10.5,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Nature and Scope of Qualitative Research",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 5.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 1 Methods of Qualitative Research",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 5.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 4 Use of Computers in Data Representation and Report Writing",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 16,
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Philosophical Approaches to Qualitative Research",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 14,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.2,
+      "sec_types": [
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Parametric and Non-Parametric Tests",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 8,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Nature of Quantitative Research Methods",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 1,
+      "avg_marks": 0.5,
+      "mark_share_pct": 0.3,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21SO06DC_202507_634fcb30_A01",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "entire",
+        "group",
+        "individuals",
+        "researcher",
+        "wants",
+        "study"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.477,
+      "match_state": "suggested",
+      "stem": "The ---------------------is the entire group of individuals that a researcher wants to study."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A02",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "periodic",
+        "evaluation",
+        "conducted",
+        "within",
+        "middle",
+        "period",
+        "called"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "stem": "Periodic evaluation conducted within the middle of the period is called -------------------."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A03",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "quantitative",
+        "research"
+      ],
+      "nodes": [
+        "n0002",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is quantitative research?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A04",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sampling",
+        "method",
+        "used",
+        "population",
+        "size",
+        "hard",
+        "reach"
+      ],
+      "nodes": [
+        "n0003",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "stem": "Which sampling method is used when population size is hard to reach?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A05",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "thurstone",
+        "scale",
+        "named",
+        "after",
+        "most",
+        "famous",
+        "scaling",
+        "theorist"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.456,
+      "match_state": "suggested",
+      "stem": "Thurstone Scale is named after the most famous scaling theorist, ------------------------."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A06",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "branch",
+        "philosophy",
+        "deals",
+        "nature",
+        "sources",
+        "limits",
+        "knowledge"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Which branch of philosophy deals with the nature, sources and limits of knowledge?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A07",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "meant",
+        "chronological",
+        "classification",
+        "data"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "stem": "What do you meant by chronological classification of data?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A08",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "research",
+        "paradigm",
+        "challenges",
+        "male",
+        "centric",
+        "biases",
+        "sociology",
+        "emphasizes"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "stem": "Which research paradigm challenges male-centric biases in sociology and emphasizes women’s lives and gender inequalities?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A09",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "calculate",
+        "mode",
+        "following",
+        "dataset"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "stem": "Calculate the Mode of the following dataset: 2, 4, 6, 4, 3, 4"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A10",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "genealogy"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What is Genealogy?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A11",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "codebook"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What is a codebook?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A12",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "organization",
+        "nodal",
+        "agency",
+        "conducting",
+        "nfhs",
+        "india"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "stem": "Which organization is the nodal agency for conducting NFHS in India?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A13",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "software",
+        "designed",
+        "collection",
+        "analysis",
+        "visualization",
+        "spatial",
+        "data"
+      ],
+      "nodes": [
+        "n0003",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.434,
+      "match_state": "suggested",
+      "stem": "------------------is a software designed for the collection, analysis and visualization of spatial data."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A14",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "tool",
+        "has",
+        "become",
+        "world",
+        "pioneer",
+        "software",
+        "programs",
+        "field"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.462,
+      "match_state": "suggested",
+      "stem": "Which tool has become one of the world’s pioneer software programs in the field of qualitative research and the first one to be released in Germany?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_A15",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "research",
+        "method",
+        "studies",
+        "written",
+        "spoken",
+        "language",
+        "relation",
+        "its"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Which research method studies written or spoken language in relation to its social context? (1X10=10)"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B16",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "can",
+        "statistical",
+        "tools",
+        "misused",
+        "research"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.254,
+      "match_state": "suggested",
+      "stem": "How can statistical tools be misused in research?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B17",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "uses",
+        "test"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "stem": "Explain the uses of t-test."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B18",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "key",
+        "features",
+        "analytic",
+        "induction"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "stem": "Mention any two key features of Analytic Induction."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B19",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "peculiarities",
+        "histogram",
+        "graphical",
+        "representation",
+        "data"
+      ],
+      "nodes": [
+        "n0019",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "stem": "List out the peculiarities of histogram in the graphical representation of data?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B20",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "pla",
+        "pra"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.27,
+      "match_state": "suggested",
+      "stem": "Differentiate PLA from PRA."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B21",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "justify",
+        "importance",
+        "triangulation",
+        "qualitative",
+        "research"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "Justify the importance of triangulation in qualitative research."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B22",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "prepare",
+        "non",
+        "probability",
+        "sampling"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "stem": "Prepare a short note on Non-Probability Sampling?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B23",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "attributes",
+        "its",
+        "types"
+      ],
+      "nodes": [
+        "n0019",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "stem": "Define attributes and its types."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B24",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "median",
+        "range",
+        "following",
+        "dataset"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "Calculate the median and range of the following dataset: 18, 22, 12, 15, 28, 20"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_B25",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "convergent",
+        "parallel",
+        "design",
+        "mixed",
+        "method"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.584,
+      "match_state": "suggested",
+      "stem": "Write a short note on convergent parallel design in mixed method. (2X5=10)"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_C26",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "briefly",
+        "graphical",
+        "diagrammatic",
+        "representation",
+        "data"
+      ],
+      "nodes": [
+        "n0005",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "Write briefly on the graphical and diagrammatic representation of data."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_C27",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "involved",
+        "focus",
+        "group",
+        "discussion"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.332,
+      "match_state": "suggested",
+      "stem": "Describe the steps involved in Focus Group Discussion."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_C28",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "features",
+        "post",
+        "positivist",
+        "perspective"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.604,
+      "match_state": "suggested",
+      "stem": "Illustrate the key features of Post Positivist perspective."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_C29",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "has",
+        "field",
+        "research",
+        "contributed",
+        "understanding",
+        "social",
+        "phenomena",
+        "opinion"
+      ],
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "How has field research contributed to understanding social phenomena? State your opinion."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_C30",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "quartile",
+        "deviation",
+        "following",
+        "values"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.698,
+      "match_state": "suggested",
+      "stem": "Find the quartile deviation for the following values: 25, 30, 50, 32, 18, 36, 22, 14, 40, 20, 45"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_C31",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "down",
+        "advantages",
+        "disadvantages",
+        "spss"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "stem": "Write down the advantages and disadvantages of SPSS."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_C32",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "prerequisites",
+        "good",
+        "questionnaire"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the prerequisites of a good questionnaire?"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_C33",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "procedure",
+        "developing",
+        "likert",
+        "scale"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.75,
+      "match_state": "suggested",
+      "stem": "Briefly explain the procedure for developing Likert scale. (4X5=20)"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_D34",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "mixed",
+        "research",
+        "briefly",
+        "types",
+        "importance",
+        "limitations",
+        "design"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "Define Mixed research and briefly explain the types, importance and limitations of Mixed research design."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_D35",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "uses",
+        "limitations",
+        "statistics",
+        "social",
+        "research"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "stem": "Analyze the uses and limitations of Statistics in social research."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_D36",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "qualitative",
+        "methods",
+        "thematic",
+        "narrative",
+        "analysis"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "Compare and contrast the key qualitative methods- Thematic and Narrative analysis."
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_D37",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "uses",
+        "applications",
+        "digital",
+        "revolution",
+        "social",
+        "science",
+        "research",
+        "methodology"
+      ],
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.529,
+      "match_state": "suggested",
+      "stem": "Discuss the uses and applications of Digital revolution in social science research methodology and data analysis"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_D38",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "importance",
+        "scaling",
+        "its",
+        "bases",
+        "formation",
+        "procedure"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.33,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the importance of scaling, its bases of formation and the procedure for Scale construction techniques in Social science research"
+    },
+    {
+      "id": "M21SO06DC_202507_634fcb30_D39",
+      "paper_id": "M21SO06DC_202507_634fcb30",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "history",
+        "development",
+        "field",
+        "research",
+        "india"
+      ],
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.663,
+      "match_state": "suggested",
+      "stem": "Describe briefly on the history and development of Field research in India. (10X3=30)"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A01",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "credited",
+        "originating",
+        "phrase",
+        "action",
+        "research"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who is credited with originating the phrase \"Action Research\"?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A02",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "likert",
+        "scale",
+        "gets",
+        "its",
+        "name",
+        "whom"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.251,
+      "match_state": "suggested",
+      "stem": "The Likert Scale gets its name from whom?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A03",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "tools",
+        "are",
+        "used",
+        "automatically",
+        "collect",
+        "data",
+        "environment",
+        "temperature"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.516,
+      "match_state": "suggested",
+      "stem": "What tools are used to automatically collect data from the environment, such as temperature, humidity, and air quality?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A04",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "common",
+        "method",
+        "data",
+        "collection",
+        "quantitative",
+        "research"
+      ],
+      "nodes": [
+        "n0004",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.41,
+      "match_state": "suggested",
+      "stem": "Name a common method of data collection in quantitative research."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A05",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sampling",
+        "technique",
+        "ensures",
+        "every",
+        "participant",
+        "has",
+        "equal",
+        "opportunity"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "stem": "Which sampling technique ensures that each and every participant has an equal opportunity at selection?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A06",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "was",
+        "developer",
+        "thurstone",
+        "scale"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Who was the developer of the Thurstone scale?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A07",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "application",
+        "quantitative",
+        "research",
+        "social",
+        "sciences"
+      ],
+      "nodes": [
+        "n0010",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.472,
+      "match_state": "suggested",
+      "stem": "Describe one application of quantitative research in social sciences."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A08",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "measures",
+        "difference",
+        "between",
+        "highest",
+        "lowest",
+        "scores",
+        "distribution"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "stem": "What measures the difference between the highest and lowest scores of a distribution?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A09",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "selecting",
+        "individuals",
+        "based",
+        "convenience"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "What's the term for selecting individuals based on their convenience?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A10",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "method",
+        "involves",
+        "direct",
+        "communication",
+        "between",
+        "interviewer",
+        "respondent",
+        "allowing"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "stem": "What method involves direct communication between an interviewer and a respondent, allowing for in-depth exploration of topics?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A11",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "involves",
+        "systematically",
+        "watching",
+        "recording",
+        "behaviors",
+        "events",
+        "phenomena",
+        "real"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.33,
+      "match_state": "suggested",
+      "stem": "What involves systematically watching and recording behaviors, events, or phenomena in real-world settings?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A12",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "describes",
+        "variations",
+        "scatter",
+        "values",
+        "inside",
+        "series"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "----------- describes the variations and scatter of values inside a series."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A13",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "qualitative",
+        "research",
+        "approach",
+        "whereby",
+        "researcher",
+        "analyses",
+        "stories",
+        "people"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.414,
+      "match_state": "suggested",
+      "stem": "----------- is a qualitative research approach whereby researcher analyses the stories people narrate."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A14",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "open",
+        "source",
+        "general",
+        "programming",
+        "language",
+        "also",
+        "widely",
+        "used"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.55,
+      "match_state": "suggested",
+      "stem": "------------ is an open source general programming language also widely used for social network analysis?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_A15",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "research",
+        "tool",
+        "used",
+        "determine",
+        "presence",
+        "certain",
+        "words",
+        "themes"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "stem": "---------- is a research tool used to determine the presence of certain words, themes, concepts within some qualitative data. (1X10=10)"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B16",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "major",
+        "distinction",
+        "between",
+        "probability",
+        "non",
+        "sampling",
+        "methods"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "stem": "Write the major distinction between probability and non-probability sampling methods."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B17",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "major",
+        "function",
+        "social",
+        "media",
+        "web",
+        "analytics",
+        "tools"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "Write the major function of social media and web analytics tools in the process of gathering data."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B18",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "advantages",
+        "closed",
+        "ended",
+        "questions"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.584,
+      "match_state": "suggested",
+      "stem": "What are the main advantages of closed-ended questions?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B19",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "advantages",
+        "does",
+        "use",
+        "open",
+        "ended",
+        "questions",
+        "offer"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "stem": "What major advantages does the use of open-ended questions offer in the process of collecting data?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B20",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "out",
+        "main",
+        "distinctions",
+        "between",
+        "questionnaire",
+        "interview",
+        "schedule"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "stem": "Find out the main distinctions between the questionnaire and interview schedule approaches."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B21",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "applications",
+        "statistics",
+        "every",
+        "sphere",
+        "social",
+        "life"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "Enumerate the applications of statistics in every sphere of social life."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B22",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "provide",
+        "context",
+        "specify",
+        "life",
+        "cycle",
+        "method",
+        "referring"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Could you provide a context or specify which life cycle method you're referring to?"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B23",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "view",
+        "type",
+        "question",
+        "open",
+        "ended",
+        "closed",
+        "more",
+        "advantageous"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "In your view, which type of question—open-ended or closed-ended—is more advantageous in a questionnaire? Specify the major reasons."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B24",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "identify",
+        "major",
+        "between",
+        "participatory",
+        "rural",
+        "appraisal",
+        "pra",
+        "learning"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "stem": "Identify the major between Participatory Rural Appraisal (PRA) and Participatory Learning and Action (PLA)."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_B25",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "triangulation",
+        "qualitative",
+        "sociological",
+        "research",
+        "specify",
+        "major",
+        "advantage"
+      ],
+      "nodes": [
+        "n0017",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "stem": "What is triangulation in qualitative sociological research? Specify it’s major advantage (2X5=10)"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_C26",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "various",
+        "categories",
+        "non",
+        "probability",
+        "sampling",
+        "techniques"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "Enumerate and elucidate various categories of non-probability sampling techniques."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_C27",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "significance",
+        "participatory",
+        "rural",
+        "appraisal",
+        "pra",
+        "empowering",
+        "disadvantaged"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "Examine the significance of Participatory Rural Appraisal (PRA) in empowering disadvantaged and marginalized communities."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_C28",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "considerations",
+        "researcher",
+        "take",
+        "account",
+        "selecting",
+        "site"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the considerations that a researcher should take into account when selecting a site."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_C29",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "benefits",
+        "drawbacks",
+        "associated",
+        "utilization",
+        "interview",
+        "schedule"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the benefits and drawbacks associated with the utilization of an interview schedule."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_C30",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "data",
+        "collection",
+        "tools",
+        "research",
+        "methodology",
+        "provide",
+        "examples"
+      ],
+      "nodes": [
+        "n0013",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "stem": "Discuss the role of data collection tools in research methodology. Provide examples to illustrate your points."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_C31",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "using",
+        "surveys",
+        "interviews",
+        "data",
+        "collection",
+        "methods"
+      ],
+      "nodes": [
+        "n0019",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.322,
+      "match_state": "suggested",
+      "stem": "Compare and contrast the advantages and disadvantages of using surveys and interviews as data collection methods in social research. Provide examples to support your analysis."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_C32",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "significance",
+        "sampling",
+        "research",
+        "methodology",
+        "focus",
+        "its",
+        "importance"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the significance of sampling in research methodology, with a focus on its importance and various techniques utilized."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_C33",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "categories",
+        "probability",
+        "sampling",
+        "techniques"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.559,
+      "match_state": "suggested",
+      "stem": "Enumerate and explain the various categories of probability sampling techniques. (4X5=20)"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_D34",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "depth",
+        "phenomenological",
+        "viewpoint",
+        "evaluate",
+        "objectives",
+        "phenomenologists",
+        "comprehending"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine in depth the phenomenological viewpoint and evaluate the objectives of phenomenologists in comprehending their research."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_D35",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "explore",
+        "steps",
+        "involved",
+        "classification",
+        "tabulation",
+        "interpretation",
+        "quantitative",
+        "data"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "stem": "Explore the steps involved in classification, tabulation, and interpretation of quantitative data. QP CODE T5077"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_D36",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "approach",
+        "techniques",
+        "used",
+        "participatory",
+        "rural",
+        "appraisal"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "stem": "Describe the approach and techniques used in participatory rural appraisal."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_D37",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "frequency",
+        "histogram",
+        "visually",
+        "determine",
+        "mode",
+        "using",
+        "given",
+        "dataset"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Illustrate a frequency histogram and visually determine the mode using the given dataset: Sales (in Rupees) 0-5 6-10 11-15 16-20 21-25 26-30 31-35 Number of Shops 15 25 30 20 10 22 8"
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_D38",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "clarify",
+        "distinction",
+        "between",
+        "likert",
+        "scale",
+        "thurstone",
+        "scaling",
+        "methods"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "stem": "Clarify the distinction between Likert Scale and Thurstone scaling methods, providing examples for each."
+    },
+    {
+      "id": "M21SO06DC_202405_aaceffbd_D39",
+      "paper_id": "M21SO06DC_202405_aaceffbd",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "determine",
+        "coefficient",
+        "correlation",
+        "using",
+        "karl",
+        "pearson",
+        "formula",
+        "based"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Determine the coefficient of correlation using Karl Pearson's formula based on the actual mean values of the following series: Year Quarterly Revenue (in millions) Customer Satisfaction Index 2018 12 82 2019 14 78 2020 15 75 2021 16 77 2022 18 73 2023 20 70 2024 22 68 2025 24 65 (10X3=30)"
+    }
+  ]
+}

@@ -1,0 +1,1224 @@
+{
+  "course": "B21CA03DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202504,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 0,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "April 2025",
+      "sha256": "4ffbcac7453dd7c2f89cd6bda0d059517d37fb0209e0e7a9f7a7581cf37e9142",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/tLLIYIAjQDhM3HrAeFeTf8OvXmdCh2dPbPs2Mxnp.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A01",
+      "keywords": [
+        "used",
+        "synchronization",
+        "digital",
+        "devices"
+      ],
+      "marks": 1,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A02",
+      "keywords": [
+        "many",
+        "timing",
+        "signals",
+        "generated",
+        "bit",
+        "sequence",
+        "counter"
+      ],
+      "marks": 1,
+      "match_score": 0.67,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A03",
+      "keywords": [
+        "does",
+        "rtl",
+        "stand"
+      ],
+      "marks": 1,
+      "match_score": 0.555,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A04",
+      "keywords": [
+        "usual",
+        "bus",
+        "structure",
+        "used",
+        "connect",
+        "devices"
+      ],
+      "marks": 1,
+      "match_score": 0.556,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A05",
+      "keywords": [
+        "vector",
+        "processing"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A06",
+      "keywords": [
+        "booting"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A07",
+      "keywords": [
+        "mutual",
+        "exclusion"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A08",
+      "keywords": [
+        "disadvantages",
+        "contiguous",
+        "memory",
+        "allocation"
+      ],
+      "marks": 1,
+      "match_score": 0.733,
+      "match_state": "suggested",
+      "nodes": [
+        "n0028",
+        "n0029"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A09",
+      "keywords": [
+        "dma",
+        "stands"
+      ],
+      "marks": 1,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A10",
+      "keywords": [
+        "you",
+        "mean",
+        "pipelining"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A11",
+      "keywords": [
+        "memory",
+        "units",
+        "stores"
+      ],
+      "marks": 1,
+      "match_score": 0.512,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A12",
+      "keywords": [
+        "subroutine"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A13",
+      "keywords": [
+        "page",
+        "fault"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0029"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A14",
+      "keywords": [
+        "expansion",
+        "ascii"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_A15",
+      "keywords": [
+        "swapping"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0029",
+        "n0028"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B16",
+      "keywords": [
+        "unconditional",
+        "branch",
+        "instructions"
+      ],
+      "marks": 2,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B17",
+      "keywords": [
+        "priority",
+        "interrupt"
+      ],
+      "marks": 2,
+      "match_score": 0.856,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B18",
+      "keywords": [
+        "mention",
+        "different",
+        "types"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B19",
+      "keywords": [
+        "different",
+        "bus",
+        "types"
+      ],
+      "marks": 2,
+      "match_score": 0.573,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B20",
+      "keywords": [
+        "use",
+        "decoder"
+      ],
+      "marks": 2,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B21",
+      "keywords": [
+        "registers",
+        "mention",
+        "use"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B22",
+      "keywords": [
+        "mention",
+        "types",
+        "program",
+        "control",
+        "instructions"
+      ],
+      "marks": 2,
+      "match_score": 0.524,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B23",
+      "keywords": [
+        "polling"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B24",
+      "keywords": [
+        "difference",
+        "between",
+        "parallel",
+        "serial",
+        "computing"
+      ],
+      "marks": 2,
+      "match_score": 0.321,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_B25",
+      "keywords": [
+        "you",
+        "mean",
+        "deadlock"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C26",
+      "keywords": [
+        "need",
+        "addressing",
+        "mode",
+        "computer",
+        "architecture"
+      ],
+      "marks": 0,
+      "match_score": 0.663,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C27",
+      "keywords": [
+        "compare",
+        "priority",
+        "non",
+        "scheduling"
+      ],
+      "marks": 0,
+      "match_score": 0.61,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C28",
+      "keywords": [
+        "different",
+        "inter",
+        "process",
+        "communications"
+      ],
+      "marks": 0,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0022"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C29",
+      "keywords": [
+        "banker",
+        "algorithm"
+      ],
+      "marks": 0,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C30",
+      "keywords": [
+        "layered",
+        "structure",
+        "operating",
+        "system"
+      ],
+      "marks": 0,
+      "match_score": 0.762,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C31",
+      "keywords": [
+        "difference",
+        "between",
+        "process",
+        "program"
+      ],
+      "marks": 0,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0018"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C32",
+      "keywords": [
+        "performance",
+        "measures",
+        "vector",
+        "processing"
+      ],
+      "marks": 0,
+      "match_score": 0.668,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C33",
+      "keywords": [
+        "mention",
+        "functions",
+        "interface"
+      ],
+      "marks": 0,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C34",
+      "keywords": [
+        "generations",
+        "computers"
+      ],
+      "marks": 0,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_C35",
+      "keywords": [
+        "types",
+        "interrupts"
+      ],
+      "marks": 0,
+      "match_score": 0.402,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0023"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_D36",
+      "keywords": [
+        "different",
+        "addressing",
+        "modes",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.725,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_D37",
+      "keywords": [
+        "concept",
+        "direct",
+        "memory",
+        "access",
+        "dma",
+        "advantages",
+        "using",
+        "computer"
+      ],
+      "marks": 15,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_D38",
+      "keywords": [
+        "flynn",
+        "computer",
+        "system",
+        "classification",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.624,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA03DC_202504_4ffbcac7_D39",
+      "keywords": [
+        "process",
+        "diagram"
+      ],
+      "marks": 15,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 95,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 21.0,
+      "mark_share_pct": 12.4,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Addressing Modes",
+      "total_marks": 21
+    },
+    {
+      "avg_marks": 20.0,
+      "mark_share_pct": 11.8,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Direct Memory Access",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 19.0,
+      "mark_share_pct": 11.2,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Program Control",
+      "total_marks": 19
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 10.1,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Introduction to Parallel Processing",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 9.5,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Pipelining - Introduction and Classification",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.9,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Architectural Classification",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.9,
+      "node_id": "n0022",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Interprocess Communication",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.9,
+      "node_id": "n0023",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Introduction to Process Synchronization",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Timing and Control",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.6,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Register Transfer Languages",
+      "total_marks": 6
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.0,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Priority Interrupts",
+      "total_marks": 5
+    },
+    {
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.8,
+      "node_id": "n0029",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Virtual Memory Management",
+      "total_marks": 3
+    },
+    {
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Operating System Components and Design",
+      "total_marks": 2
+    },
+    {
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "node_id": "n0028",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Paging and Segmentation",
+      "total_marks": 2
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Input-Output Organization",
+      "total_marks": 1
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Vector Processing and Array Processors",
+      "total_marks": 1
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Operating System Services",
+      "total_marks": 1
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "node_id": "n0025",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Deadlock in Operating System",
+      "total_marks": 1
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "node_id": "n0027",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Memory Management Strategies",
+      "total_marks": 1
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "node_id": "n0030",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 File allocation and Management",
+      "total_marks": 1
+    },
+    {
+      "avg_marks": 0.0,
+      "mark_share_pct": 0.0,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Functional Units and Bus",
+      "total_marks": 0
+    },
+    {
+      "avg_marks": 0.0,
+      "mark_share_pct": 0.0,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Process Scheduling",
+      "total_marks": 0
+    },
+    {
+      "avg_marks": 0.0,
+      "mark_share_pct": 0.0,
+      "node_id": "n0020",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Multiple Processor Scheduling",
+      "total_marks": 0
+    }
+  ]
+}

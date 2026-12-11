@@ -1,0 +1,803 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24CA103MD",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 74,
+  "papers": [
+    {
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 45,
+      "duration_hours": 2.0,
+      "sha256": "5a67b726ea2a1a292876c5f74f3ccd53c795cd23b28348ff2ec281cd0be27720",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/frrPT9VRe4XfbyNepoOZwi0ENOfC5btN3vVpiWoY.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/75yrKinZY1H1YAAOzgtN5dsb3s4WqXwoF3c8hhGM.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Ruyu5xmNZIGJJSA7QsrAzT7lQYujQNk5c8qiaR2I.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/H8AfwTk8oS2Rng9H3PoCykvwPTLYLIzuvLji5wd9.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/HaBROHnU0hak9YV5MJD4qL7fOCk4mzSx0Qjs5a3P.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/wgC9xeubQQQ3vTZ4fsx4UzlYMlLAGIasHB46oizF.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 6,
+          "total": 6
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 2,
+          "total": 2
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Authentication Protocols",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 15.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Information Risk Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 14.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Next-Generation Secure Computing Base",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 13.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Risk Assessment",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 9.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Symmetric Ciphers",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 7.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Computer Security Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 6.7,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Threats and Vulnerabilities",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 6.7,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Authentication Methods",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 5.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Security Services",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Digital Identity Lifecycle",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Attack Vectors and their Countermeasures",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Operating System Security Services",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Asymmetric Ciphers",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Operating System Security",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Trusted Operating System",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 1.0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_A01",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "confidentiality"
+      ],
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Confidentiality."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_A02",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "cryptanalysis"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.363,
+      "match_state": "suggested",
+      "stem": "State the meaning of Cryptanalysis."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_A03",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "risk",
+        "avoidance"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.445,
+      "match_state": "suggested",
+      "stem": "Give the meaning of Risk Avoidance."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_A04",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "vulnerability"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Vulnerability."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_A05",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "authorization"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State the meaning of Authorization."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_A06",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "factor",
+        "authentication"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.855,
+      "match_state": "suggested",
+      "stem": "Define Two-Factor Authentication."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_A07",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "provide",
+        "definition",
+        "malware"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Provide a definition of Malware."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_A08",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "trusted",
+        "operating",
+        "system"
+      ],
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "Give the meaning of a Trusted Operating System. (1X5=5)"
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_B09",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "integrity",
+        "example"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly explain Integrity with an example."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_B10",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "symmetric",
+        "asymmetric",
+        "key",
+        "algorithms"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "Differentiate between Symmetric and Asymmetric key algorithms."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_B11",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "steps",
+        "risk",
+        "assessment"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.609,
+      "match_state": "suggested",
+      "stem": "List the main steps in Risk Assessment."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_B12",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "attack",
+        "vectors",
+        "example"
+      ],
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "stem": "Explain Attack Vectors with any one example."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_B13",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "identification",
+        "identity",
+        "management"
+      ],
+      "nodes": [
+        "n0012",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.543,
+      "match_state": "suggested",
+      "stem": "Write a short note on Identification in Identity Management."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_B14",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "challenges",
+        "risk",
+        "identification"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "List any two challenges in Risk Identification."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_B15",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "non",
+        "repudiation"
+      ],
+      "nodes": [
+        "n0004",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "What is meant by non-repudiation?"
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_B16",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "security",
+        "functions",
+        "operating",
+        "system"
+      ],
+      "nodes": [
+        "n0020",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "List any two security functions of an Operating System. (2X5=10)"
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_C17",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "17",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "cia",
+        "triad",
+        "its",
+        "relevance",
+        "information",
+        "security"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "Explain the CIA triad and its relevance in information security."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_C18",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "18",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "taxonomy",
+        "cryptography",
+        "cryptanalysis"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "Describe the Taxonomy of Cryptography and Cryptanalysis."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_C19",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "risk",
+        "mitigation",
+        "strategies",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.603,
+      "match_state": "suggested",
+      "stem": "Discuss Risk Mitigation strategies with suitable examples."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_C20",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "threats",
+        "vulnerabilities",
+        "information",
+        "systems"
+      ],
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.631,
+      "match_state": "suggested",
+      "stem": "Explain Threats and Vulnerabilities in information systems."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_C21",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "password",
+        "based",
+        "challenge",
+        "response",
+        "authentication",
+        "methods"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.503,
+      "match_state": "suggested",
+      "stem": "Compare Password-based and Challenge–Response based authentication methods."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_C22",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "virus",
+        "worms",
+        "other",
+        "malware",
+        "types",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe Virus, Worms and other malware types with examples. (5X4=20)"
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_D23",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "23",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "authentication",
+        "protocols",
+        "detail",
+        "factor",
+        "modern",
+        "models",
+        "illustrations"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.253,
+      "match_state": "suggested",
+      "stem": "Explain Authentication Protocols in detail. Discuss Two-Factor Authentication and modern authentication models with illustrations."
+    },
+    {
+      "id": "SGB24CA103MD_202603_5a67b726_D24",
+      "paper_id": "SGB24CA103MD_202603_5a67b726",
+      "num": "24",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "next",
+        "generation",
+        "secure",
+        "computing",
+        "base",
+        "ngscb",
+        "its",
+        "architecture"
+      ],
+      "nodes": [
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.581,
+      "match_state": "suggested",
+      "stem": "Describe Next Generation Secure Computing Base (NGSCB). Explain its architecture, security mechanisms, advantages and limitations. (10X1=10)"
+    }
+  ]
+}

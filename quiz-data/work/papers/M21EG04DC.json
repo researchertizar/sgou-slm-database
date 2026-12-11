@@ -1,0 +1,892 @@
+{
+  "schema": "papers/1",
+  "course": "M21EG04DC",
+  "mode": "full",
+  "unique_sessions": 3,
+  "tier": 2,
+  "total_marks_observed": 151,
+  "papers": [
+    {
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "299212abfa7c61116d3404d26bbf50ccadcdbe214589363d9e7990188c5b1455",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/w99E0fsYfbPn6VFUwO4pZftzgdoqLr95eAkvr6R8.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG04DC_202405_7f5e38eb",
+      "qp_code": "T5007",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "7f5e38ebbdd67ae9746cbcc14f4345492db362ed52f67e4116682d7629b4c755",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/YSZXCLeTcPfPptUXhoim2ZOJcTC7d7Vj3pymKwRU.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 1,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 0,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG04DC_202311_2bfdbded",
+      "qp_code": "S8004",
+      "session": "November 2023",
+      "exam_date": 202311,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "2bfdbded38b9c8d8225cdd57692e75e116b25523431a015fafa7402513ee3329",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/lBhx0eDrmaGZ8EGjORczb5L1gWgXyZGy37NfAjIT.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 1,
+          "total": 9
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 1,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG04DC_202405_d57ee2bd",
+      "qp_code": null,
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": null,
+      "duration_hours": null,
+      "sha256": null,
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/zk9xZkuEnRZIBoXHNfu55UsQFFJihELXmOcfhNxu.pdf"
+      ],
+      "status": "flagged_wrong_file",
+      "flag_reason": "University portal serves M21EG02DC (Shakespeare Studies) under this M21EG04DC link.",
+      "ocr_used": false,
+      "sections": []
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 A Historical Overview",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 35,
+      "avg_marks": 11.7,
+      "mark_share_pct": 19.4,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Indian English Drama",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 27,
+      "avg_marks": 9.0,
+      "mark_share_pct": 15.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Drama",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 22,
+      "avg_marks": 7.3,
+      "mark_share_pct": 12.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Indian English Poetry",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 17,
+      "avg_marks": 5.7,
+      "mark_share_pct": 9.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Prose and Fiction",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 15,
+      "avg_marks": 5.0,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Indian English Novels",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 15,
+      "avg_marks": 5.0,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Drama",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 12,
+      "avg_marks": 4.0,
+      "mark_share_pct": 6.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Poetry",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 7,
+      "avg_marks": 2.3,
+      "mark_share_pct": 3.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Drama",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 7,
+      "avg_marks": 2.3,
+      "mark_share_pct": 3.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Prose",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 7,
+      "avg_marks": 2.3,
+      "mark_share_pct": 3.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Fiction",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 7,
+      "avg_marks": 2.3,
+      "mark_share_pct": 3.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Poetry",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 5,
+      "avg_marks": 1.7,
+      "mark_share_pct": 2.8,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Poetry",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 4,
+      "avg_marks": 1.3,
+      "mark_share_pct": 2.2,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21EG04DC_202405_299212ab_A01",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "coined",
+        "term",
+        "subaltern",
+        "does",
+        "signify"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who coined the term “subaltern” and what does the term signify?"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_A02",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "some",
+        "most",
+        "prominent",
+        "poets",
+        "indian",
+        "romanticism"
+      ],
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "Name some of the most prominent poets of Indian Romanticism."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_A03",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "social",
+        "drama"
+      ],
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.852,
+      "match_state": "suggested",
+      "stem": "What is a social drama?"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_A04",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "she",
+        "busy",
+        "looking",
+        "way",
+        "back",
+        "but",
+        "shore",
+        "appears"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "“She’s busy looking for a way back in, But the shore appears distant, Not to mention impossible to attain, A far-off place where her former friends No longer speak her name, which is lost,” Identify the poem and context."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_A05",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "led",
+        "death",
+        "ratna",
+        "jairaj",
+        "son"
+      ],
+      "nodes": [
+        "n0008",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.497,
+      "match_state": "suggested",
+      "stem": "What led to the death of Ratna’s and Jairaj’s son?"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_A06",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "confessional",
+        "poetry"
+      ],
+      "nodes": [
+        "n0007",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.687,
+      "match_state": "suggested",
+      "stem": "What is confessional poetry?"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_A07",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "stanislavskian",
+        "exercise"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "stem": "What is meant by Stanislavskian exercise?"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_A08",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "nickname",
+        "virgin",
+        "ironpants",
+        "novel",
+        "shame",
+        "indicate"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "What does the nickname “Virgin Ironpants” in the novel Shame indicate? (2X5=10)"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B09",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "comment",
+        "literary",
+        "rebellion",
+        "during",
+        "period",
+        "nationalism"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Briefly comment on the literary rebellion during the period of nationalism."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B10",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "aurobindo",
+        "ghosh",
+        "sonnets"
+      ],
+      "nodes": [
+        "n0017",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "Write a short note on Aurobindo Ghosh’s sonnets."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B11",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "amateur",
+        "theatre"
+      ],
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Amateur Theatre"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B12",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "autobiographical",
+        "elements",
+        "poem",
+        "background",
+        "casually"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "stem": "Autobiographical elements in the poem “Background Casually.”"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B13",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "family",
+        "central",
+        "establishing",
+        "gender",
+        "politics",
+        "dance",
+        "like",
+        "man"
+      ],
+      "nodes": [
+        "n0008",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.595,
+      "match_state": "suggested",
+      "stem": "Family as central to establishing gender politics in Dance Like a Man."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B14",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "theme",
+        "poem",
+        "had",
+        "gone",
+        "begging",
+        "door"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "What is the theme of the poem “I Had Gone a-Begging from Door to Door.”"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B15",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "author",
+        "say",
+        "there",
+        "particular",
+        "indian",
+        "way",
+        "thinking"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.54,
+      "match_state": "suggested",
+      "stem": "Why does the author say that there is no particular Indian way of thinking?"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B16",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "hope",
+        "novel",
+        "guide"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "stem": "The role of ‘hope’ in the novel The Guide."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B17",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "comment",
+        "diction",
+        "gitanjali"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "stem": "Comment on the diction in Gitanjali."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_B18",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "vijay",
+        "tendulkar",
+        "silence",
+        "court",
+        "session",
+        "satire",
+        "indian",
+        "judiciary"
+      ],
+      "nodes": [
+        "n0018",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.723,
+      "match_state": "suggested",
+      "stem": "Vijay Tendulkar’s Silence! The Court is in Session as a satire on Indian judiciary. (5X6=30)"
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_C19",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "impact",
+        "modernity",
+        "nineteenth",
+        "century",
+        "prose"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.405,
+      "match_state": "suggested",
+      "stem": "Critically examine the impact of modernity in the Nineteenth century prose."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_C20",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "mahesh",
+        "dattani",
+        "successfully",
+        "implicate",
+        "politics",
+        "gender",
+        "dance",
+        "like"
+      ],
+      "nodes": [
+        "n0008",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "stem": "Mahesh Dattani successfully implicate the politics of gender in Dance like a Man. Discuss."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_C21",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "shame",
+        "critique",
+        "socio",
+        "political",
+        "life",
+        "pakistan"
+      ],
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Shame as a critique of socio-political life in Pakistan."
+    },
+    {
+      "id": "M21EG04DC_202405_299212ab_C22",
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "conflicts",
+        "encountered",
+        "women",
+        "depicted",
+        "confessional",
+        "poems",
+        "prescribed"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the conflicts encountered by women as depicted in the confessional poems prescribed for study. (15X2=30)"
+    },
+    {
+      "id": "M21EG04DC_202405_7f5e38eb_B15",
+      "paper_id": "M21EG04DC_202405_7f5e38eb",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "eunice",
+        "souza",
+        "arjun",
+        "dangle",
+        "promotion",
+        "question",
+        "caste",
+        "oppression"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "(5x6=30) (15x2=30) Eunice de Souza Arjun Dangle’s ‘Promotion’ and the question of caste oppression. What is the state of popular literary writing in India?"
+    },
+    {
+      "id": "M21EG04DC_202311_2bfdbded_B17",
+      "paper_id": "M21EG04DC_202311_2bfdbded",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "18. 1 (15x2=30)"
+    },
+    {
+      "id": "M21EG04DC_202311_2bfdbded_C21",
+      "paper_id": "M21EG04DC_202311_2bfdbded",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "22. 2"
+    }
+  ]
+}

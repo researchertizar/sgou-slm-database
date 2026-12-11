@@ -1,0 +1,1025 @@
+{
+  "schema": "papers/1",
+  "course": "B23NE01SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 136,
+  "papers": [
+    {
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "59ed0e81941751dc9a5c4192a69c508d307ba4fc61bbf9fae9a1c55b0ec636fd",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/fjqLqrYAkTsz49zLvEnuTk1Bn25iD1HAZBYspf85.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 16,
+          "total": 16
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Website Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 68,
+      "avg_marks": 68.0,
+      "mark_share_pct": 40.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Introduction to SEO",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 43,
+      "avg_marks": 43.0,
+      "mark_share_pct": 25.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Website Planning",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 37,
+      "avg_marks": 37.0,
+      "mark_share_pct": 21.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Social Media Marketing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 12.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A01",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "purpose",
+        "homepage"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention any one purpose of a homepage."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A02",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "example",
+        "website",
+        "content",
+        "element"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.328,
+      "match_state": "suggested",
+      "stem": "Write one example of a website content element."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A03",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "benefit",
+        "using",
+        "clear",
+        "website",
+        "layout"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "State one benefit of using a clear website layout."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A04",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "type",
+        "website"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.27,
+      "match_state": "suggested",
+      "stem": "Mention any one type of website."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A05",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "reason",
+        "using",
+        "images",
+        "website"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write one reason for using images on a website."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A06",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "advantage",
+        "conducting",
+        "competitor",
+        "analysis"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.434,
+      "match_state": "suggested",
+      "stem": "State one advantage of conducting competitor analysis."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A07",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "tool",
+        "used",
+        "checking",
+        "website",
+        "speed"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Mention any one tool used for checking website speed."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A08",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "reason",
+        "keyword",
+        "research",
+        "important"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "stem": "State one reason why keyword research is important."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A09",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "ranking",
+        "factor",
+        "used",
+        "search",
+        "engines"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "Mention any one ranking factor used by search engines."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A10",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "example",
+        "off",
+        "page",
+        "seo",
+        "activity"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.444,
+      "match_state": "suggested",
+      "stem": "State one example of off-page SEO activity."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A11",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "meaning",
+        "serp",
+        "simple",
+        "sentence"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write the meaning of SERP in one simple sentence."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A12",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "benefit",
+        "mobile",
+        "friendly",
+        "websites",
+        "seo"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "stem": "Mention any one benefit of mobile-friendly websites for SEO."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A13",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "name",
+        "social",
+        "media",
+        "feature",
+        "used",
+        "promotion"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "stem": "Write the name of any one social media feature used for promotion."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A14",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "advantage",
+        "using",
+        "hashtags"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention any one advantage of using hashtags."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A15",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "creating",
+        "content",
+        "social",
+        "media"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "stem": "State one purpose of creating content on social media."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_A16",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "16",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "metric",
+        "used",
+        "measure",
+        "user",
+        "engagement",
+        "social",
+        "media"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "Mention any one metric used to measure user engagement on social media. (1X10=10)"
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B17",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "domain",
+        "name",
+        "important",
+        "accessing",
+        "website"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.328,
+      "match_state": "suggested",
+      "stem": "What is a domain name? Why is it important for accessing a website?"
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B18",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "personal",
+        "website",
+        "mention",
+        "purpose",
+        "serves"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.337,
+      "match_state": "suggested",
+      "stem": "What is a personal website? Mention any one purpose it serves."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B19",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "typography",
+        "web",
+        "design",
+        "mention",
+        "reason",
+        "improves",
+        "user",
+        "experience"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.373,
+      "match_state": "suggested",
+      "stem": "What is typography in web design? Mention any one reason why it improves user experience."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B20",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "competitor",
+        "analysis",
+        "important",
+        "digital",
+        "marketing"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.603,
+      "match_state": "suggested",
+      "stem": "What is competitor analysis? Why is it important in digital marketing?"
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B21",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "localized",
+        "keyword",
+        "research",
+        "example"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.503,
+      "match_state": "suggested",
+      "stem": "What is localized keyword research? Give one example of a localized keyword."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B22",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "page",
+        "seo",
+        "mention",
+        "optimisation",
+        "activity"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.343,
+      "match_state": "suggested",
+      "stem": "What is On-page SEO? Mention any one on-page optimisation activity."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B23",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meta",
+        "description",
+        "important",
+        "search",
+        "results"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "stem": "What is meta description? Why is it important for search results?"
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B24",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "social",
+        "media",
+        "analytics",
+        "mention",
+        "use",
+        "businesses"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "stem": "What are social media analytics? Mention any one use of analytics for businesses."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B25",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "influencer",
+        "marketing",
+        "example",
+        "businesses",
+        "benefit"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "stem": "What is influencer marketing? Give one example of how businesses benefit from it."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_B26",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "user",
+        "generated",
+        "content",
+        "ugc",
+        "mention",
+        "advantage",
+        "using",
+        "marketing"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is user-generated content (UGC)? Mention one advantage of using UGC in marketing. (2X5=10)"
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_C27",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "websites",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.472,
+      "match_state": "suggested",
+      "stem": "Explain the different types of websites with suitable examples."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_C28",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "elements",
+        "web",
+        "design"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.685,
+      "match_state": "suggested",
+      "stem": "What are the basic elements of web design? Explain any four elements."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_C29",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "techniques",
+        "used",
+        "improve",
+        "website",
+        "speed"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "Explain 5 techniques used to improve website speed."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_C30",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "keyword",
+        "research",
+        "its",
+        "steps",
+        "importance",
+        "website",
+        "analysis"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "What is keyword research? Explain its steps and importance in website analysis."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_C31",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "search",
+        "engine",
+        "optimization",
+        "seo",
+        "benefits"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "What is Search Engine Optimization (SEO)? Explain any four benefits of SEO."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_C32",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "keywords",
+        "used",
+        "seo"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.688,
+      "match_state": "suggested",
+      "stem": "Explain the different types of keywords used in SEO."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_C33",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "social",
+        "media",
+        "marketing",
+        "advantages",
+        "using",
+        "business"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "What is Social Media Marketing? Explain any four advantages of using social media for business."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_C34",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "content",
+        "creation",
+        "social",
+        "media",
+        "marketing",
+        "mention",
+        "types"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "Explain the role of content creation in social media marketing. Mention any four types of content used. (5X4=20)"
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_D35",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "different",
+        "design",
+        "principles",
+        "shape",
+        "usability",
+        "effectiveness",
+        "modern"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate how different design principles shape the usability and effectiveness of modern websites, highlighting the elements that improve user satisfaction."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_D36",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "contribution",
+        "website",
+        "performance",
+        "monitoring",
+        "analytical",
+        "tools",
+        "improving"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyse the contribution of website performance monitoring and analytical tools in improving digital strategies, emphasizing how businesses benefit from continuous evaluation."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_D37",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "explore",
+        "long",
+        "term",
+        "impact",
+        "strategic",
+        "keyword",
+        "planning",
+        "content"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.299,
+      "match_state": "suggested",
+      "stem": "Explore the long-term impact of strategic keyword planning and content optimisation on achieving stable search engine rankings."
+    },
+    {
+      "id": "B23NE01SE_202603_59ed0e81_D38",
+      "paper_id": "B23NE01SE_202603_59ed0e81",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "ways",
+        "social",
+        "media",
+        "platforms",
+        "support",
+        "brand",
+        "building"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "stem": "Examine the ways in which social media platforms support brand building and customer engagement, focusing on methods that strengthen digital influence. (15X2=30)"
+    }
+  ]
+}

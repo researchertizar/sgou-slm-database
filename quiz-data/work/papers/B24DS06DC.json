@@ -1,0 +1,1252 @@
+{
+  "schema": "papers/1",
+  "course": "B24DS06DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "cd6b974477bc4fb54444d5df7ecf62da01a5a459e1e6a8008ad3befc20fafd25",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Ob9P61hAbGVTBECqs8tQRzFaYM5x05QgRmdYmHRI.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Modules and Packages",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 37,
+      "avg_marks": 37.0,
+      "mark_share_pct": 15.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to Python and Setup",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 10.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 Exception Handling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Control Structures",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 List Comprehensions and Iterators",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.2,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0027",
+      "title": "Unit 1 Familiarizing NumPy",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Basics of Object-Oriented Programming",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0028",
+      "title": "Unit 2 Data Analysis with Pandas",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Advanced File Operations",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Core Concepts of OOP in Python",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Variables, Data Types, and Basic Input/Output",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Functions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Operators and Expressions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Dictionaries and Sets",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.6,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 Debugging techniques and tools",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Strings and String Manipulation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Introduction to File Handling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0025",
+      "title": "Unit 4 Applications of Database Programming in Python",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 List and Tuples",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.3,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0030",
+      "title": "Unit 4 Data Aggregation and Advanced Visualization",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 3 Database Programming in Python",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0029",
+      "title": "Unit 3 Data Visualization with Matplotlib",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A01",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "python",
+        "ide"
+      ],
+      "nodes": [
+        "n0002",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "What is Python IDE?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A02",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "arithmetic",
+        "operators",
+        "python"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.845,
+      "match_state": "suggested",
+      "stem": "List any two arithmetic operators in Python."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A03",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "python",
+        "slicing"
+      ],
+      "nodes": [
+        "n0007",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Python List slicing ?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A04",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "empty",
+        "created",
+        "python"
+      ],
+      "nodes": [
+        "n0007",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "stem": "How is an empty list created in Python?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A05",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "can",
+        "variable",
+        "name",
+        "start",
+        "number",
+        "yes"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "stem": "Can a variable name start with a number? (Yes/No)"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A06",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "keyword",
+        "used",
+        "test",
+        "multiple",
+        "conditions",
+        "python"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "stem": "Which keyword is used to test multiple conditions in Python?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A07",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "loop",
+        "checks",
+        "condition",
+        "before",
+        "execution"
+      ],
+      "nodes": [
+        "n0005",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "stem": "Which loop checks the condition before execution?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A08",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "module",
+        "python"
+      ],
+      "nodes": [
+        "n0025",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.837,
+      "match_state": "suggested",
+      "stem": "What is a module in Python?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A09",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "keyword",
+        "used",
+        "import",
+        "module"
+      ],
+      "nodes": [
+        "n0014",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Which keyword is used to import a module?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A10",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "file",
+        "handling",
+        "python"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.409,
+      "match_state": "suggested",
+      "stem": "What is meant by file handling in Python?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A11",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "function",
+        "used",
+        "open",
+        "file",
+        "python"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.753,
+      "match_state": "suggested",
+      "stem": "Which function is used to open a file in Python?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A12",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "class",
+        "python"
+      ],
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.835,
+      "match_state": "suggested",
+      "stem": "What is a class in Python?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A13",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "real",
+        "life",
+        "example",
+        "database",
+        "application"
+      ],
+      "nodes": [
+        "n0025",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.392,
+      "match_state": "suggested",
+      "stem": "Give one real-life example of database application."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A14",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "cleaning",
+        "important",
+        "managing",
+        "datasets"
+      ],
+      "nodes": [
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "stem": "Why is data cleaning important in managing datasets?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_A15",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "matplotlib",
+        "function",
+        "used",
+        "create",
+        "new",
+        "figure",
+        "plotting",
+        "window"
+      ],
+      "nodes": [
+        "n0029",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "Which Matplotlib function is used to create a new figure or plotting window? (1X10=10)"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B16",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "guidelines",
+        "naming",
+        "variables",
+        "python"
+      ],
+      "nodes": [
+        "n0003",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.499,
+      "match_state": "suggested",
+      "stem": "What are the guidelines for naming variables in Python?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B17",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "boolean",
+        "data",
+        "type"
+      ],
+      "nodes": [
+        "n0003",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "stem": "What is Boolean data type?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B18",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "assignment",
+        "operator"
+      ],
+      "nodes": [
+        "n0004",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is an assignment operator?"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B19",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "using",
+        "functions",
+        "python"
+      ],
+      "nodes": [
+        "n0012",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.674,
+      "match_state": "suggested",
+      "stem": "Explain the advantages of using functions in Python."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B20",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "iterators",
+        "iterable",
+        "objects",
+        "python"
+      ],
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "stem": "Differentiate between iterators and iterable objects in Python."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B21",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "instance",
+        "variables"
+      ],
+      "nodes": [
+        "n0019",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain instance variables."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B22",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "__init__",
+        "method"
+      ],
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Write a short note on the __init__() method."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B23",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "file",
+        "methods"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.847,
+      "match_state": "suggested",
+      "stem": "Explain any two File methods."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B24",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "pdb",
+        "mention",
+        "its",
+        "use"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is pdb? Mention its use."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_B25",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "dataframe",
+        "mention",
+        "features"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is a DataFrame? Mention any two features. (2X5=10)"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C26",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "python",
+        "high",
+        "level",
+        "programming",
+        "language"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.76,
+      "match_state": "suggested",
+      "stem": "Explain the features of Python as a high-level programming language."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C27",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "logical",
+        "operators"
+      ],
+      "nodes": [
+        "n0004",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.871,
+      "match_state": "suggested",
+      "stem": "Describe logical operators."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C28",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "python",
+        "dictionary"
+      ],
+      "nodes": [
+        "n0008",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe python dictionary."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C29",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "loop",
+        "its",
+        "syntax"
+      ],
+      "nodes": [
+        "n0023",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "stem": "Explain ‘for loop’ and its syntax."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C30",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "anonymous",
+        "functions",
+        "example"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.319,
+      "match_state": "suggested",
+      "stem": "What do you mean by Anonymous Functions? Explain with an example."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C31",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "rename",
+        "function",
+        "python"
+      ],
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.682,
+      "match_state": "suggested",
+      "stem": "Describe the os.rename() function in Python."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C32",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "class",
+        "python"
+      ],
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.69,
+      "match_state": "suggested",
+      "stem": "Explain the concept of a class in Python."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C33",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "object",
+        "oriented",
+        "programming",
+        "its",
+        "features"
+      ],
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.566,
+      "match_state": "suggested",
+      "stem": "Explain Object-Oriented Programming and its features."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C34",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "compile",
+        "time",
+        "run",
+        "error",
+        "logical",
+        "semantic"
+      ],
+      "nodes": [
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "Explain Compile time, Run time error, logical error and semantic error."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_C35",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "pandas",
+        "its",
+        "advantages"
+      ],
+      "nodes": [
+        "n0028",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "stem": "Explain Pandas and discuss its advantages. (4X5=20)"
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_D36",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "python",
+        "program",
+        "using",
+        "loop",
+        "read",
+        "numbers",
+        "user"
+      ],
+      "nodes": [
+        "n0005",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.308,
+      "match_state": "suggested",
+      "stem": "Write a Python program using a loop to read 10 numbers from the user and find their sum."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_D37",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "packages",
+        "python",
+        "advantages",
+        "structure",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0014",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.33,
+      "match_state": "suggested",
+      "stem": "Explain packages in Python. Discuss their advantages and structure with suitable examples."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_D38",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "built",
+        "user",
+        "defined",
+        "exceptions",
+        "python"
+      ],
+      "nodes": [
+        "n0022",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.591,
+      "match_state": "suggested",
+      "stem": "Discuss built-in and user-defined exceptions in Python."
+    },
+    {
+      "id": "B24DS06DC_202602_cd6b9744_D39",
+      "paper_id": "B24DS06DC_202602_cd6b9744",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "advantages",
+        "numpy",
+        "compare",
+        "arrays",
+        "python",
+        "lists"
+      ],
+      "nodes": [
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "stem": "Discuss the features and advantages of NumPy. Compare NumPy arrays with Python lists. (15X2=30)"
+    }
+  ]
+}

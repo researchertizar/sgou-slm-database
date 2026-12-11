@@ -1,0 +1,3380 @@
+{
+  "course": "B21EC01SE",
+  "families": [
+    {
+      "avg_marks": 5.5,
+      "family": "f01",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "advantages disadvantages single entry"
+    },
+    {
+      "avg_marks": 4.0,
+      "family": "f02",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "importance financial accounting"
+    },
+    {
+      "avg_marks": 1.5,
+      "family": "f03",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "trial balance"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "5cdffee1886e5245f3fca6012da4f0718c19c265a1156909a8f27dd59e4d2824",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/4D2yeS82uRKUQdeEv0NZGRw8XLbSr0peqk7qzNhg.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/eLmlsOdLIyeT4kOkwRWETojA3KjijjCxyABH0r2B.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 7,
+          "marks_each": 10,
+          "name": "D",
+          "total": 7
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "56f3106b196507e894f138ebb90ce16e7b2f1fb8636254563249368451b9656f",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/iXOCm7zqIWHGjuhadcdLIbdLA68uDcIEmX6o9yMa.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202412,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "December 2024",
+      "sha256": "79d349fd665cc17ee895fec1b76408f0a9928398b690562fc06c3bab342d1261",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/UonoLYvWAp5gwmdmyxvKETH58jR6fyjbYK3gjE53.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A01",
+      "keywords": [
+        "you",
+        "mean",
+        "dual",
+        "aspect",
+        "concept"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A02",
+      "keywords": [
+        "current",
+        "asset"
+      ],
+      "marks": 1,
+      "match_score": 0.62,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0013"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A03",
+      "keywords": [
+        "meant",
+        "journalising"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "B21EC01SE_202603_5cdffee1_A04",
+      "keywords": [
+        "trial",
+        "balance"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A05",
+      "keywords": [
+        "you",
+        "mean",
+        "income",
+        "statement"
+      ],
+      "marks": 1,
+      "match_score": 0.466,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0013"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A06",
+      "keywords": [
+        "financial",
+        "accounting"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A07",
+      "keywords": [
+        "fixed",
+        "asset"
+      ],
+      "marks": 1,
+      "match_score": 0.332,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0008"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A08",
+      "keywords": [
+        "write",
+        "tally",
+        "prime"
+      ],
+      "marks": 1,
+      "match_score": 0.392,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0010"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A09",
+      "keywords": [
+        "name",
+        "predefined",
+        "groups",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A10",
+      "keywords": [
+        "primary",
+        "function",
+        "f12",
+        "key",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A11",
+      "keywords": [
+        "journal",
+        "folio"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A12",
+      "keywords": [
+        "delete",
+        "company",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A13",
+      "keywords": [
+        "you",
+        "mean",
+        "current",
+        "liabilities"
+      ],
+      "marks": 1,
+      "match_score": 0.322,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A14",
+      "keywords": [
+        "stock",
+        "item"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0013"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_A15",
+      "keywords": [
+        "advantages",
+        "computerized",
+        "accounting"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B16",
+      "keywords": [
+        "steps",
+        "involved",
+        "accounting",
+        "process"
+      ],
+      "marks": 2,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B17",
+      "keywords": [
+        "write",
+        "accounting",
+        "errors"
+      ],
+      "marks": 2,
+      "match_score": 0.532,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B18",
+      "keywords": [
+        "rules",
+        "accounting",
+        "system"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B19",
+      "keywords": [
+        "write",
+        "shareholder",
+        "equity"
+      ],
+      "marks": 2,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0013"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B20",
+      "keywords": [
+        "journalise",
+        "following",
+        "transactions",
+        "purchased",
+        "goods",
+        "cash",
+        "sold",
+        "paid"
+      ],
+      "marks": 2,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B21",
+      "keywords": [
+        "alter",
+        "company",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B22",
+      "keywords": [
+        "procedure",
+        "delete",
+        "groups",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B23",
+      "keywords": [
+        "write",
+        "stock",
+        "group"
+      ],
+      "marks": 2,
+      "match_score": 0.414,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B24",
+      "keywords": [
+        "key",
+        "features",
+        "tally",
+        "software"
+      ],
+      "marks": 2,
+      "match_score": 0.819,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B25",
+      "keywords": [
+        "meant",
+        "shutting",
+        "company"
+      ],
+      "marks": 2,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B26",
+      "keywords": [
+        "double",
+        "column",
+        "cash",
+        "book"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B27",
+      "keywords": [
+        "subgroup",
+        "tally",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B28",
+      "keywords": [
+        "display",
+        "ledgers",
+        "tally",
+        "software"
+      ],
+      "marks": 2,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B29",
+      "keywords": [
+        "intangible",
+        "assets",
+        "examples"
+      ],
+      "marks": 2,
+      "match_score": 0.695,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0013"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_B30",
+      "keywords": [
+        "purposes",
+        "preparing",
+        "trading",
+        "account"
+      ],
+      "marks": 2,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C31",
+      "keywords": [
+        "differentiate",
+        "single",
+        "entry",
+        "system",
+        "double"
+      ],
+      "marks": 4,
+      "match_score": 0.515,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C32",
+      "keywords": [
+        "grouping",
+        "marshalling",
+        "assets",
+        "liabilities"
+      ],
+      "marks": 4,
+      "match_score": 0.492,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C33",
+      "keywords": [
+        "main",
+        "branches",
+        "accounting"
+      ],
+      "marks": 4,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C34",
+      "keywords": [
+        "process",
+        "creating",
+        "ledgers",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C35",
+      "keywords": [
+        "default",
+        "groups",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.304,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C36",
+      "keywords": [
+        "integrated",
+        "accounts",
+        "inventory",
+        "feature",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C37",
+      "keywords": [
+        "differentiate",
+        "groups",
+        "ledgers",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C38",
+      "keywords": [
+        "create",
+        "stock",
+        "units",
+        "tally",
+        "prime"
+      ],
+      "marks": 4,
+      "match_score": 0.597,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C39",
+      "keywords": [
+        "steps",
+        "preparation",
+        "trial",
+        "balance"
+      ],
+      "marks": 4,
+      "match_score": 0.799,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_C40",
+      "keywords": [
+        "record",
+        "following",
+        "transactions",
+        "single",
+        "column",
+        "cash",
+        "book",
+        "jan"
+      ],
+      "marks": 4,
+      "match_score": 0.323,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_D41",
+      "keywords": [
+        "different",
+        "subsidiary",
+        "books",
+        "used",
+        "recording",
+        "accounting",
+        "transactions"
+      ],
+      "marks": 10,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_D42",
+      "keywords": [
+        "procedure",
+        "involved",
+        "creation",
+        "company",
+        "tally"
+      ],
+      "marks": 10,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_D43",
+      "keywords": [
+        "procedure",
+        "inventory",
+        "management",
+        "tally",
+        "prime",
+        "software",
+        "steps",
+        "creation"
+      ],
+      "marks": 10,
+      "match_score": 0.255,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202603_5cdffee1_D44",
+      "keywords": [
+        "trial",
+        "balance",
+        "sunshine",
+        "traders",
+        "shows",
+        "following",
+        "balances",
+        "31st"
+      ],
+      "marks": 10,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202603_5cdffee1",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A01",
+      "keywords": [
+        "meant",
+        "external",
+        "transactions"
+      ],
+      "marks": 1,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A02",
+      "keywords": [
+        "mention",
+        "names",
+        "types",
+        "assets"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A03",
+      "keywords": [
+        "expand",
+        "term",
+        "gaap"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A04",
+      "keywords": [
+        "per",
+        "dual",
+        "concept",
+        "asset",
+        "liability"
+      ],
+      "marks": 1,
+      "match_score": 0.286,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A05",
+      "keywords": [
+        "personal",
+        "account"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0013"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A06",
+      "keywords": [
+        "does",
+        "stand",
+        "accounting"
+      ],
+      "marks": 1,
+      "match_score": 0.613,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A07",
+      "keywords": [
+        "use",
+        "narration",
+        "journal",
+        "entry"
+      ],
+      "marks": 1,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A08",
+      "keywords": [
+        "write",
+        "journal",
+        "entry",
+        "transaction",
+        "purchased",
+        "machinery",
+        "anil"
+      ],
+      "marks": 1,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A09",
+      "keywords": [
+        "journal",
+        "proper"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A10",
+      "keywords": [
+        "use",
+        "alt",
+        "shortcut",
+        "key",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A11",
+      "keywords": [
+        "key",
+        "combination",
+        "used",
+        "save",
+        "company",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.564,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A12",
+      "keywords": [
+        "current",
+        "assets"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A13",
+      "keywords": [
+        "many",
+        "predefined",
+        "groups",
+        "are",
+        "there",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.584,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A14",
+      "keywords": [
+        "collection",
+        "ledgers",
+        "known",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_A15",
+      "keywords": [
+        "meant",
+        "term",
+        "uom",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B16",
+      "keywords": [
+        "capital"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0009"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B17",
+      "keywords": [
+        "cash",
+        "flow",
+        "statement"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0003"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B18",
+      "keywords": [
+        "golden",
+        "rule",
+        "nominal",
+        "account"
+      ],
+      "marks": 2,
+      "match_score": 0.67,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B19",
+      "keywords": [
+        "rules",
+        "recording",
+        "assets",
+        "double",
+        "entry",
+        "accounting",
+        "according",
+        "american"
+      ],
+      "marks": 2,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B20",
+      "keywords": [
+        "petty",
+        "cash",
+        "book"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "B21EC01SE_202507_56f3106b_B21",
+      "keywords": [
+        "trial",
+        "balance"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B22",
+      "keywords": [
+        "error",
+        "principle",
+        "suitable",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B23",
+      "keywords": [
+        "purpose",
+        "preparing",
+        "trading",
+        "account"
+      ],
+      "marks": 2,
+      "match_score": 0.575,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B24",
+      "keywords": [
+        "distinguish",
+        "between",
+        "fixed",
+        "liabilities",
+        "current"
+      ],
+      "marks": 2,
+      "match_score": 0.455,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B25",
+      "keywords": [
+        "different",
+        "types",
+        "bank",
+        "accounts",
+        "provided",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.4,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0003"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B26",
+      "keywords": [
+        "steps",
+        "create",
+        "company",
+        "tally",
+        "prime"
+      ],
+      "marks": 2,
+      "match_score": 0.65,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B27",
+      "keywords": [
+        "steps",
+        "create",
+        "groups",
+        "tally",
+        "prime"
+      ],
+      "marks": 2,
+      "match_score": 0.54,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B28",
+      "keywords": [
+        "steps",
+        "alter",
+        "ledger",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B29",
+      "keywords": [
+        "can",
+        "check",
+        "stock",
+        "position",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.327,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_B30",
+      "keywords": [
+        "important",
+        "attributes",
+        "considered",
+        "while",
+        "creating",
+        "stock",
+        "item",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C31",
+      "keywords": [
+        "limitations",
+        "accounting"
+      ],
+      "marks": 4,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C32",
+      "keywords": [
+        "distinguish",
+        "between",
+        "cost",
+        "accounting",
+        "financial"
+      ],
+      "marks": 4,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "B21EC01SE_202507_56f3106b_C33",
+      "keywords": [
+        "importance",
+        "financial",
+        "accounting"
+      ],
+      "marks": 4,
+      "match_score": 0.727,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C34",
+      "keywords": [
+        "importance",
+        "duties",
+        "taxes",
+        "group",
+        "tally",
+        "ledger",
+        "accounts",
+        "come"
+      ],
+      "marks": 4,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C35",
+      "keywords": [
+        "distinguish",
+        "between",
+        "error",
+        "omission",
+        "commission"
+      ],
+      "marks": 4,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C36",
+      "keywords": [
+        "alteration",
+        "deletion",
+        "ledger",
+        "tally",
+        "prime"
+      ],
+      "marks": 4,
+      "match_score": 0.429,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C37",
+      "keywords": [
+        "role",
+        "predefined",
+        "groups",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C38",
+      "keywords": [
+        "ledger",
+        "accounts",
+        "come",
+        "under",
+        "group",
+        "current",
+        "assets",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.421,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C39",
+      "keywords": [
+        "steps",
+        "create",
+        "stock",
+        "group",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.654,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_C40",
+      "keywords": [
+        "create",
+        "ledger",
+        "accounts",
+        "following",
+        "purchase",
+        "advertisement",
+        "furniture",
+        "interest"
+      ],
+      "marks": 4,
+      "match_score": 0.26,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_D41",
+      "keywords": [
+        "creation",
+        "alteration",
+        "deletion",
+        "shutting",
+        "company",
+        "tally"
+      ],
+      "marks": 10,
+      "match_score": 0.477,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21EC01SE_202507_56f3106b_D42",
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "single",
+        "entry",
+        "system"
+      ],
+      "marks": 10,
+      "match_score": 0.691,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_D43",
+      "keywords": [
+        "inventory",
+        "management",
+        "system",
+        "tally",
+        "code",
+        "c1057"
+      ],
+      "marks": 10,
+      "match_score": 0.302,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_D44",
+      "keywords": [
+        "following",
+        "trial",
+        "balance",
+        "southern",
+        "associates",
+        "31st",
+        "march",
+        "prepare"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_D01",
+      "keywords": [
+        "trading",
+        "account"
+      ],
+      "marks": 10,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_D02",
+      "keywords": [
+        "profit",
+        "loss",
+        "account"
+      ],
+      "marks": 10,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202507_56f3106b_D03",
+      "keywords": [
+        "balance",
+        "sheet",
+        "trial",
+        "31st",
+        "march",
+        "particulars",
+        "debit",
+        "credit"
+      ],
+      "marks": 10,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202507_56f3106b",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A01",
+      "keywords": [
+        "accounting"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0002"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A02",
+      "keywords": [
+        "double",
+        "entry",
+        "system",
+        "accounting"
+      ],
+      "marks": 1,
+      "match_score": 0.784,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A03",
+      "keywords": [
+        "intangible",
+        "assets"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0007"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A04",
+      "keywords": [
+        "you",
+        "mean",
+        "subsidiary",
+        "books"
+      ],
+      "marks": 1,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A05",
+      "keywords": [
+        "need",
+        "cashbook"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21EC01SE_202412_79d349fd_A06",
+      "keywords": [
+        "advantages",
+        "single",
+        "entry",
+        "system"
+      ],
+      "marks": 1,
+      "match_score": 0.759,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A07",
+      "keywords": [
+        "error",
+        "duplication"
+      ],
+      "marks": 1,
+      "match_score": 0.336,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A08",
+      "keywords": [
+        "sales",
+        "return",
+        "book"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A09",
+      "keywords": [
+        "you",
+        "mean",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A10",
+      "keywords": [
+        "functions",
+        "activated",
+        "inventory"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A11",
+      "keywords": [
+        "you",
+        "delete",
+        "company"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A12",
+      "keywords": [
+        "largest",
+        "area",
+        "tally",
+        "screen"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A13",
+      "keywords": [
+        "shortcut",
+        "key",
+        "create",
+        "company",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.594,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A14",
+      "keywords": [
+        "you",
+        "get",
+        "cash",
+        "book",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_A15",
+      "keywords": [
+        "are",
+        "predefined",
+        "ledgers",
+        "tally"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B16",
+      "keywords": [
+        "differences",
+        "between",
+        "current",
+        "assets",
+        "fixed"
+      ],
+      "marks": 2,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B17",
+      "keywords": [
+        "you",
+        "mean",
+        "compensating",
+        "error"
+      ],
+      "marks": 2,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B18",
+      "keywords": [
+        "features",
+        "double",
+        "entry",
+        "system"
+      ],
+      "marks": 2,
+      "match_score": 0.616,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B19",
+      "keywords": [
+        "you",
+        "mean",
+        "gross",
+        "profit"
+      ],
+      "marks": 2,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B20",
+      "keywords": [
+        "utility",
+        "creating",
+        "stock",
+        "categories",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B21",
+      "keywords": [
+        "limitations",
+        "manual",
+        "accounting"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B22",
+      "keywords": [
+        "can",
+        "you",
+        "create",
+        "ledger",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B23",
+      "keywords": [
+        "you",
+        "can",
+        "display",
+        "inventory",
+        "accounts",
+        "tally"
+      ],
+      "marks": 2,
+      "match_score": 0.343,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B24",
+      "keywords": [
+        "main",
+        "objectives",
+        "creating",
+        "tally",
+        "accounts"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B25",
+      "keywords": [
+        "process",
+        "creating",
+        "ledger",
+        "tally",
+        "prime"
+      ],
+      "marks": 2,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B26",
+      "keywords": [
+        "business",
+        "entity",
+        "concept"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B27",
+      "keywords": [
+        "journalising"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B28",
+      "keywords": [
+        "modifying",
+        "principles"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B29",
+      "keywords": [
+        "outstanding",
+        "expense"
+      ],
+      "marks": 2,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_B30",
+      "keywords": [
+        "revenue",
+        "receipt"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C31",
+      "keywords": [
+        "features",
+        "trial",
+        "balance"
+      ],
+      "marks": 4,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C32",
+      "keywords": [
+        "limitations",
+        "single",
+        "entry",
+        "system",
+        "complex",
+        "businesses"
+      ],
+      "marks": 4,
+      "match_score": 0.545,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C33",
+      "keywords": [
+        "different",
+        "type",
+        "accounting",
+        "errors"
+      ],
+      "marks": 4,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C34",
+      "keywords": [
+        "differentiate",
+        "single",
+        "column",
+        "cashbook",
+        "double"
+      ],
+      "marks": 4,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C35",
+      "keywords": [
+        "features",
+        "accounting"
+      ],
+      "marks": 4,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C36",
+      "keywords": [
+        "you",
+        "create",
+        "company",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.659,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C37",
+      "keywords": [
+        "different",
+        "features",
+        "tally"
+      ],
+      "marks": 4,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C38",
+      "keywords": [
+        "process",
+        "stock",
+        "unit",
+        "creation",
+        "tally",
+        "prime"
+      ],
+      "marks": 4,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0010"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_C39",
+      "keywords": [
+        "different",
+        "branches",
+        "accounting"
+      ],
+      "marks": 4,
+      "match_score": 0.529,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "B21EC01SE_202412_79d349fd_C40",
+      "keywords": [
+        "importance",
+        "financial",
+        "accounting"
+      ],
+      "marks": 4,
+      "match_score": 0.727,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_D41",
+      "keywords": [
+        "gaap",
+        "detail"
+      ],
+      "marks": 10,
+      "match_score": 0.332,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_D42",
+      "keywords": [
+        "different",
+        "components",
+        "tally",
+        "start",
+        "screen",
+        "functions",
+        "option"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_D43",
+      "keywords": [
+        "different",
+        "types",
+        "subsidiary",
+        "books",
+        "code",
+        "a4056"
+      ],
+      "marks": 10,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01SE_202412_79d349fd_D44",
+      "keywords": [
+        "following",
+        "balances",
+        "extracted",
+        "books",
+        "traders",
+        "year",
+        "ended",
+        "31st"
+      ],
+      "marks": 10,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21EC01SE_202412_79d349fd",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 405,
+  "unique_sessions": 3,
+  "unit_weights": [
+    {
+      "avg_marks": 37.7,
+      "mark_share_pct": 17.4,
+      "node_id": "n0007",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 1 Tally",
+      "total_marks": 113
+    },
+    {
+      "avg_marks": 36.3,
+      "mark_share_pct": 16.7,
+      "node_id": "n0005",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 4 Trial Balance and Final Accounts",
+      "total_marks": 109
+    },
+    {
+      "avg_marks": 36.3,
+      "mark_share_pct": 16.7,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 2 Grouping of Accounts",
+      "total_marks": 109
+    },
+    {
+      "avg_marks": 22.7,
+      "mark_share_pct": 10.4,
+      "node_id": "n0004",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 3 Subsidiary Books",
+      "total_marks": 68
+    },
+    {
+      "avg_marks": 19.3,
+      "mark_share_pct": 8.9,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 4 Management of Inventory",
+      "total_marks": 58
+    },
+    {
+      "avg_marks": 17.3,
+      "mark_share_pct": 8.0,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 3 Create, Display, Alter and Delete Ledger Accounts",
+      "total_marks": 52
+    },
+    {
+      "avg_marks": 17.3,
+      "mark_share_pct": 8.0,
+      "node_id": "n0013",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "BLOCK",
+      "total_marks": 52
+    },
+    {
+      "avg_marks": 15.3,
+      "mark_share_pct": 7.1,
+      "node_id": "n0003",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 2 Single and Double Entry Systems",
+      "total_marks": 46
+    },
+    {
+      "avg_marks": 14.3,
+      "mark_share_pct": 6.6,
+      "node_id": "n0002",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 1 Financial Accounting",
+      "total_marks": 43
+    },
+    {
+      "avg_marks": 0.3,
+      "mark_share_pct": 0.2,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Introduction to Accounting",
+      "total_marks": 1
+    }
+  ]
+}

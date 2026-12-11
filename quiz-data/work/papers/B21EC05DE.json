@@ -1,0 +1,1288 @@
+{
+  "schema": "papers/1",
+  "course": "B21EC05DE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 125,
+  "papers": [
+    {
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "0c4ee3fba8da229f344e870eb196024dce7121ddc1e87871e1059a9e7f37ba95",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/BFjXmPQ9W5N4DkMZFvbA8GJEfFmiDg1SEEKB1UkG.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Meaning and Scope of International Economics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Factor Endowments and Modern Trade Theories",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 9.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 3 International Trade Organisations",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 8.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Free Trade and Protection",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 3 Exchange Rate Systems",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Production Possibility Curve and Opportunity Cost",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 7.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 3 India in the Contemporary Foreign Exchange Scenario",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 2 Theories of Exchange Rate Determination",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 5.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Classical Trade Theories",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Balance of Payments",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 Foreign Exchange Risks",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 Types of Foreign Exchange",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Terms of Trade and Gains from Trade",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Mercantilist Approach to Trade",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Trade Restrictions and Dumping",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Components of Balance of Payments",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.7,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 1 Foreign Exchange Market",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.7,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 3 Devaluation and BoP",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A01",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "international",
+        "economics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define international economics."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A02",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "opportunity",
+        "cost"
+      ],
+      "nodes": [
+        "n0003",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is opportunity cost?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A03",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "regarded",
+        "father",
+        "mercantilism"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Who is regarded as the father of mercantilism?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A04",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "free",
+        "trade"
+      ],
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is free trade?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A05",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dumping"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is dumping?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A06",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sdr"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is SDR?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A07",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "hedging"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Hedging?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A08",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "forward",
+        "rate"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define forward rate."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A09",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "depreciation"
+      ],
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Depreciation?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A10",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "net",
+        "barter",
+        "tems",
+        "trade"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.346,
+      "match_state": "suggested",
+      "stem": "What is Net Barter Tems of Trade?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A11",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "exchange",
+        "rate"
+      ],
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is exchange rate?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A12",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "bop"
+      ],
+      "nodes": [
+        "n0016",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define BOP."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A13",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "anti",
+        "dumping",
+        "duties"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Anti-dumping Duties?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A14",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "international",
+        "organization",
+        "resolves",
+        "trade",
+        "disputes",
+        "among",
+        "countries"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "stem": "Name one international organization that resolves trade disputes among countries."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_A15",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "introduced",
+        "theory",
+        "absolute",
+        "advantage"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.692,
+      "match_state": "suggested",
+      "stem": "Who Introduced the theory of Absolute Advantage. (1X10=10)"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B16",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "features",
+        "international",
+        "trade"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.321,
+      "match_state": "suggested",
+      "stem": "Mention two features of international trade."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B17",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "tariff",
+        "non",
+        "barriers"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.592,
+      "match_state": "suggested",
+      "stem": "Distinguish between tariff and non-tariff barriers."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B18",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "currency",
+        "swap"
+      ],
+      "nodes": [
+        "n0023",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "stem": "Write a note on currency swap."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B19",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "devaluation"
+      ],
+      "nodes": [
+        "n0016",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Write a short note on devaluation."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B20",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "functions",
+        "foreign",
+        "exchange",
+        "market"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.564,
+      "match_state": "suggested",
+      "stem": "Mention two functions of foreign exchange market."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B21",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "name",
+        "main",
+        "components",
+        "bop"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.663,
+      "match_state": "suggested",
+      "stem": "Name the three main components of BOP."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B22",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "speculation"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a note on speculation."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B23",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "flexible",
+        "exchange",
+        "rate",
+        "system"
+      ],
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.489,
+      "match_state": "suggested",
+      "stem": "What are the characteristics of flexible exchange rate system?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B24",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "focus",
+        "single",
+        "factorial",
+        "tems",
+        "trade"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.418,
+      "match_state": "suggested",
+      "stem": "What is the main focus on Single Factorial Tems of Trade?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B25",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "cartel"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a note on Cartel."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B26",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "measures",
+        "correct",
+        "bop",
+        "disequilibrium"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.747,
+      "match_state": "suggested",
+      "stem": "What are the measures to correct BOP disequilibrium?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B27",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "purpose",
+        "anti",
+        "dumping",
+        "duties"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.738,
+      "match_state": "suggested",
+      "stem": "What is the purpose of Anti-Dumping duties?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B28",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "offer",
+        "curve"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "stem": "What is offer curve?"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B29",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "gains",
+        "trade"
+      ],
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Write a short note on gains from trade."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_B30",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "spot",
+        "exchange",
+        "rate"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "stem": "What are the features of spot exchange rate? (2X10=20)"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C31",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "structure",
+        "balance",
+        "payments"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.879,
+      "match_state": "suggested",
+      "stem": "Explain the structure of Balance of Payments."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C32",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "mercantilist",
+        "approach",
+        "trade"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.599,
+      "match_state": "suggested",
+      "stem": "Briefly explain the mercantilist approach to trade."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C33",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "absolute",
+        "advantage",
+        "theory"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Absolute Advantage theory."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C34",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "purchasing",
+        "power",
+        "parity",
+        "theory",
+        "exchange",
+        "rate"
+      ],
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.831,
+      "match_state": "suggested",
+      "stem": "Explain the Purchasing power parity theory of exchange rate."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C35",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "spot",
+        "forward",
+        "rates"
+      ],
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.678,
+      "match_state": "suggested",
+      "stem": "Distinguish between spot and forward rates."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C36",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "balance",
+        "trade",
+        "payments"
+      ],
+      "nodes": [
+        "n0015",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.496,
+      "match_state": "suggested",
+      "stem": "Distinguish between balance of trade and balance of payments."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C37",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "fixed",
+        "exchange",
+        "rate",
+        "flexible"
+      ],
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.722,
+      "match_state": "suggested",
+      "stem": "Distinguish between fixed exchange rate and flexible exchange rate."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C38",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "saarc"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a note on SAARC."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C39",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "leontief",
+        "paradox"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Leontief paradox."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_C40",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "mint",
+        "parity",
+        "theory"
+      ],
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Mint parity theory. (4X5=20)"
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_D41",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "meaning",
+        "scope",
+        "international",
+        "economics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Explain the meaning and Scope of International Economics."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_D42",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "indian",
+        "foreign",
+        "exchange",
+        "scenario",
+        "contemporary",
+        "world"
+      ],
+      "nodes": [
+        "n0024",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.665,
+      "match_state": "suggested",
+      "stem": "Explain Indian Foreign Exchange Scenario in contemporary world."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_D43",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "hecksher",
+        "ohlin",
+        "theory"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "Explain Hecksher Ohlin theory."
+    },
+    {
+      "id": "B21EC05DE_202603_0c4ee3fb_D44",
+      "paper_id": "B21EC05DE_202603_0c4ee3fb",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "origin",
+        "objectives",
+        "functions",
+        "wto"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.39,
+      "match_state": "suggested",
+      "stem": "Discuss origin, objectives and functions of WTO. (10X2=20)"
+    }
+  ]
+}

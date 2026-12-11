@@ -1,3 +1,4 @@
+/** Application composition root: loads shared styles, constructs services, mounts routes, and wires browser events. */
 import './styles/tokens.css';
 import './styles/app.css';
 
@@ -5,12 +6,11 @@ import { findBookDocForPaper, isAiCompanionEnabled, isSafePdfUrl, loadCatalogue 
 import { uiLabel } from './i18n/labels';
 import type { ActiveReaderHandle } from './reader/reader-view';
 import { parseUrl, routeDepth, routeKey, tabForRoute, toPath, type Route } from './router/routes';
-import { bindBrowse, renderBrowse, renderProgramme } from './screens/browse';
-import { renderNotFoundScreen, renderServiceErrorScreen } from './screens/error';
 import { renderHome } from './screens/home';
-import { renderLibrary, type StorageQuotaInfo } from './screens/library';
-import { renderMe, type InstallState } from './screens/me';
-import { renderOnboarding, type OnboardingState } from './screens/onboarding';
+import { bindBrowse, renderBrowse, renderProgramme } from './screens/browse';
+import type { StorageQuotaInfo } from './screens/library';
+import type { InstallState } from './screens/me';
+import type { OnboardingState } from './screens/onboarding';
 import { bindMaterialList, bindSearch, renderMaterialList, renderSearch } from './screens/search';
 import { bindSubject, renderEmptyDetail, renderSubject } from './screens/subject';
 import type { Subject } from './types/catalogue';
@@ -33,12 +33,28 @@ const loadPartnerMod = () => import('./sheets/partner');
 const loadReportMod = () => import('./sheets/report');
 const loadUtilityMod = () => import('./sheets/utility');
 const loadAiMod = () => import('./sheets/ai-companion');
+let errorScreenMod: typeof import('./screens/error') | null = null;
+let libraryScreenMod: typeof import('./screens/library') | null = null;
+let meScreenMod: typeof import('./screens/me') | null = null;
+let onboardingScreenMod: typeof import('./screens/onboarding') | null = null;
+
+function lazyScreenHtml<T>(
+  cached: T | null,
+  loader: () => Promise<T>,
+  renderWith: (mod: T) => string,
+  onLoaded: () => void
+): string {
+  if (cached) return renderWith(cached);
+  void loader().then(() => onLoaded());
+  return '<div class="px" style="padding-top:var(--sg-sp-6)"><p class="sub">Loading…</p></div>';
+}
 
 interface DeferredPromptEvent extends Event {
   prompt(): Promise<void>;
   userChoice?: Promise<{ outcome: 'accepted' | 'dismissed' }>;
 }
 
+/** Load the catalogue and local state first, then route/render; optional screens remain dynamically imported. */
 function bootstrap(): void {
   const store = createStore();
   const initQ = new URLSearchParams(location.search);
@@ -512,7 +528,8 @@ function bootstrap(): void {
   let browseFilterQuery = '';
 
   const mountPane = (pane: HTMLElement, route: Route | { name: 'empty' }, anim: string, restoreScroll?: number) => {
-    if (!index) return;
+    const idx = index;
+    if (!idx) return;
     const nextKey = route.name === 'empty' ? 'empty' : routeKey(route);
     const sameKey = pane.dataset.k === nextKey;
     const prevScroll = sameKey ? ((pane.querySelector('.screen') as HTMLElement | null)?.scrollTop ?? 0) : 0;
@@ -530,11 +547,16 @@ function bootstrap(): void {
     let mountedSubject: Subject | null = null;
     switch (route.name) {
       case 'setup':
-        el.innerHTML = renderOnboarding(index, obState);
+        el.innerHTML = lazyScreenHtml(
+          onboardingScreenMod,
+          () => import('./screens/onboarding').then((m) => { onboardingScreenMod = m; return m; }),
+          (m) => m.renderOnboarding(idx, obState),
+          () => { if (curRoute?.name === 'setup') render(true); }
+        );
         break;
       case 'home': {
         const ogMode = new URLSearchParams(location.search).get('og') === '1';
-        const ogProgIdx = index.byProgId.get('bca')?.index ?? index.byProgId.get('ba-english')?.index ?? 0;
+        const ogProgIdx = idx.byProgId.get('bca')?.index ?? idx.byProgId.get('ba-english')?.index ?? 0;
         const homeStore =
           ogMode && store.getMine() === null
             ? {
@@ -543,7 +565,7 @@ function bootstrap(): void {
                 getStars: () => (store.getStars().length ? store.getStars() : [ogProgIdx])
               }
             : store;
-        el.innerHTML = renderHome({ index, store: homeStore, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
+        el.innerHTML = renderHome({ index: idx, store: homeStore, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
         break;
       }
       case 'browse':
@@ -551,13 +573,18 @@ function bootstrap(): void {
         break;
       case 'programme': {
         const prog =
-          index.byProgId.get(route.progId.toLowerCase()) ??
-          index.programmes[Number(route.progId)];
+          idx.byProgId.get(route.progId.toLowerCase()) ??
+          idx.programmes[Number(route.progId)];
         if (!prog) {
-          el.innerHTML = renderNotFoundScreen(`/programme/${route.progId}`);
+          el.innerHTML = lazyScreenHtml(
+            errorScreenMod,
+            () => import('./screens/error').then((m) => { errorScreenMod = m; return m; }),
+            (m) => m.renderNotFoundScreen(`/programme/${route.progId}`),
+            () => { if (curRoute?.name === 'programme') render(true); }
+          );
           trackEvent('not_found_hit', { path: `/programme/${route.progId}`, kind: 'programme' });
         } else {
-          el.innerHTML = renderProgramme({ index, store, prog, sem: route.sem });
+          el.innerHTML = renderProgramme({ index: idx, store, prog, sem: route.sem });
           trackEvent('programme_open', { prog: prog.s, prog_id: prog.id, lv: prog.l, sem: route.sem || 0 });
         }
         break;
@@ -565,17 +592,22 @@ function bootstrap(): void {
       case 'subject': {
         const subj = resolveSubject(route);
         if (!subj) {
-          el.innerHTML = renderNotFoundScreen(`/course/${route.code ?? route.key ?? ''}`);
+          el.innerHTML = lazyScreenHtml(
+            errorScreenMod,
+            () => import('./screens/error').then((m) => { errorScreenMod = m; return m; }),
+            (m) => m.renderNotFoundScreen(`/course/${route.code ?? route.key ?? ''}`),
+            () => { if (curRoute?.name === 'subject') render(true); }
+          );
           trackEvent('not_found_hit', { path: `/course/${route.code ?? route.key ?? ''}`, kind: 'subject' });
         } else {
           mountedSubject = subj;
           const backPath = toPath(lastListRoute);
-          el.innerHTML = renderSubject({ index, store, subject: subj, backPath });
+          el.innerHTML = renderSubject({ index: idx, store, subject: subj, backPath });
           trackEvent('subject_open', {
             code: subj.code,
-            prog: index.programmes[subj.pi]?.s || '',
-            prog_id: index.programmes[subj.pi]?.id || '',
-            lv: index.programmes[subj.pi]?.l || ''
+            prog: idx.programmes[subj.pi]?.s || '',
+            prog_id: idx.programmes[subj.pi]?.id || '',
+            lv: idx.programmes[subj.pi]?.l || ''
           });
           schedulePdfRuntimePreload();
         }
@@ -588,7 +620,12 @@ function bootstrap(): void {
         el.innerHTML = renderMaterialList(route.kind);
         break;
       case 'library':
-        el.innerHTML = renderLibrary(index, store, route.tab ?? 'saved', lastQuotaInfo);
+        el.innerHTML = lazyScreenHtml(
+          libraryScreenMod,
+          () => import('./screens/library').then((m) => { libraryScreenMod = m; return m; }),
+          (m) => m.renderLibrary(idx, store, route.tab ?? 'saved', lastQuotaInfo),
+          () => { if (curRoute?.name === 'library') render(true); }
+        );
         schedulePdfRuntimePreload();
         if ((route.tab ?? 'saved') === 'dl' && navigator.storage?.estimate) {
           void navigator.storage.estimate().then((est) => {
@@ -601,13 +638,23 @@ function bootstrap(): void {
         }
         break;
       case 'me':
-        el.innerHTML = renderMe(index, store, version, getInstallState(), pwaUpdates.getState().available);
+        el.innerHTML = lazyScreenHtml(
+          meScreenMod,
+          () => import('./screens/me').then((m) => { meScreenMod = m; return m; }),
+          (m) => m.renderMe(idx, store, version, getInstallState(), pwaUpdates.getState().available),
+          () => { if (curRoute?.name === 'me') render(true); }
+        );
         break;
       case 'reader':
-        el.innerHTML = renderHome({ index, store, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
+        el.innerHTML = renderHome({ index: idx, store, installAvailable: Boolean(deferredInstall) && !isAppInstalled() });
         break;
       case 'notFound':
-        el.innerHTML = renderNotFoundScreen(route.path);
+        el.innerHTML = lazyScreenHtml(
+          errorScreenMod,
+          () => import('./screens/error').then((m) => { errorScreenMod = m; return m; }),
+          (m) => m.renderNotFoundScreen(route.path),
+          () => { if (curRoute?.name === 'notFound') render(true); }
+        );
         trackEvent('not_found_hit', { path: route.path, kind: 'route' });
         break;
     }
@@ -616,7 +663,7 @@ function bootstrap(): void {
     pane.dataset.k = nextKey;
 
     if (route.name === 'browse') {
-      bindBrowse(el, index, store, route.level ?? '');
+      bindBrowse(el, idx, store, route.level ?? '');
       el.querySelector('#bf')?.addEventListener('input', (ev) => {
         browseFilterQuery = (ev.target as HTMLInputElement).value;
       });
@@ -624,7 +671,7 @@ function bootstrap(): void {
     if (route.name === 'search') {
       bindSearch(
         el,
-        index,
+        idx,
         store,
         (q) => {
           route.query = q;
@@ -638,9 +685,9 @@ function bootstrap(): void {
         (q) => recordZeroSearch(q)
       );
     }
-    if (route.name === 'materialList') bindMaterialList(el, index, route.kind, () => {});
+    if (route.name === 'materialList') bindMaterialList(el, idx, route.kind, () => {});
     if (route.name === 'subject' && mountedSubject) {
-      bindSubject(el, mountedSubject.code, index.docsOf(mountedSubject)[0]!.spec);
+      bindSubject(el, mountedSubject.code, idx.docsOf(mountedSubject)[0]!.spec);
     }
 
     if (restoreScroll != null && restoreScroll > 0) {
@@ -1390,8 +1437,10 @@ function bootstrap(): void {
       const msg = err instanceof Error ? err.message : 'Unable to load catalogue';
       pushDiagnosticError('catalogue_boot', msg);
       trackEvent('api_error', { stage: 'catalogue_boot', message: msg.slice(0, 180) });
-      panePrimary.innerHTML = renderServiceErrorScreen(503, msg);
-      panePrimary.querySelector('#retryCatalogBtn')?.addEventListener('click', () => location.reload());
+      void import('./screens/error').then(({ renderServiceErrorScreen }) => {
+        panePrimary.innerHTML = renderServiceErrorScreen(503, msg);
+        panePrimary.querySelector('#retryCatalogBtn')?.addEventListener('click', () => location.reload());
+      });
     });
 }
 

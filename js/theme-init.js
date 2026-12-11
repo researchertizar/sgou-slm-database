@@ -1,3 +1,4 @@
+// Runs before the app bundle to apply the saved/system theme without a visible first-paint flash.
 (function () {
   try {
     var q = new URLSearchParams(location.search);

@@ -1,3 +1,4 @@
+/** Reusable action sheets for documents, downloads, storage, installs, settings, updates, and onboarding guidance. */
 import { escHtml, formatApa, LEVEL_INFO, safeFilename } from '../data/client';
 import { downloadForOffline, removeOfflineDownload, type SaveFileHandle } from '../offline/downloads';
 import type { UpdateCheckResult } from '../pwa/updates';

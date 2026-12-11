@@ -1,0 +1,1157 @@
+{
+  "schema": "papers/1",
+  "course": "M23EC11DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "qp_code": "ENROLLMENT",
+      "session": "January 2026",
+      "exam_date": 202601,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "5ca1177364c04b8d4836e07b3d5fc165ec058967b64168610d0ad1782324c1a3",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/bWCSCltK8HgusUDf86aA91FmCNYHcK6ThNi9UzLm.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Regression Functions and Functional Forms",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 35,
+      "avg_marks": 35.0,
+      "mark_share_pct": 14.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 3 Qualitative Response Models",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 27,
+      "avg_marks": 27.0,
+      "mark_share_pct": 11.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 1 Time Series Properties and Autocorrelation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 27,
+      "avg_marks": 27.0,
+      "mark_share_pct": 11.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 2 Unit Root Testing and ARIMA Models",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 10.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Dummy Variables and ANOVA Models",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 4 Model Specification and Errors",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Multicollinearity",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 3 Panel Data Models: Fixed and Random Effects",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 OLS Estimation and Hypothesis Testing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 The Three Variable Model",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.8,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Autocorrelation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Scope, Methodology and Limitations of Econometrics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Heteroscedasticity",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23EC11DC_202601_5ca11773_A01",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "econometrics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "stem": "Define the term Econometrics."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A02",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "stationarity",
+        "time",
+        "series",
+        "analysis"
+      ],
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "stem": "What is meant by Stationarity in time series analysis?"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A03",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "multicollinearity"
+      ],
+      "nodes": [
+        "n0007",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Multicollinearity."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A04",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "population",
+        "regression",
+        "function",
+        "prf"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.518,
+      "match_state": "suggested",
+      "stem": "What is meant by the Population Regression Function (PRF)?"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A05",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "log",
+        "regression",
+        "model"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "State the meaning of a log-log regression model."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A06",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "standard",
+        "error",
+        "context",
+        "ols"
+      ],
+      "nodes": [
+        "n0009",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.312,
+      "match_state": "suggested",
+      "stem": "Define Standard Error in the context of OLS."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A07",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "qualitative",
+        "response",
+        "models"
+      ],
+      "nodes": [
+        "n0013",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.73,
+      "match_state": "suggested",
+      "stem": "Name two Qualitative Response Models."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A08",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "autocorrelation",
+        "econometric",
+        "analysis"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "stem": "What is meant by Autocorrelation in econometric analysis?"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A09",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "measurement",
+        "errors"
+      ],
+      "nodes": [
+        "n0009",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.707,
+      "match_state": "suggested",
+      "stem": "Define Measurement Errors."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A10",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dummy",
+        "variable"
+      ],
+      "nodes": [
+        "n0012",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.872,
+      "match_state": "suggested",
+      "stem": "What is a Dummy Variable?"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A11",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ancova",
+        "model"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.641,
+      "match_state": "suggested",
+      "stem": "What is an ANCOVA model?"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A12",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "coefficient",
+        "determination"
+      ],
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define the Coefficient of determination."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A13",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "random",
+        "walk",
+        "model"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define a Random Walk Model."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A14",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "unit",
+        "root"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is a Unit Root?"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_A15",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "panel",
+        "data"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Panel Data. (1X10=10)"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B16",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "sample",
+        "regression",
+        "function",
+        "population"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.438,
+      "match_state": "suggested",
+      "stem": "Distinguish between a Sample Regression Function and a Population Regression Function."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B17",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "piecewise",
+        "linear",
+        "regression"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "stem": "Briefly discuss Piecewise Linear Regression"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B18",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "gauss",
+        "markov",
+        "theorem"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "State the Gauss-Markov Theorem."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B19",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "consequences",
+        "multicollinearity"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "stem": "Mention two consequences of Multicollinearity."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B20",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "underfitting",
+        "overfitting",
+        "model"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.579,
+      "match_state": "suggested",
+      "stem": "Differentiate between Underfitting and overfitting a model."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B21",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "dummy",
+        "variable",
+        "trap"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "What is the Dummy Variable Trap?"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B22",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "linear",
+        "probability",
+        "model",
+        "lpm"
+      ],
+      "nodes": [
+        "n0013",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "Briefly explain the Linear Probability Model (LPM)."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B23",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "stationarity",
+        "non"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Distinguish between Stationarity and Non-Stationarity."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B24",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "integrated",
+        "process",
+        "time",
+        "series"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "stem": "Explain the concept of an Integrated Process in time series."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_B25",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "difference",
+        "between",
+        "fixed",
+        "effects",
+        "random",
+        "models"
+      ],
+      "nodes": [
+        "n0017",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.639,
+      "match_state": "suggested",
+      "stem": "What is the main difference between Fixed Effects and Random Effects models? (2X5=10)"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_C26",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "methodology",
+        "econometrics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.912,
+      "match_state": "suggested",
+      "stem": "Explain the methodology of econometrics."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_C27",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "way",
+        "anova"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "stem": "Briefly explain One-way ANOVA."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_C28",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "remedial",
+        "measures",
+        "heteroscedasticity"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the remedial measures for Heteroscedasticity."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_C29",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "unit",
+        "root",
+        "tests"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.512,
+      "match_state": "suggested",
+      "stem": "Briefly discuss Unit Root Tests."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_C30",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "estimation",
+        "partial",
+        "regression",
+        "coefficients",
+        "variable",
+        "model"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.684,
+      "match_state": "suggested",
+      "stem": "Explain the estimation of partial regression coefficients in a three-variable model."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_C31",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "logit",
+        "probit",
+        "models"
+      ],
+      "nodes": [
+        "n0013",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "stem": "Differentiate between Logit and Probit models."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_C32",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "arima",
+        "modelling",
+        "approach"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.346,
+      "match_state": "suggested",
+      "stem": "Explain the ARIMA modelling approach."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_C33",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "fixed",
+        "effects",
+        "approach",
+        "lsdv",
+        "panel",
+        "data",
+        "regression"
+      ],
+      "nodes": [
+        "n0017",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "stem": "Discuss the Fixed Effects Approach (LSDV) in panel data regression. (4X5=20)"
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_D34",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "nature",
+        "sources",
+        "data",
+        "econometric",
+        "analysis",
+        "contribution",
+        "methods",
+        "development"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.604,
+      "match_state": "suggested",
+      "stem": "Discuss the nature and sources of data for econometric analysis and explain the contribution of econometric methods to the development of Economics."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_D35",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "functional",
+        "forms",
+        "regression",
+        "models",
+        "specifically",
+        "detailing",
+        "log",
+        "lin"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "stem": "Explain the functional forms of regression models, specifically detailing log-log, log-lin, lin-log, and reciprocal models."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_D36",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "multicollinearity",
+        "detailing",
+        "its",
+        "nature",
+        "consequences",
+        "detection",
+        "remedial",
+        "measures"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.431,
+      "match_state": "suggested",
+      "stem": "Critically examine Multicollinearity, detailing its nature, consequences, detection, and remedial measures."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_D37",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "model",
+        "specification",
+        "errors",
+        "consequences",
+        "concepts",
+        "underfitting",
+        "overfitting"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "stem": "Elaborate on Model Specification Errors, their consequences, and the concepts of underfitting and overfitting."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_D38",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "use",
+        "dummy",
+        "variables",
+        "regression",
+        "analysis",
+        "including",
+        "applications",
+        "anova"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.522,
+      "match_state": "suggested",
+      "stem": "Explain the use of dummy variables in regression analysis, including their applications in ANOVA and ANCOVA models."
+    },
+    {
+      "id": "M23EC11DC_202601_5ca11773_D39",
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "time",
+        "series",
+        "analysis",
+        "specific",
+        "focus",
+        "unit",
+        "root",
+        "tests"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Discuss Time Series Analysis with a specific focus on Unit Root tests and Random Walk Models. (10X3=30)"
+    }
+  ]
+}

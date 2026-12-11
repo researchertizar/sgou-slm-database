@@ -1,0 +1,676 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM04DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "17ef919382388e05a9811338590aa3d6cf16896ee1ef426d8e390464aecf172a",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/kZdxPGy2BumZaeS5e0BBWxDE8U0zLD9h0dsHm847.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Reporting Perspective",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 39,
+      "avg_marks": 39.0,
+      "mark_share_pct": 18.3,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 1 Data Warehouse",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 31,
+      "avg_marks": 31.0,
+      "mark_share_pct": 14.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Digital Data",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 30,
+      "avg_marks": 30.0,
+      "mark_share_pct": 14.1,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Business Enterprise",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 27,
+      "avg_marks": 27.0,
+      "mark_share_pct": 12.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 3 Performance Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 10.3,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Analytics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 9.4,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 BI Components",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 Data Modelling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Business Performance Measurement Tools",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21CM04DC_202405_17ef9193_A01",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "stp",
+        "model"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is STP model?"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_A02",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "olap"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is OLAP?"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_A03",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "role",
+        "business",
+        "layer"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "stem": "Mention the role of Business layer in BI."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_A04",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "mart",
+        "different",
+        "warehouse"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "stem": "How Data Mart is different from Data Warehouse?"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_A05",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "normalisation"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Normalisation?"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_A06",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "business",
+        "report"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "stem": "What is meant by ‘Business Report’?"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_A07",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "kpis"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is KPIs?"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_A08",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "financial",
+        "ratios"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are financial ratios? (2X5=10)"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B09",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "basic",
+        "functions",
+        "business",
+        "enterprise"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "Describe the basic functions of a business enterprise."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B10",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "information",
+        "technology",
+        "business"
+      ],
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "Discuss the role of Information Technology in business."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B11",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "application",
+        "analytics",
+        "business"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.46,
+      "match_state": "suggested",
+      "stem": "Explain the application of analytics in business."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B12",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "differentiate",
+        "structured",
+        "semi",
+        "unstructured",
+        "data"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "stem": "Differentiate structured, semi-structured and unstructured data."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B13",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "business",
+        "intelligence",
+        "decision",
+        "making",
+        "within",
+        "organisation"
+      ],
+      "nodes": [
+        "n0011",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "stem": "Explain the role of Business Intelligence in decision making within an organisation."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B14",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "warehouse"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Write a short note on the Data warehouse."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B15",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "model",
+        "various",
+        "techniques"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "What is Data Model? Explain various techniques of Data Model."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B16",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "hoc",
+        "analysis"
+      ],
+      "nodes": [
+        "n0011",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Ad hoc Analysis."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B17",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "performance",
+        "indicators",
+        "are",
+        "important",
+        "measuring",
+        "organisational",
+        "success"
+      ],
+      "nodes": [
+        "n0012",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.604,
+      "match_state": "suggested",
+      "stem": "Why Key Performance Indicators are important for measuring organisational success?"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_B18",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "various",
+        "types",
+        "enterprise",
+        "reporting",
+        "analytics"
+      ],
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.631,
+      "match_state": "suggested",
+      "stem": "Discuss various types of Enterprise Reporting Analytics. (5X6=30)"
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_C19",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "digital",
+        "marketing",
+        "its",
+        "benefits"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "What is Digital Marketing? Explain its benefits."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_C20",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "management",
+        "information",
+        "system",
+        "put",
+        "down",
+        "drawbacks",
+        "implementing",
+        "mis"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.296,
+      "match_state": "suggested",
+      "stem": "Explain Management Information System and put down the drawbacks in implementing MIS."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_C21",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "aspects",
+        "data",
+        "profiling"
+      ],
+      "nodes": [
+        "n0008",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "Discuss various aspects of Data Profiling."
+    },
+    {
+      "id": "M21CM04DC_202405_17ef9193_C22",
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "enterprise",
+        "reporting",
+        "its",
+        "types"
+      ],
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.36,
+      "match_state": "suggested",
+      "stem": "Elaborate Enterprise reporting and its types. (15X2=30)"
+    }
+  ]
+}

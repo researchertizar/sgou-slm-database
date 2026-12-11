@@ -1,0 +1,2183 @@
+{
+  "schema": "papers/1",
+  "course": "B21CA06DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 270,
+  "papers": [
+    {
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "f2fe735ca4304c805ada5574d3071061a47ec583d7509467dab2863678ab06a3",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/LdxUWh7n82c2ZTiYqbx7S96UnSEtSPqija9ylGcb.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "6cbc88b2d38a63ace603bba44ab1fd07f394638f2a381f10950d58bdb2f3a3dd",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/dqafqVWgSMj4yP1y44HaggxcLXufjNFTfKcKdwD3.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 The OSI Model",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 66,
+      "avg_marks": 33.0,
+      "mark_share_pct": 13.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0030",
+      "title": "Unit 4 Network Configuration",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 44,
+      "avg_marks": 22.0,
+      "mark_share_pct": 9.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Basic Concepts of Data Communication",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 40,
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 Computer Security Concepts",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 33,
+      "avg_marks": 16.5,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Application Layer Protocols",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 29,
+      "avg_marks": 14.5,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Introduction to Internetworking Concepts",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 28,
+      "avg_marks": 14.0,
+      "mark_share_pct": 5.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 TCP/IP Protocol Suite",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 25,
+      "avg_marks": 12.5,
+      "mark_share_pct": 5.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Connectionless and Connection Oriented Services",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 23,
+      "avg_marks": 11.5,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Digital signals and Transmission modes",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 20,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Routing",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 20,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0029",
+      "title": "Unit 3 Cables and Connectors",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 18,
+      "avg_marks": 9.0,
+      "mark_share_pct": 3.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Transmission Media - Guided and Unguided",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 OSI Security Architecture",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 3 Network Security Attacks",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Switching Techniques",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 12,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Addressing: Classful and Classless",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 12,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0027",
+      "title": "Unit 1 Overview of Network Administration",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 12,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0025",
+      "title": "Unit 4 Potential Security Mechanisms",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Congestion Control",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 9,
+      "avg_marks": 4.5,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Error Detection and Correction in OSI Model",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 7,
+      "avg_marks": 3.5,
+      "mark_share_pct": 1.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Introduction to Networks and Topologies",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 6,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.3,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Internetworking Devices - Routers, Gateway, Switch, Bridge",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 4,
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0028",
+      "title": "Unit 2 Setting Up Networks",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 3,
+      "avg_marks": 1.5,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Digital Transmission Concepts - Digital to Digital Conversion",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 2,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A01",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "communication"
+      ],
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Describe data communication."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A02",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "digital",
+        "signal"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.851,
+      "match_state": "suggested",
+      "stem": "Define digital signal."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A03",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "feature",
+        "network",
+        "topology"
+      ],
+      "nodes": [
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "stem": "Mention the feature of network topology."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A04",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "packet"
+      ],
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define a packet."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A05",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "tcp"
+      ],
+      "nodes": [
+        "n0028",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "stem": "Expand TCP/IP."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A06",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "parity",
+        "detection"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "stem": "State the purpose of parity detection."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A07",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "function",
+        "dns"
+      ],
+      "nodes": [
+        "n0028",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "State the function of DNS."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A08",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "use",
+        "router"
+      ],
+      "nodes": [
+        "n0030",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "stem": "Give the use of a router."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A09",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "bridge"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define bridge."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A10",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "congestion"
+      ],
+      "nodes": [
+        "n0020",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "Discuss the concept of congestion."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A11",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "confidentiality"
+      ],
+      "nodes": [
+        "n0024",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "Define the term confidentiality."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A12",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "encipherment"
+      ],
+      "nodes": [
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "stem": "Describe the concept of encipherment."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A13",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "notarization"
+      ],
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define notarization."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A14",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "need",
+        "network",
+        "administrator"
+      ],
+      "nodes": [
+        "n0030",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "State the need of a network administrator."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_A15",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "connector"
+      ],
+      "nodes": [
+        "n0005",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "State the purpose of a connector. (1X10=10)"
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B16",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "components",
+        "data",
+        "communication",
+        "system"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.853,
+      "match_state": "suggested",
+      "stem": "List the key components of a data communication system."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B17",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "use",
+        "ping",
+        "command"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the use of ‘ping’ command."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B18",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "burst",
+        "error"
+      ],
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "stem": "Discuss burst error."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B19",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "error",
+        "correction"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "stem": "Briefly explain error correction."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B20",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "compare",
+        "connectionless",
+        "connection",
+        "oriented",
+        "services"
+      ],
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.701,
+      "match_state": "suggested",
+      "stem": "Compare connectionless and connection-oriented services."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B21",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "traffic",
+        "padding"
+      ],
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is traffic padding?"
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B22",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "functionality",
+        "switch",
+        "data",
+        "communication"
+      ],
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "stem": "Illustrate the main functionality of a switch in data communication."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B23",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "need",
+        "congestion",
+        "control",
+        "mechanisms"
+      ],
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "stem": "Discuss the need of congestion control mechanisms."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B24",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "network",
+        "security",
+        "attacks"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.945,
+      "match_state": "suggested",
+      "stem": "State any two types of network security attacks."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_B25",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "network",
+        "configuration"
+      ],
+      "nodes": [
+        "n0030",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "Briefly explain network configuration. (2X5=10)"
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C26",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "physical",
+        "structure",
+        "attributes",
+        "network"
+      ],
+      "nodes": [
+        "n0002",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "stem": "Discuss the physical structure attributes of a network."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C27",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "different",
+        "categories",
+        "utp",
+        "cable"
+      ],
+      "nodes": [
+        "n0029",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.337,
+      "match_state": "suggested",
+      "stem": "Briefly explain the different categories of UTP cable."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C28",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "digital",
+        "signature"
+      ],
+      "nodes": [
+        "n0025",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "What is meant by digital signature?"
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C29",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "active",
+        "attack",
+        "passive"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "stem": "Differentiate active attack and passive attack."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C30",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "connectors",
+        "used",
+        "fiber",
+        "optic",
+        "cable"
+      ],
+      "nodes": [
+        "n0005",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "Write a short note on the connectors used in Fiber Optic cable."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C31",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "ftp",
+        "http"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "stem": "Briefly explain FTP and HTTP."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C32",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "ieee",
+        "standards"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly explain the IEEE 802.3 and IEEE 802.11 standards."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C33",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "static",
+        "dynamic"
+      ],
+      "nodes": [
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Differentiate between static IP and dynamic IP."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C34",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "principles",
+        "network",
+        "security"
+      ],
+      "nodes": [
+        "n0022",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.674,
+      "match_state": "suggested",
+      "stem": "Describe the principles of network security."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_C35",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "osi",
+        "security",
+        "architecture"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Explain OSI security architecture. (4X5=20)"
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_D36",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "detail",
+        "basics",
+        "concepts",
+        "data",
+        "communication",
+        "network",
+        "models"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "stem": "Explain in detail the basics concepts of data communication and network models."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_D37",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "osi",
+        "model",
+        "functions",
+        "layer"
+      ],
+      "nodes": [
+        "n0009",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "Describe the OSI model and explain the functions of each layer."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_D38",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "application",
+        "layer",
+        "protocols"
+      ],
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "stem": "List various application layer protocols."
+    },
+    {
+      "id": "B21CA06DC_202603_f2fe735c_D39",
+      "paper_id": "B21CA06DC_202603_f2fe735c",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "routing",
+        "protocols"
+      ],
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.696,
+      "match_state": "suggested",
+      "stem": "Explain various routing protocols. (15X2=30)"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A01",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gateway"
+      ],
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define gateway."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A02",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "limitations",
+        "ppp"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.348,
+      "match_state": "suggested",
+      "stem": "Write any two limitations of PPP."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A03",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "encipherment"
+      ],
+      "nodes": [
+        "n0025",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define encipherment."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A04",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sql",
+        "injection",
+        "attack"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.587,
+      "match_state": "suggested",
+      "stem": "What is SQL injection attack?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A05",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "frame",
+        "relay"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is frame relay?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A06",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "category",
+        "coaxial",
+        "cable",
+        "impedance"
+      ],
+      "nodes": [
+        "n0005",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "stem": "Name any two category of coaxial cable with their impedance."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A07",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "firewall"
+      ],
+      "nodes": [
+        "n0030",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a firewall?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A08",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "bridge"
+      ],
+      "nodes": [
+        "n0002",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.256,
+      "match_state": "suggested",
+      "stem": "Write short note on bridge."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A09",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "protocol"
+      ],
+      "nodes": [
+        "n0012",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "stem": "Define the term protocol."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A10",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ieee"
+      ],
+      "nodes": [
+        "n0028",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is IEEE 802.11?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A11",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "interior",
+        "gateway",
+        "routing",
+        "protocol"
+      ],
+      "nodes": [
+        "n0020",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.814,
+      "match_state": "suggested",
+      "stem": "What is interior gateway routing protocol?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A12",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "ping"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write about ping."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A13",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "bit",
+        "rate",
+        "differ",
+        "signal"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.383,
+      "match_state": "suggested",
+      "stem": "How does bit rate differ from signal rate?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A14",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "disadvantages",
+        "tcp",
+        "protocol",
+        "suit"
+      ],
+      "nodes": [
+        "n0009",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "Write any two disadvantages of TCP/IP protocol suit."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_A15",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "redundancy",
+        "bit"
+      ],
+      "nodes": [
+        "n0030",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.348,
+      "match_state": "suggested",
+      "stem": "What is a redundancy bit? (1X10=10)"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B16",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "segmentation",
+        "its",
+        "use"
+      ],
+      "nodes": [
+        "n0023",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "stem": "What is data segmentation? State its use."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B17",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "dhcp"
+      ],
+      "nodes": [
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "stem": "Write short note on DHCP."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B18",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "way",
+        "hand",
+        "shake"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write short note on three way hand shake."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B19",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "subnetting",
+        "its",
+        "use"
+      ],
+      "nodes": [
+        "n0030",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "stem": "Define subnetting. Explain its use."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B20",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "different",
+        "types",
+        "networks",
+        "based",
+        "geographical",
+        "area"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.532,
+      "match_state": "suggested",
+      "stem": "Explain the different types of networks based on geographical area."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B21",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "propagation",
+        "modes",
+        "used",
+        "transmitting",
+        "light",
+        "through",
+        "optical",
+        "fibres"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "stem": "What are the two propagation modes used for transmitting light through optical fibres?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B22",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "ftp"
+      ],
+      "nodes": [
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.26,
+      "match_state": "suggested",
+      "stem": "Write note on FTP."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B23",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "address",
+        "mac"
+      ],
+      "nodes": [
+        "n0014",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define IP address and MAC address."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B24",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "symmetric",
+        "encryption"
+      ],
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is symmetric encryption?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_B25",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "caching",
+        "dns",
+        "servers"
+      ],
+      "nodes": [
+        "n0030",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "stem": "Write note on caching DNS servers. (2X5=10)"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C26",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "role",
+        "network",
+        "administrator"
+      ],
+      "nodes": [
+        "n0030",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "stem": "Write notes on the role of network administrator."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C27",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "name",
+        "connectors",
+        "used",
+        "fiber",
+        "optic",
+        "cables",
+        "are",
+        "important"
+      ],
+      "nodes": [
+        "n0029",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "stem": "Name the connectors used in fiber optic cables. Why are they important for effective signal transmission?"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C28",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "network",
+        "address",
+        "translation",
+        "nat",
+        "its",
+        "types"
+      ],
+      "nodes": [
+        "n0030",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.701,
+      "match_state": "suggested",
+      "stem": "What is network address translation (NAT)? Explain its types."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C29",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "serial",
+        "data",
+        "transmission",
+        "methods"
+      ],
+      "nodes": [
+        "n0003",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "Describe different serial data transmission methods."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C30",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "protocols",
+        "internet",
+        "layer"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.51,
+      "match_state": "suggested",
+      "stem": "Explain any two protocols in internet layer."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C31",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "bus",
+        "ring",
+        "network",
+        "topologies",
+        "configuration",
+        "advantage",
+        "disadvantage"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "Describe bus and ring network topologies with their configuration, advantage and disadvantage."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C32",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "cia",
+        "triad",
+        "model"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "Write note on CIA triad model."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C33",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "http"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.632,
+      "match_state": "suggested",
+      "stem": "Explain any four features of HTTP."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C34",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "concepts",
+        "remote",
+        "login"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "stem": "Explain the key concepts of remote login."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_C35",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "message",
+        "switching",
+        "its",
+        "advantages",
+        "disadvantages"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "stem": "What is message switching? Explain its advantages and disadvantages. (4X5=20)"
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_D36",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "osi",
+        "model",
+        "its",
+        "role",
+        "data",
+        "communication"
+      ],
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "stem": "Describe the OSI model and its role in data communication."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_D37",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "conjunction",
+        "control",
+        "methods",
+        "detail"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain different conjunction control methods in detail."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_D38",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "detail",
+        "techniques",
+        "used",
+        "error",
+        "detection",
+        "data",
+        "communication"
+      ],
+      "nodes": [
+        "n0009",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "stem": "Describe in detail any three techniques used for error detection in data communication."
+    },
+    {
+      "id": "B21CA06DC_202507_6cbc88b2_D39",
+      "paper_id": "B21CA06DC_202507_6cbc88b2",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "routing",
+        "control",
+        "its",
+        "types",
+        "advantages",
+        "disadvantages"
+      ],
+      "nodes": [
+        "n0009",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "What is routing control? Explain its types with advantages and disadvantages. (15X2=30)"
+    }
+  ]
+}

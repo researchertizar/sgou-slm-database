@@ -1,0 +1,1191 @@
+{
+  "schema": "papers/1",
+  "course": "B21CM07DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "6e2f17530f28d4da92361a30aebc70874e44dec7dfdf4abbc962ddac8dff48d2",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/HWc79hkDfBZcq90DFVg2c8ZoZnQez56ooYUOyxGL.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0021",
+      "title": "Unit 1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 27,
+      "avg_marks": 27.0,
+      "mark_share_pct": 14.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 2 Capital Gains Exempt from Tax",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 23,
+      "avg_marks": 23.0,
+      "mark_share_pct": 12.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 10.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Incidence of Tax",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 10.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 3 Computation of Salary",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 3 Computation of Income from House Property",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 1 Profit and Gains from Business and Profession",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 4 Computation of Income from Salary - Retirement Benefits",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 5.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Exempted Income",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Basic Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 2 Allowances and deductions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.7,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 2 Computation of profits and gains of business and profession",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.7,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Residential Status",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.6,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Deductions and Exemptions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A01",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "article",
+        "constitution",
+        "states",
+        "tax",
+        "shall",
+        "levied",
+        "except",
+        "authority"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Which Article of the Constitution states that no tax shall be levied except by authority of law?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A02",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "organization",
+        "responsible",
+        "administering",
+        "direct",
+        "taxes",
+        "india"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "Name the organization responsible for administering direct taxes in India."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A03",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "income",
+        "tax",
+        "was",
+        "first",
+        "introduced",
+        "india",
+        "during",
+        "year"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "stem": "Income tax was first introduced in India during which year?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A04",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "type",
+        "income",
+        "always",
+        "taxable",
+        "india",
+        "irrespective",
+        "residential",
+        "status"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.342,
+      "match_state": "suggested",
+      "stem": "Which type of income is always taxable in India irrespective of residential status?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A05",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "company",
+        "considered",
+        "resident",
+        "india",
+        "its",
+        "poem",
+        "located"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.437,
+      "match_state": "suggested",
+      "stem": "A company is considered resident in India if its POEM is located where?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A06",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "individual",
+        "residential",
+        "status",
+        "under",
+        "income",
+        "tax",
+        "act"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.299,
+      "match_state": "suggested",
+      "stem": "Does an individual’s residential status under the Income Tax Act depend on their nationality?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A07",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "salary",
+        "taxable",
+        "basis",
+        "due",
+        "paid",
+        "accrual"
+      ],
+      "nodes": [
+        "n0009",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.326,
+      "match_state": "suggested",
+      "stem": "Salary is taxable on what basis — due,paid, or accrual?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A08",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "allowance",
+        "granted",
+        "employees",
+        "compensate",
+        "high",
+        "cost",
+        "living",
+        "cities"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.375,
+      "match_state": "suggested",
+      "stem": "Which allowance is granted to employees to compensate for high cost of living in cities?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A09",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "standard",
+        "deduction",
+        "allowed",
+        "salary"
+      ],
+      "nodes": [
+        "n0011",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.402,
+      "match_state": "suggested",
+      "stem": "Name the standard deduction allowed from salary."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A10",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "pension",
+        "received",
+        "retired",
+        "employee",
+        "taxable",
+        "under",
+        "head"
+      ],
+      "nodes": [
+        "n0012",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "stem": "Pension received by a retired employee is taxable under which head?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A11",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "statutory",
+        "deduction",
+        "rate",
+        "under",
+        "section"
+      ],
+      "nodes": [
+        "n0010",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.432,
+      "match_state": "suggested",
+      "stem": "What is the statutory deduction rate under Section 24(a)?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A12",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "deduction",
+        "interest",
+        "borrowed",
+        "capital",
+        "self",
+        "occupied",
+        "property",
+        "capped"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "Deduction for interest on borrowed capital for self-occupied property is capped at what amount?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A13",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "conditions",
+        "must",
+        "fulfilled",
+        "unrealised",
+        "rent",
+        "allowed",
+        "deduction"
+      ],
+      "nodes": [
+        "n0016",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "stem": "What conditions must be fulfilled for unrealised rent to be allowed as a deduction?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A14",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "section",
+        "lists",
+        "incomes",
+        "chargeable",
+        "under",
+        "profits",
+        "gains",
+        "business"
+      ],
+      "nodes": [
+        "n0018",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Which section lists incomes chargeable under “Profits and Gains of Business or Profession”?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_A15",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "exemption",
+        "under",
+        "section",
+        "available",
+        "transfer",
+        "capital",
+        "asset"
+      ],
+      "nodes": [
+        "n0022",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.545,
+      "match_state": "suggested",
+      "stem": "Exemption under Section 54 is available for transfer of which capital asset? (1X10=10)"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B16",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "characteristics",
+        "taxable",
+        "income"
+      ],
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "stem": "State any two characteristics of taxable income."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B17",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "person",
+        "under",
+        "section"
+      ],
+      "nodes": [
+        "n0018",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.43,
+      "match_state": "suggested",
+      "stem": "Define a ‘Person’ under Section 2(31)."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B18",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "raj",
+        "karta",
+        "hindu",
+        "undivided",
+        "family",
+        "went",
+        "outside",
+        "india"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Raj is Karta of Hindu Undivided Family. He went outside India on 1st May, 2024. He came back on 10th Feb., 2025. In his absence the business of the family was controlled by his brother. The family has business in India as well as in China, Compute the residential status of the HUF for the Assessment Year 2025-26."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B19",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "situations",
+        "income",
+        "deemed",
+        "accrue",
+        "india"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "stem": "Give any two situations where income is deemed to accrue in India."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B20",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "profit",
+        "lieu",
+        "salary"
+      ],
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.826,
+      "match_state": "suggested",
+      "stem": "What is Profit in lieu of salary?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B21",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "retirement",
+        "benefits",
+        "included",
+        "under",
+        "salary",
+        "income"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.612,
+      "match_state": "suggested",
+      "stem": "List any two retirement benefits included under salary income."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B22",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "annual",
+        "value"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define ‘Annual Value’."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B23",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "composite",
+        "rent"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is composite rent?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B24",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "speculative",
+        "business"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.449,
+      "match_state": "suggested",
+      "stem": "What is speculative business?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_B25",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "capital",
+        "asset"
+      ],
+      "nodes": [
+        "n0022",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.855,
+      "match_state": "suggested",
+      "stem": "Define capital asset. (2X5=10)"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_C26",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "computation",
+        "process",
+        "salary",
+        "income"
+      ],
+      "nodes": [
+        "n0011",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.373,
+      "match_state": "suggested",
+      "stem": "Discuss the computation process of salary income."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_C27",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "tax",
+        "treatment",
+        "employer",
+        "employee",
+        "contribution",
+        "recognised",
+        "provident",
+        "fund"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "stem": "Explain the tax treatment of employer's and employee's contribution to recognised provident fund."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_C28",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "retires",
+        "company",
+        "4th",
+        "january",
+        "after",
+        "serving",
+        "years",
+        "time"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.43,
+      "match_state": "suggested",
+      "stem": "Mr.S retires from a company on 4th January, 2025 after serving 16 years. At the time of retirement his basic salary was Rs. 88,000 per month and he was also entitled to dearness allowance of Rs. 16,000 per month. On the retirement he received Rs. 12,00,000 as gratuity. He is covered under the Payment of the Gratuity Act. Compute the taxable amount of gratuity."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_C29",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "income",
+        "let",
+        "out",
+        "house",
+        "property",
+        "computed"
+      ],
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.691,
+      "match_state": "suggested",
+      "stem": "How is income from let-out house property computed?"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_C30",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "treatment",
+        "arrears",
+        "rent",
+        "unrealised"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.455,
+      "match_state": "suggested",
+      "stem": "Discuss the treatment of arrears of rent and unrealised rent."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_C31",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "deemed",
+        "ownership"
+      ],
+      "nodes": [
+        "n0022",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.274,
+      "match_state": "suggested",
+      "stem": "Explain the concept of deemed ownership."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_C32",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "method",
+        "computing",
+        "taxable",
+        "profits",
+        "business"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.673,
+      "match_state": "suggested",
+      "stem": "Discuss the method of computing taxable profits from business."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_C33",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "classification",
+        "capital",
+        "gains",
+        "examples"
+      ],
+      "nodes": [
+        "n0021",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Explain the classification of capital gains with examples. (5X4=20)"
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_D34",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "evolution",
+        "income",
+        "tax",
+        "india",
+        "components",
+        "law",
+        "merits",
+        "demerits"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.539,
+      "match_state": "suggested",
+      "stem": "Explain the evolution of income tax in India, components of income tax law, and discuss the merits and demerits of direct and indirect taxes."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_D35",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "furnishes",
+        "following",
+        "particulars",
+        "his",
+        "income",
+        "earned",
+        "during",
+        "previous"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "stem": "Mr. A furnishes the following particulars of his income earned during the previous year relevant to the Assessment Year 2025-26: a) Interest on German Development Bonds (one third is received in India) Rs. 51,000 b) Income from agriculture in Bangladesh, remitted to India Rs. 31,000 c) Income from property in Canada received in the U.S.A. Rs. 1,10,000 d) Income earned from business in Kuwait, business being controlled from Mumbai (Rs. 25,000 is received in India) Rs. 65,000 QP CODE H1022 e) Dividend from an Indian Company Rs. 15,000. f) Royalty received in Singapore from Mr. Ravid, a resident "
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_D36",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "detail",
+        "provisions",
+        "relating",
+        "computation",
+        "business",
+        "income",
+        "including",
+        "allowable"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain in detail the provisions relating to computation of business income, including allowable and disallowable expenses, with suitable examples."
+    },
+    {
+      "id": "B21CM07DC_202602_6e2f1753_D37",
+      "paper_id": "B21CM07DC_202602_6e2f1753",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "computation",
+        "capital",
+        "gains",
+        "including",
+        "full",
+        "value",
+        "consideration",
+        "cost"
+      ],
+      "nodes": [
+        "n0021",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.565,
+      "match_state": "suggested",
+      "stem": "Explain the computation of capital gains including full value of consideration, cost of acquisition, cost of improvement, indexed cost, exemptions, and deductions. (15X2=30)"
+    }
+  ]
+}

@@ -1,0 +1,863 @@
+{
+  "schema": "papers/1",
+  "course": "M23PS10DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "2f85859e7413a29165f9b787852f233dbb299df5656f9386f95af4354160dec8",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/wHhErgWNNTrEws5kd52fH7fZKBLMgyNr7LXLpYzg.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "fc0162dc32c94b53b8dc641caea5a4d8c3a9a9d740dc7ffb85bfad6d1ac93dc9.pdf",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 73,
+      "avg_marks": 73.0,
+      "mark_share_pct": 98.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0001",
+      "title": "fc0162dc32c94b53b8dc641caea5a4d8c3a9a9d740dc7ffb85bfad6d1ac93dc9.pdf",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 1.4,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23PS10DC_202602_2f85859e_A01",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "research"
+      ],
+      "nodes": [
+        "n0003",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is research?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A02",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "research",
+        "gap"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is a research gap?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A03",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "variable"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Variable."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A04",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "conceptual",
+        "framework"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.673,
+      "match_state": "suggested",
+      "stem": "What is a conceptual framework?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A05",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "diagnostic",
+        "research",
+        "design"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "stem": "Define diagnostic research design."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A06",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "systematic",
+        "sampling"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "What is systematic sampling?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A07",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "quota",
+        "sampling"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is quota sampling?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A08",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "nominal",
+        "scale"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is nominal scale?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A09",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "pilot",
+        "study"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is a pilot study?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A10",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "inferential",
+        "statistics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define inferential statistics."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A11",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "principle",
+        "non",
+        "maleficence"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the principle of non-maleficence?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A12",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "coding"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is coding?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A13",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "footnoting"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is footnoting?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A14",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "anonymity",
+        "research"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is anonymity in research?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_A15",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "paraphrasing"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is paraphrasing? (1X10=10)"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B16",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "qualitative",
+        "content",
+        "analysis"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "stem": "What is the meaning of qualitative content analysis?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B17",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "population",
+        "sample"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Distinguish population and sample."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B18",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "independent",
+        "variables"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are independent variables?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B19",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "features",
+        "good",
+        "questionnaire"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name two features of a good questionnaire."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B20",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "open",
+        "ended",
+        "question"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is an open-ended question?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B21",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "spss",
+        "used",
+        "research"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is SPSS used for in research?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B22",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "ethics",
+        "research"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "stem": "What is the importance of ethics on research?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B23",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "endnotes"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are endnotes?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B24",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "bibliography"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Two functions of a bibliography."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_B25",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "case",
+        "study",
+        "method"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "stem": "What is a case-study method? (2X5=10)"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_C26",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "good",
+        "research",
+        "problem"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "stem": "Explain characteristics of a good research problem."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_C27",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "components",
+        "conceptual",
+        "framework"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "stem": "Explain components of a conceptual framework."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_C28",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "exploratory",
+        "diagnostic",
+        "research",
+        "designs"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compare exploratory and diagnostic research designs."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_C29",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "stratified",
+        "random",
+        "sampling",
+        "merits"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is stratified random sampling and explain merits of stratified random sampling?"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_C30",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "uses",
+        "secondary",
+        "sources",
+        "narrative",
+        "statistical",
+        "research"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain different uses of secondary sources in narrative vs statistical research."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_C31",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "editing",
+        "data",
+        "cleaning",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain editing and data cleaning with examples."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_C32",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "interpretation",
+        "data",
+        "common",
+        "errors"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.304,
+      "match_state": "suggested",
+      "stem": "Explain interpretation of data and common errors."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_C33",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "apa",
+        "mla",
+        "citation",
+        "styles",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain APA and MLA citation styles with examples. (4X5=20)"
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_D34",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "importance",
+        "social",
+        "science",
+        "research"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.668,
+      "match_state": "suggested",
+      "stem": "Evaluate the importance of in social science research."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_D35",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "principle",
+        "research",
+        "design"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "stem": "Describe basic principle of Research Design."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_D36",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "descriptive",
+        "statistics",
+        "example"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "stem": "Explain descriptive statistics with an example."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_D37",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "components",
+        "research",
+        "proposal"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Explain the different components of Research Proposal."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_D38",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "qualitative",
+        "data",
+        "analysis",
+        "methods",
+        "content",
+        "case",
+        "study",
+        "focus"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "Discuss qualitative data analysis methods: content analysis, case study, focus group."
+    },
+    {
+      "id": "M23PS10DC_202602_2f85859e_D39",
+      "paper_id": "M23PS10DC_202602_2f85859e",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "referencing",
+        "citation",
+        "styles",
+        "plagiarism",
+        "research",
+        "reporting"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss referencing, citation styles and plagiarism in research reporting. (10X3=30)"
+    }
+  ]
+}

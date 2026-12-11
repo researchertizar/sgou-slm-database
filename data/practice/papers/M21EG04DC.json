@@ -1,0 +1,892 @@
+{
+  "course": "M21EG04DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202405,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "May 2024",
+      "sha256": "299212abfa7c61116d3404d26bbf50ccadcdbe214589363d9e7990188c5b1455",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/w99E0fsYfbPn6VFUwO4pZftzgdoqLr95eAkvr6R8.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202405,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21EG04DC_202405_7f5e38eb",
+      "qp_code": "T5007",
+      "sections": [
+        {
+          "choose": 0,
+          "marks_each": 2,
+          "name": "A",
+          "total": 0
+        },
+        {
+          "choose": 1,
+          "marks_each": 5,
+          "name": "B",
+          "total": 8
+        },
+        {
+          "choose": 0,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "May 2024",
+      "sha256": "7f5e38ebbdd67ae9746cbcc14f4345492db362ed52f67e4116682d7629b4c755",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/YSZXCLeTcPfPptUXhoim2ZOJcTC7d7Vj3pymKwRU.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202311,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21EG04DC_202311_2bfdbded",
+      "qp_code": "S8004",
+      "sections": [
+        {
+          "choose": 0,
+          "marks_each": 2,
+          "name": "A",
+          "total": 0
+        },
+        {
+          "choose": 1,
+          "marks_each": 5,
+          "name": "B",
+          "total": 9
+        },
+        {
+          "choose": 1,
+          "marks_each": 15,
+          "name": "C",
+          "total": 2
+        }
+      ],
+      "session": "November 2023",
+      "sha256": "2bfdbded38b9c8d8225cdd57692e75e116b25523431a015fafa7402513ee3329",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/lBhx0eDrmaGZ8EGjORczb5L1gWgXyZGy37NfAjIT.pdf"
+      ]
+    },
+    {
+      "duration_hours": null,
+      "exam_date": 202405,
+      "flag_reason": "University portal serves M21EG02DC (Shakespeare Studies) under this M21EG04DC link.",
+      "max_marks": null,
+      "ocr_used": false,
+      "paper_id": "M21EG04DC_202405_d57ee2bd",
+      "qp_code": null,
+      "sections": [],
+      "session": "May 2024",
+      "sha256": null,
+      "status": "flagged_wrong_file",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/zk9xZkuEnRZIBoXHNfu55UsQFFJihELXmOcfhNxu.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_A01",
+      "keywords": [
+        "who",
+        "coined",
+        "term",
+        "subaltern",
+        "does",
+        "signify"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_A02",
+      "keywords": [
+        "name",
+        "some",
+        "most",
+        "prominent",
+        "poets",
+        "indian",
+        "romanticism"
+      ],
+      "marks": 2,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_A03",
+      "keywords": [
+        "social",
+        "drama"
+      ],
+      "marks": 2,
+      "match_score": 0.852,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_A04",
+      "keywords": [
+        "she",
+        "busy",
+        "looking",
+        "way",
+        "back",
+        "but",
+        "shore",
+        "appears"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_A05",
+      "keywords": [
+        "led",
+        "death",
+        "ratna",
+        "jairaj",
+        "son"
+      ],
+      "marks": 2,
+      "match_score": 0.497,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0018"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_A06",
+      "keywords": [
+        "confessional",
+        "poetry"
+      ],
+      "marks": 2,
+      "match_score": 0.687,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0017"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_A07",
+      "keywords": [
+        "meant",
+        "stanislavskian",
+        "exercise"
+      ],
+      "marks": 2,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_A08",
+      "keywords": [
+        "does",
+        "nickname",
+        "virgin",
+        "ironpants",
+        "novel",
+        "shame",
+        "indicate"
+      ],
+      "marks": 2,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B09",
+      "keywords": [
+        "briefly",
+        "comment",
+        "literary",
+        "rebellion",
+        "during",
+        "period",
+        "nationalism"
+      ],
+      "marks": 5,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B10",
+      "keywords": [
+        "aurobindo",
+        "ghosh",
+        "sonnets"
+      ],
+      "marks": 5,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0003"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B11",
+      "keywords": [
+        "amateur",
+        "theatre"
+      ],
+      "marks": 5,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B12",
+      "keywords": [
+        "autobiographical",
+        "elements",
+        "poem",
+        "background",
+        "casually"
+      ],
+      "marks": 5,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B13",
+      "keywords": [
+        "family",
+        "central",
+        "establishing",
+        "gender",
+        "politics",
+        "dance",
+        "like",
+        "man"
+      ],
+      "marks": 5,
+      "match_score": 0.595,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0018"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B14",
+      "keywords": [
+        "theme",
+        "poem",
+        "had",
+        "gone",
+        "begging",
+        "door"
+      ],
+      "marks": 5,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B15",
+      "keywords": [
+        "does",
+        "author",
+        "say",
+        "there",
+        "particular",
+        "indian",
+        "way",
+        "thinking"
+      ],
+      "marks": 5,
+      "match_score": 0.54,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B16",
+      "keywords": [
+        "role",
+        "hope",
+        "novel",
+        "guide"
+      ],
+      "marks": 5,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B17",
+      "keywords": [
+        "comment",
+        "diction",
+        "gitanjali"
+      ],
+      "marks": 5,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_B18",
+      "keywords": [
+        "vijay",
+        "tendulkar",
+        "silence",
+        "court",
+        "session",
+        "satire",
+        "indian",
+        "judiciary"
+      ],
+      "marks": 5,
+      "match_score": 0.723,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0010"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_C19",
+      "keywords": [
+        "impact",
+        "modernity",
+        "nineteenth",
+        "century",
+        "prose"
+      ],
+      "marks": 15,
+      "match_score": 0.405,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_C20",
+      "keywords": [
+        "mahesh",
+        "dattani",
+        "successfully",
+        "implicate",
+        "politics",
+        "gender",
+        "dance",
+        "like"
+      ],
+      "marks": 15,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0018"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_C21",
+      "keywords": [
+        "shame",
+        "critique",
+        "socio",
+        "political",
+        "life",
+        "pakistan"
+      ],
+      "marks": 15,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_299212ab_C22",
+      "keywords": [
+        "examine",
+        "conflicts",
+        "encountered",
+        "women",
+        "depicted",
+        "confessional",
+        "poems",
+        "prescribed"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_299212ab",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202405_7f5e38eb_B15",
+      "keywords": [
+        "eunice",
+        "souza",
+        "arjun",
+        "dangle",
+        "promotion",
+        "question",
+        "caste",
+        "oppression"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202405_7f5e38eb",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202311_2bfdbded_B17",
+      "keywords": [],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202311_2bfdbded",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG04DC_202311_2bfdbded_C21",
+      "keywords": [],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21EG04DC_202311_2bfdbded",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 151,
+  "unique_sessions": 3,
+  "unit_weights": [
+    {
+      "avg_marks": 11.7,
+      "mark_share_pct": 19.4,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 1 A Historical Overview",
+      "total_marks": 35
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 15.0,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 2 Indian English Drama",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 7.3,
+      "mark_share_pct": 12.2,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 2 Drama",
+      "total_marks": 22
+    },
+    {
+      "avg_marks": 5.7,
+      "mark_share_pct": 9.4,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 1 Indian English Poetry",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 8.3,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 4 Prose and Fiction",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 8.3,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 3 Indian English Novels",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 4.0,
+      "mark_share_pct": 6.7,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 4 Drama",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 2.3,
+      "mark_share_pct": 3.9,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 2 Poetry",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 2.3,
+      "mark_share_pct": 3.9,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 3 Drama",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 2.3,
+      "mark_share_pct": 3.9,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 1 Prose",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 2.3,
+      "mark_share_pct": 3.9,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 2 Fiction",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 1.7,
+      "mark_share_pct": 2.8,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 3 Poetry",
+      "total_marks": 5
+    },
+    {
+      "avg_marks": 1.3,
+      "mark_share_pct": 2.2,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Unit 1 Poetry",
+      "total_marks": 4
+    }
+  ]
+}

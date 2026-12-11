@@ -1,3 +1,4 @@
+/** Reader presentation and controls; delegates PDF rendering to pdf-engine and persists progress through AppStore. */
 import { escHtml, formatApa, isAiCompanionEnabled, isSafePdfUrl, normalizeBatch } from '../data/client';
 import type { AppStore } from '../state/store';
 import { pushDiagnosticError, trackEvent } from '../telemetry/analytics';

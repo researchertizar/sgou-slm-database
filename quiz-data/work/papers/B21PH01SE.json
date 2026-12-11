@@ -1,0 +1,2065 @@
+{
+  "schema": "papers/1",
+  "course": "B21PH01SE",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 250,
+  "papers": [
+    {
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e83ecc52a14ed8c520ce0ee9a3da2eb73038518a3c6f059b12b49ad7ef29be43",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/zIY3qB4bUxwuOXxXbbc6LqTXBLCV5i3c1ritUZQJ.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "a20cec006bc4d566035224d9293134f8c9d429b621477d5c02ffa5e0bba8855e",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/s7c8mc2x06B5aoQBM4LawnOO7o0qiIrWmeIyQRFJ.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "1d3b8a5a9623e7d60690618a0db4f549881f8772d986e691071496ef15b3bfb6.pdf",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 167,
+      "avg_marks": 83.5,
+      "mark_share_pct": 100.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "nishkama karma",
+      "nodes": []
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "does ahimsa mean",
+      "nodes": [
+        "n0003"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A01",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "consequentialism"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define consequentialism."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A02",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "autonomy",
+        "mean",
+        "ethics"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "stem": "What does autonomy mean in ethics?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A03",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "principle",
+        "professional",
+        "ethics"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.592,
+      "match_state": "suggested",
+      "stem": "Give one principle of professional ethics."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A04",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "ethical",
+        "dilemma"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.383,
+      "match_state": "suggested",
+      "stem": "What is meant by an ethical dilemma?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A05",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "casuistry"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "State the concept of casuistry."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A06",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "aspect",
+        "indian",
+        "social",
+        "ethics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention any one aspect of Indian social ethics."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A07",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "triratna"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is triratna?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A08",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dharma",
+        "indian",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "stem": "Define dharma in Indian philosophy."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A09",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "nishkama",
+        "karma"
+      ],
+      "nodes": [],
+      "family": "f01",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is nishkama karma?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A10",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "ethical",
+        "code",
+        "advocated",
+        "sree",
+        "narayana",
+        "guru"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "stem": "Name one ethical code advocated by Sree Narayana Guru."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A11",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "ahimsa",
+        "mean"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": "f02",
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "stem": "What does ahimsa mean?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A12",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "text",
+        "discusses",
+        "jeevakarunya"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Which text discusses jeevakarunya?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A13",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "family",
+        "strong",
+        "according",
+        "sree",
+        "narayana",
+        "guru"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "Why should a family be strong, according to Sree Narayana Guru?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A14",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "code",
+        "ethics",
+        "householder"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.434,
+      "match_state": "suggested",
+      "stem": "What is the code of ethics for a householder?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_A15",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "non",
+        "duality",
+        "ethics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State the meaning of non-duality in ethics. (1X10=10)"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B16",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "consequentialism",
+        "deontological",
+        "theory"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.606,
+      "match_state": "suggested",
+      "stem": "Explain the difference between consequentialism and deontological theory."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B17",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "non",
+        "violence",
+        "noblest",
+        "among",
+        "other",
+        "virtues",
+        "comment",
+        "statement"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "‘Non-violence is the noblest among all other virtues.’Comment on this statement."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B18",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "non",
+        "maleficence",
+        "ethical",
+        "decision",
+        "making"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.75,
+      "match_state": "suggested",
+      "stem": "What is non-maleficence in ethical decision-making?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B19",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "account",
+        "justice"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "Give an account of justice."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B20",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "professional",
+        "ethics",
+        "example"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.592,
+      "match_state": "suggested",
+      "stem": "Define professional ethics with an example."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B21",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "autonomy",
+        "resolving",
+        "ethical",
+        "dilemmas"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.472,
+      "match_state": "suggested",
+      "stem": "What is the role of autonomy in resolving ethical dilemmas?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B22",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "summarize",
+        "significance",
+        "dharma",
+        "sree",
+        "narayana",
+        "guru",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.327,
+      "match_state": "suggested",
+      "stem": "Summarize the significance of dharma in Sree Narayana Guru’s philosophy."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B23",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "rta",
+        "differ",
+        "dharma"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does Rta differ from dharma?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B24",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "jaina",
+        "ethics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the significance of Jaina ethics."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B25",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "buddhist",
+        "ethics",
+        "emphasize",
+        "compassion"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How do Buddhist ethics emphasize compassion?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B26",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "guru",
+        "views",
+        "marriage",
+        "practices"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Elucidate Guru’s views on marriage practices."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B27",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "account",
+        "panchasudhi"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Give an account of panchasudhi."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B28",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "reasons",
+        "healthy",
+        "families",
+        "are",
+        "essential"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "State two reasons why healthy families are essential."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B29",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "freedom",
+        "influence",
+        "individual",
+        "development",
+        "families"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "How does freedom influence individual development in families?"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_B30",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "guru",
+        "views",
+        "women",
+        "within",
+        "family"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe Guru’s views on women within family. (2X10=20)"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C31",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "virtue",
+        "ethics",
+        "its",
+        "relevance",
+        "modern",
+        "society"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "Discuss virtue ethics and its relevance in modern society."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C32",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "concept",
+        "ethical",
+        "decision",
+        "making",
+        "using",
+        "real",
+        "life"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "Analyze the concept of ethical decision-making using a real-life example."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C33",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "individual",
+        "social",
+        "ethics",
+        "indian",
+        "context"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "Compare individual and social ethics in the Indian context."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C34",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "karma",
+        "nishkama",
+        "ethical",
+        "living"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the role of karma and nishkama karma in ethical living."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C35",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ethical",
+        "teachings",
+        "jainism",
+        "buddhism",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the ethical teachings of Jainism and Buddhism with examples."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C36",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "sree",
+        "narayana",
+        "guru",
+        "reformative",
+        "views",
+        "dowry",
+        "system"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.268,
+      "match_state": "suggested",
+      "stem": "Evaluate Sree Narayana Guru’s reformative views on dowry system."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C37",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "compassion",
+        "ahimsa",
+        "articulated",
+        "sree",
+        "narayana",
+        "guru"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.444,
+      "match_state": "suggested",
+      "stem": "Discuss the importance of compassion and ahimsa as articulated by Sree Narayana Guru."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C38",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "jeevakarunya",
+        "panchakam",
+        "promote",
+        "humane",
+        "values"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe how Jeevakarunya Panchakam promote humane values."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C39",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "role",
+        "strong",
+        "healthy",
+        "families",
+        "overall",
+        "societal",
+        "well"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "Examine the role of strong and healthy families in overall societal well-being."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_C40",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "non",
+        "duality",
+        "its",
+        "significance",
+        "ethical",
+        "thought"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the concept of non-duality and its significance in ethical thought. (4X5=20)"
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_D41",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "major",
+        "ethical",
+        "theories"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the three major ethical theories."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_D42",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "indian",
+        "ethics",
+        "impact",
+        "individual",
+        "social",
+        "conduct"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "Discuss Indian ethics and their impact on individual and social conduct."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_D43",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "sree",
+        "narayana",
+        "guru",
+        "ethical",
+        "codes",
+        "relevance",
+        "modern"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "stem": "Examine Sree Narayana Guru’s ethical codes and their relevance to modern family life."
+    },
+    {
+      "id": "B21PH01SE_202603_e83ecc52_D44",
+      "paper_id": "B21PH01SE_202603_e83ecc52",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "vision",
+        "equality",
+        "presented",
+        "atmopadesa",
+        "satakam"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyse the vision of equality as presented in Atmopadesa Satakam. (10X2=20)"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A01",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "indian",
+        "term",
+        "ethics"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "What is the Indian term for ethics?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A02",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "poems",
+        "sree",
+        "narayana",
+        "guru",
+        "focus",
+        "compassion",
+        "non"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "Name the two poems by Sree Narayana Guru that focus on compassion and non-violence."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A03",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "ahimsa",
+        "mean",
+        "jainism"
+      ],
+      "nodes": [],
+      "family": "f02",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What does Ahimsa mean in Jainism?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A04",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "normative",
+        "ethics"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is normative ethics?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A05",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "primary",
+        "goal",
+        "panchamahayajna"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the primary goal of Panchamahayajna?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A06",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "states",
+        "consciousness",
+        "according",
+        "narayana",
+        "guru"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "Name the three states of consciousness according to Narayana Guru."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A07",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fourth",
+        "consciousness",
+        "advaita"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the fourth state of consciousness in Advaita?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A08",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "literal",
+        "meaning",
+        "dharma"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the literal meaning of Dharma?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A09",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "precepts",
+        "panchasilas",
+        "buddhism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the five precepts (Panchasilas) in Buddhism."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A10",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "nishkama",
+        "karma"
+      ],
+      "nodes": [],
+      "family": "f01",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is Nishkama Karma?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A11",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "applied",
+        "ethics"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Applied Ethics?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A12",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "use",
+        "ethical",
+        "principles"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "stem": "What is the use of Ethical Principles?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A13",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "professional",
+        "ethics"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.592,
+      "match_state": "suggested",
+      "stem": "Illustrate the term “Professional Ethics”."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A14",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "casuistry",
+        "does",
+        "help",
+        "ethical",
+        "decision",
+        "making"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.468,
+      "match_state": "suggested",
+      "stem": "Define Casuistry? How does it help in Ethical Decision Making?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_A15",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "areas",
+        "key",
+        "ethical",
+        "questions",
+        "revolve"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.668,
+      "match_state": "suggested",
+      "stem": "What are the main areas from which the key ethical questions revolve? (1X10=10)"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B16",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "aparan",
+        "guru",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "stem": "Explain the concept of Aparan in Guru’s philosophy."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B17",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "panchadharmas",
+        "prescribed",
+        "sree",
+        "narayana",
+        "guru"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "What are the Panchadharmas prescribed by Sree Narayana Guru?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B18",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "rta",
+        "relate",
+        "dharma",
+        "vedic",
+        "thought"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does Rta relate to Dharma in Vedic thought?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B19",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "significance",
+        "pancha",
+        "suddhi"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the significance of Pancha Suddhi?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B20",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "guru",
+        "view",
+        "role",
+        "women",
+        "family",
+        "life"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "How does Guru view the role of women in family life?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B21",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "sree",
+        "narayana",
+        "guru",
+        "concept",
+        "satyam",
+        "truthfulness"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.415,
+      "match_state": "suggested",
+      "stem": "Explain Sree Narayana Guru’s concept of Satyam or Truthfulness"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B22",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "term",
+        "purusharthas"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the term purusharthas?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B23",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "term",
+        "utilitarianism",
+        "its",
+        "objective"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "stem": "Define the term utilitarianism? What is its objective?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B24",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "sree",
+        "narayana",
+        "guru",
+        "described",
+        "terms",
+        "ethical",
+        "leadership"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "How is Sree Narayana Guru described in terms of ethical leadership?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B25",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "justice",
+        "encompass"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.66,
+      "match_state": "suggested",
+      "stem": "What does justice encompass?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B26",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "freedom",
+        "development",
+        "individual",
+        "society",
+        "guru",
+        "perspectives"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "Explain the concept of freedom in the development of an individual and society in Guru’s Perspectives"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B27",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "atmopadesa",
+        "satakam"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly explain ‘Atmopadesa - satakam’"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B28",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "non",
+        "duality",
+        "sree",
+        "narayana",
+        "guru",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.431,
+      "match_state": "suggested",
+      "stem": "Explain non- duality in Sree Narayana Guru’s philosophy"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B29",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "consequentialism"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Write a short note on consequentialism"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_B30",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "deontological",
+        "theory"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "Briefly explain deontological theory. (2X10=20)"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C31",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ethical",
+        "principles",
+        "autonomy",
+        "beneficence"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.747,
+      "match_state": "suggested",
+      "stem": "Discuss the ethical principles of autonomy and beneficence."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C32",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "guru",
+        "critique",
+        "dowry",
+        "system"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain Guru’s critique of the dowry system."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C33",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "jivakarunya",
+        "panchakam",
+        "reflect",
+        "guru",
+        "stance",
+        "non",
+        "violence"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does Jivakarunya Panchakam reflect Guru’s stance on non-violence?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C34",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "turiya",
+        "advaita",
+        "philosophy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the Turiya state in Advaita philosophy."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C35",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "sree",
+        "narayana",
+        "guru",
+        "vision",
+        "equality",
+        "based",
+        "non"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "stem": "Analyze Sree Narayana Guru’s vision of equality based on non-duality (Advaita)."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C36",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "relevance",
+        "guru",
+        "panchadharmas",
+        "contemporary",
+        "society"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate the relevance of Guru’s Panchadharmas in contemporary society"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C37",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "jainist",
+        "buddhist",
+        "ethical",
+        "frameworks"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compare Jainist and Buddhist ethical frameworks."
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C38",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "term",
+        "ethical",
+        "dilemma",
+        "can",
+        "solved"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "stem": "Evaluate the term Ethical Dilemma? How can it be solved?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C39",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "buddhist",
+        "ethics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate and explain the Buddhist ethics?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_C40",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "purities",
+        "according",
+        "sree",
+        "narayana",
+        "guru",
+        "was",
+        "his",
+        "vision"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "stem": "What are the five purities according to Sree Narayana Guru, and what was his vision behind them? (4X5=20)"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_D41",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "know",
+        "ethical",
+        "principles",
+        "evaluate",
+        "its",
+        "role",
+        "decision"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "What do you know about Ethical Principles? Evaluate its role in Decision making?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_D42",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "sree",
+        "narayana",
+        "guru",
+        "vision",
+        "equality"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.605,
+      "match_state": "suggested",
+      "stem": "Analyse Sree Narayana Guru’s Vision of Equality?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_D43",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "know",
+        "ethical",
+        "theories",
+        "major"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "stem": "What do you know about Ethical theories? Illustrate the three major ethical theories?"
+    },
+    {
+      "id": "B21PH01SE_202507_a20cec00_D44",
+      "paper_id": "B21PH01SE_202507_a20cec00",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "code",
+        "ethics",
+        "prescribed",
+        "sree",
+        "narayana",
+        "guru",
+        "evaluate",
+        "its"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "Explain the code of ethics prescribed by Sree Narayana Guru. Evaluate its importance? (10X2=20)"
+    }
+  ]
+}

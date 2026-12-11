@@ -1,0 +1,805 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24CA101MD",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 74,
+  "papers": [
+    {
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 45,
+      "duration_hours": 2.0,
+      "sha256": "fe1d49edbbae0ee2c14947354b4462fce2ec792a1ea42fefdadc1ce96bd8ce22",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/i6s1CqcUt8lXhUCviEQUVBkwIX2GAHiQPEdqSUHi.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 6,
+          "total": 6
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 2,
+          "total": 2
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Basics of Networking",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 13.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Cloud Computing Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 13.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Wireless and Mobile Technologies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 13.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Network Addressing:IP addressing(IPv4, IPv6),MAC Address",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 9.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Network Devices and Media",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 7.9,
+      "sec_types": [
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Web Technologies and Scripting",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 7.9,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Operating Systems Concept",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Connectionless Protocol",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Connection Oriented Protocol",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 System Security and Protection",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Network Standards:OSI and TCP/IP Protocols",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.9,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Fundamentals of Computers",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.6,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Software Components",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.6,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Cyber Literacy and Etiquette",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.6,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Web Pages Creation and Hosting",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.6,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Hardware Components",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.8,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_A01",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "qnx",
+        "neutrino"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is QNX Neutrino?"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_A02",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "primary",
+        "advantage",
+        "virtual",
+        "memory"
+      ],
+      "nodes": [
+        "n0013",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "What is the primary advantage of Virtual Memory?"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_A03",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "router"
+      ],
+      "nodes": [
+        "n0019",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Router."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_A04",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "botnets"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by Botnets?"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_A05",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "features",
+        "udp"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.414,
+      "match_state": "suggested",
+      "stem": "Write any two features of UDP."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_A06",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "function",
+        "bluetooth",
+        "technology"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.256,
+      "match_state": "suggested",
+      "stem": "Identify the function of Bluetooth technology."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_A07",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "grid",
+        "computing"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.851,
+      "match_state": "suggested",
+      "stem": "What is Grid Computing?"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_A08",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "hadoop"
+      ],
+      "nodes": [
+        "n0018",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "What do you mean by Hadoop? (1X5=5)"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_B09",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "applications",
+        "radio",
+        "waves"
+      ],
+      "nodes": [
+        "n0009",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the applications of Radio Waves?"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_B10",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "firewall"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.254,
+      "match_state": "suggested",
+      "stem": "Write short note on Firewall."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_B11",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "vpn"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is VPN?"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_B12",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "functions",
+        "bios"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "stem": "What are the functions of BIOS?"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_B13",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "compare",
+        "language",
+        "translators",
+        "assembler",
+        "compiler"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compare the language translators: Assembler and Compiler."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_B14",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "communication",
+        "software",
+        "write",
+        "examples"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.438,
+      "match_state": "suggested",
+      "stem": "Define Communication Software. Write any two examples."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_B15",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "disadvantages",
+        "connectionless",
+        "protocol"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "stem": "Identify the disadvantages of Connectionless protocol."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_B16",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "components",
+        "gps"
+      ],
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "List and explain the components of GPS. (2X5=10)"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_C17",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "17",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "single",
+        "bus",
+        "multiple",
+        "architecture"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Differentiate Single Bus and Multiple Bus Architecture."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_C18",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "18",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "identify",
+        "roles",
+        "following",
+        "components",
+        "operating",
+        "system",
+        "kernel",
+        "command"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "stem": "Identify the roles of the following components in an operating system: Kernel, Command Interpreter, System Calls and Signals."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_C19",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "html",
+        "text",
+        "formatting",
+        "elements"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss about HTML text formatting elements."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_C20",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "icmp",
+        "working",
+        "packet",
+        "format"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.482,
+      "match_state": "suggested",
+      "stem": "What is ICMP? Describe the working and packet format of ICMP."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_C21",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "tcp",
+        "protocol",
+        "suite"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.834,
+      "match_state": "suggested",
+      "stem": "Describe about TCP/IP protocol suite."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_C22",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "address",
+        "mac"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "stem": "Compare IP Address and MAC Address. (5X4=20)"
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_D23",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "23",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "topology",
+        "detail",
+        "different",
+        "network",
+        "topologies",
+        "advantages",
+        "disadvantages"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "stem": "Define Topology. Explain in detail about different Network Topologies. Describe the advantages and disadvantages of each topology."
+    },
+    {
+      "id": "SGB24CA101MD_202504_fe1d49ed_D24",
+      "paper_id": "SGB24CA101MD_202504_fe1d49ed",
+      "num": "24",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "cloud",
+        "computing",
+        "types",
+        "deployments",
+        "service",
+        "models"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.584,
+      "match_state": "suggested",
+      "stem": "What is Cloud Computing? Explain the types of Cloud deployments and Cloud service models. (10X1=10)"
+    }
+  ]
+}

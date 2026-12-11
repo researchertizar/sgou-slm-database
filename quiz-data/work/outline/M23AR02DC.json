@@ -1,0 +1,88 @@
+{
+  "schema": "outline/1",
+  "course": "M23AR02DC",
+  "title": "Classical and Medieval Prose",
+  "language": "ar",
+  "source": {
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/ekpWcNjWu2hSQsbDaH48dcJOw8WjmeOxohK99e0X.pdf",
+    "sha256": "fbcb2f1b2c27f88663608b91ac662ef998dfba56294794329ecaf9d9f37f4432",
+    "pages": 182,
+    "page_offset": 0,
+    "method": "bookmarks",
+    "font_legacy": true
+  },
+  "nodes": [
+    {
+      "id": "n0001",
+      "parent": null,
+      "title": "M23AR02DC-Print",
+      "level": 0,
+      "role": "block",
+      "pdf": 1,
+      "printed": null
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "Cover page",
+      "level": 1,
+      "role": "unit",
+      "pdf": 1,
+      "printed": null
+    },
+    {
+      "id": "n0003",
+      "parent": "n0001",
+      "title": "M23AR02DC-Print",
+      "level": 1,
+      "role": "unit",
+      "pdf": 2,
+      "printed": null
+    },
+    {
+      "id": "n0004",
+      "parent": null,
+      "title": "documentation",
+      "level": 0,
+      "role": "block",
+      "pdf": 4,
+      "printed": null
+    },
+    {
+      "id": "n0005",
+      "parent": null,
+      "title": "M23AR02DC-Print",
+      "level": 0,
+      "role": "block",
+      "pdf": 5,
+      "printed": null
+    },
+    {
+      "id": "n0006",
+      "parent": "n0005",
+      "title": "M23AR02DC-Print",
+      "level": 1,
+      "role": "unit",
+      "pdf": 1,
+      "printed": null
+    },
+    {
+      "id": "n0007",
+      "parent": "n0006",
+      "title": "PGSLM_M23AR02DC_Dr Aslam K",
+      "level": 2,
+      "role": "topic",
+      "pdf": 6,
+      "printed": null
+    },
+    {
+      "id": "n0008",
+      "parent": "n0006",
+      "title": "documentation",
+      "level": 2,
+      "role": "topic",
+      "pdf": 181,
+      "printed": null
+    }
+  ]
+}

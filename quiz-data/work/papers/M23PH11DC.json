@@ -1,0 +1,1181 @@
+{
+  "schema": "papers/1",
+  "course": "M23PH11DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "qp_code": "ENROLLMENT",
+      "session": "January 2026",
+      "exam_date": 202601,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "15fc74cb52c8fd004e3a81e68c806c9c1c60e4713212dd99ffdafab2a4e317bb",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/2pWGQ3OqS0BbPXxphydBXlJfWEWw8ssdFBDpmsoi.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to Philosophy of Science",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 39,
+      "avg_marks": 39.0,
+      "mark_share_pct": 16.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Thomas Kuhn: Progress in Science",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 30,
+      "avg_marks": 30.0,
+      "mark_share_pct": 12.7,
+      "sec_types": [
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Methods of Science",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 10.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Inductivism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 9.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 3 Phenomenology of Technology",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Lakatos’s Revision of Popperian Falsificationism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Scientific Realism vs Scientific Anti-Realism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.6,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Hempel’s Deductive-Nomological Model of Scientific Explanation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 3 Debates in Philosophy of Science",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Introduction to Philosophy of Technology",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 4 Is Technology (Value) Neutral?",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Paul Feyerabend: Against Method",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 4.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Heidegger on Technology: Modern Technology as a Way of Revealing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A01",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "historical",
+        "figures",
+        "stressed",
+        "importance",
+        "mathematics",
+        "measurement",
+        "science"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "stem": "Which historical figures stressed the importance of mathematics and measurement in science?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A02",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "inductive",
+        "reasoning"
+      ],
+      "nodes": [
+        "n0012",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Inductive Reasoning."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A03",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "explanandum",
+        "scientific",
+        "explanation"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.615,
+      "match_state": "suggested",
+      "stem": "What is the \"Explanandum\" in a scientific explanation?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A04",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "example",
+        "falling",
+        "ball",
+        "serves",
+        "general",
+        "scientific",
+        "law"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "In the example of a falling ball, what serves as the general scientific law?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A05",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "developed",
+        "methodology",
+        "scientific",
+        "research",
+        "programmes",
+        "msrp"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "stem": "Who developed the Methodology of Scientific Research Programmes (MSRP)?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A06",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "scientist",
+        "who",
+        "proved",
+        "planetary",
+        "paths",
+        "are",
+        "elliptical"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the name of the scientist who proved that planetary paths are elliptical rather than circular?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A07",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "scientific",
+        "model",
+        "commonly",
+        "referred",
+        "covering",
+        "law"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "stem": "Which scientific model is commonly referred to as the \"Covering Law Model\"?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A08",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "part",
+        "explanation",
+        "must",
+        "testable"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "What is the name of the part of an explanation that must be testable?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A09",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "requirement",
+        "premises",
+        "used",
+        "explanation"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.283,
+      "match_state": "suggested",
+      "stem": "What is the requirement for the premises used in an explanation?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A10",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "approach",
+        "builds",
+        "general",
+        "theories",
+        "based",
+        "repeated",
+        "consistent",
+        "observations"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.511,
+      "match_state": "suggested",
+      "stem": "Which approach builds general theories based on repeated and consistent observations?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A11",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "principle",
+        "says",
+        "sentence",
+        "only",
+        "meaningful",
+        "can",
+        "verified"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the name of the principle that says a sentence is only meaningful if it can be verified?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A12",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "karl",
+        "popper",
+        "view",
+        "theory",
+        "must",
+        "testable",
+        "potentially"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.314,
+      "match_state": "suggested",
+      "stem": "What is the name of Karl Popper’s view that a theory must be testable and potentially proven false?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A13",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "idea",
+        "paradigm",
+        "shifts"
+      ],
+      "nodes": [
+        "n0011",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "Who proposed the idea of \"paradigm shifts\"?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A14",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "describes",
+        "theories",
+        "cannot",
+        "compared",
+        "because",
+        "use",
+        "different"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What term describes theories that cannot be compared because they use different standards?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_A15",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "final",
+        "stage",
+        "kuhn",
+        "cycle"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "stem": "What is the final stage of Kuhn’s cycle? (1X10=10)"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B16",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "science",
+        "philosophy",
+        "are",
+        "historically",
+        "connected"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "How science and philosophy are historically connected?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B17",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "inductive",
+        "reasoning",
+        "science"
+      ],
+      "nodes": [
+        "n0006",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.699,
+      "match_state": "suggested",
+      "stem": "What is inductive reasoning in science?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B18",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "karl",
+        "popper",
+        "view",
+        "testability"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "stem": "Explain Karl Popper’s view on \"testability\"."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B19",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "approximate",
+        "truth",
+        "mean",
+        "scientific",
+        "realism"
+      ],
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "stem": "What does \"Approximate Truth\" mean in scientific realism?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B20",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "technology",
+        "support",
+        "scientific",
+        "realism"
+      ],
+      "nodes": [
+        "n0003",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "stem": "How does technology support scientific realism?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B21",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "heidegger",
+        "say",
+        "essence",
+        "technology",
+        "nothing",
+        "technological"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "stem": "Why does Heidegger say the essence of technology is \"nothing technological\"?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B22",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "truth",
+        "condition",
+        "present",
+        "philosophical",
+        "challenge"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.253,
+      "match_state": "suggested",
+      "stem": "Why does the \"truth\" condition present a philosophical challenge?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B23",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "post",
+        "phenomenology",
+        "don",
+        "ihde",
+        "terms"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.528,
+      "match_state": "suggested",
+      "stem": "Define \"Post-phenomenology\" in Don Ihde’s terms."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B24",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "merleau",
+        "ponty",
+        "concept",
+        "body",
+        "subject"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "stem": "Explain Merleau-Ponty’s concept of the \"Body-Subject\"."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_B25",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "intentionality",
+        "phenomenology"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "What is \"Intentionality\" in phenomenology? (2X5=10)"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_C26",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "features",
+        "scientific",
+        "method"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "stem": "Describe the key features of the Scientific Method."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_C27",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "nature",
+        "scope",
+        "philosophy",
+        "science"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "stem": "Discuss the nature and scope of philosophy of science."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_C28",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "features",
+        "scientific",
+        "realism"
+      ],
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "stem": "Describe the main features of scientific realism."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_C29",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "inference",
+        "best",
+        "explanation",
+        "important",
+        "darwin",
+        "theory"
+      ],
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "stem": "Why is \"Inference to the Best Explanation\" important for Darwin's theory?"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_C30",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "logical",
+        "structure",
+        "scientific",
+        "explanation"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.889,
+      "match_state": "suggested",
+      "stem": "Describe the logical structure of a scientific explanation."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_C31",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "essential",
+        "conditions",
+        "hempel",
+        "model"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.609,
+      "match_state": "suggested",
+      "stem": "Explain the four essential conditions of Hempel’s D-N Model."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_C32",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "sketch",
+        "inductive",
+        "hypothetico",
+        "deductive",
+        "methods"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Make a brief sketch on Inductive and Hypothetico-Deductive methods."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_C33",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "contrast",
+        "karl",
+        "popper",
+        "falsificationism",
+        "traditional",
+        "model",
+        "inductivism"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "Contrast Karl Popper’s Falsificationism with the traditional model of Inductivism. (4X5=20)"
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_D34",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "thomas",
+        "kuhn",
+        "concept",
+        "paradigm",
+        "shift",
+        "its",
+        "impact",
+        "scientific"
+      ],
+      "nodes": [
+        "n0010",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.577,
+      "match_state": "suggested",
+      "stem": "Explain Thomas Kuhn’s concept of a paradigm shift and its impact on scientific progress."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_D35",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "historical",
+        "relationship",
+        "between",
+        "philosophy",
+        "science"
+      ],
+      "nodes": [
+        "n0002",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.634,
+      "match_state": "suggested",
+      "stem": "Discuss the historical relationship between Philosophy and Science."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_D36",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "core",
+        "concept",
+        "popper",
+        "falsificationism",
+        "its",
+        "role",
+        "solution",
+        "demarcation"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "stem": "Discuss the core concept of Popper’s Falsificationism and its role as a solution to the \"Demarcation Problem\"."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_D37",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "incommensurability",
+        "its",
+        "implications",
+        "scientific",
+        "progress"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "Discuss the concept of \"Incommensurability\" and its implications for scientific progress."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_D38",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "verisimilitude",
+        "karl",
+        "popper",
+        "introduced"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "stem": "Define the concept of \"Verisimilitude\" and explain why Karl Popper introduced it."
+    },
+    {
+      "id": "M23PH11DC_202601_15fc74cb_D39",
+      "paper_id": "M23PH11DC_202601_15fc74cb",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "heidegger",
+        "view",
+        "technology"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.366,
+      "match_state": "suggested",
+      "stem": "Briefly discuss Heidegger’s view on technology. (10X3=30)"
+    }
+  ]
+}

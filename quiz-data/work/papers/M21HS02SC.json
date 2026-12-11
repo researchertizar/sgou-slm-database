@@ -1,0 +1,1032 @@
+{
+  "schema": "papers/1",
+  "course": "M21HS02SC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "2462649ab10a6f11077533c5afdfe3f0fa397990d6daccd76fd6c0d07ccbbb27",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Tjmo4294qnqc8zDw43aQW5fl5s2to0dg8gKR78AY.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Preservation of Archival Records",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 42,
+      "avg_marks": 42.0,
+      "mark_share_pct": 26.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Functions of Archives",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 35,
+      "avg_marks": 35.0,
+      "mark_share_pct": 21.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Definition, Scope, and Nature",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 15.0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Archival Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 13.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Digitisation of Archives",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 12.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Archives and Libraries",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Conservation Measures and Techniques",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21HS02SC_202603_2462649a_A01",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "kerala",
+        "archives",
+        "department",
+        "was",
+        "established",
+        "year"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "The Kerala State Archives Department was established in the year………."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A02",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "differentiate",
+        "physical",
+        "archives",
+        "digital"
+      ],
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "Differentiate physical archives and digital archives."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A03",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "preservation",
+        "conservation",
+        "archives"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "Discuss the difference between preservation and conservation in archives."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A04",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "hieroglyphic",
+        "script"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is hieroglyphic script?"
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A05",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "term",
+        "appraisal",
+        "archival",
+        "management"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "stem": "What do you mean by the term Appraisal in archival management?"
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A06",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "private",
+        "archives",
+        "india"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.41,
+      "match_state": "suggested",
+      "stem": "Mention any two private archives in India."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A07",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "term",
+        "dam",
+        "archive",
+        "management",
+        "system"
+      ],
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Expand the term DAM in the archive management system."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A08",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "digital",
+        "india",
+        "programme"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "stem": "Explain Digital India Programme."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A09",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "delineate",
+        "challenges",
+        "faced",
+        "indian",
+        "archivists",
+        "preserving",
+        "records"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Delineate the challenges faced by Indian archivists in preserving the records."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A10",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "microfilms"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What are microfilms."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A11",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fumigation"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain fumigation."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A12",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "reprography"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "stem": "Explain the term reprography."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A13",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "archival",
+        "legislations",
+        "india"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention any two archival legislations in India."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A14",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "regional",
+        "archives",
+        "kerala"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "stem": "Name the regional archives in Kerala."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_A15",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "deacidification"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.317,
+      "match_state": "suggested",
+      "stem": "What is meant by Deacidification? (1X10=10)"
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B16",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "respect",
+        "des",
+        "fonds"
+      ],
+      "nodes": [
+        "n0002",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.567,
+      "match_state": "suggested",
+      "stem": "What is meant by Respect des fonds?"
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B17",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "critically",
+        "analyses",
+        "merits",
+        "demerits",
+        "digitalization",
+        "archives"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically analyses the merits and demerits of digitalization of archives."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B18",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "preservation",
+        "policies",
+        "importance",
+        "archival",
+        "institutions"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "stem": "Briefly describe preservation policies and their importance in archival institutions."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B19",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "delienate",
+        "major",
+        "functions",
+        "archive"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Delienate major functions of an archive."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B20",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "similarities",
+        "between",
+        "archive",
+        "library"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "stem": "Examine the similarities between an archive and library."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B21",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "methods",
+        "used",
+        "conservation"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.418,
+      "match_state": "suggested",
+      "stem": "Examine the methods used for conservation."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B22",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "asokan",
+        "pillars",
+        "history",
+        "indian",
+        "archival",
+        "system"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the importance of Asokan pillars in the history of Indian archival system."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B23",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "vatican",
+        "records"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a short note on Vatican records."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B24",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "churunas",
+        "grandhas"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Make a note on Churunas and Grandhas."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_B25",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "chemical",
+        "deterioration",
+        "archival",
+        "record"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.819,
+      "match_state": "suggested",
+      "stem": "Explain the chemical deterioration of an archival record. (2X5=10)"
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_C26",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "archives",
+        "are",
+        "custodian",
+        "collective",
+        "memory"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "“Archives are the custodian of collective memory”. Explain."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_C27",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "evolution",
+        "archives"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.277,
+      "match_state": "suggested",
+      "stem": "Write a note on evolution of Archives."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_C28",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "appraisal"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Appraisal."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_C29",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "indian",
+        "laws",
+        "archival",
+        "management"
+      ],
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "stem": "Make a note on Indian laws in archival management."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_C30",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "archival",
+        "keeping",
+        "system",
+        "medieval",
+        "india"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.253,
+      "match_state": "suggested",
+      "stem": "Make a note on archival keeping system in medieval India."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_C31",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "prime",
+        "ministers",
+        "museum",
+        "library",
+        "delhi"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.468,
+      "match_state": "suggested",
+      "stem": "Explain the significance of Prime Ministers’ Museum and Library in Delhi."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_C32",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "public",
+        "archives"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Write about the public archives."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_C33",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "role",
+        "indian",
+        "historical",
+        "records",
+        "commission",
+        "safeguarding",
+        "archival"
+      ],
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.456,
+      "match_state": "suggested",
+      "stem": "Analyse the role of the Indian Historical Records Commission in safeguarding archival record heritage in India. (4X5=20)"
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_D34",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "archives",
+        "india"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write an essay on the Archives in India."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_D35",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "kinds",
+        "archival",
+        "records"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "stem": "Describe the different kinds of archival Records."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_D36",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "essay",
+        "film",
+        "digitisation",
+        "archival",
+        "preservation"
+      ],
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "stem": "Make an essay on film Digitisation in Archival Preservation."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_D37",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "preventive",
+        "measures",
+        "followed",
+        "archive"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyse the preventive measures followed in an archive."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_D38",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "assess",
+        "role",
+        "unesco",
+        "promoting",
+        "archival",
+        "system"
+      ],
+      "nodes": [
+        "n0002",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.261,
+      "match_state": "suggested",
+      "stem": "Assess the role of UNESCO in promoting archival system."
+    },
+    {
+      "id": "M21HS02SC_202603_2462649a_D39",
+      "paper_id": "M21HS02SC_202603_2462649a",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "general",
+        "rule",
+        "repair",
+        "records"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.357,
+      "match_state": "suggested",
+      "stem": "Discuss the general rule for the Repair of Records. (10X3=30)"
+    }
+  ]
+}

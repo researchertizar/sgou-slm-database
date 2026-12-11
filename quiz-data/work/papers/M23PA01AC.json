@@ -1,0 +1,1000 @@
+{
+  "schema": "papers/1",
+  "course": "M23PA01AC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "750913cdf4845d7b7c25a72a73374fb64696227cfafd8a3c4d85c07c718f07bc",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/bAR2ZrQjbmRwWJlw2C0XtkoDHkLYA2xEN3QeBitH.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Ethics in Civil service",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 42,
+      "avg_marks": 42.0,
+      "mark_share_pct": 27.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Corporate Ethics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 30,
+      "avg_marks": 30.0,
+      "mark_share_pct": 19.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Ethical Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 28,
+      "avg_marks": 28.0,
+      "mark_share_pct": 18.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to Administrative Ethics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 16.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Ethics and Public Organisations",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 14.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Case Studies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23PA01AC_202504_750913cd_A01",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ethics"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Ethics."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A02",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "anonymity"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a short on Anonymity."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A03",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "founder",
+        "virtue",
+        "ethics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "stem": "Who is the founder of virtue ethics?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A04",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "duties"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define duties."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A05",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "values"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are values?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A06",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "discipline"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is discipline?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A07",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "transparency",
+        "administration"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What you mean by transparency in administration?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A08",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "culture"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Culture?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A09",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "deontology"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Deontology."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A10",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "humility"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Humility."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A11",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "non",
+        "partisanship"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.521,
+      "match_state": "suggested",
+      "stem": "Write a short note on Non-partisanship."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A12",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "treatise",
+        "statecraft",
+        "kautilya"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.259,
+      "match_state": "suggested",
+      "stem": "Name the treatise on statecraft by Kautilya"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A13",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "whistleblowing"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.466,
+      "match_state": "suggested",
+      "stem": "What is meant by Whistleblowing"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A14",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "central",
+        "bureau",
+        "investigation"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "stem": "Write a note on Central Bureau of Investigation"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_A15",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "concept",
+        "lokpal"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.39,
+      "match_state": "suggested",
+      "stem": "Who proposed the concept of Lokpal? (1X10=10)"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B16",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "strengths",
+        "deontological",
+        "ethics"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.599,
+      "match_state": "suggested",
+      "stem": "Explain the strengths of deontological ethics."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B17",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "range",
+        "virtues",
+        "according",
+        "aristotle"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Identify the range of virtues according to Aristotle."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B18",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "rights",
+        "duties"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Differentiate between rights and duties."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B19",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "down",
+        "business",
+        "ethics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write down the three “C”s of business ethics."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B20",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ethical",
+        "challenges",
+        "corporate",
+        "governance"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.705,
+      "match_state": "suggested",
+      "stem": "Explain the ethical challenges in corporate governance."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B21",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "challenges",
+        "accountability"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.258,
+      "match_state": "suggested",
+      "stem": "Write a note on challenges to accountability."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B22",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "can",
+        "promote",
+        "integrity",
+        "civil",
+        "service"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.518,
+      "match_state": "suggested",
+      "stem": "How can be promote integrity in civil service?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B23",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "right",
+        "information",
+        "act"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.286,
+      "match_state": "suggested",
+      "stem": "Write a short essay on Right to Information Act 2005."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B24",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "powers",
+        "comptroller",
+        "auditor",
+        "general",
+        "india"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.549,
+      "match_state": "suggested",
+      "stem": "Explain the powers of Comptroller and Auditor General of India."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_B25",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "powers",
+        "duties",
+        "lokayukta"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "stem": "Explain the powers and duties of Lokayukta. (2X5=10)"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_C26",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "fundamental",
+        "principles",
+        "ethics",
+        "public",
+        "administration"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.769,
+      "match_state": "suggested",
+      "stem": "What are the fundamental Principles of Ethics in Public Administration?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_C27",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "service",
+        "rights",
+        "civil",
+        "servants"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the service rights of civil servants."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_C28",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "elements",
+        "effective",
+        "corporate",
+        "governance"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.677,
+      "match_state": "suggested",
+      "stem": "What are the key elements of effective corporate governance?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_C29",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "corporate",
+        "ethics"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.917,
+      "match_state": "suggested",
+      "stem": "What is the significance of corporate ethics?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_C30",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "meaning",
+        "need",
+        "ethics",
+        "civil",
+        "service"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.895,
+      "match_state": "suggested",
+      "stem": "Explain the meaning and need of ethics in civil service."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_C31",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "challenges",
+        "impartiality",
+        "non",
+        "partisanship"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "stem": "Explain the challenges to impartiality and non-partisanship."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_C32",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ethical",
+        "administrative",
+        "issues",
+        "involved",
+        "road",
+        "development",
+        "authority",
+        "scenario"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.512,
+      "match_state": "suggested",
+      "stem": "What are the ethical and administrative issues involved in the Road Development Authority’s scenario?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_C33",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "protection",
+        "mechanisms",
+        "against",
+        "retaliation"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a short essay on the protection mechanisms against Retaliation. (4X5=20)"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_D34",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "rights",
+        "civil",
+        "servants"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "stem": "Write an essay on the rights of civil servants."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_D35",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "neutrality",
+        "context",
+        "india"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write an essay on neutrality in the context of India."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_D36",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "corporate",
+        "ethics"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "stem": "Explain the characteristics of corporate ethics."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_D37",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "integrity",
+        "corner",
+        "stone",
+        "civil",
+        "service",
+        "ethics"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "stem": "Integrity is the corner stone of civil service ethics. Explain?"
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_D38",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "significance",
+        "lokpal",
+        "lokayukta",
+        "tackling",
+        "corruption",
+        "india"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "Evaluate the significance of the Lokpal and Lokayukta’s in tackling corruption in India."
+    },
+    {
+      "id": "M23PA01AC_202504_750913cd_D39",
+      "paper_id": "M23PA01AC_202504_750913cd",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "factors",
+        "influencing",
+        "corporate",
+        "ethics"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "stem": "Write an essay on the factors influencing corporate ethics. (10X3=30)"
+    }
+  ]
+}

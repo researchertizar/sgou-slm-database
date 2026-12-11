@@ -1,0 +1,2142 @@
+{
+  "course": "M23EC02DE",
+  "families": [
+    {
+      "avg_marks": 1.5,
+      "family": "f01",
+      "nodes": [
+        "n0007",
+        "n0012"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "concept supply response agriculture"
+    },
+    {
+      "avg_marks": 1.0,
+      "family": "f02",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "identify opportunity cost farm"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "1ab97f5c770a67a8b24fd609c30bf5b152828ce8659f76ac31b001741c3a0655",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/za6VX2mlahQbCfeo7SBbVrFsZYmp7TW331p9Laii.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "e52a1ef876b231519504f020db910b1dbe0984e4e2e38700b37d2fc1b93fea00",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/5APadHa84A3k2SaQxoEHRNYXf2FviPub4w9Bs8Af.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A01",
+      "keywords": [
+        "meaning",
+        "agricultural",
+        "economics"
+      ],
+      "marks": 1,
+      "match_score": 0.455,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A02",
+      "keywords": [
+        "identify",
+        "feature",
+        "traditional",
+        "agriculture"
+      ],
+      "marks": 1,
+      "match_score": 0.328,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A03",
+      "keywords": [
+        "concept",
+        "organic",
+        "farming"
+      ],
+      "marks": 1,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A04",
+      "keywords": [
+        "identify",
+        "principle",
+        "land",
+        "utilisation"
+      ],
+      "marks": 1,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A05",
+      "keywords": [
+        "meaning",
+        "production",
+        "function",
+        "agriculture"
+      ],
+      "marks": 1,
+      "match_score": 0.441,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A06",
+      "keywords": [
+        "identify",
+        "factor",
+        "product",
+        "relationship"
+      ],
+      "marks": 1,
+      "match_score": 0.602,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M23EC02DE_202603_1ab97f5c_A07",
+      "keywords": [
+        "concept",
+        "supply",
+        "response",
+        "agriculture"
+      ],
+      "marks": 1,
+      "match_score": 0.599,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0012"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M23EC02DE_202603_1ab97f5c_A08",
+      "keywords": [
+        "identify",
+        "opportunity",
+        "cost",
+        "farm",
+        "management"
+      ],
+      "marks": 1,
+      "match_score": 0.496,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A09",
+      "keywords": [
+        "meaning",
+        "agricultural",
+        "credit"
+      ],
+      "marks": 1,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A10",
+      "keywords": [
+        "identify",
+        "role",
+        "nabard",
+        "rural",
+        "finance"
+      ],
+      "marks": 1,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A11",
+      "keywords": [
+        "concept",
+        "regulated",
+        "markets"
+      ],
+      "marks": 1,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A12",
+      "keywords": [
+        "meaning",
+        "rural",
+        "indebtedness"
+      ],
+      "marks": 1,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A13",
+      "keywords": [
+        "identify",
+        "cause",
+        "farmers",
+        "distress"
+      ],
+      "marks": 1,
+      "match_score": 0.332,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A14",
+      "keywords": [
+        "concept",
+        "land",
+        "degradation"
+      ],
+      "marks": 1,
+      "match_score": 0.706,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0016"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_A15",
+      "keywords": [
+        "identify",
+        "objective",
+        "kisan",
+        "scheme"
+      ],
+      "marks": 1,
+      "match_score": 0.553,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B16",
+      "keywords": [
+        "role",
+        "agriculture",
+        "economic",
+        "development"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0014"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B17",
+      "keywords": [
+        "distinguish",
+        "between",
+        "subsistence",
+        "farming",
+        "commercial"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B18",
+      "keywords": [
+        "concept",
+        "zero",
+        "budget",
+        "natural",
+        "farming"
+      ],
+      "marks": 2,
+      "match_score": 0.742,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B19",
+      "keywords": [
+        "concept",
+        "efficient",
+        "use",
+        "resources",
+        "agriculture"
+      ],
+      "marks": 2,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B20",
+      "keywords": [
+        "labour",
+        "absorption",
+        "agriculture",
+        "reference",
+        "gender",
+        "issues"
+      ],
+      "marks": 2,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B21",
+      "keywords": [
+        "basic",
+        "idea",
+        "cobweb",
+        "production",
+        "model"
+      ],
+      "marks": 2,
+      "match_score": 0.375,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B22",
+      "keywords": [
+        "major",
+        "sources",
+        "rural",
+        "credit",
+        "india"
+      ],
+      "marks": 2,
+      "match_score": 0.686,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B23",
+      "keywords": [
+        "factors",
+        "influencing",
+        "agricultural",
+        "price",
+        "behaviour"
+      ],
+      "marks": 2,
+      "match_score": 0.551,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B24",
+      "keywords": [
+        "credit",
+        "problems",
+        "faced",
+        "farmers",
+        "india"
+      ],
+      "marks": 2,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_B25",
+      "keywords": [
+        "infrastructural",
+        "constraints",
+        "indian",
+        "agriculture"
+      ],
+      "marks": 2,
+      "match_score": 0.597,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_C26",
+      "keywords": [
+        "nature",
+        "scope",
+        "agricultural",
+        "economics"
+      ],
+      "marks": 4,
+      "match_score": 0.85,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_C27",
+      "keywords": [
+        "analyse",
+        "interdependence",
+        "between",
+        "agriculture",
+        "industry"
+      ],
+      "marks": 4,
+      "match_score": 0.575,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_C28",
+      "keywords": [
+        "principles",
+        "land",
+        "utilisation",
+        "india"
+      ],
+      "marks": 4,
+      "match_score": 0.642,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_C29",
+      "keywords": [
+        "analyse",
+        "different",
+        "relationships",
+        "among",
+        "factors",
+        "products",
+        "agricultural",
+        "production"
+      ],
+      "marks": 4,
+      "match_score": 0.294,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_C30",
+      "keywords": [
+        "nerlove",
+        "model",
+        "supply",
+        "response"
+      ],
+      "marks": 4,
+      "match_score": 0.794,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_C31",
+      "keywords": [
+        "principles",
+        "factor",
+        "substitution",
+        "farm",
+        "management"
+      ],
+      "marks": 4,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_C32",
+      "keywords": [
+        "demand",
+        "supply",
+        "conditions",
+        "agricultural",
+        "products",
+        "india"
+      ],
+      "marks": 4,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_C33",
+      "keywords": [
+        "effects",
+        "climate",
+        "change",
+        "agriculture"
+      ],
+      "marks": 4,
+      "match_score": 0.81,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_D34",
+      "keywords": [
+        "different",
+        "farming",
+        "systems",
+        "highlight",
+        "characteristics",
+        "relevance",
+        "process",
+        "agricultural"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_D35",
+      "keywords": [
+        "examine",
+        "principles",
+        "relevance",
+        "limitations",
+        "farm",
+        "management",
+        "improving",
+        "agricultural"
+      ],
+      "marks": 10,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_D36",
+      "keywords": [
+        "examine",
+        "challenges",
+        "strategies",
+        "agricultural",
+        "credit",
+        "strengthening",
+        "rural",
+        "finance"
+      ],
+      "marks": 10,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0015"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_D37",
+      "keywords": [
+        "analyse",
+        "agricultural",
+        "marketing",
+        "system",
+        "india",
+        "highlighting",
+        "institutional",
+        "support"
+      ],
+      "marks": 10,
+      "match_score": 0.511,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_D38",
+      "keywords": [
+        "examine",
+        "causes",
+        "effects",
+        "countermeasures",
+        "rural",
+        "indebtedness",
+        "india"
+      ],
+      "marks": 10,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202603_1ab97f5c_D39",
+      "keywords": [
+        "analyse",
+        "government",
+        "initiatives",
+        "national",
+        "warehousing",
+        "facility",
+        "kisan",
+        "rail"
+      ],
+      "marks": 10,
+      "match_score": 0.521,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202603_1ab97f5c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A01",
+      "keywords": [
+        "full",
+        "form",
+        "nabard"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A02",
+      "keywords": [
+        "subsistence",
+        "farming"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0011"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A03",
+      "keywords": [
+        "name",
+        "author",
+        "straw",
+        "revolution"
+      ],
+      "marks": 1,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A04",
+      "keywords": [
+        "zbnf",
+        "agriculture"
+      ],
+      "marks": 1,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M23EC02DE_202507_e52a1ef8_A05",
+      "keywords": [
+        "opportunity",
+        "cost",
+        "farm",
+        "management"
+      ],
+      "marks": 1,
+      "match_score": 0.613,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A06",
+      "keywords": [
+        "production",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A07",
+      "keywords": [
+        "name",
+        "regulated",
+        "market",
+        "institution",
+        "india"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A08",
+      "keywords": [
+        "cobweb",
+        "model"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A09",
+      "keywords": [
+        "organic",
+        "farming"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0003"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A10",
+      "keywords": [
+        "kisan",
+        "scheme"
+      ],
+      "marks": 1,
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A11",
+      "keywords": [
+        "land",
+        "tenure"
+      ],
+      "marks": 1,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A12",
+      "keywords": [
+        "name",
+        "source",
+        "rural",
+        "credit"
+      ],
+      "marks": 1,
+      "match_score": 0.264,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0010"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A13",
+      "keywords": [
+        "comparative",
+        "advantage"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A14",
+      "keywords": [
+        "plantation",
+        "farming"
+      ],
+      "marks": 1,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_A15",
+      "keywords": [
+        "soil",
+        "health",
+        "card",
+        "scheme"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B16",
+      "keywords": [
+        "distinguish",
+        "between",
+        "intensive",
+        "extensive",
+        "farming",
+        "systems"
+      ],
+      "marks": 2,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B17",
+      "keywords": [
+        "main",
+        "objectives",
+        "nabard"
+      ],
+      "marks": 2,
+      "match_score": 0.472,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B18",
+      "keywords": [
+        "concept",
+        "factor",
+        "substitution",
+        "agriculture"
+      ],
+      "marks": 2,
+      "match_score": 0.411,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B19",
+      "keywords": [
+        "role",
+        "cooperative",
+        "markets",
+        "agricultural",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 0.687,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M23EC02DE_202507_e52a1ef8_B20",
+      "keywords": [
+        "supply",
+        "response",
+        "agriculture"
+      ],
+      "marks": 2,
+      "match_score": 0.846,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0012"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B21",
+      "keywords": [
+        "does",
+        "climate",
+        "change",
+        "affect",
+        "agricultural",
+        "biodiversity"
+      ],
+      "marks": 2,
+      "match_score": 0.327,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0015"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B22",
+      "keywords": [
+        "key",
+        "features",
+        "mixed",
+        "farming"
+      ],
+      "marks": 2,
+      "match_score": 0.402,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B23",
+      "keywords": [
+        "relationship",
+        "between",
+        "land",
+        "size",
+        "productivity"
+      ],
+      "marks": 2,
+      "match_score": 0.699,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B24",
+      "keywords": [
+        "rural",
+        "indebtedness",
+        "its",
+        "primary",
+        "causes"
+      ],
+      "marks": 2,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_B25",
+      "keywords": [
+        "regulated",
+        "markets",
+        "help",
+        "farmers",
+        "price",
+        "discovery"
+      ],
+      "marks": 2,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_C26",
+      "keywords": [
+        "interdependence",
+        "between",
+        "agriculture",
+        "industry",
+        "suitable",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_C27",
+      "keywords": [
+        "principles",
+        "land",
+        "utilization",
+        "importance",
+        "agricultural",
+        "development"
+      ],
+      "marks": 4,
+      "match_score": 0.33,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0004"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_C28",
+      "keywords": [
+        "analyze",
+        "role",
+        "gender",
+        "agricultural",
+        "services",
+        "labor",
+        "absorption"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_C29",
+      "keywords": [
+        "examine",
+        "current",
+        "problems",
+        "faced",
+        "agricultural",
+        "marketing",
+        "system",
+        "india"
+      ],
+      "marks": 4,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_C30",
+      "keywords": [
+        "evaluate",
+        "effectiveness",
+        "nerlove",
+        "model",
+        "explaining",
+        "agricultural",
+        "supply",
+        "response"
+      ],
+      "marks": 4,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_C31",
+      "keywords": [
+        "assess",
+        "environmental",
+        "challenges",
+        "facing",
+        "indian",
+        "agriculture",
+        "impact",
+        "sustainability"
+      ],
+      "marks": 4,
+      "match_score": 0.276,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_C32",
+      "keywords": [
+        "infrastructural",
+        "constraints",
+        "affect",
+        "agricultural",
+        "productivity",
+        "suggest",
+        "measures",
+        "overcome"
+      ],
+      "marks": 4,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_C33",
+      "keywords": [
+        "critically",
+        "analyze",
+        "relationship",
+        "between",
+        "farm",
+        "size",
+        "agricultural",
+        "efficiency"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_D34",
+      "keywords": [
+        "agriculture",
+        "plays",
+        "crucial",
+        "role",
+        "economic",
+        "development",
+        "elaborate",
+        "statement"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_D35",
+      "keywords": [
+        "various",
+        "farming",
+        "systems",
+        "prevalent",
+        "india",
+        "has",
+        "adoption",
+        "organic"
+      ],
+      "marks": 10,
+      "match_score": 0.375,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_D36",
+      "keywords": [
+        "analyze",
+        "behavior",
+        "agricultural",
+        "prices",
+        "india",
+        "demand",
+        "supply",
+        "factors"
+      ],
+      "marks": 10,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_D37",
+      "keywords": [
+        "evaluate",
+        "causes",
+        "effects",
+        "farmers",
+        "distress",
+        "india",
+        "suggest",
+        "comprehensive"
+      ],
+      "marks": 10,
+      "match_score": 0.255,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_D38",
+      "keywords": [
+        "farm",
+        "management",
+        "principles",
+        "are",
+        "essential",
+        "efficient",
+        "resource",
+        "utilization"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC02DE_202507_e52a1ef8_D39",
+      "keywords": [
+        "examine",
+        "sources",
+        "challenges",
+        "agricultural",
+        "finance",
+        "india",
+        "critically",
+        "analyze"
+      ],
+      "marks": 10,
+      "match_score": 0.277,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC02DE_202507_e52a1ef8",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 254,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 30.5,
+      "mark_share_pct": 15.8,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Agriculture and Rural Indebtedness",
+      "total_marks": 61
+    },
+    {
+      "avg_marks": 30.0,
+      "mark_share_pct": 15.6,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Climate Change and Its Impact on Agriculture",
+      "total_marks": 60
+    },
+    {
+      "avg_marks": 25.0,
+      "mark_share_pct": 13.0,
+      "node_id": "n0010",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Agricultural Finance",
+      "total_marks": 50
+    },
+    {
+      "avg_marks": 17.5,
+      "mark_share_pct": 9.1,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Farm Management",
+      "total_marks": 35
+    },
+    {
+      "avg_marks": 16.5,
+      "mark_share_pct": 8.6,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Land Use Pattern in India",
+      "total_marks": 33
+    },
+    {
+      "avg_marks": 16.5,
+      "mark_share_pct": 8.6,
+      "node_id": "n0012",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Agricultural Marketing",
+      "total_marks": 33
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 7.8,
+      "node_id": "n0008",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Farm Management Principles",
+      "total_marks": 30
+    },
+    {
+      "avg_marks": 12.5,
+      "mark_share_pct": 6.5,
+      "node_id": "n0007",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Supply Response Models in Agriculture",
+      "total_marks": 25
+    },
+    {
+      "avg_marks": 9.5,
+      "mark_share_pct": 4.9,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Agricultural Economics",
+      "total_marks": 19
+    },
+    {
+      "avg_marks": 7.5,
+      "mark_share_pct": 3.9,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Agricultural Storage, Financial and Credit Support for Farmers",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 6.5,
+      "mark_share_pct": 3.4,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Agriculture Pricing",
+      "total_marks": 13
+    },
+    {
+      "avg_marks": 5.5,
+      "mark_share_pct": 2.9,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Agricultural Production Function",
+      "total_marks": 11
+    }
+  ]
+}

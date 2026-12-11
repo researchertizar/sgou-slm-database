@@ -1,3 +1,4 @@
+/** Offline document lifecycle: validate PDF responses, store bytes in Cache Storage, and maintain IndexedDB metadata. */
 import { getWorkerBase } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { Doc } from '../types/catalogue';
@@ -146,6 +147,7 @@ export function isPdfMagicHeader(bytes: Uint8Array): boolean {
 }
 
 async function fetchValidPdfResponse(docUrl: string, signal: AbortSignal): Promise<Response> {
+  // Proxy first where configured, then direct source as a fallback; callers still verify the PDF signature before saving.
   const candidates = Array.from(new Set([resolveDownloadUrl(docUrl), docUrl]));
   let lastStatus = 0;
   for (const candidate of candidates) {
@@ -186,6 +188,7 @@ export async function downloadForOffline(params: {
     }
   }
 
+  // Do not put bytes or metadata in the offline library until the response has been checked as a real PDF.
   const resp = await fetchValidPdfResponse(doc.url, signal);
 
   const contentLen = Number(resp.headers.get('content-length') || 0);

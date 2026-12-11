@@ -1,0 +1,676 @@
+{
+  "course": "M21CM04DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202405,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "May 2024",
+      "sha256": "17ef919382388e05a9811338590aa3d6cf16896ee1ef426d8e390464aecf172a",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/kZdxPGy2BumZaeS5e0BBWxDE8U0zLD9h0dsHm847.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_A01",
+      "keywords": [
+        "stp",
+        "model"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_A02",
+      "keywords": [
+        "olap"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_A03",
+      "keywords": [
+        "mention",
+        "role",
+        "business",
+        "layer"
+      ],
+      "marks": 2,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_A04",
+      "keywords": [
+        "data",
+        "mart",
+        "different",
+        "warehouse"
+      ],
+      "marks": 2,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_A05",
+      "keywords": [
+        "normalisation"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_A06",
+      "keywords": [
+        "meant",
+        "business",
+        "report"
+      ],
+      "marks": 2,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_A07",
+      "keywords": [
+        "kpis"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_A08",
+      "keywords": [
+        "financial",
+        "ratios"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B09",
+      "keywords": [
+        "basic",
+        "functions",
+        "business",
+        "enterprise"
+      ],
+      "marks": 5,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B10",
+      "keywords": [
+        "role",
+        "information",
+        "technology",
+        "business"
+      ],
+      "marks": 5,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B11",
+      "keywords": [
+        "application",
+        "analytics",
+        "business"
+      ],
+      "marks": 5,
+      "match_score": 0.46,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B12",
+      "keywords": [
+        "differentiate",
+        "structured",
+        "semi",
+        "unstructured",
+        "data"
+      ],
+      "marks": 5,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B13",
+      "keywords": [
+        "role",
+        "business",
+        "intelligence",
+        "decision",
+        "making",
+        "within",
+        "organisation"
+      ],
+      "marks": 5,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0006"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B14",
+      "keywords": [
+        "data",
+        "warehouse"
+      ],
+      "marks": 5,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B15",
+      "keywords": [
+        "data",
+        "model",
+        "various",
+        "techniques"
+      ],
+      "marks": 5,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B16",
+      "keywords": [
+        "hoc",
+        "analysis"
+      ],
+      "marks": 5,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0005"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B17",
+      "keywords": [
+        "key",
+        "performance",
+        "indicators",
+        "are",
+        "important",
+        "measuring",
+        "organisational",
+        "success"
+      ],
+      "marks": 5,
+      "match_score": 0.604,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0006"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_B18",
+      "keywords": [
+        "various",
+        "types",
+        "enterprise",
+        "reporting",
+        "analytics"
+      ],
+      "marks": 5,
+      "match_score": 0.631,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_C19",
+      "keywords": [
+        "digital",
+        "marketing",
+        "its",
+        "benefits"
+      ],
+      "marks": 15,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_C20",
+      "keywords": [
+        "management",
+        "information",
+        "system",
+        "put",
+        "down",
+        "drawbacks",
+        "implementing",
+        "mis"
+      ],
+      "marks": 15,
+      "match_score": 0.296,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_C21",
+      "keywords": [
+        "various",
+        "aspects",
+        "data",
+        "profiling"
+      ],
+      "marks": 15,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0003"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM04DC_202405_17ef9193_C22",
+      "keywords": [
+        "elaborate",
+        "enterprise",
+        "reporting",
+        "its",
+        "types"
+      ],
+      "marks": 15,
+      "match_score": 0.36,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM04DC_202405_17ef9193",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 126,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 39.0,
+      "mark_share_pct": 18.3,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Reporting Perspective",
+      "total_marks": 39
+    },
+    {
+      "avg_marks": 31.0,
+      "mark_share_pct": 14.6,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Data Warehouse",
+      "total_marks": 31
+    },
+    {
+      "avg_marks": 30.0,
+      "mark_share_pct": 14.1,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Digital Data",
+      "total_marks": 30
+    },
+    {
+      "avg_marks": 27.0,
+      "mark_share_pct": 12.7,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Business Enterprise",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 22.0,
+      "mark_share_pct": 10.3,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Performance Analysis",
+      "total_marks": 22
+    },
+    {
+      "avg_marks": 20.0,
+      "mark_share_pct": 9.4,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Analytics",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.9,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 BI Components",
+      "total_marks": 19
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.6,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Data Modelling",
+      "total_marks": 14
+    },
+    {
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.2,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Business Performance Measurement Tools",
+      "total_marks": 11
+    }
+  ]
+}

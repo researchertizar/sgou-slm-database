@@ -1,0 +1,1205 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM06DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 252,
+  "papers": [
+    {
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "52a4805f9826ede5127f803336bd2a381d2b1058415e85d77cd20b97d14abddf",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/z0qMMpd3W0MP9bZm87WdEVQkpnUpOlICqmo4KsPT.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "a0b629d547d78edfb6db26581d5d296e8961808bb10237532669d13084a2ff51",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/U5kvrTduuCP9lJeaImmvW1X8ktl8m78nFLN6sLV6.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 International Business Environment",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 91,
+      "avg_marks": 45.5,
+      "mark_share_pct": 23.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 1 Multinational Corporations",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 64,
+      "avg_marks": 32.0,
+      "mark_share_pct": 16.8,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 WTO",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 59,
+      "avg_marks": 29.5,
+      "mark_share_pct": 15.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Global Business",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 42,
+      "avg_marks": 21.0,
+      "mark_share_pct": 11.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 International Trade Theories",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 34,
+      "avg_marks": 17.0,
+      "mark_share_pct": 8.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 Foreign Direct Investment",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 31,
+      "avg_marks": 15.5,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Mode of Entry",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 23,
+      "avg_marks": 11.5,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 3 Foreign Investment Implementation Authority",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 23,
+      "avg_marks": 11.5,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Regional Economic Integration",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 14,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 5.0,
+      "topic_hint": "benefits globalisation",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M21CM06DC_202508_52a4805f_A01",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "foreign",
+        "portfolio",
+        "investment"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.848,
+      "match_state": "suggested",
+      "stem": "Define Foreign Portfolio Investment."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_A02",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "management",
+        "contracting"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by management contracting?"
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_A03",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "basic",
+        "issues",
+        "mercantilism"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "List out the basic issues of mercantilism."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_A04",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "pest",
+        "analysis"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.404,
+      "match_state": "suggested",
+      "stem": "What is meant by PEST analysis?"
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_A05",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "objectives",
+        "foreign",
+        "investment",
+        "implementation",
+        "authority"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.946,
+      "match_state": "suggested",
+      "stem": "What are the Objectives of Foreign Investment Implementation Authority?"
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_A06",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "horizontal",
+        "fdi"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "What is meant by Horizontal FDI?"
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_A07",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "imf"
+      ],
+      "nodes": [
+        "n0013",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "State the role of IMF."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_A08",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "preferential",
+        "trade",
+        "area"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Preferential Trade Area. (2X5=10)"
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B09",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "benefits",
+        "globalisation"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": "f01",
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "Explain the benefits of globalisation."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B10",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "detail",
+        "stages",
+        "internationalization",
+        "business"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.346,
+      "match_state": "suggested",
+      "stem": "Mention in detail the stages of internationalization of business."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B11",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "significance",
+        "international",
+        "business",
+        "environment"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.496,
+      "match_state": "suggested",
+      "stem": "Mention the significance of international business environment."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B12",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "principles",
+        "international",
+        "law"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.721,
+      "match_state": "suggested",
+      "stem": "Explain the Principles of International Law."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B13",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "detail",
+        "factors",
+        "contributed",
+        "decline",
+        "fiia"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "Mention in detail the factors contributed to the decline of FIIA."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B14",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "challenges",
+        "india",
+        "fdi",
+        "policy",
+        "framework"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "stem": "Explain the challenges of India’s FDI policy framework."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B15",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "functions",
+        "ibrd"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "Describe the key functions of IBRD."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B16",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "different",
+        "forms",
+        "multinational",
+        "corporation"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "Explain the different forms of Multinational Corporation."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B17",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "principles",
+        "world",
+        "trade",
+        "organisation"
+      ],
+      "nodes": [
+        "n0013",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the basic principles of World Trade Organisation."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_B18",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "custom",
+        "unions"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.554,
+      "match_state": "suggested",
+      "stem": "Explain the advantages of Custom Unions. (5X6=30)"
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_C19",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "modern",
+        "theories",
+        "international",
+        "trade"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "stem": "Briefly explain the modern theories of international trade."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_C20",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "detailed",
+        "various",
+        "wto",
+        "agreements"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "Write a detailed note on the various WTO agreements."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_C21",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "detailed",
+        "issues",
+        "faced",
+        "multinational",
+        "corporations"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "stem": "Write a detailed note on issues faced by Multinational Corporations."
+    },
+    {
+      "id": "M21CM06DC_202508_52a4805f_C22",
+      "paper_id": "M21CM06DC_202508_52a4805f",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "detail",
+        "international",
+        "business",
+        "its",
+        "drivers"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention in detail International business and its drivers. (15X2=30)"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_A01",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "international",
+        "business"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is International Business?"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_A02",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "piggybacking"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Piggybacking."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_A03",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "features",
+        "international",
+        "business",
+        "environment"
+      ],
+      "nodes": [
+        "n0005",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.561,
+      "match_state": "suggested",
+      "stem": "Write any four features of international business environment."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_A04",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "wholly",
+        "owned",
+        "subsidiary"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "stem": "What is wholly owned subsidiary?"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_A05",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mnc"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is MNC?"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_A06",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "fdi"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.357,
+      "match_state": "suggested",
+      "stem": "What do you mean by FDI?"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_A07",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "nafta"
+      ],
+      "nodes": [
+        "n0012",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is NAFTA?"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_A08",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "trips"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.319,
+      "match_state": "suggested",
+      "stem": "What do you mean by TRIPS? (2X5=10)"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B09",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "benefits",
+        "globalisation"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": "f01",
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "What are the benefits of Globalisation?"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B10",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "domestic",
+        "global",
+        "business"
+      ],
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.775,
+      "match_state": "suggested",
+      "stem": "Explain the difference between Domestic and Global Business"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B11",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "product",
+        "life",
+        "cycle",
+        "theory",
+        "its",
+        "impact",
+        "international",
+        "trade"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.759,
+      "match_state": "suggested",
+      "stem": "Explain the product life cycle theory and its impact on international trade."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B12",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "between",
+        "mnc",
+        "domestic",
+        "corporations"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "Compare and contrast between MNC and Domestic Corporations"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B13",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "pest",
+        "analysis",
+        "tool",
+        "evaluate",
+        "environment",
+        "business"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "stem": "Explain PEST analysis as a tool to evaluate the environment of a business."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B14",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "brownfield",
+        "fdi",
+        "features"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.356,
+      "match_state": "suggested",
+      "stem": "What is meant by Brownfield FDI? Explain the features of Brownfield FDI."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B15",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "fiia"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.4,
+      "match_state": "suggested",
+      "stem": "Explain the role of FIIA."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B16",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "mncs",
+        "india"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "List 10 MNCs in India."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B17",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "principles",
+        "wto"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.863,
+      "match_state": "suggested",
+      "stem": "Explain the principles of WTO."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_B18",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "functions",
+        "ibrd"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.668,
+      "match_state": "suggested",
+      "stem": "What are the functions of IBRD? (5X6=30)"
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_C19",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "components",
+        "international",
+        "business",
+        "environment"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "Briefly explain the components of the International Business Environment."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_C20",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "method",
+        "entering",
+        "international",
+        "market"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "Explain the various method of entering the international market."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_C21",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "mncs",
+        "economic",
+        "development",
+        "country"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.625,
+      "match_state": "suggested",
+      "stem": "Explain the role of MNCs in the economic development of a country."
+    },
+    {
+      "id": "M21CM06DC_202412_a0b629d5_C22",
+      "paper_id": "M21CM06DC_202412_a0b629d5",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "wto",
+        "role",
+        "imf",
+        "global",
+        "economy"
+      ],
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.471,
+      "match_state": "suggested",
+      "stem": "a) Explain the functions of WTO? b) Describe the role of the IMF in the global economy? (15X2=30)"
+    }
+  ]
+}

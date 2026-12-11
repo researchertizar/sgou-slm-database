@@ -1,3 +1,4 @@
+/** Checks sheet markup and action contracts independently from browser presentation. */
 import { describe, it, expect } from 'vitest';
 import { buildUpiUri } from '../../src/sheets/support';
 import { buildReportText } from '../../src/sheets/report';

@@ -1,0 +1,2306 @@
+{
+  "schema": "papers/1",
+  "course": "B21EC01DE",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 250,
+  "papers": [
+    {
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "c95d60108f0dcfef2d0d26f65a7d6c3e7a6f32c28b2a7b3336322c5b59567a12",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/afSKf7R0mvqRctl33rtuvjMkoVrmh7dVRmzjiYcE.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "a90fcac4f0129085ba42179f741ee1ae1b54c886910e9516e4b97cd13b593cb5",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Lzy7x290t268dHLYstYsXDN1PZX6AUxstSn6yORp.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0016",
+      "title": "Unit 1 Input-Output Analysis",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 51,
+      "avg_marks": 25.5,
+      "mark_share_pct": 13.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 1 Linear Programming",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 47,
+      "avg_marks": 23.5,
+      "mark_share_pct": 12.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 2 Viability conditions for Input-output models",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 45,
+      "avg_marks": 22.5,
+      "mark_share_pct": 11.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Functions and Economic Applications",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 37,
+      "avg_marks": 18.5,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Production function",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 37,
+      "avg_marks": 18.5,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Types of Production Function",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 37,
+      "avg_marks": 18.5,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Nature and Scope of Mathematical Economics",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 36,
+      "avg_marks": 18.0,
+      "mark_share_pct": 9.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Concavity and Convexity-Optimisation of Single/Multi Variable Functions",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 32,
+      "avg_marks": 16.0,
+      "mark_share_pct": 8.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Constrained Optimisation",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 29,
+      "avg_marks": 14.5,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 2 Elasticity: Types and Economic Significance",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 23,
+      "avg_marks": 11.5,
+      "mark_share_pct": 5.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 2 Graphical Solution to Linear Programming",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 16,
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "scope mathematical economics",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 2.5,
+      "topic_hint": "meant input output analysis",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ]
+    },
+    {
+      "family": "f03",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "production function",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "B21EC01DE_202602_c95d6010_A01",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "economic",
+        "model"
+      ],
+      "nodes": [
+        "n0003",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.846,
+      "match_state": "suggested",
+      "stem": "Define an economic model."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A02",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "algebraic",
+        "function"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define an algebraic function."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A03",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "rate",
+        "substitution",
+        "mrs"
+      ],
+      "nodes": [
+        "n0005",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Marginal Rate of Substitution (MRS)?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A04",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "income",
+        "elasticity",
+        "demand"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "stem": "What is income elasticity of demand?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A05",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "second",
+        "order",
+        "condition",
+        "minimisation"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.596,
+      "match_state": "suggested",
+      "stem": "What is the second-order condition for minimisation?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A06",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "hessian",
+        "determinant"
+      ],
+      "nodes": [
+        "n0008",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Hessian determinant."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A07",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "lagrange",
+        "multiplier"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Lagrange multiplier."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A08",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "utility",
+        "maximisation",
+        "rule"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "stem": "State the utility maximisation rule."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A09",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "production",
+        "function"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": "f03",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define production function."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A10",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "returns",
+        "scale"
+      ],
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "stem": "What is meant by returns to scale?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A11",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "slack",
+        "variable"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is a slack variable?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A12",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "input",
+        "output",
+        "analysis"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": "f02",
+      "match_score": 0.497,
+      "match_state": "suggested",
+      "stem": "What is meant by Input–Output Analysis?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A13",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "hawkins",
+        "simon",
+        "condition"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is the Hawkins–Simon condition?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A14",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "person",
+        "game"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is a two-person game?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_A15",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gross",
+        "output",
+        "industry",
+        "units",
+        "intermediate",
+        "demand",
+        "find",
+        "final"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "stem": "Gross output of an industry is 120 units. Intermediate demand is 40 units. Find the final demand. (1X10=10)"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B16",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "explicit",
+        "function",
+        "example"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "stem": "What is an explicit function? Give an example."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B17",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "parameters",
+        "example"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "Define parameters with an example."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B18",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "variable",
+        "constant"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Distinguish between a variable and a constant."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B19",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "factors",
+        "affecting",
+        "price",
+        "elasticity",
+        "demand"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "stem": "Mention any two factors affecting price elasticity of demand."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B20",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "total",
+        "cost",
+        "producing",
+        "commodity",
+        "given",
+        "2q2",
+        "find",
+        "marginal"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "The total cost (TC) of producing a commodity is given by: TC=40+8Q+2Q2 , Find (a) Marginal Cost (b) MC when Q=4"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B21",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "cross",
+        "elasticity",
+        "demand",
+        "examples"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.733,
+      "match_state": "suggested",
+      "stem": "Define cross elasticity of demand with examples."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B22",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "budget",
+        "constraint"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is budget constraint?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B23",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "degree",
+        "homogeneity"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain degree of homogeneity."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B24",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "applications",
+        "linear",
+        "programming",
+        "economics"
+      ],
+      "nodes": [
+        "n0016",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.724,
+      "match_state": "suggested",
+      "stem": "Discuss any two applications of Linear Programming in Economics."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B25",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "term",
+        "feasible",
+        "region"
+      ],
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "stem": "Explain the term feasible region."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B26",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "assumptions",
+        "linear",
+        "programming"
+      ],
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.543,
+      "match_state": "suggested",
+      "stem": "What are the assumptions of linear programming?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B27",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "game",
+        "theory",
+        "its",
+        "relevance",
+        "economics"
+      ],
+      "nodes": [
+        "n0003",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "stem": "Brief the concept of Game Theory and its relevance in economics."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B28",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "viability",
+        "economy"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "Explain the viability of an Economy."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B29",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "technical",
+        "coefficients",
+        "matrix",
+        "transaction"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Distinguish between technical coefficients matrix and transaction matrix."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_B30",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "constraints",
+        "lpp"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "stem": "What is the role of constraints in an LPP? (2X10=20)"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C31",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "scope",
+        "mathematical",
+        "economics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": "f01",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Discuss the scope of mathematical economics."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C32",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "maximum",
+        "minimum",
+        "value"
+      ],
+      "nodes": [
+        "n0007",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Find the maximum or minimum value of z=x 2+y 2 -6x + 8y = 30"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C33",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "economic",
+        "significance",
+        "mrs",
+        "mrts"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "stem": "What is the economic significance of MRS and MRTS?"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C34",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "concepts",
+        "concavity",
+        "convexity",
+        "function",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "Explain the concepts of concavity and convexity of a function with suitable examples."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C35",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "economic",
+        "significance",
+        "lagrange",
+        "multiplier"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.728,
+      "match_state": "suggested",
+      "stem": "Discuss the economic significance of the Lagrange multiplier."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C36",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "firm",
+        "profit",
+        "function",
+        "50q",
+        "5q2",
+        "find",
+        "level",
+        "output"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.25,
+      "match_state": "suggested",
+      "stem": "A firm’s profit function is π=50Q−5Q2 Find the level of output that maximises profit."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C37",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "returns",
+        "scale"
+      ],
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain returns to scale."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C38",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "euler",
+        "theorem",
+        "relation",
+        "production",
+        "functions"
+      ],
+      "nodes": [
+        "n0010",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "stem": "Explain Euler’s Theorem in relation to production functions."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C39",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "solve",
+        "following",
+        "lpp",
+        "using",
+        "graphical",
+        "method",
+        "maximise",
+        "subject"
+      ],
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "Solve the following LPP using the graphical method: Maximise Z=3x+5y Subject to: x+y≤4 ,x+3y≤6 x,y≥0"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_C40",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "economy",
+        "consists",
+        "industries",
+        "following",
+        "technical",
+        "coefficients",
+        "a11",
+        "a12"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.357,
+      "match_state": "suggested",
+      "stem": "An economy consists of two industries with the following technical coefficients: a11=0.4 a12=0.2, a21=0.1, a22=0.3 Final demand is: D= (60, 40) Determine the required level of output of each industry. (4X5=20) QP CODE H1086"
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_D41",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "various",
+        "cost",
+        "concepts",
+        "distinguish",
+        "between",
+        "functions"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.266,
+      "match_state": "suggested",
+      "stem": "Explain the various cost concepts and distinguish between AC and MC functions."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_D42",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "importance",
+        "game",
+        "theory",
+        "input",
+        "output",
+        "analysis"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "stem": "Explain the importance of Game theory in Input-Output Analysis."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_D43",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "cobb",
+        "douglas",
+        "production",
+        "function",
+        "its",
+        "properties"
+      ],
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.671,
+      "match_state": "suggested",
+      "stem": "Explain the Cobb-Douglas production function and discuss its properties."
+    },
+    {
+      "id": "B21EC01DE_202602_c95d6010_D44",
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "consumer",
+        "has",
+        "utility",
+        "function",
+        "subject",
+        "budget",
+        "constraint",
+        "find"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "stem": "A consumer has a utility function U= xy Subject to the budget constraint. 2x+y=100 Find the utility-maximising values of x and y. (10X2=20)"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A01",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "point",
+        "demand",
+        "curve",
+        "value"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.525,
+      "match_state": "suggested",
+      "stem": "If P = 10, at the point on the demand curve where e = 0.5, what is the value of MR?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A02",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "iso",
+        "quant"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe Iso-quant."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A03",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "production",
+        "function"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": "f03",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is a production function?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A04",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mathematical",
+        "economics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Mathematical economics."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A05",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "optimization"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What is Optimization?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A06",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cross",
+        "price",
+        "elasticity"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.738,
+      "match_state": "suggested",
+      "stem": "What is cross price elasticity?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A07",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mrts"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe MRTS."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A08",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "point",
+        "inflection"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define point of inflection."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A09",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "general",
+        "form",
+        "linear",
+        "function"
+      ],
+      "nodes": [
+        "n0013",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "stem": "What is the general form of a linear function?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A10",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "find",
+        "profit"
+      ],
+      "nodes": [
+        "n0008",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "How do we find the profit?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A11",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "shape",
+        "indifference",
+        "curves",
+        "take",
+        "normal",
+        "goods"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.723,
+      "match_state": "suggested",
+      "stem": "What shape do indifference curves take for normal goods?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A12",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "economic",
+        "models"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.845,
+      "match_state": "suggested",
+      "stem": "What are economic models?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A13",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "production",
+        "function",
+        "homogenous",
+        "degree",
+        "identify",
+        "its",
+        "returns",
+        "scale"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.724,
+      "match_state": "suggested",
+      "stem": "If a production function is homogenous of degree 2, then identify its returns to scale?"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A14",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "assumptions",
+        "lpp"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "stem": "List out any two assumptions of LPP."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_A15",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "game",
+        "theory"
+      ],
+      "nodes": [
+        "n0017",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Game theory. (1X10=10)"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B16",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "given",
+        "demand",
+        "function",
+        "write",
+        "down"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.283,
+      "match_state": "suggested",
+      "stem": "Given the demand function, P= Q2+2Q+1, write down the TR and MR function."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B17",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "superiority",
+        "lpp",
+        "constrained",
+        "optimization"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the superiority of LPP in constrained optimization."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B18",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "given",
+        "utility",
+        "function",
+        "find",
+        "marginal",
+        "utilities",
+        "good"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Given utility function, U= xy+3x+4y, find the marginal utilities of good x and y."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B19",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "technical",
+        "constraints",
+        "non",
+        "negativity",
+        "lpp"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.596,
+      "match_state": "suggested",
+      "stem": "Discuss the technical constraints and the non-negativity constraints in LPP."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B20",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "various",
+        "types",
+        "economic",
+        "functions"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "List out various types of economic functions."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B21",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "compare",
+        "implicit",
+        "explicit",
+        "functions"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "stem": "Compare implicit and explicit functions."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B22",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "feasible",
+        "optimal",
+        "solution"
+      ],
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "Explain feasible and optimal solution."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B23",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "non",
+        "algebraic",
+        "functions"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "Describe any two non-algebraic functions."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B24",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "endogenous",
+        "exogenous",
+        "variable"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "stem": "Distinguish between endogenous and exogenous variable."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B25",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "substitute",
+        "goods",
+        "complementary"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "Differentiate substitute goods and complementary goods."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B26",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "conditions",
+        "maximization",
+        "single",
+        "variable",
+        "function"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "stem": "List out the conditions of maximization of a single variable function."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B27",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "maximise",
+        "subjected",
+        "constraint"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.716,
+      "match_state": "suggested",
+      "stem": "Maximise: Z= XY +2X Subjected to the constraint: X+3Y = 18"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B28",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "increasing",
+        "returns",
+        "scale",
+        "decreasing"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "Compare increasing returns to scale and decreasing returns to scale."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B29",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "leontief",
+        "matrix"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe Leontief matrix."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_B30",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "homogeneous",
+        "non",
+        "production",
+        "functions"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compare homogeneous and non- homogeneous production functions. (2X10=20)"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C31",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "prove",
+        "euler",
+        "theorem",
+        "using",
+        "cobb",
+        "douglas",
+        "production",
+        "function"
+      ],
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "Prove Euler’s theorem using Cobb-Douglas production function."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C32",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "scope",
+        "mathematical",
+        "economics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": "f01",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Explain the scope of mathematical economics."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C33",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "demand",
+        "curve",
+        "under",
+        "monopoly",
+        "verify",
+        "falls",
+        "twice",
+        "fast"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "If demand curve under monopoly is α-βQ. Verify that MR falls twice fast as AR as output increases."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C34",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "demand",
+        "function",
+        "find",
+        "price",
+        "elasticity",
+        "prices",
+        "rs4",
+        "rs10"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.273,
+      "match_state": "suggested",
+      "stem": "From the demand function Q= 400-6P, find the price elasticity of demand at prices Rs4/-, Rs10/- and Rs 15/-"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C35",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "methods",
+        "calculating",
+        "price",
+        "elasticity",
+        "demand"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "stem": "Explain various methods for calculating price elasticity of demand."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C36",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "dual",
+        "following",
+        "linear",
+        "programming",
+        "problem",
+        "max",
+        "3x1"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.255,
+      "match_state": "suggested",
+      "stem": "Find the dual of the following Linear Programming Problem. Max: Z= 3X1+X2+2X3 Subject to, X1+X2+X3≤5 2X1+X3≤10 X2+3X3≤15 X1, X2, X3≥0"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C37",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "input",
+        "output",
+        "analysis"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": "f02",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Explain input-output analysis."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C38",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "unique",
+        "characteristics",
+        "mathematical",
+        "economics"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "Explain the unique characteristics of mathematical economics"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C39",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "demand",
+        "curve",
+        "monopolist",
+        "given",
+        "find",
+        "output",
+        "level",
+        "price"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "stem": "The demand curve of the monopolist is given as Q= -5P+1000. Find the output level and price at which TR is maximum."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_C40",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "applications",
+        "input",
+        "output",
+        "analysis"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.731,
+      "match_state": "suggested",
+      "stem": "Explain the applications of input-output analysis. (4X5=20)"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_D41",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "technological",
+        "coefficient",
+        "matrix",
+        "sectors",
+        "given",
+        "final",
+        "demand",
+        "are"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "stem": "The technological coefficient matrix of 2 sectors is given as A =[0.15 0.25 0.20 0.05] . If final demand of the two sectors are 600 and 1500 respectively. Find the gross output of the two sectors. QP CODE C1024"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_D42",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "derive",
+        "consumer",
+        "equilibrium",
+        "using",
+        "indifference",
+        "curve",
+        "analysis"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "stem": "Derive the consumer equilibrium using indifference curve analysis."
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_D43",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "solve",
+        "following",
+        "lpp",
+        "using",
+        "graphical",
+        "method",
+        "maximize",
+        "60x1"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Solve the following LPP using graphical method. Maximize, Z= 60X1+40X2 Subject to, 2X1+X2≤60 X1≤25 X2≤35 X1,X2≥0"
+    },
+    {
+      "id": "B21EC01DE_202507_a90fcac4_D44",
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "properties",
+        "cobb",
+        "douglas",
+        "production",
+        "function",
+        "proof"
+      ],
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "stem": "State any 5 properties of Cobb-Douglas production function with their proof. (10X2=20)"
+    }
+  ]
+}

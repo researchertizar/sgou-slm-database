@@ -1,0 +1,1186 @@
+{
+  "schema": "papers/1",
+  "course": "B21EC02SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 125,
+  "papers": [
+    {
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "c56224415231bf55dc658fc57cd381c0f0843397ed56c38d176fa25161b7a40b",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/VhY0iPtzjtWXXeiPh7wAk1osKMEe0F3ocT5dCPDv.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Electronic Trading Cycles & The Ecosystem of Digital Economy 27 Unit 4 Digital Money and Socio-Economic Challenges",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 44,
+      "avg_marks": 44.0,
+      "mark_share_pct": 21.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Revolution in Technology and Economic Growth",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 40,
+      "avg_marks": 40.0,
+      "mark_share_pct": 19.6,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Online Shopping and Digital Transactions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 37,
+      "avg_marks": 37.0,
+      "mark_share_pct": 18.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Significance and Characteristics of E-Commerce",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 30,
+      "avg_marks": 30.0,
+      "mark_share_pct": 14.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Foundations of the Digital Economy",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 27,
+      "avg_marks": 27.0,
+      "mark_share_pct": 13.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 4 E-Commerce in India",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Introduction to E-Commerce",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21EC02SE_202603_c5622441_A01",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "digital",
+        "economy"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Digital economy."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A02",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "feature",
+        "digital",
+        "economy"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "State one feature of the digital economy."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A03",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "digitalisation",
+        "support",
+        "economic",
+        "activities"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "How does digitalisation support economic activities?"
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A04",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "types",
+        "iot"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "stem": "Types of IoT."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A05",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "digital",
+        "money"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Digital money."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A06",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "commerce"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.843,
+      "match_state": "suggested",
+      "stem": "Define the concept of e-commerce."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A07",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "core",
+        "feature",
+        "electronic",
+        "commerce"
+      ],
+      "nodes": [
+        "n0004",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "stem": "State one core feature of electronic commerce."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A08",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "term",
+        "b2c",
+        "used",
+        "commerce"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand the term B2C used in e-commerce."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A09",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "reasons",
+        "gender",
+        "digital",
+        "divide"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "stem": "Reasons for the gender digital divide."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A10",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "differentiate",
+        "online",
+        "shopping",
+        "differ",
+        "traditional"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "stem": "Differentiate online shopping differ from traditional shopping."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A11",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "example",
+        "electronic",
+        "payment",
+        "system",
+        "used",
+        "commerce"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "stem": "Example of one electronic payment system used in e-commerce."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A12",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "limitation",
+        "commerce",
+        "faced",
+        "consumers"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Limitation of e-commerce faced by consumers."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A13",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "online",
+        "shopping"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is online shopping."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A14",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "b2b",
+        "commerce"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.392,
+      "match_state": "suggested",
+      "stem": "Define B2B in e-commerce."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_A15",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cloud",
+        "computing"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is cloud computing? (1X10=10)"
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B16",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "traditional",
+        "economy",
+        "digital"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.801,
+      "match_state": "suggested",
+      "stem": "Differentiate between traditional economy and digital economy."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B17",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "digital",
+        "innovation",
+        "promoting",
+        "productivity"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.409,
+      "match_state": "suggested",
+      "stem": "The role of digital innovation in promoting productivity."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B18",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "concept",
+        "fourth",
+        "industrial",
+        "revolution"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.52,
+      "match_state": "suggested",
+      "stem": "Briefly explain the concept of the Fourth Industrial Revolution."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B19",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "importance",
+        "online",
+        "platforms",
+        "digital",
+        "economy",
+        "ecosystem"
+      ],
+      "nodes": [
+        "n0004",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "stem": "Explain the importance of online platforms in the digital economy ecosystem."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B20",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "iot",
+        "economic",
+        "activities"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "stem": "Describe the role of IoT in economic activities."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B21",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "advantages",
+        "digital",
+        "money",
+        "modern",
+        "economies"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "Major advantages of digital money in modern economies."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B22",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "digital",
+        "divide"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.829,
+      "match_state": "suggested",
+      "stem": "Explain the concept of digital divide."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B23",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "evolution",
+        "commerce"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.468,
+      "match_state": "suggested",
+      "stem": "Examine the evolution of e-commerce."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B24",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "internet",
+        "commerce"
+      ],
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.499,
+      "match_state": "suggested",
+      "stem": "The role of internet in e-commerce."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B25",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "benefits",
+        "commerce",
+        "businesses"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "stem": "Examine the benefits of e-commerce to businesses."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B26",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "features",
+        "electronic",
+        "payment",
+        "systems"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "Major features of electronic payment systems."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B27",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "cybersecurity",
+        "online",
+        "transactions"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Importance of cybersecurity in online transactions."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B28",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "impacts",
+        "commerce",
+        "consumers",
+        "buying",
+        "behaviour"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Examine the impacts of e-commerce on consumers’ buying behaviour."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B29",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "tax",
+        "challenges",
+        "digital",
+        "economy"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.88,
+      "match_state": "suggested",
+      "stem": "Tax challenges in the digital economy."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_B30",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "mobile",
+        "technology",
+        "commerce"
+      ],
+      "nodes": [
+        "n0004",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "The role of mobile technology in e-commerce. (2X10=20)"
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C31",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "features",
+        "digital",
+        "economy",
+        "its",
+        "limitations"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "stem": "Discuss the major features of the digital economy and its limitations."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C32",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "systematically",
+        "transformation",
+        "real",
+        "economy",
+        "way",
+        "digital"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.343,
+      "match_state": "suggested",
+      "stem": "Examine systematically how the transformation of the real economy give way to digital economy."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C33",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "role",
+        "artificial",
+        "intelligence",
+        "promoting",
+        "economic",
+        "growth"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.445,
+      "match_state": "suggested",
+      "stem": "Examine the role of artificial intelligence in promoting economic growth."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C34",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "privacy",
+        "security",
+        "concerns",
+        "associated",
+        "digital",
+        "technologies"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.611,
+      "match_state": "suggested",
+      "stem": "Discuss the privacy and security concerns associated with digital technologies."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C35",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "social",
+        "impacts",
+        "digital",
+        "economy",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.609,
+      "match_state": "suggested",
+      "stem": "Explain the social impacts of the digital economy with suitable examples."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C36",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "commerce",
+        "modern",
+        "business",
+        "environment"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.581,
+      "match_state": "suggested",
+      "stem": "Explain the importance of e-commerce in the modern business environment."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C37",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "features",
+        "limitations",
+        "commerce"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "stem": "Explain the major features and limitations of e-commerce."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C38",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "classify",
+        "evaluate",
+        "importance",
+        "different",
+        "types",
+        "electronic",
+        "payment",
+        "systems"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.273,
+      "match_state": "suggested",
+      "stem": "Classify and evaluate the importance of different types of electronic payment systems."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C39",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "growth",
+        "challenges",
+        "commerce",
+        "india"
+      ],
+      "nodes": [
+        "n0009",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "stem": "Explain the growth and challenges of e-commerce in India."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_C40",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "working",
+        "online",
+        "shopping",
+        "systems"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "stem": "Explain the working of online shopping systems. (4X5=20)"
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_D41",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "major",
+        "components",
+        "digital",
+        "economy",
+        "ecosystem",
+        "context",
+        "emerging"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "Examine the major components of the digital economy ecosystem in the context of emerging artificial intelligence, cloud computing and blockchain technology."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_D42",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "historical",
+        "evolution",
+        "challenges",
+        "commerce",
+        "developing",
+        "context",
+        "india"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the historical evolution and challenges of e-commerce in the developing context of India."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_D43",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "online",
+        "trading",
+        "its",
+        "major",
+        "challenges",
+        "limitations"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "stem": "Importance of online trading and its major challenges and limitations."
+    },
+    {
+      "id": "B21EC02SE_202603_c5622441_D44",
+      "paper_id": "B21EC02SE_202603_c5622441",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "technology",
+        "economic",
+        "growth",
+        "special",
+        "reference",
+        "digital",
+        "innovation"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.452,
+      "match_state": "suggested",
+      "stem": "Technology and Economic growth with special reference to digital innovation. (10X2=20)"
+    }
+  ]
+}

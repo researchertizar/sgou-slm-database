@@ -1,3 +1,4 @@
+/** Shared screen markup for subjects, programmes, documents, downloads, and empty states. */
 import { escHtml, fullUrl, LEVEL_INFO, normalizeBatch, progMonogram } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Doc, Programme, Subject } from '../types/catalogue';

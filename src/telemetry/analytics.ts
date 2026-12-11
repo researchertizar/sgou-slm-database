@@ -1,3 +1,4 @@
+/** Privacy boundary for client telemetry: event allowlisting, metadata minimization, opt-out aggregation, and bounded batching. */
 import { getWorkerBase } from '../data/client';
 
 declare const __APP_VERSION__: string | undefined;
@@ -187,6 +188,7 @@ function routeCategory(path: string): string {
 }
 
 export function sanitizeTelemetryEvent(event: TelemetryEventRecord): TelemetryEventRecord {
+  // Treat the incoming event as untrusted: retain allowlisted, bounded fields and replace its URL with a coarse route.
   const pathname = (event.url || '/').split(/[?#]/, 1)[0] || '/';
   const safe: Record<string, unknown> = { route_category: routeCategory(pathname) };
   const rawItems = event.d?.items;

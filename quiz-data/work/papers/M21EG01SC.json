@@ -1,0 +1,1159 @@
+{
+  "schema": "papers/1",
+  "course": "M21EG01SC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 252,
+  "papers": [
+    {
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e3185f6868b62fc7a78c66562d94716d075c15b4f8d0d084fa2a1359f05d0b96",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/VyMkSUQGo3kajRpTRHobTRZc2cG8hbbz1v62Vs0T.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e2bda2751c08b28a76cc03b7f504042b608e7e0ee4eb0b5be62ae8c462ed51ea",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/fDCcqFVFqFiB8jGc59YZnRTMrtLhTax4wlxLyMPI.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 The Internet as Mass Media",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 81,
+      "avg_marks": 40.5,
+      "mark_share_pct": 39.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 The Art of Radio Writing",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 48,
+      "avg_marks": 24.0,
+      "mark_share_pct": 23.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 News",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 38,
+      "avg_marks": 19.0,
+      "mark_share_pct": 18.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Communication and Mass Media",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 36,
+      "avg_marks": 18.0,
+      "mark_share_pct": 17.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 3.5,
+      "topic_hint": "news gathering techniques",
+      "nodes": [
+        "n0003",
+        "n0006"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M21EG01SC_202603_e3185f68_A01",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "synergy",
+        "group",
+        "communication"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "What is synergy in group communication?"
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_A02",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "characteristics",
+        "feature",
+        "stories"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "Describe any two characteristics of Feature stories."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_A03",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "news"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define News."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_A04",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "radio",
+        "formats",
+        "examples"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "stem": "What are radio formats? Give two examples."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_A05",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "shot",
+        "composition",
+        "television",
+        "production"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is “shot composition” in television production?"
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_A06",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "type",
+        "news",
+        "headlines",
+        "are",
+        "known",
+        "listicles"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.26,
+      "match_state": "suggested",
+      "stem": "What type of news headlines are known as \"listicles\" and why?"
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_A07",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "are",
+        "opinion",
+        "pieces",
+        "relevant",
+        "print",
+        "journalism"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "stem": "Why are Opinion pieces relevant in print journalism?"
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_A08",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "advantages",
+        "using",
+        "crowdsourcing",
+        "news",
+        "gathering"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.337,
+      "match_state": "suggested",
+      "stem": "Give any two advantages of using crowdsourcing in news gathering. (2X5=10)"
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B09",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "blogs"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Blogs."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B10",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "different",
+        "forms",
+        "intrapersonal",
+        "communication"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "stem": "Briefly explain the different forms of intrapersonal communication."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B11",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "participatory",
+        "journalism",
+        "appropriate",
+        "examples"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "stem": "Explain participatory journalism with appropriate examples."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B12",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "intertextuality",
+        "media",
+        "production"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Intertextuality in media production."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B13",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "news",
+        "gathering",
+        "techniques"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": "f01",
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "stem": "Discuss any five News gathering techniques."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B14",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "storyboard",
+        "enhance",
+        "visual",
+        "storytelling",
+        "skills"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does a storyboard enhance visual storytelling skills?"
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B15",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "script",
+        "radio",
+        "talk",
+        "show",
+        "kerala",
+        "famous",
+        "spice"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "Write a brief script for a radio talk show about Kerala’s famous spice cultivation."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B16",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "lead",
+        "paragraph"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "stem": "Lead paragraph."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B17",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "primary",
+        "types",
+        "camera",
+        "movements",
+        "used",
+        "film",
+        "video",
+        "production"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the primary types of camera movements used in film and video production."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_B18",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "salient",
+        "points",
+        "judge",
+        "news",
+        "value"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "stem": "Discuss the salient points that judge news value. (5X6=30)"
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_C19",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "communication",
+        "dynamic",
+        "multifaceted",
+        "process",
+        "connection",
+        "reference",
+        "various",
+        "features"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "stem": "Communication is a dynamic and multifaceted process of connection. Explain with reference to the various features of Communication."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_C20",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "has",
+        "internet",
+        "revolutionized",
+        "media",
+        "content",
+        "storage",
+        "access",
+        "substantiate"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "stem": "How has the Internet revolutionized media content storage and access? Substantiate with appropriate examples."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_C21",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "suitable",
+        "examples",
+        "soap",
+        "operas",
+        "provide",
+        "rare",
+        "space",
+        "popular"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss with suitable examples, how soap operas provide a rare space in popular media that is centred on women’s experiences and emotional lives, even though they sometimes reinforce gender stereotypes."
+    },
+    {
+      "id": "M21EG01SC_202603_e3185f68_C22",
+      "paper_id": "M21EG01SC_202603_e3185f68",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "analyse",
+        "strength",
+        "weakness",
+        "mass",
+        "communication",
+        "channels",
+        "print"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically analyse the strength and weakness of mass communication channels – print, televisions, radio and online media. (15X2=30)"
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_A01",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "key",
+        "aspects",
+        "news",
+        "agencies"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.329,
+      "match_state": "suggested",
+      "stem": "Mention any two key aspects of news agencies."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_A02",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "noise"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Noise."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_A03",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "hard",
+        "news"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.587,
+      "match_state": "suggested",
+      "stem": "What is Hard News?"
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_A04",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "terms",
+        "kicker",
+        "deck",
+        "feature",
+        "writing"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "stem": "Differentiate between the terms ‘kicker’ and ‘deck’ in feature writing."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_A05",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "news",
+        "gathering",
+        "techniques"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": "f01",
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "What is meant by news gathering techniques?"
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_A06",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "forms",
+        "intrapersonal",
+        "communication",
+        "sufficient",
+        "examples"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "Give any two forms of intrapersonal communication with sufficient examples."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_A07",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "examples",
+        "social",
+        "media",
+        "platforms",
+        "amplified",
+        "reach",
+        "impact",
+        "live"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.27,
+      "match_state": "suggested",
+      "stem": "List any two examples of how social media platforms have amplified the reach and impact of live broadcasting."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_A08",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "news",
+        "headline",
+        "different",
+        "command"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How is a news headline different from a command headline? (2X5=10)"
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B09",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "has",
+        "storyboarding",
+        "evolved",
+        "beyond",
+        "pencil",
+        "paper",
+        "digital",
+        "age"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How has storyboarding evolved beyond pencil and paper in the digital age ?"
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B10",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "some",
+        "most",
+        "common",
+        "radio",
+        "formats"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.669,
+      "match_state": "suggested",
+      "stem": "Write a short note on some of the most common radio formats."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B11",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "rule",
+        "third",
+        "shot",
+        "composition",
+        "example"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain ‘Rule of Third’ in shot composition with an example."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B12",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "theories",
+        "related",
+        "intrapersonal",
+        "communication"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.52,
+      "match_state": "suggested",
+      "stem": "Briefly describe the theories related to Intrapersonal Communication."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B13",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "mobile",
+        "journalist",
+        "workstation",
+        "mjw"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.534,
+      "match_state": "suggested",
+      "stem": "What is a mobile journalist workstation (MJW)?"
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B14",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "print",
+        "media",
+        "influences",
+        "societies",
+        "inform",
+        "entertain",
+        "connect",
+        "other"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.258,
+      "match_state": "suggested",
+      "stem": "Discuss how print media influences societies to inform, entertain, and connect with each other."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B15",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "challenges",
+        "live",
+        "broadcasting"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "stem": "What are the challenges of live broadcasting?"
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B16",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "prepare",
+        "radio",
+        "talk",
+        "script",
+        "kerala",
+        "cultural",
+        "festivals"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "stem": "Prepare a short radio talk script on any one of Kerala’s cultural festivals."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B17",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "elements",
+        "group",
+        "communication"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "stem": "Describe the different elements of a group communication."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_B18",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "features",
+        "hypertext"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Elucidate the features of a hypertext. (5X6=30)"
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_C19",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "there",
+        "continued",
+        "demand",
+        "cinematic",
+        "experiences",
+        "despite",
+        "rise",
+        "streaming"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "There is a continued demand for cinematic experiences despite the rise of streaming platforms and other home entertainment options. Explain with suitable examples."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_C20",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "concept",
+        "transmedia",
+        "storytelling",
+        "represent",
+        "particularly",
+        "rich",
+        "area"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does the concept of transmedia storytelling represent a particularly rich area for exploring intertextuality in media? Illustrate with sufficient examples."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_C21",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "analyse",
+        "internet",
+        "radio",
+        "also",
+        "known",
+        "web",
+        "online"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "Critically analyse how internet radio, also known as web radio or online radio, has revolutionized the way we consume audio content."
+    },
+    {
+      "id": "M21EG01SC_202412_e2bda275_C22",
+      "paper_id": "M21EG01SC_202412_e2bda275",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "scope",
+        "limitations",
+        "print",
+        "media",
+        "television",
+        "radio",
+        "shaping"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Briefly explain the scope and limitations of print media, television and radio in shaping public opinion. (15X2=30)"
+    }
+  ]
+}

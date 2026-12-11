@@ -1,0 +1,1275 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM11DE",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 252,
+  "papers": [
+    {
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "0ae70aaa076909742adb1aa3baf4b2e837a7ef3f4eee6bcdd893c08f440cb230",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/sqNB9eBRFmpfajQMj6Mk94rtpYDFD7NzwWx2sCot.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "50e8727d4824c36d2bfd71a5d256da34c5f99a01dfaef22a9500474c006797c2",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/lS7U8WKiBnltytXFF3nvSs8NSuIb0HfFhsFYbH4g.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Rural Marketing",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 77,
+      "avg_marks": 38.5,
+      "mark_share_pct": 18.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Agriculture Sector",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 66,
+      "avg_marks": 33.0,
+      "mark_share_pct": 15.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Promotion and Communication Strategy",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 58,
+      "avg_marks": 29.0,
+      "mark_share_pct": 13.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Agricultural Marketing",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 56,
+      "avg_marks": 28.0,
+      "mark_share_pct": 13.3,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Economic Reforms and Indian Agriculture",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 35,
+      "avg_marks": 17.5,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Rural Consumers Vs Urban Consumers",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 29,
+      "avg_marks": 14.5,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 3 Marketing Mix for Rural Market",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 29,
+      "avg_marks": 14.5,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Innovations in Rural Marketing",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 26,
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Concept and Formulation",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 19,
+      "avg_marks": 9.5,
+      "mark_share_pct": 4.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Agricultural Price and Marketing Policies",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 16,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.8,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Development of the Agricultural Sector",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 2.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "media planning",
+      "nodes": [
+        "n0014",
+        "n0010"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_A01",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "agriculture",
+        "sector"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define agriculture sector."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_A02",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "agribusiness"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is agribusiness?"
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_A03",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "liberalization"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What is liberalization?"
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_A04",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "objective",
+        "public",
+        "distribution",
+        "system",
+        "pds"
+      ],
+      "nodes": [
+        "n0007",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "stem": "Mention one objective of the Public Distribution System (PDS)."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_A05",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "rural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0015",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define rural marketing?"
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_A06",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "rural",
+        "urban",
+        "consumers"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "stem": "State one difference between rural and urban consumers."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_A07",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "media",
+        "planning"
+      ],
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "family": "f01",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is media planning?"
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_A08",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "marketing"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "What is meant by e-marketing? (2X5=10)"
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B09",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "features",
+        "agricultural",
+        "sector",
+        "india"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "stem": "Explain the main features of the agricultural sector in India."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B10",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "issues",
+        "agricultural",
+        "sector",
+        "india"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "stem": "Discuss the issues of the agricultural sector in India."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B11",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "impact",
+        "globalization",
+        "agribusiness"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the impact of globalization on agribusiness."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B12",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "agricultural",
+        "price",
+        "policies"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "Describe the role of agricultural price policies."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B13",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "characteristics",
+        "rural",
+        "consumers"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "Explain the characteristics of rural consumers."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B14",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "scope",
+        "rural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0010",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.88,
+      "match_state": "suggested",
+      "stem": "Discuss the scope of rural marketing."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B15",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "buying",
+        "decision",
+        "process",
+        "rural",
+        "consumers"
+      ],
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.669,
+      "match_state": "suggested",
+      "stem": "Explain the buying decision process of rural consumers."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B16",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "promotion",
+        "rural",
+        "markets"
+      ],
+      "nodes": [
+        "n0010",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "stem": "Explain the importance of promotion in rural markets."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B17",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "commerce",
+        "rural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0015",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.766,
+      "match_state": "suggested",
+      "stem": "Discuss the role of e-commerce in rural marketing."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_B18",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "digitalized",
+        "village"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the concept of Digitalized Village. (5X6=30)"
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_C19",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "structure",
+        "agricultural",
+        "sector",
+        "india",
+        "its",
+        "linkages",
+        "agribusiness"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "stem": "Explain the structure of the agricultural sector in India and its linkages with agribusiness."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_C20",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "influence",
+        "liberalization",
+        "privatization",
+        "globalization",
+        "lpg",
+        "indian",
+        "agriculture"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the influence of Liberalization, Privatization and Globalization (LPG) on Indian agriculture."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_C21",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "rural",
+        "marketing",
+        "detail",
+        "highlighting",
+        "its",
+        "features",
+        "significance",
+        "limitations"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "stem": "Explain rural marketing in detail, highlighting its features, significance, and limitations."
+    },
+    {
+      "id": "M21CM11DE_202603_0ae70aaa_C22",
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "promotion",
+        "distribution",
+        "strategies",
+        "rural",
+        "marketing",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "stem": "Describe promotion and distribution strategies in rural marketing with suitable examples. (15X2=30)"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_A01",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "media",
+        "planning"
+      ],
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "family": "f01",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define media planning."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_A02",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "objectives",
+        "agricultural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.894,
+      "match_state": "suggested",
+      "stem": "What are the objectives of Agricultural marketing?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_A03",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "agribusiness"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is agribusiness?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_A04",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "media",
+        "planning",
+        "rural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "stem": "What do you mean by media planning in rural marketing?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_A05",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "privatization",
+        "agriculture",
+        "sector"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "What is the role of privatization in agriculture sector?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_A06",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "limitations",
+        "rural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0010",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.876,
+      "match_state": "suggested",
+      "stem": "What are the limitations of rural marketing?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_A07",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "components",
+        "rural",
+        "marketing",
+        "mix"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "stem": "Mention any two components of rural marketing mix."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_A08",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "rural",
+        "urban",
+        "marketing"
+      ],
+      "nodes": [
+        "n0010",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.856,
+      "match_state": "suggested",
+      "stem": "Differentiate between rural and urban marketing. (2X5=10)"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B09",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "innovations",
+        "can",
+        "used",
+        "rural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0012",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "stem": "Explain the innovations that can be used in rural marketing."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B10",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "relevance",
+        "commerce",
+        "rural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0015",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.511,
+      "match_state": "suggested",
+      "stem": "What is the relevance of E-Commerce in rural marketing?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B11",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "government",
+        "agency",
+        "development",
+        "agriculture",
+        "sector"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "stem": "Describe the role of a government agency in the development of the agriculture sector."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B12",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "components",
+        "agribusiness"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.451,
+      "match_state": "suggested",
+      "stem": "List the main components of agribusiness."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B13",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "major",
+        "challenges",
+        "faced",
+        "agricultural",
+        "sector",
+        "india"
+      ],
+      "nodes": [
+        "n0010",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "stem": "Mention the major challenges faced by the agricultural sector in India."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B14",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "significance",
+        "agricultural",
+        "marketing",
+        "india"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.814,
+      "match_state": "suggested",
+      "stem": "Describe the significance of agricultural marketing in India."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B15",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "are",
+        "different",
+        "pricing",
+        "strategies",
+        "used",
+        "rural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.64,
+      "match_state": "suggested",
+      "stem": "Which are the different pricing strategies used in rural marketing?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B16",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "emerging",
+        "trends",
+        "agricultural",
+        "marketing"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.596,
+      "match_state": "suggested",
+      "stem": "Discuss the emerging trends in agricultural marketing."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B17",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "problems",
+        "faced",
+        "agricultural",
+        "marketing",
+        "india"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.455,
+      "match_state": "suggested",
+      "stem": "What are the key problems faced in agricultural marketing in India?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_B18",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "has",
+        "globalisation",
+        "impacted",
+        "indian",
+        "agricultural",
+        "exports"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.291,
+      "match_state": "suggested",
+      "stem": "How has globalisation impacted Indian agricultural exports? (5X6=30)"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_C19",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "agriculture",
+        "sector",
+        "indian",
+        "economy"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "stem": "Explain the significance of Agriculture sector in the Indian Economy."
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_C20",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "assess",
+        "impact",
+        "economic",
+        "reforms",
+        "indian",
+        "agribusiness",
+        "has",
+        "lpg"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "stem": "Assess the impact of economic reforms on Indian agribusiness. How has LPG helped evolve new divisions and trends in the sector?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_C21",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "challenges",
+        "planning",
+        "distribution",
+        "channels",
+        "rural",
+        "markets",
+        "can",
+        "companies"
+      ],
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.4,
+      "match_state": "suggested",
+      "stem": "What are the challenges in planning distribution channels in rural markets? How can companies ensure effective product reach?"
+    },
+    {
+      "id": "M21CM11DE_202507_50e8727d_C22",
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "involved",
+        "effective",
+        "media",
+        "planning",
+        "rural",
+        "markets"
+      ],
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Discuss the steps involved in effective media planning for rural markets. (15X2=30)"
+    }
+  ]
+}

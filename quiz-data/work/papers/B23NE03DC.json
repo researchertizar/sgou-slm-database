@@ -1,0 +1,926 @@
+{
+  "schema": "papers/1",
+  "course": "B23NE03DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 136,
+  "papers": [
+    {
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "bc2ab8f0049fa9a47d4f285a23a4bd3eee5b7ffde98c28d938a07abe5f446187",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/QN6ky6qCEuSAZEVVjO7e1c0GCxPUpR7CWxJseV9u.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 16,
+          "total": 16
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "UNIT 1 Overview of Nano & Small Businesses 2 UNIT 2 Business Environment in Kerala 13 BLOCK 2 Special Schemes 26 UNIT 1 Micro Credit Schemes 27 UNIT 2 Government Schemes and Incentives for MSMEs 43 BLOCK 3 Institutional Support Mechanism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 97,
+      "avg_marks": 97.0,
+      "mark_share_pct": 48.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "UNIT 1 Development Programs 102 UNIT 2 Training and Development for Nano & Small Businesses 128 BLOCK 5 Start-up Ecosystem",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 70,
+      "avg_marks": 70.0,
+      "mark_share_pct": 35.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "UNIT 1 State-Level Entrepreneurial Support Organizations (ESOs) in Kerala 66 UNIT 2 National Level Entrepreneurial Support Organizations (ESOs) 83 BLOCK 4 Entrepreneurial Development Programme",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 33,
+      "avg_marks": 33.0,
+      "mark_share_pct": 16.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A01",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "nano",
+        "entrepreneurship"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.867,
+      "match_state": "suggested",
+      "stem": "What is nano entrepreneurship?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A02",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "sidbi"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand SIDBI."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A03",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "financial",
+        "inclusion"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "stem": "What is financial inclusion?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A04",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "kssia"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "Expand KSSIA."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A05",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cluster",
+        "development"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is cluster development?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A06",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "pmry"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand PMRY."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A07",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mentorship"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is mentorship?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A08",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "national",
+        "level",
+        "eso"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.418,
+      "match_state": "suggested",
+      "stem": "Name any one national-level ESO."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A09",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "startup",
+        "ecosystem"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "stem": "What is a startup ecosystem?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A10",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "zed",
+        "scheme",
+        "aim"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What does ZED scheme aim at?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A11",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "dic"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "stem": "Expand DIC."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A12",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "msme",
+        "classification"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is MSME classification?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A13",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "incubation",
+        "center"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "stem": "What is incubation center?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A14",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "ksidc"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "stem": "Expand KSIDC."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A15",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sustainable",
+        "entrepreneurship"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.64,
+      "match_state": "suggested",
+      "stem": "What is sustainable entrepreneurship?"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_A16",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "16",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "digital",
+        "entrepreneurship"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by digital entrepreneurship? (1X10=10)"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B17",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "features",
+        "nano",
+        "enterprises"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "stem": "State two features of nano enterprises."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B18",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "challenges",
+        "faced",
+        "nano",
+        "businesses",
+        "kerala"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.356,
+      "match_state": "suggested",
+      "stem": "Mention two challenges faced by nano businesses in Kerala."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B19",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "objectives",
+        "microfinance"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State objectives of microfinance."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B20",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "components",
+        "mse",
+        "cdp"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention the components of MSE-CDP."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B21",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "roles",
+        "kudumbashree",
+        "nano",
+        "entrepreneurship"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "stem": "State two roles of Kudumbashree in nano entrepreneurship."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B22",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "benefits",
+        "startup",
+        "support",
+        "programmes"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "stem": "Mention two benefits of startup support programmes."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B23",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "nsic"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State the functions of NSIC."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B24",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "advantages",
+        "digital",
+        "platforms",
+        "nano",
+        "businesses"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention the advantages of digital platforms for nano businesses."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B25",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "objectives",
+        "startup",
+        "india"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "stem": "State two objectives of Startup India."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_B26",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "eco",
+        "friendly",
+        "nano",
+        "business",
+        "opportunities"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.259,
+      "match_state": "suggested",
+      "stem": "Mention two eco-friendly nano business opportunities. (2X5=10)"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_C27",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "nano",
+        "enterprises",
+        "tool",
+        "employment",
+        "generation"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.371,
+      "match_state": "suggested",
+      "stem": "Explain nano enterprises as a tool for employment generation."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_C28",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "socio",
+        "economic",
+        "environment",
+        "kerala",
+        "entrepreneurship"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.441,
+      "match_state": "suggested",
+      "stem": "Describe the socio-economic environment of Kerala for entrepreneurship."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_C29",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "microcredit",
+        "schemes",
+        "available",
+        "nano",
+        "enterprises"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.305,
+      "match_state": "suggested",
+      "stem": "Explain microcredit schemes available for nano enterprises."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_C30",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "national",
+        "level",
+        "esos",
+        "india"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "stem": "Discuss the role of national-level ESOs in India."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_C31",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "msme",
+        "innovative",
+        "scheme"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Explain the importance of MSME Innovative Scheme."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_C32",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "incubation",
+        "mentorship",
+        "startups"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "stem": "Describe the role of incubation and mentorship in startups."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_C33",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "training",
+        "development",
+        "programmes",
+        "nano",
+        "businesses"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.513,
+      "match_state": "suggested",
+      "stem": "Explain training and development programmes for nano businesses."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_C34",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "opportunities",
+        "women",
+        "led",
+        "nano",
+        "enterprises",
+        "kerala"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.539,
+      "match_state": "suggested",
+      "stem": "Discuss opportunities for women-led nano enterprises in Kerala. (5X4=20)"
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_D35",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "kerala",
+        "startup",
+        "mission"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "stem": "Discuss in detail the role of Kerala Startup Mission."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_D36",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "role",
+        "institutional",
+        "financial",
+        "support",
+        "mechanisms",
+        "nano",
+        "enterprises"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.429,
+      "match_state": "suggested",
+      "stem": "Analyse the role of institutional and financial support mechanisms for nano enterprises."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_D37",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "scope",
+        "challenges",
+        "opportunities",
+        "nano",
+        "businesses",
+        "kerala"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the scope, challenges, and opportunities of nano businesses in Kerala."
+    },
+    {
+      "id": "B23NE03DC_202602_bc2ab8f0_D38",
+      "paper_id": "B23NE03DC_202602_bc2ab8f0",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "nano",
+        "enterprises",
+        "small",
+        "businesses",
+        "importance",
+        "key",
+        "characteristics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.395,
+      "match_state": "suggested",
+      "stem": "Define nano enterprises and small businesses , and state their importance and key characteristics. (15X2=30)"
+    }
+  ]
+}

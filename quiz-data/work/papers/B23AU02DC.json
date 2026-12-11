@@ -1,0 +1,972 @@
+{
+  "schema": "papers/1",
+  "course": "B23AU02DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 8,
+  "papers": [
+    {
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "171ef7323f7abe3b8b287a2d52ee99dffe28a485ad0c6c69298281f713824931",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/rEvebxDrOdWLS07pE9QmBuLCU6IxJl1lp1bi745z.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 0,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 0,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 0,
+          "choose": 12,
+          "total": 12
+        },
+        {
+          "name": "D",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0010",
+      "title": "Block-6",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 50.0,
+      "sec_types": [
+        "Sec A",
+        "Sec B",
+        "Sec C",
+        "Sec D (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Block-4",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 25.0,
+      "sec_types": [
+        "Sec D (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Block-5",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 25.0,
+      "sec_types": [
+        "Sec C",
+        "Sec D (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B23AU02DC_202508_171ef732_A01",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "مؤلف",
+        "كليلة",
+        "ودمنة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "من هو مؤلف‘كليلة ودمنة‘؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A02",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "اثنين",
+        "أصحاب",
+        "املعلقات"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اذكر اثنين من أصحاب املعلقات."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A03",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "معنى",
+        "النثر",
+        "الجاهلي؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما معنى النثر الجاهلي؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A04",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "الشاعر",
+        "الذي",
+        "لُق",
+        "ِّب",
+        "بمتنبي",
+        "العصر",
+        "العباس"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "من هو الشاعر الذي لُق ِّب بمتنبي العصر العباس ي؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A05",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "املقصود",
+        "بالرمزية",
+        "الشعر",
+        "العربي",
+        "الحديث؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما املقصود بالرمزية في الشعر العربي الحديث؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A06",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "قيس",
+        "امللوح؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "من هو قيس بن امللوح؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A07",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "اسم",
+        "واحد",
+        "شعراء",
+        "املهجر"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اذكر اسم واحد من شعراء املهجر."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A08",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "اسم",
+        "الخطيب",
+        "املشهور",
+        "العصر",
+        "الجاهلي"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.308,
+      "match_state": "suggested",
+      "stem": "اذكر اسم الخطيب املشهور في العصر الجاهلي."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A09",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "عصر",
+        "عاش",
+        "الجاحظ؟"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.276,
+      "match_state": "suggested",
+      "stem": "في أي عصر عاش الجاحظ؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A10",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "رائد",
+        "املسرحية",
+        "العربية",
+        "الحديثة؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "من هو رائد املسرحية العربية الحديثة؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A11",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "الغرض",
+        "األساس",
+        "للشعر",
+        "الجاهلي؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما الغرض األساس ي للشعر الجاهلي؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A12",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "كعب",
+        "زهير؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "من هو كعب بن زهير؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A13",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "املقصود",
+        "بالواقعية",
+        "االشتراكية؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما املقصود بالواقعية االشتراكية؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A14",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "صاحب",
+        "كتاب",
+        "العقد",
+        "الفريد"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "من هو صاحب كتاب«العقد الفريد»؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_A15",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "مثاال",
+        "لقصيدة",
+        "املعلقات"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اذكر مثاال لقصيدة من املعلقات."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B16",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "خصائص",
+        "الشعر",
+        "األندلس"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اذكر خصائص الشعر األندلس ي."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B17",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "أهم",
+        "ميزات",
+        "النثر",
+        "العصر",
+        "اإلسالمي؟"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "ما أهم ميزات النثر في العصر اإلسالمي؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B18",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "دور",
+        "أحمد",
+        "شوقي",
+        "الشعر",
+        "العربي",
+        "الحديث؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما دور أحمد شوقي في الشعر العربي الحديث؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B19",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "وضح",
+        "أثر",
+        "القرآن",
+        "الكريم",
+        "األدب",
+        "اإلسالمي"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "وضح أثر القرآن الكريم في األدب اإلسالمي."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B20",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "ماذا",
+        "تعرف",
+        "مدرسة",
+        "اإلحياء؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ماذا تعرف عن مدرسة اإلحياء؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B21",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "أول",
+        "مسرحية",
+        "شعرية",
+        "كتبها",
+        "أحمد",
+        "شوقي؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هي أول مسرحية شعرية كتبها أحمد شوقي؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B22",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "دور",
+        "رفاعة",
+        "الطهطاوي",
+        "تطور",
+        "املقالة",
+        "العربية؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما دور رفاعة الطهطاوي في تطور املقالة العربية؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B23",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "اذكر",
+        "اثنين",
+        "أعالم",
+        "النثر",
+        "العصر",
+        "األموي"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "stem": "اذكر اثنين من أعالم النثر في العصر األموي."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B24",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "املقصود",
+        "بالشعر",
+        "الحر؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما املقصود بالشعر الحر؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_B25",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "أشهر",
+        "أسواق",
+        "العرب",
+        "الجاهلية؟"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.612,
+      "match_state": "suggested",
+      "stem": "ما هي أشهر أسواق العرب في الجاهلية؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C26",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "تحدث",
+        "خصائص",
+        "النثر",
+        "الجاهلي",
+        "األمثلة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "تحدث عن خصائص النثر الجاهلي مع األمثلة."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C27",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "اشرح",
+        "بإيجاز",
+        "خصائص",
+        "املعلقات",
+        "وأهميتها"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اشرح بإيجاز خصائص املعلقات وأهميتها."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C28",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "بين",
+        "أثر",
+        "اإلسالم",
+        "تطور",
+        "الشعر",
+        "العربي"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "stem": "بين أثر اإلسالم في تطور الشعر العربي."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C29",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "اذكر",
+        "مالمح",
+        "شعر",
+        "النقائض",
+        "العصر",
+        "األموي"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اذكر مالمح شعر النقائض في العصر األموي."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C30",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "تحدث",
+        "شخصية",
+        "ابن",
+        "زيدون",
+        "ودوره",
+        "الشعر",
+        "األندلس"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "تحدث عن شخصية ابن زيدون ودوره في الشعر األندلس ي."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C31",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "وضح",
+        "دور",
+        "جبران",
+        "خليل",
+        "أدب",
+        "املهجر"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "وضح دور جبران خليل جبران في أدب املهجر."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C32",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "أهم",
+        "إنجازات",
+        "مصطفى",
+        "لطفي",
+        "املنفلوطي",
+        "النثر",
+        "العربي",
+        "الحديث؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما أهم إنجازات مصطفى لطفي املنفلوطي في النثر العربي الحديث؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C33",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "اذكر",
+        "مميزات",
+        "الواقعية",
+        "الشعر",
+        "العربي",
+        "مثال"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.255,
+      "match_state": "suggested",
+      "stem": "اذكر مميزات الواقعية في الشعر العربي مع مثال."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C34",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "تحدث",
+        "خطب",
+        "اإلمام",
+        "علي",
+        "أبي",
+        "طالب"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "تحدث عن خطب اإلمام علي بن أبي طالب."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C35",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "تحدث",
+        "أثر",
+        "البيئة",
+        "الجاهلية",
+        "على",
+        "الشعر"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "تحدث عن أثر البيئة الجاهلية على الشعر."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C36",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "مميزات",
+        "النثر",
+        "العباس"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما مميزات النثر العباس ي؟"
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_C37",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "اذكر",
+        "بيت",
+        "الحكمة",
+        "وتأثيره",
+        "األدب",
+        "العربي",
+        "الحديث"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.323,
+      "match_state": "suggested",
+      "stem": "اذكر بيت الحكمة وتأثيره في األدب العربي الحديث."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_D38",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "الشعر",
+        "العصر",
+        "الجاهلي"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "stem": "الشعر في العصر الجاهلي."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_D39",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "املقالة",
+        "األدب",
+        "العربي",
+        "الحديث"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.431,
+      "match_state": "suggested",
+      "stem": "فن املقالة في األدب العربي الحديث."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_D40",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "40",
+      "section": "D",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "املدارس",
+        "الشعرية",
+        "العصر",
+        "الحديث"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "املدارس الشعرية في العصر الحديث."
+    },
+    {
+      "id": "B23AU02DC_202508_171ef732_D41",
+      "paper_id": "B23AU02DC_202508_171ef732",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "األدب",
+        "األندلس"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "األدب األندلس ي."
+    }
+  ]
+}

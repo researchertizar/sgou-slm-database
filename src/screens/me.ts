@@ -1,3 +1,4 @@
+/** Student settings presentation for preferences, privacy, study goals, and install/update status. */
 import { escHtml } from '../data/client';
 import { uiLabel } from '../i18n/labels';
 import type { AppStore } from '../state/store';

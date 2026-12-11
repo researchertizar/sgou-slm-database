@@ -4,39 +4,57 @@
   "nodes": [
     {
       "id": "n0001",
-      "level": 1,
+      "level": 0,
       "parent": null,
+      "pdf": 6,
+      "printed": null,
+      "role": "block",
+      "title": "BLOCK-01"
+    },
+    {
+      "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
       "pdf": 6,
       "printed": null,
       "role": "unit",
       "title": "Unit 1"
     },
     {
-      "id": "n0002",
+      "id": "n0003",
       "level": 1,
-      "parent": null,
+      "parent": "n0001",
       "pdf": 6,
       "printed": null,
       "role": "unit",
       "title": "Unit 2"
     },
     {
-      "id": "n0003",
+      "id": "n0004",
       "level": 1,
-      "parent": null,
+      "parent": "n0001",
       "pdf": 6,
       "printed": null,
       "role": "unit",
       "title": "Unit 3"
     },
     {
-      "id": "n0004",
+      "id": "n0005",
       "level": 1,
-      "parent": null,
+      "parent": "n0001",
       "pdf": 6,
       "printed": null,
       "role": "unit",
       "title": "Unit 4"
+    },
+    {
+      "id": "n0006",
+      "level": 0,
+      "parent": null,
+      "pdf": 6,
+      "printed": null,
+      "role": "block",
+      "title": "BLOCK-02"
     }
   ],
   "schema": "outline/1",

@@ -1,3 +1,4 @@
+/** Native dialog/sheet lifecycle, including responsive presentation, drag dismissal, and cleanup. */
 import type { WindowClass } from '../types/catalogue';
 
 let sheetOpener: HTMLElement | null = null;

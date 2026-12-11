@@ -1,0 +1,1232 @@
+{
+  "schema": "papers/1",
+  "course": "B24DS01DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "8be920812834640114143e9967a4a8c9c2414961467cd46ad685ef71e09c1ae1",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/vavoDJd58BNepdLYQdc9sjqoWJPNmOJjqXYhMPYU.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Basic Hardware Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 9.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 System Boot up and Software Layers",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 8.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Different Types of Computing Systems",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Registers, Cache Memory and Virtual Memory",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Basic Concepts and Devices",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0028",
+      "title": "Unit 2 IT in other disciplines",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Memory Representations and Hierarchy",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Electronic Mail Systems",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Input/Output Devices",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.2,
+      "sec_types": [
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 System Software and Utilities",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 4.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Number Systems and Codings",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 HTML: Basic Tags and Divisions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0025",
+      "title": "Unit 4 Linking in HTML",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0030",
+      "title": "Unit 4 Latest Trends in Computer Science",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Instruction Set and Instruction Cycle",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 Managing List and Table",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Application Software",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0027",
+      "title": "Unit 1 Google Productivity Tools",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Popular Operating Systems",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Internet Connectivity",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 3 Presenting Multimedia",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.8,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0029",
+      "title": "Unit 3 Computer Security and Malware",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.8,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Secondary Storage Devices",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B24DS01DC_202504_8be92081_A01",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "bios"
+      ],
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is BIOS?"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A02",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "nibble"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a nibble?"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A03",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examples",
+        "storage",
+        "devices"
+      ],
+      "nodes": [
+        "n0010",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.588,
+      "match_state": "suggested",
+      "stem": "List any two examples for storage devices."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A04",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "purpose",
+        "digital",
+        "computer"
+      ],
+      "nodes": [
+        "n0002",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "stem": "Write the purpose of a digital computer."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A05",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "differentiate",
+        "cache",
+        "hit",
+        "miss"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.581,
+      "match_state": "suggested",
+      "stem": "Differentiate cache hit and cache miss."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A06",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "booting"
+      ],
+      "nodes": [
+        "n0012",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is booting?"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A07",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "post"
+      ],
+      "nodes": [
+        "n0012",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.402,
+      "match_state": "suggested",
+      "stem": "What is the purpose of POST?"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A08",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "real",
+        "time"
+      ],
+      "nodes": [
+        "n0028",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Write a short note on Real Time OS."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A09",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "application",
+        "software"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define application software."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A10",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "importance",
+        "network",
+        "switch"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.296,
+      "match_state": "suggested",
+      "stem": "Write the importance of network switch."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A11",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "expansion",
+        "importance",
+        "url"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write the expansion and importance of URL."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A12",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "filter",
+        "email",
+        "messages"
+      ],
+      "nodes": [
+        "n0020",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "How to filter email messages?"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A13",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "down",
+        "structure",
+        "html"
+      ],
+      "nodes": [
+        "n0022",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "Write down the structure of HTML."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A14",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "google",
+        "docs"
+      ],
+      "nodes": [
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.694,
+      "match_state": "suggested",
+      "stem": "What is the purpose of google docs?"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_A15",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "applications",
+        "artificial",
+        "intelligence"
+      ],
+      "nodes": [
+        "n0028",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "stem": "List any two applications of Artificial Intelligence. (1X10=10)"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B16",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "number",
+        "system"
+      ],
+      "nodes": [
+        "n0003",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.518,
+      "match_state": "suggested",
+      "stem": "Write a note on number system."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B17",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "general",
+        "types",
+        "register"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "stem": "What are general types of register?"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B18",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "system",
+        "software"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is system software?"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B19",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "language",
+        "translators"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define language translators."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B20",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "purpose",
+        "wan",
+        "its",
+        "advantages"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write the purpose of WAN and its advantages."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B21",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "frame",
+        "tag",
+        "html"
+      ],
+      "nodes": [
+        "n0023",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.564,
+      "match_state": "suggested",
+      "stem": "Write a short note of frame tag in HTML."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B22",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "multimedia",
+        "tags"
+      ],
+      "nodes": [
+        "n0024",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "stem": "Describe multimedia tags."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B23",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "anchor",
+        "tags",
+        "attributes"
+      ],
+      "nodes": [
+        "n0025",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "stem": "Write a note on anchor tags and attributes."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B24",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "google",
+        "forms"
+      ],
+      "nodes": [
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "stem": "Briefly explain google forms."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_B25",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "virtual",
+        "reality"
+      ],
+      "nodes": [
+        "n0030",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is virtual reality? (2X5=10)"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C26",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "ram",
+        "rom"
+      ],
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.438,
+      "match_state": "suggested",
+      "stem": "Compare RAM and ROM."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C27",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "conversion",
+        "digital",
+        "number",
+        "system",
+        "binary",
+        "example"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "stem": "Explain the conversion of digital number system to binary number system with example."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C28",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "risc",
+        "cisc"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "Difference between RISC and CISC."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C29",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "operating",
+        "system"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "Explain functions of operating system."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C30",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "networking",
+        "devices"
+      ],
+      "nodes": [
+        "n0017",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "stem": "Explain any four networking devices."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C31",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "latex",
+        "its",
+        "features"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.464,
+      "match_state": "suggested",
+      "stem": "Write a note of LaTeX and its features."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C32",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "types",
+        "booting",
+        "detail"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Write about the types of booting in detail."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C33",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "high",
+        "level",
+        "low",
+        "language"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.583,
+      "match_state": "suggested",
+      "stem": "Differentiate high level and low level language."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C34",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "table",
+        "tags",
+        "html",
+        "example"
+      ],
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.625,
+      "match_state": "suggested",
+      "stem": "Explain the table tags of HTML with an example."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_C35",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "iot"
+      ],
+      "nodes": [
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.672,
+      "match_state": "suggested",
+      "stem": "What are the benefits of IoT? (4X5=20)"
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_D36",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "input",
+        "devices",
+        "output"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.914,
+      "match_state": "suggested",
+      "stem": "Explain any four input devices and four output devices."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_D37",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "memory",
+        "hierarchy",
+        "detail"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.472,
+      "match_state": "suggested",
+      "stem": "Describe memory hierarchy in detail."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_D38",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "concepts",
+        "computer",
+        "networks",
+        "down",
+        "types"
+      ],
+      "nodes": [
+        "n0017",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "stem": "Explain the basic concepts of computer networks. Describe down the types of networks."
+    },
+    {
+      "id": "B24DS01DC_202504_8be92081_D39",
+      "paper_id": "B24DS01DC_202504_8be92081",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "application",
+        "information",
+        "technology",
+        "field",
+        "medicine"
+      ],
+      "nodes": [
+        "n0028",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.584,
+      "match_state": "suggested",
+      "stem": "Explain the application of information technology in the field of medicine. (15X2=30)"
+    }
+  ]
+}

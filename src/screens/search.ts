@@ -1,3 +1,4 @@
+/** Search and material-list UI; query parsing and ranking stay in the catalogue client for reuse and testing. */
 import { escHtml, normalizeBatch, parseAcademicQuery, searchSubjects, suggestSearchTerm } from '../data/client';
 import type { AppStore } from '../state/store';
 import { trackEvent } from '../telemetry/analytics';

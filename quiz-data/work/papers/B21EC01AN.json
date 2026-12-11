@@ -1,0 +1,3475 @@
+{
+  "schema": "papers/1",
+  "course": "B21EC01AN",
+  "mode": "full",
+  "unique_sessions": 3,
+  "tier": 2,
+  "total_marks_observed": 375,
+  "papers": [
+    {
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "7571d5df09269337e4ed621b029adafe8c8b907ead6331a7d402fea4f8a4893e",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/qWMRsYcIVMJAl7mP6WhicOE06pnw1dduOJLxOYgj.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/I0cdkhErQeWlRGeq77urojQKss0WYpXhrbotjrFB.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "6b114752933ab77b1193df05e776a45b9434d4d75241152d2a32c79d4229a828",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/O1PJ6xA2iClY2kVc4KKVN5DTTOPezl6TqfvxSAeu.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "ae1a2b84c0d31ced5a6881ce641d6b33f5e7c18bb901358782e4ef9577dd241d",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/FyDWiTWqlUB9pK5u9eW1YOej1UBfP9axiPv1rJ1w.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/puoS8i2NlBbe7aDnCkBsvcuL0KaTRMw6BlCGZbEq.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/0UpBP3cVEFXvo196Hrc1uIqngStozO9RHoyt0R9d.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Demand and Supply",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 45,
+      "avg_marks": 15.0,
+      "mark_share_pct": 7.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Concept of Money",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 41,
+      "avg_marks": 13.7,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Banking",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 41,
+      "avg_marks": 13.7,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Inflation",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 39,
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Definition and Scope of Macroeconomics",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 36,
+      "avg_marks": 12.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Public Finance and Private Finance",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 36,
+      "avg_marks": 12.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Classical Macroeconomic System",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 34,
+      "avg_marks": 11.3,
+      "mark_share_pct": 5.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Introduction to Microeconomics",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 33,
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 National Income Concepts and Measurement",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 33,
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Public Revenue and Expenditure",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 32,
+      "avg_marks": 10.7,
+      "mark_share_pct": 5.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 An Overview on Indian Economy",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 30,
+      "avg_marks": 10.0,
+      "mark_share_pct": 5.0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Budget",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 28,
+      "avg_marks": 9.3,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Keynesian Macroeconomic System",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 27,
+      "avg_marks": 9.0,
+      "mark_share_pct": 4.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0025",
+      "title": "Unit 4 Role of Economic Sectors",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 26,
+      "avg_marks": 8.7,
+      "mark_share_pct": 4.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Production Function",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 25,
+      "avg_marks": 8.3,
+      "mark_share_pct": 4.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Public Debt",
+      "sessions_hit": 2,
+      "sessions_total": 3,
+      "total_marks": 20,
+      "avg_marks": 6.7,
+      "mark_share_pct": 3.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 Demographic Features of the Indian Economy",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 19,
+      "avg_marks": 6.3,
+      "mark_share_pct": 3.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 3 Economic Reforms",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 18,
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to Economics",
+      "sessions_hit": 2,
+      "sessions_total": 3,
+      "total_marks": 18,
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Capital Market",
+      "sessions_hit": 2,
+      "sessions_total": 3,
+      "total_marks": 14,
+      "avg_marks": 4.7,
+      "mark_share_pct": 2.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 3,
+      "avg_marks": 7.0,
+      "topic_hint": "types elasticity demand",
+      "nodes": [
+        "n0004",
+        "n0007"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 7.0,
+      "topic_hint": "law variable proportions",
+      "nodes": [
+        "n0005"
+      ]
+    },
+    {
+      "family": "f03",
+      "sessions_count": 2,
+      "avg_marks": 5.5,
+      "topic_hint": "basic economic problems",
+      "nodes": [
+        "n0003",
+        "n0017"
+      ]
+    },
+    {
+      "family": "f04",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "determinants demand",
+      "nodes": [
+        "n0004"
+      ]
+    },
+    {
+      "family": "f05",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "fiscal policy",
+      "nodes": [
+        "n0020",
+        "n0017"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "B21EC01AN_202508_7571d5df_A01",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "gave",
+        "scarcity",
+        "definition",
+        "economics"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.501,
+      "match_state": "suggested",
+      "stem": "Who gave the scarcity definition of Economics?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A02",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "definition",
+        "economics",
+        "focuses",
+        "human",
+        "welfare"
+      ],
+      "nodes": [
+        "n0002",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.603,
+      "match_state": "suggested",
+      "stem": "Which definition of economics focuses on human welfare?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A03",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "wrote",
+        "book",
+        "wealth",
+        "nations"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.52,
+      "match_state": "suggested",
+      "stem": "Who wrote the Book Wealth of Nations?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A04",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "positive",
+        "economics",
+        "deals"
+      ],
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.818,
+      "match_state": "suggested",
+      "stem": "What is Positive Economics Deals with?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A05",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "basic",
+        "economic",
+        "problems"
+      ],
+      "nodes": [
+        "n0003",
+        "n0017"
+      ],
+      "family": "f03",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the three basic economic Problems?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A06",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "considered",
+        "father",
+        "macroeconomics"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "Who is considered as the father of Macroeconomics?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A07",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "gdp",
+        "stand"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.619,
+      "match_state": "suggested",
+      "stem": "What does GDP stand for?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A08",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "variables",
+        "are",
+        "measured",
+        "specific",
+        "point",
+        "time",
+        "called"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.645,
+      "match_state": "suggested",
+      "stem": "Variables are measured at a specific point in time is called….."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A09",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "say",
+        "law",
+        "market"
+      ],
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Say’s Law of Market?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A10",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "central",
+        "idea",
+        "invisible",
+        "hand",
+        "classical",
+        "economics"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "stem": "What is the Central idea of “Invisible Hand” in Classical economics?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A11",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "primary",
+        "function",
+        "money"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.726,
+      "match_state": "suggested",
+      "stem": "What is the primary function of Money?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A12",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "continuous",
+        "rise",
+        "general",
+        "price",
+        "level",
+        "called"
+      ],
+      "nodes": [
+        "n0013",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.518,
+      "match_state": "suggested",
+      "stem": "Continuous rise in general price level is called……"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A13",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "institution",
+        "controls",
+        "money",
+        "supply",
+        "india"
+      ],
+      "nodes": [
+        "n0014",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "stem": "Which institution controls the money supply in India?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A14",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "slow",
+        "but",
+        "significant",
+        "rise",
+        "prices",
+        "known"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.625,
+      "match_state": "suggested",
+      "stem": "The slow but significant rise in prices with 2% to 3% is known as……"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_A15",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "source",
+        "public",
+        "revenue"
+      ],
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "What is the main source of Public Revenue? (1X10=10)"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B16",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "economics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is economics?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B17",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "positive",
+        "normative",
+        "economics"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.462,
+      "match_state": "suggested",
+      "stem": "Distinguish between Positive and Normative Economics."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B18",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "microeconomics"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Microeconomics?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B19",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "cross",
+        "elasticity",
+        "demand"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "stem": "What is Cross elasticity of demand?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B20",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "per",
+        "capita",
+        "income"
+      ],
+      "nodes": [
+        "n0008",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.498,
+      "match_state": "suggested",
+      "stem": "What do you mean by per capita income?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B21",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "run",
+        "production",
+        "function"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.485,
+      "match_state": "suggested",
+      "stem": "What do you mean by Short run production function?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B22",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "green",
+        "gnp"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.464,
+      "match_state": "suggested",
+      "stem": "What you mean by Green GNP?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B23",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "public",
+        "revenue"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Public Revenue."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B24",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "fiscal",
+        "policy"
+      ],
+      "nodes": [
+        "n0020",
+        "n0017"
+      ],
+      "family": "f05",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Fiscal Policy."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B25",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "full",
+        "employment"
+      ],
+      "nodes": [
+        "n0020",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Full employment."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B26",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "aggregate",
+        "demand"
+      ],
+      "nodes": [
+        "n0003",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "What do you mean by aggregate demand?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B27",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "demographic",
+        "dividend"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Demographic Dividend?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B28",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "imr"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define IMR."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B29",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "demand",
+        "money"
+      ],
+      "nodes": [
+        "n0012",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.644,
+      "match_state": "suggested",
+      "stem": "Define demand for money."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_B30",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "niti",
+        "ayog"
+      ],
+      "nodes": [
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "Write a note on NITI Ayog. (2X10=20)"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C31",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "micro",
+        "macro",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Distinguish between Micro and Macro Economics."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C32",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "determinants",
+        "demand"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": "f04",
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "Explain the determinants of Demand."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C33",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "laws",
+        "returns",
+        "scale"
+      ],
+      "nodes": [
+        "n0005",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.438,
+      "match_state": "suggested",
+      "stem": "Explain the Laws of Returns to Scale."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C34",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "circular",
+        "flow",
+        "income",
+        "sector",
+        "model"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.624,
+      "match_state": "suggested",
+      "stem": "Explain Circular flow of income in a two sector Model."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C35",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "assumptions",
+        "classical",
+        "economics"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.738,
+      "match_state": "suggested",
+      "stem": "Explain the assumptions of Classical Economics."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C36",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "kinds",
+        "money"
+      ],
+      "nodes": [
+        "n0012",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.468,
+      "match_state": "suggested",
+      "stem": "What are the different Kinds of money?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C37",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "measures",
+        "regulate",
+        "inflation"
+      ],
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.555,
+      "match_state": "suggested",
+      "stem": "What are the measures to regulate Inflation?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C38",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "public",
+        "private",
+        "finance"
+      ],
+      "nodes": [
+        "n0017",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.884,
+      "match_state": "suggested",
+      "stem": "Distinguish between Public and Private Finance."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C39",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "indian",
+        "economy"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.896,
+      "match_state": "suggested",
+      "stem": "Explain the Characteristics of Indian economy."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_C40",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "new",
+        "economic",
+        "policy"
+      ],
+      "nodes": [
+        "n0008",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "stem": "Explain the new economic policy 1991. (4X5=20)"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_D41",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "economic",
+        "problems",
+        "can",
+        "solve",
+        "these",
+        "different",
+        "economies"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "What are basic economic Problems? How can solve these problems in different economies?"
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_D42",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "elasticity",
+        "demand"
+      ],
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "family": "f01",
+      "match_score": 0.728,
+      "match_state": "suggested",
+      "stem": "Explain the Types of Elasticity of Demand."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_D43",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "significance",
+        "money"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "Explain the Functions and significance of Money."
+    },
+    {
+      "id": "B21EC01AN_202508_7571d5df_D44",
+      "paper_id": "B21EC01AN_202508_7571d5df",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "sources",
+        "public",
+        "revenue"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.901,
+      "match_state": "suggested",
+      "stem": "Explain the sources of Public Revenue. (10X2=20)"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A01",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "associated",
+        "growth",
+        "definition",
+        "economics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "stem": "Who is associated with the growth definition of economics?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A02",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "shape",
+        "supply",
+        "curve"
+      ],
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.73,
+      "match_state": "suggested",
+      "stem": "What is the shape of the supply curve?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A03",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "different",
+        "types",
+        "elasticity",
+        "demand"
+      ],
+      "nodes": [
+        "n0004",
+        "n0014"
+      ],
+      "family": "f01",
+      "match_score": 0.703,
+      "match_state": "suggested",
+      "stem": "What are the different types of elasticity of demand?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A04",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "total",
+        "value",
+        "goods",
+        "services",
+        "produced",
+        "country",
+        "over",
+        "given"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.603,
+      "match_state": "suggested",
+      "stem": "What is the total value of all goods and services produced in a country over a given period of time during a year?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A05",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "personal",
+        "income",
+        "minus",
+        "taxes"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "What is personal income minus personal taxes?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A06",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "aggregate",
+        "demand",
+        "function"
+      ],
+      "nodes": [
+        "n0010",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Aggregate Demand Function?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A07",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "too",
+        "much",
+        "money",
+        "chasing",
+        "few",
+        "goods"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is “too much money chasing too few goods?”"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A08",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "apex",
+        "bank",
+        "economy"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.613,
+      "match_state": "suggested",
+      "stem": "Which is the apex bank of an economy?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A09",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "bse"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is BSE?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A10",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "used",
+        "annual",
+        "financial",
+        "statement",
+        "revenue",
+        "expenditure",
+        "estimates"
+      ],
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.729,
+      "match_state": "suggested",
+      "stem": "What is the term used for the annual financial statement of revenue and expenditure estimates for a fiscal year?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A11",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "most",
+        "common",
+        "type",
+        "direct",
+        "tax",
+        "india"
+      ],
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.664,
+      "match_state": "suggested",
+      "stem": "Which is the most common type of direct tax in India?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A12",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "used",
+        "refer",
+        "debt",
+        "owed",
+        "central",
+        "governments"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "stem": "What is the term used to refer to the debt owed by central or state governments?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A13",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "process",
+        "removing",
+        "reducing",
+        "government",
+        "regulations",
+        "restrictions",
+        "economic",
+        "activities"
+      ],
+      "nodes": [
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.591,
+      "match_state": "suggested",
+      "stem": "What is the process of removing or reducing government regulations and restrictions on economic activities called?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A14",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "number",
+        "live",
+        "births",
+        "per",
+        "population",
+        "given",
+        "time",
+        "called"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "stem": "What is the number of live births per 1,000 population in a given time called?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_A15",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "rate",
+        "refers",
+        "incidence",
+        "illness",
+        "disease",
+        "given",
+        "population"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the rate which refers to the incidence of illness or disease in a given population? (1X10=10)"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B16",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "important",
+        "postulates",
+        "scarcity",
+        "definition",
+        "economics"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.809,
+      "match_state": "suggested",
+      "stem": "What are the three important postulates of scarcity definition of economics?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B17",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "efficiencies",
+        "required",
+        "economic",
+        "efficiency"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "What are the three efficiencies required for economic efficiency?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B18",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "stock",
+        "variable",
+        "flow"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.286,
+      "match_state": "suggested",
+      "stem": "Define stock variable and flow variable."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B19",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "say",
+        "law",
+        "markets"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Say’s law of markets?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B20",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "running",
+        "inflation"
+      ],
+      "nodes": [
+        "n0013",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "stem": "What is running inflation?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B21",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "fiat",
+        "money"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.831,
+      "match_state": "suggested",
+      "stem": "What is fiat money?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B22",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is monetary policy?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B23",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "primary",
+        "secondary",
+        "capital",
+        "market"
+      ],
+      "nodes": [
+        "n0015",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.603,
+      "match_state": "suggested",
+      "stem": "What is a primary and secondary capital market?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B24",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "plan",
+        "expenditure",
+        "non"
+      ],
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.822,
+      "match_state": "suggested",
+      "stem": "What is plan expenditure and non-plan expenditure?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B25",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "redeemable",
+        "irredeemable",
+        "debts"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are redeemable and irredeemable debts?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B26",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "india",
+        "dual",
+        "economy"
+      ],
+      "nodes": [
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "stem": "What is meant by India is a dual economy?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B27",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "india",
+        "innovation",
+        "index"
+      ],
+      "nodes": [
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is India innovation index?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B28",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "balanced",
+        "budget"
+      ],
+      "nodes": [
+        "n0020",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.857,
+      "match_state": "suggested",
+      "stem": "What is a balanced budget?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B29",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "market",
+        "economy"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a market economy?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_B30",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "production",
+        "function",
+        "write",
+        "mathematical",
+        "equation",
+        "run",
+        "long"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.603,
+      "match_state": "suggested",
+      "stem": "What is a production function? Write the mathematical equation for the short run and long run production function. (2X10=20)"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C31",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "scope",
+        "economics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "stem": "Explain the scope of economics."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C32",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "determinants",
+        "demand"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": "f04",
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "What are the determinants of demand?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C33",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "circular",
+        "flow",
+        "sector",
+        "model"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "stem": "Briefly explain the circular flow in a two sector model."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C34",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "pillars",
+        "classical",
+        "system"
+      ],
+      "nodes": [
+        "n0009",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.592,
+      "match_state": "suggested",
+      "stem": "Explain the three pillars of the classical system."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C35",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "principles",
+        "effective",
+        "demand"
+      ],
+      "nodes": [
+        "n0010",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the principles of effective demand?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C36",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "bank",
+        "deposits"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.722,
+      "match_state": "suggested",
+      "stem": "Write a short note on the different types of bank deposits."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C37",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "objectives",
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the objectives of monetary policy?"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C38",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "different",
+        "types",
+        "public",
+        "expenditure"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.536,
+      "match_state": "suggested",
+      "stem": "Write a note on the different types of public expenditure."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C39",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "key",
+        "characteristics",
+        "indian",
+        "economy"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.602,
+      "match_state": "suggested",
+      "stem": "Briefly explain the key characteristics of the Indian economy."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_C40",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "stages",
+        "demographic",
+        "transition",
+        "india"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "stem": "Explain the four stages of demographic transition in India. (4X5=20)"
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_D41",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "law",
+        "variable",
+        "proportions"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": "f02",
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "stem": "Explain the law of variable proportions."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_D42",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "methods",
+        "measuring",
+        "national",
+        "income",
+        "its",
+        "difficulties"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.665,
+      "match_state": "suggested",
+      "stem": "Explain the methods of measuring national income and its difficulties."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_D43",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "inflation",
+        "anti",
+        "inflationary",
+        "methods",
+        "used",
+        "control"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.568,
+      "match_state": "suggested",
+      "stem": "What is inflation? Explain the anti- inflationary methods used to control inflation."
+    },
+    {
+      "id": "B21EC01AN_202405_6b114752_D44",
+      "paper_id": "B21EC01AN_202405_6b114752",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "role",
+        "industrial",
+        "sector",
+        "development",
+        "indian",
+        "economy"
+      ],
+      "nodes": [
+        "n0025",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.573,
+      "match_state": "suggested",
+      "stem": "Examine the role of industrial sector in the development of the Indian economy. (10X2=20)"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A01",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "supply",
+        "commodity"
+      ],
+      "nodes": [
+        "n0004",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.842,
+      "match_state": "suggested",
+      "stem": "Define the Supply of a commodity."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A02",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "types",
+        "goods",
+        "measured",
+        "under",
+        "cross",
+        "elasticity"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.7,
+      "match_state": "suggested",
+      "stem": "Name two types of goods measured under cross elasticity."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A03",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "production",
+        "function"
+      ],
+      "nodes": [
+        "n0005",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is the Production function?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A04",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "macroeconomics"
+      ],
+      "nodes": [
+        "n0007",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define macroeconomics."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A05",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gnp"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is GNP?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A06",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "period",
+        "during",
+        "least",
+        "input",
+        "fixed",
+        "production",
+        "process"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.771,
+      "match_state": "suggested",
+      "stem": "What is the period during which at least one input is fixed in the production process?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A07",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "simplified",
+        "model",
+        "shows",
+        "money",
+        "flows",
+        "through",
+        "economy",
+        "using"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.727,
+      "match_state": "suggested",
+      "stem": "What is a simplified model that shows how money flows through an economy using households and firms?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A08",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "method",
+        "measuring",
+        "national",
+        "income",
+        "adding",
+        "total",
+        "value",
+        "goods"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.814,
+      "match_state": "suggested",
+      "stem": "What is the method of measuring national income by adding up the total value of all goods and services produced within a country’s borders?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A09",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "describes",
+        "stickiness",
+        "prices",
+        "wages",
+        "keynesian",
+        "economics"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "stem": "What term describes the stickiness of prices and wages in Keynesian economics?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A10",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "inflation"
+      ],
+      "nodes": [
+        "n0013",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define inflation."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A11",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "type",
+        "deposit",
+        "involves",
+        "regular",
+        "fixed",
+        "payments",
+        "predetermined",
+        "period"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "stem": "Which type of deposit involves regular and fixed payments for a predetermined period?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A12",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "benchmark",
+        "index",
+        "nse"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Which is the benchmark index of NSE?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A13",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "according",
+        "classical",
+        "macroeconomics",
+        "impact",
+        "changes",
+        "money",
+        "supply",
+        "real"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.705,
+      "match_state": "suggested",
+      "stem": "According to classical macroeconomics, what is the impact of changes in the money supply on real economic variables like output and employment?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A14",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "aggregate",
+        "supply",
+        "function"
+      ],
+      "nodes": [
+        "n0010",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is the Aggregate Supply Function?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_A15",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "foundation",
+        "entire",
+        "credit",
+        "system",
+        "modern",
+        "economies"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.757,
+      "match_state": "suggested",
+      "stem": "What is the foundation for the entire credit system in modern economies? (1X10=10)"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B16",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "disposable",
+        "income"
+      ],
+      "nodes": [
+        "n0008",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "What is Disposable income?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B17",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "demand",
+        "pull",
+        "inflation"
+      ],
+      "nodes": [
+        "n0013",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.823,
+      "match_state": "suggested",
+      "stem": "What is demand-pull inflation?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B18",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "equity",
+        "shares",
+        "preference"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.631,
+      "match_state": "suggested",
+      "stem": "Distinguish between equity shares and preference shares."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B19",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "slr"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is SLR?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B20",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "fiscal",
+        "policy"
+      ],
+      "nodes": [
+        "n0020",
+        "n0017"
+      ],
+      "family": "f05",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is fiscal policy?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B21",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "invisible",
+        "hand"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "What do you mean by Invisible hand?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B22",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "law",
+        "demand"
+      ],
+      "nodes": [
+        "n0004",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.843,
+      "match_state": "suggested",
+      "stem": "What is the Law of demand?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B23",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "differences",
+        "between",
+        "stock",
+        "bond"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.586,
+      "match_state": "suggested",
+      "stem": "Elucidate the differences between stock and bond."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B24",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "concept",
+        "full",
+        "employment"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.499,
+      "match_state": "suggested",
+      "stem": "Elucidate the concept of Full Employment."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B25",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "primary",
+        "market"
+      ],
+      "nodes": [
+        "n0015",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "stem": "What is a primary market?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B26",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "fertility",
+        "rate"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is the Fertility rate?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B27",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "globalization"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is globalization?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B28",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "commodity",
+        "money",
+        "fiat"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.565,
+      "match_state": "suggested",
+      "stem": "Distinguish between commodity money and fiat money."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B29",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "surplus",
+        "deficit",
+        "budget"
+      ],
+      "nodes": [
+        "n0020",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "stem": "Distinguish between surplus and deficit budget."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_B30",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "supply",
+        "curve"
+      ],
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "stem": "What is the Supply curve? (2X10=20)"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C31",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "expenditure",
+        "method",
+        "measuring",
+        "national",
+        "income"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "stem": "Explain the expenditure method of measuring national income."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C32",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "scope",
+        "microeconomics"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "Briefly explain the Scope of microeconomics."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C33",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "impact",
+        "inflation",
+        "distribution",
+        "income",
+        "wealth"
+      ],
+      "nodes": [
+        "n0013",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.584,
+      "match_state": "suggested",
+      "stem": "Explain the impact of inflation on the distribution of income and wealth."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C34",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "determinants",
+        "demand"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "Write a note on determinants of demand."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C35",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "role",
+        "money",
+        "modern",
+        "economy"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.416,
+      "match_state": "suggested",
+      "stem": "Briefly Explain the role of money in the modern economy."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C36",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "functions",
+        "commercial",
+        "banks"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.562,
+      "match_state": "suggested",
+      "stem": "What are the major functions of commercial banks? Explain."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C37",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "characteristics",
+        "stock",
+        "market"
+      ],
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "stem": "Elucidate the characteristics of the stock market."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C38",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "difficulties",
+        "measuring",
+        "national",
+        "income"
+      ],
+      "nodes": [
+        "n0008",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.777,
+      "match_state": "suggested",
+      "stem": "What are the difficulties in measuring national income?"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C39",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "service",
+        "sector",
+        "indian",
+        "economy"
+      ],
+      "nodes": [
+        "n0025",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.813,
+      "match_state": "suggested",
+      "stem": "Discuss the role of the service sector in the Indian economy."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_C40",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "law",
+        "variable",
+        "proportions"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": "f02",
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "stem": "Explain the law of variable proportions. (4X5=20)"
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_D41",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "economic",
+        "reforms",
+        "india"
+      ],
+      "nodes": [
+        "n0024",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.915,
+      "match_state": "suggested",
+      "stem": "Explain the economic reforms of India in 1991."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_D42",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elasticity",
+        "demand",
+        "various",
+        "types"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": "f01",
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "stem": "What is Elasticity of demand? Explain various types of elasticity of demand."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_D43",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "economic",
+        "problems",
+        "solutions"
+      ],
+      "nodes": [
+        "n0003",
+        "n0017"
+      ],
+      "family": "f03",
+      "match_score": 0.669,
+      "match_state": "suggested",
+      "stem": "Discuss Basic economic problems and their solutions."
+    },
+    {
+      "id": "B21EC01AN_202412_ae1a2b84_D44",
+      "paper_id": "B21EC01AN_202412_ae1a2b84",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "assumptions",
+        "classical",
+        "macro",
+        "economic",
+        "system"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "stem": "Explain the assumptions of the classical macro-economic system. (10X2=20)"
+    }
+  ]
+}

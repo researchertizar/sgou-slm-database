@@ -1,0 +1,627 @@
+{
+  "schema": "papers/1",
+  "course": "M23AR12DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 74,
+  "papers": [
+    {
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "407103e08eb88c0207be7781502956058452d29f85a1dab104314edbf9407349",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/he8hx57a6ZrMLkGjQZSAfOvdAonkP2wTtR7lcw85.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 5,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 6,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 : تطور ال نقد األدبي",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 23.8,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0042",
+      "title": "Unit 1ال رابطة القلمية",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 23.8,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0050",
+      "title": "Unit 3 رابطة منيرفا",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 23.8,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 3 :أعمال بارزة في النقد العربي",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 1 : عناصر األدب",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0054",
+      "title": "Unit 1 تحليل نقدي لكتاب \"في الشعر الجاهلي\" لطه حسين",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec C (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23AR12DC_202602_407103e0_A01",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "هوًالنقد",
+        "لغة",
+        "واصطالحًا"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هوًالنقد لغة واصطالحًا ؟"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_A02",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "العرص",
+        "الجاهلي",
+        "مميِّزات",
+        "النقد"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هي ي العرص الجاهلي مميِّزات النقد فز ؟"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_A03",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "مؤلِّف",
+        "كتاب",
+        "الشعر",
+        "والشعراء",
+        "وما",
+        "مميِّزات",
+        "هذا",
+        "الكتاب"
+      ],
+      "nodes": [
+        "n0011",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "من هو مؤلِّف كتاب\"الشعر والشعراء\" ؟ وما مميِّزات هذا الكتاب ؟"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_A04",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "صاحب",
+        "كتاب",
+        "الموازنة",
+        "وما",
+        "موضوعه"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "من هو صاحب كتاب\"الموازنة\" ؟ وما موضوعه ؟"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_A05",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "العاطفة",
+        "بيِّز",
+        "خلود",
+        "األدب",
+        "دورها"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هي العاطفة ؟ و بيِّز ي خلود األدب دورها فز."
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_A06",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "أين",
+        "تأسست",
+        "الرابطة",
+        "القلمية",
+        "ومتى"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "أين تأسست الرابطة القلمية ؟ ومتى ؟"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_A07",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ماذا",
+        "تعرف",
+        "المذهب",
+        "الرومانسي"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ماذا تعرف عن المذهب الرومانسي ؟"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_A08",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ماذا",
+        "تعرف",
+        "كتاب",
+        "األيام"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ماذا تعرف عن كتاب\"األيام\"؟"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B09",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "وظائف",
+        "النقد",
+        "األدب"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.677,
+      "match_state": "suggested",
+      "stem": "ما هي وظائف النقد األدب ي ؟"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B10",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "وضّح",
+        "مميِّزات",
+        "كتاب",
+        "طبقات",
+        "فحول",
+        "الشعراء",
+        "واذكر",
+        "أهمّ"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "وضّح مميِّزات كتاب\"طبقات فحول الشعراء\"، واذكر أهمّ مناقشاته."
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B11",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "كتابيه",
+        "اشر",
+        "نظرية",
+        "النَّظم",
+        "عند",
+        "الجرجابزي",
+        "أشار",
+        "البالغة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": ":ي كتابيه اشر ح نظرية النَّظم عند الجرجابزي فز\"أشار البالغة\" و\"دالئل اإلعجاز\"."
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B12",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "النقد",
+        "األدب",
+        "ذكر",
+        "مؤلفاته",
+        "بيّّز",
+        "أسلوب",
+        "الجاحظ"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ي النقد األدب ي مع ذكر مؤلفاته بيّّز أسلوب الجاحظ فز ي النقد زف"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B13",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "اكتب",
+        "حياة",
+        "هالل",
+        "العسكري",
+        "وأهمية",
+        "كتابه",
+        "الصناعتيّز"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اكتب عن حياة أب ي هالل العسكري وأهمية كتابه\"الصناعتيّز.\""
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B14",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "بيّّز",
+        "العنارص",
+        "األربعة",
+        "لألدب",
+        "العرب"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بيّّز العنارص األربعة لألدب العرب ي."
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B15",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "اكتب",
+        "مدرسة",
+        "الديوان،",
+        "واذكر",
+        "أبرز",
+        "أعالمها"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اكتب عن مدرسة الديوان، واذكر أبرز أعالمها."
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B16",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "األدب",
+        "العرب",
+        "الحديث",
+        "رابطة",
+        "القلمية",
+        "وأهميتها"
+      ],
+      "nodes": [
+        "n0042"
+      ],
+      "family": null,
+      "match_score": 0.308,
+      "match_state": "suggested",
+      "stem": "ي األدب العرب ي الحديث رابطة القلمية وأهميتها فز"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B17",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "فّسّ",
+        "الدور",
+        "الذي",
+        "لعبه",
+        "شُكر",
+        "تطوير",
+        "األدب",
+        "المهجري،"
+      ],
+      "nodes": [
+        "n0050"
+      ],
+      "family": null,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "stem": "فّسّ الدور الذي لعبه شُكر ي تطوير األدب المهجري، مع اإلشارة إىل أبرز مؤلفاته وأفكاره هللا الجرّ فز."
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_B18",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "األدب",
+        "العرب",
+        "أدباء",
+        "المهجر",
+        "وأثرهما",
+        "اكتب",
+        "تأثيّ",
+        "الرومانسية"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": ".ي األدب العرب ي ي أدباء المهجر وأثرهما فز اكتب عن تأثيّ الرومانسية والرمزية فز"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_C19",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "بيّّز",
+        "األدب",
+        "المهجر",
+        "وعن",
+        "ّتأثي",
+        "المذهب",
+        "الرومانسي",
+        "المهجري"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بيّّز عن األدب المهجر ي وعن ّتأثي المذهب الرومانسي ي األدب المهجري فز واذكر أبرز خصائص هذا المذهب"
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_C20",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "المهجر",
+        "الجنوب",
+        "والمهجر",
+        "الشماىلي",
+        "حيث",
+        "القضايا",
+        "المطروحة",
+        "قارن"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ي المهجر الجنوب ي والمهجر الشماىلي من حيث القضايا المطروحة قارن بيّز الموضوعات األدبية البارزة فز واألسلوب األدب ي."
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_C21",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "اكتب",
+        "حياة",
+        "حسيّز",
+        "واذكر",
+        "أنشطته",
+        "الثقافزّة",
+        "واألدبية،",
+        "وأهم"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اكتب عن ي حياة طه حسيّز ، واذكر أنشطته الثقافزّة واألدبية، وأهم مؤلفاته النقدية."
+    },
+    {
+      "id": "M23AR12DC_202602_407103e0_C22",
+      "paper_id": "M23AR12DC_202602_407103e0",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "أكتب",
+        "الشعر",
+        "الجاهلي",
+        "دراسة",
+        "نقدية",
+        "كتاب",
+        "لطه",
+        "حسيّز"
+      ],
+      "nodes": [
+        "n0054"
+      ],
+      "family": null,
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "أكتب\"ي الشعر الجاهلي دراسة نقدية عن كتاب \"فز لطه حسيّز"
+    }
+  ]
+}

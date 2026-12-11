@@ -1,0 +1,1241 @@
+{
+  "course": "M21CM09DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202602,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "February 2026",
+      "sha256": "823a4901096db6dbdb225bb105379d17d90cf12f050f0db4a4ad5824bbedcf91",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/EaDnyomYuRbuwjpAiyX3gI10I4Zk5XfSlixOw8nx.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "40ce4786f1c1e6f445cf98ad60cd7259805ecf577e9901cd349481d6ec1126d5",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/f9vTH190UjvJl6udWfUfWHW2mY85WTksey13Dg0S.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_A01",
+      "keywords": [
+        "investment"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0014"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_A02",
+      "keywords": [
+        "stock",
+        "market",
+        "efficiency"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_A03",
+      "keywords": [
+        "fundamental",
+        "analysis"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_A04",
+      "keywords": [
+        "financial",
+        "statement",
+        "analysis"
+      ],
+      "marks": 2,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_A05",
+      "keywords": [
+        "return",
+        "portfolio"
+      ],
+      "marks": 2,
+      "match_score": 0.847,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_A06",
+      "keywords": [
+        "portfolio",
+        "diversification"
+      ],
+      "marks": 2,
+      "match_score": 0.651,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_A07",
+      "keywords": [
+        "optimal",
+        "portfolio"
+      ],
+      "marks": 2,
+      "match_score": 0.833,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_A08",
+      "keywords": [
+        "some",
+        "common",
+        "reasons",
+        "might",
+        "necessitate",
+        "portfolio",
+        "revision"
+      ],
+      "marks": 2,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B09",
+      "keywords": [
+        "briefly",
+        "investment",
+        "avenues"
+      ],
+      "marks": 5,
+      "match_score": 0.46,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0005"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B10",
+      "keywords": [
+        "monthly",
+        "return",
+        "data",
+        "percent",
+        "cipla",
+        "stock",
+        "bse",
+        "index"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B11",
+      "keywords": [
+        "elaborate",
+        "terms",
+        "economic",
+        "macroeconomic",
+        "analysis",
+        "industry",
+        "company",
+        "under"
+      ],
+      "marks": 5,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B12",
+      "keywords": [
+        "technical",
+        "analysis",
+        "fundamental"
+      ],
+      "marks": 5,
+      "match_score": 0.828,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B13",
+      "keywords": [
+        "stock",
+        "following",
+        "returns",
+        "past",
+        "years",
+        "return",
+        "expected",
+        "portfolio"
+      ],
+      "marks": 5,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B14",
+      "keywords": [
+        "return",
+        "probability",
+        "distribution",
+        "security",
+        "given",
+        "below",
+        "calculate",
+        "expected"
+      ],
+      "marks": 5,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0010"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B15",
+      "keywords": [
+        "portfolio",
+        "evaluation",
+        "methods",
+        "used"
+      ],
+      "marks": 5,
+      "match_score": 0.308,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B16",
+      "keywords": [
+        "need",
+        "portfolio",
+        "revision",
+        "strategies"
+      ],
+      "marks": 5,
+      "match_score": 0.924,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B17",
+      "keywords": [
+        "details",
+        "funds",
+        "given",
+        "table",
+        "below",
+        "fund",
+        "return",
+        "beta"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_B18",
+      "keywords": [
+        "distinguish",
+        "between",
+        "systematic",
+        "risk",
+        "unsystematic"
+      ],
+      "marks": 5,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0011"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 3,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_C19",
+      "keywords": [
+        "following",
+        "details",
+        "are",
+        "given",
+        "companies",
+        "stock",
+        "bombay",
+        "sensex"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_C20",
+      "keywords": [
+        "investment",
+        "process"
+      ],
+      "marks": 15,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_C21",
+      "keywords": [
+        "methods",
+        "techniques",
+        "used",
+        "conduct",
+        "technical",
+        "analysis"
+      ],
+      "marks": 15,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202602_823a4901_C22",
+      "keywords": [
+        "following",
+        "portfolios",
+        "provide",
+        "particulars",
+        "given",
+        "below",
+        "portfolio",
+        "average"
+      ],
+      "marks": 15,
+      "match_score": 0.254,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202602_823a4901",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_A01",
+      "keywords": [
+        "investment"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0014"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_A02",
+      "keywords": [
+        "differentiate",
+        "hedgers",
+        "arbitragers"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_A03",
+      "keywords": [
+        "you",
+        "mean",
+        "investor",
+        "biases"
+      ],
+      "marks": 2,
+      "match_score": 0.61,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_A04",
+      "keywords": [
+        "dow",
+        "theory",
+        "technical",
+        "analysis"
+      ],
+      "marks": 2,
+      "match_score": 0.817,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_A05",
+      "keywords": [
+        "meant",
+        "efficient",
+        "market",
+        "hypothesis"
+      ],
+      "marks": 2,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_A06",
+      "keywords": [
+        "portfolio"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_A07",
+      "keywords": [
+        "capm"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_A08",
+      "keywords": [
+        "treynor",
+        "ratio"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B09",
+      "keywords": [
+        "principle",
+        "objectives",
+        "investment"
+      ],
+      "marks": 5,
+      "match_score": 0.375,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B10",
+      "keywords": [
+        "speculators"
+      ],
+      "marks": 5,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B11",
+      "keywords": [
+        "overconfidence",
+        "bias",
+        "investing",
+        "examples"
+      ],
+      "marks": 5,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B12",
+      "keywords": [
+        "asset",
+        "allocation",
+        "its",
+        "importance"
+      ],
+      "marks": 5,
+      "match_score": 0.451,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B13",
+      "keywords": [
+        "industry",
+        "life",
+        "cycle",
+        "analysis",
+        "useful",
+        "investment",
+        "decisions"
+      ],
+      "marks": 5,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B14",
+      "keywords": [
+        "portfolio",
+        "risk",
+        "return",
+        "trade",
+        "off"
+      ],
+      "marks": 5,
+      "match_score": 0.762,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B15",
+      "keywords": [
+        "does",
+        "constant",
+        "ratio",
+        "plan",
+        "differ",
+        "rupee",
+        "value"
+      ],
+      "marks": 5,
+      "match_score": 0.7,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B16",
+      "keywords": [
+        "can",
+        "diversification",
+        "eliminate",
+        "market",
+        "risk",
+        "not"
+      ],
+      "marks": 5,
+      "match_score": 0.567,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0005"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B17",
+      "keywords": [
+        "does",
+        "multi",
+        "index",
+        "model",
+        "differ",
+        "single",
+        "explaining",
+        "asset"
+      ],
+      "marks": 5,
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_B18",
+      "keywords": [
+        "risk",
+        "adjusted",
+        "returns",
+        "differ",
+        "absolute",
+        "are",
+        "significant",
+        "portfolio"
+      ],
+      "marks": 5,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_C19",
+      "keywords": [
+        "concept",
+        "investment",
+        "differentiate",
+        "speculation",
+        "objectives",
+        "role",
+        "policy",
+        "statement"
+      ],
+      "marks": 15,
+      "match_score": 0.292,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_C20",
+      "keywords": [
+        "measurement",
+        "return",
+        "risk",
+        "systematic",
+        "unsystematic",
+        "differ"
+      ],
+      "marks": 15,
+      "match_score": 0.52,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0011"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_C21",
+      "keywords": [
+        "various",
+        "measure",
+        "portfolio",
+        "performance",
+        "evaluation"
+      ],
+      "marks": 15,
+      "match_score": 0.654,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM09DC_202507_40ce4786_C22",
+      "keywords": [
+        "major",
+        "tools",
+        "used",
+        "technical",
+        "analysis",
+        "dow",
+        "theory",
+        "efficient"
+      ],
+      "marks": 15,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM09DC_202507_40ce4786",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 252,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 30.5,
+      "mark_share_pct": 18.5,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Portfolio Models",
+      "total_marks": 61
+    },
+    {
+      "avg_marks": 24.5,
+      "mark_share_pct": 14.8,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Investment",
+      "total_marks": 49
+    },
+    {
+      "avg_marks": 22.0,
+      "mark_share_pct": 13.3,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Evaluation Of Portfolio Performance",
+      "total_marks": 44
+    },
+    {
+      "avg_marks": 21.5,
+      "mark_share_pct": 13.0,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Technical Analysis",
+      "total_marks": 43
+    },
+    {
+      "avg_marks": 17.5,
+      "mark_share_pct": 10.6,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Measurement Of Risk And Return",
+      "total_marks": 35
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 10.3,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Portfolio Revision Strategies",
+      "total_marks": 34
+    },
+    {
+      "avg_marks": 12.0,
+      "mark_share_pct": 7.3,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Portfolio Approach",
+      "total_marks": 24
+    },
+    {
+      "avg_marks": 10.5,
+      "mark_share_pct": 6.4,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Fundamental Analysis",
+      "total_marks": 21
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.0,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Unit 3 Asset Allocation",
+      "total_marks": 10
+    },
+    {
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.7,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Investor Biases",
+      "total_marks": 9
+    }
+  ]
+}

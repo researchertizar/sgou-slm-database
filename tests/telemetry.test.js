@@ -1,3 +1,4 @@
+// Exercises Worker telemetry validation, privacy filtering, and authenticated query behavior locally.
 process.env.SGOU_ADMIN_SECRET = 'test_telemetry_secret_suite_2026';
 // ============================================================================
 // SGOU Telemetry & Dashboard Automated Test Suite

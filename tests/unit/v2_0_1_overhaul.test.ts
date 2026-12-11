@@ -1,3 +1,4 @@
+/** Compatibility and regression checks for the v2.0.1 app architecture and feature surface. */
 import { describe, it, expect, beforeEach } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';

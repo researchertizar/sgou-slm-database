@@ -1,0 +1,970 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24CM102MC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 106,
+  "papers": [
+    {
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "b84c17728c25fa81b576067dd1add6d2d199c95fd6c1d7658a52fd92ef3b783f",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/DyQ81JI0VGMH2Zx37etWpxR7ihrqakdmKr7Ih5qV.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0022",
+      "title": "Unit-2 Price index number",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 28,
+      "avg_marks": 28.0,
+      "mark_share_pct": 16.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit-3 Ratios and Proportions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 12.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit-2 Measure of Correlation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 10.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit-2 Measures of Dispersion",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 10.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit-4 Measure of Regression",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit-2 Matrix Operations",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 7.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit-3 Quantity and Value Index Number",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 7.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit-3 Positional Averages",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 7.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit-1 Dispersion",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit-2 Mathematical Averages",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0021",
+      "title": "Unit-1 Index Number",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit-1 Interest Calculation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit-2 Time Values",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit-1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit-1 Average",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit-3 Regression",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A01",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "compounding"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "stem": "What do you mean by compounding?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A02",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "transpose",
+        "matrix"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "stem": "What is meant by transpose of a matrix?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A03",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "harmonic",
+        "mean"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "stem": "What is meant by Harmonic Mean?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A04",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "ratio",
+        "dozen"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "stem": "Write the ratio of 2 dozen and 4."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A05",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "range"
+      ],
+      "nodes": [
+        "n0013",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.345,
+      "match_state": "suggested",
+      "stem": "What do you mean by range?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A06",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "_________"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "40% of 40 is _________."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A07",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "annuity"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Annuity?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A08",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "correlation",
+        "lies",
+        "between",
+        "_____and",
+        "_____"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "Correlation lies between _____and _____."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A09",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "regression"
+      ],
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.251,
+      "match_state": "suggested",
+      "stem": "What is meant by regression?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_A10",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "price",
+        "index"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is price index? (1X8=8)"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_B11",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "diagonal",
+        "matrix",
+        "write",
+        "example"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "stem": "What is a diagonal matrix? Write an example."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_B12",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "average",
+        "rainfall",
+        "city",
+        "monday",
+        "saturday",
+        "3cm",
+        "due",
+        "heavy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "The average rainfall of a city from Monday to Saturday is 3cm. Due to heavy rainfall on Sunday, the average rainfall for the week increased to 4 cm. What is the rainfall on Sunday?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_B13",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "calculate",
+        "simple",
+        "interest",
+        "amount",
+        "investment",
+        "years",
+        "per",
+        "annum"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.634,
+      "match_state": "suggested",
+      "stem": "Calculate simple interest and amount of the investment of Rs. 15,000 for 2.5 years @12% per annum."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_B14",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "given",
+        "ratios",
+        "ascending",
+        "order"
+      ],
+      "nodes": [
+        "n0004",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "Write the given ratios in the ascending order 2 ∶ 3, 5 ∶ 8, 75 ∶ 12 and 40 ∶ 25."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_B15",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mean",
+        "deviation"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is mean deviation?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_B16",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "probable",
+        "error",
+        "you",
+        "calculate"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "stem": "What is Probable Error? How will you calculate it?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_B17",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "men",
+        "working",
+        "hours",
+        "per",
+        "day",
+        "can",
+        "complete",
+        "work"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.735,
+      "match_state": "suggested",
+      "stem": "If 8 men working 9 hours per day can complete a work in 32 days. Then 12 men working 8 hours per day, require how many days to complete the work?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_B18",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "time",
+        "reversal",
+        "test"
+      ],
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Time Reversal Test? (2X6=12)"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_C19",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "averages"
+      ],
+      "nodes": [
+        "n0011",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "What are the advantages of averages?"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_C20",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "problems",
+        "construction",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0021",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.756,
+      "match_state": "suggested",
+      "stem": "Explain the problems in the construction of index numbers."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_C21",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "show"
+      ],
+      "nodes": [
+        "n0022",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "If A = 1 -2 3 B= 2 3 -4 2 5 4 5 Show that AB≠BA 2 1"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_C22",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "median",
+        "following",
+        "students"
+      ],
+      "nodes": [
+        "n0011",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.619,
+      "match_state": "suggested",
+      "stem": "Calculate median marks from the following. Marks: 0-10 10-20 20-30 30-40 40-50 50-60 60-70 No. of students: 12 10 13 19 13 8 5"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_C23",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "23",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "data",
+        "given",
+        "below",
+        "write",
+        "regression",
+        "equation"
+      ],
+      "nodes": [
+        "n0019",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "From the data given below, write the regression equation of y on x. x: 10 6 10 6 8 y: 6 2 10 4 8"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_C24",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "24",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "mean",
+        "deviation",
+        "write",
+        "six",
+        "advantages"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "stem": "What is Mean Deviation? Write six advantages of it."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_C25",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "25",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "missing",
+        "frequency",
+        "arithmetic",
+        "mean",
+        "students"
+      ],
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.36,
+      "match_state": "suggested",
+      "stem": "Find the missing frequency, if arithmetic mean is 28. Marks: 0-10 10-20 20-30 30-40 40-50 50-60 No. of Students: 12 18 27 x 17 6"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_C26",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "man",
+        "went",
+        "market",
+        "buy",
+        "fruits",
+        "bought",
+        "apples",
+        "mangoes"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "A man went to the market to buy fruits. He bought apples, mangoes and dates. The ratio of the weight of apples to that of mangoes bought is same as the weight of mangoes to that of dates bought. If he bought 7.2 kg of apples and 5 kg of dates, find the weight of mangoes bought. (5X6=30) QP CODE C1023"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_D27",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "27",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "arithmetic",
+        "test",
+        "was",
+        "given",
+        "kids",
+        "following",
+        "time",
+        "minutes"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "An arithmetic test was given to 100 kids. The following is the time in minutes required to finish the test: Time (in minute): 18 19 20 21 22 23 24 25 26 27 No of students: 3 7 11 14 18 17 13 8 5 4 Calculate the standard deviation as well as the coefficient of variation."
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_D28",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "28",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "following",
+        "data",
+        "calculate",
+        "karl",
+        "pearson",
+        "correlation",
+        "efficient"
+      ],
+      "nodes": [
+        "n0017",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.485,
+      "match_state": "suggested",
+      "stem": "From the following data calculate Karl Pearson’s Correlation Co-efficient. X: 39 65 62 90 82 75 25 98 36 78 Y: 47 53 58 86 62 68 60 91 51 84"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_D29",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "29",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "following",
+        "data",
+        "compute",
+        "laspeyre",
+        "paasche",
+        "fisher",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "stem": "From the following data compute Laspeyre’s, Paasche’s and Fisher’s index numbers taking 2020 as base year Articles 2020 2021 Price Quantity Price Quantity A B C D 20 50 40 10 8 10 15 20 40 60 50 20 6 5 15 25"
+    },
+    {
+      "id": "SGB24CM102MC_202507_b84c1772_D30",
+      "paper_id": "SGB24CM102MC_202507_b84c1772",
+      "num": "30",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "find",
+        "𝑎𝑛𝑑"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "stem": "Find 𝑥, 𝑦, 𝑧 𝑎𝑛𝑑 𝑤 𝑖𝑓 3 𝑥 𝑦 = 𝑥 6 + 4 𝑥 + 𝑦 𝑧 𝑤 −1 2𝑤 𝑧 + 𝑤 3 (10X2=20)"
+    }
+  ]
+}

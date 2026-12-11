@@ -1,0 +1,1023 @@
+{
+  "schema": "papers/1",
+  "course": "M23PH02SC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "16d70472aed2eb70b57faa30d8503b56b101c5ec7174c14a805321f31505e0c8",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/eZpp9FenHSnijgN1JrRtkoMn0sOi6RMhaorFTHRW.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0007",
+      "title": "Problem solving by Applying the Rules of Mediate Inference",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 32,
+      "avg_marks": 32.0,
+      "mark_share_pct": 33.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Exercises by Applying Mills’ Methods of Causation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 28,
+      "avg_marks": 28.0,
+      "mark_share_pct": 28.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Problem solving by Applying the Rules of Immediate Inference",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 23,
+      "avg_marks": 23.0,
+      "mark_share_pct": 23.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Identifying Fallacies of Presumption and Ambiguity",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 8.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Identifying Fallacies of Relevance and Weak Induction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "UNIT",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23PH02SC_202603_16d70472_A01",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "formulated",
+        "experimental",
+        "methods",
+        "causal",
+        "reasoning"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.521,
+      "match_state": "suggested",
+      "stem": "Who formulated the five experimental methods of causal reasoning?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A02",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "call",
+        "words",
+        "some",
+        "categorical",
+        "proposition"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.36,
+      "match_state": "suggested",
+      "stem": "What do we call the words “All” and “Some” in a categorical proposition?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A03",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "term",
+        "occurs",
+        "both",
+        "premises",
+        "but",
+        "not",
+        "conclusion"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "stem": "Name the term that occurs in both premises but not in the conclusion."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A04",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "fallacy",
+        "equivocation"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.421,
+      "match_state": "suggested",
+      "stem": "What is meant by the fallacy of equivocation?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A05",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "basic",
+        "requirement",
+        "method",
+        "difference"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.317,
+      "match_state": "suggested",
+      "stem": "State the basic requirement of the Method of Difference."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A06",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "philosopher",
+        "who",
+        "proposed",
+        "method",
+        "agreement"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "stem": "Name the philosopher who proposed the Method of Agreement."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A07",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "proposition",
+        "false",
+        "truth",
+        "value",
+        "corresponding",
+        "square",
+        "opposition"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.619,
+      "match_state": "suggested",
+      "stem": "If an “E” proposition is false, what is the truth value of the corresponding “I” proposition in the Square of Opposition?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A08",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "self",
+        "contradictory",
+        "statement"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define a self-contradictory statement."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A09",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "type",
+        "support",
+        "deductive",
+        "arguments",
+        "conclusions"
+      ],
+      "nodes": [
+        "n0010",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "stem": "What type of support do deductive arguments give to their conclusions?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A10",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "logical",
+        "fallacy",
+        "known",
+        "petitio",
+        "principii"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "What logical fallacy is known as Petitio Principii?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A11",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "logical",
+        "connective",
+        "used",
+        "disjunctive",
+        "syllogism"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Which logical connective is used in a disjunctive syllogism?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A12",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fallacy",
+        "concludes",
+        "something",
+        "exists",
+        "because",
+        "hasn",
+        "proven",
+        "false"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "Which fallacy concludes something exists because it hasn't been proven false?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A13",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "can",
+        "said",
+        "truth",
+        "value",
+        "contingent",
+        "proposition"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "What can be said about the truth value of a contingent proposition?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A14",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "fallacy",
+        "involved",
+        "consequent",
+        "affirmed",
+        "conditional",
+        "argument"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the fallacy involved when the consequent is affirmed in a conditional argument."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_A15",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fallacy",
+        "attacks",
+        "person",
+        "instead",
+        "argument"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "stem": "What is the fallacy that attacks the person instead of the argument? (1X10=10)"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B16",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "notion",
+        "existential",
+        "import",
+        "categorical",
+        "logic"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the notion of Existential Import in Categorical Logic."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B17",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "deduction",
+        "induction"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "State the difference between deduction and induction."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B18",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "logical",
+        "constants"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Identify Logical Constants."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B19",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mill",
+        "method",
+        "residues"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe Mill’s Method of Residues."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B20",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "clarify",
+        "meaning",
+        "analogy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Clarify the meaning of Analogy."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B21",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meaning",
+        "argumentum",
+        "baculum"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "stem": "State the meaning of Argumentum ad Baculum."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B22",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "method",
+        "concomitant",
+        "variation"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "stem": "Briefly explain the Method of Concomitant Variation."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B23",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "strict",
+        "implication"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the concept of Strict Implication."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B24",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "illicit",
+        "major"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.678,
+      "match_state": "suggested",
+      "stem": "What is Illicit Major?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_B25",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "logic"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Logic. (2X5=10)"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_C26",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "rules",
+        "distribution",
+        "propositions"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.43,
+      "match_state": "suggested",
+      "stem": "Discuss the rules of Distribution for A, E, I, and O propositions."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_C27",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "problem",
+        "induction",
+        "raised",
+        "david",
+        "hume"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the Problem of Induction as raised by David Hume."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_C28",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "use",
+        "venn",
+        "diagrams",
+        "test",
+        "validity",
+        "aaa",
+        "syllogism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the use of Venn Diagrams to test the validity of a AAA-1 syllogism."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_C29",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "modus",
+        "ponens",
+        "tollens"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.742,
+      "match_state": "suggested",
+      "stem": "Define and illustrate \"Modus Ponens\" and \"Modus Tollens.\""
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_C30",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "joint",
+        "method",
+        "agreement",
+        "difference"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss the Joint Method of Agreement and Difference."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_C31",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "fallacy",
+        "complex",
+        "question"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.405,
+      "match_state": "suggested",
+      "stem": "Analyse the Fallacy of Complex Question."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_C32",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "process",
+        "rules",
+        "conversion",
+        "immediate",
+        "inference"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "Explain the process and rules of \"Conversion\" in Immediate Inference."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_C33",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "truth",
+        "validity"
+      ],
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "stem": "Explain the difference between Truth and Validity. (4X5=20)"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_D34",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "mill",
+        "methods",
+        "experimental",
+        "inquiry",
+        "are",
+        "sufficient"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically evaluate J.S. Mill’s Methods of Experimental Inquiry. Are they sufficient for scientific discovery."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_D35",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "square",
+        "opposition",
+        "relationship",
+        "between",
+        "propositions",
+        "detail"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "Elaborate on the Square of Opposition. Discuss the relationship between propositions in detail."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_D36",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "language",
+        "logic",
+        "emotive",
+        "ambiguity",
+        "lead",
+        "fallacious",
+        "reasoning"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the role of Language in Logic. How do emotive language and ambiguity lead to Fallacious reasoning."
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_D37",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "method",
+        "concomitant",
+        "variation",
+        "residues"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.679,
+      "match_state": "suggested",
+      "stem": "Discuss the \"Method of Concomitant Variation\" and the \"Method of Residues.\""
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_D38",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "figures",
+        "moods",
+        "syllogism",
+        "are",
+        "only",
+        "certain",
+        "valid",
+        "figure"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the Figures and Moods of a syllogism. Why are only certain moods valid in each figure?"
+    },
+    {
+      "id": "M23PH02SC_202603_16d70472_D39",
+      "paper_id": "M23PH02SC_202603_16d70472",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "nature",
+        "scope",
+        "significance",
+        "logic",
+        "development",
+        "critical",
+        "thinking"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the nature, scope, and significance of logic in the development of critical thinking. (10X3=30)"
+    }
+  ]
+}

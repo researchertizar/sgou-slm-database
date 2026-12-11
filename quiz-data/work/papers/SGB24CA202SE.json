@@ -1,0 +1,726 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24CA202SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 74,
+  "papers": [
+    {
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 45,
+      "duration_hours": 2.0,
+      "sha256": "bda6f554455e5a1a34b46fb1de1aa0b18be5966fed2c4be23a8685f4c1764da1",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/BlzsiqNh4f9QIuMPT7fep7040uNGqv16rFqXMqy8.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/EzQD6jACaeP7IDvZYVQ1e76kEpd37mm3RKBEzojg.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/jEDeEYvUgjtB4B3YFz6D5U3tj1hdzFADX4dFr743.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/EvY6qZPjwSBzhh3q0JapsrhRyTDUpqJNjJZwTyuo.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Qf5rLUezBYxI8tawgisGrAwaLbjahDGCGD3IBxy0.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/7JZZXvP37TpyB2127xSa2brkHTlnPJih1mDyQi3O.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 6,
+          "total": 6
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 2,
+          "total": 2
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0011",
+      "title": "Unit 1: Database programming and Exception handling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 18.3,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2: Fundamentals of Python",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 13.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2: File Handling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 13.9,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1: Introduction to Data Structures",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 13.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2: Libraries",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 13.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1: Introduction to Computing and Concepts of Programming",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 12.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2: Application Illustration",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 10.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 1: Concepts of Object Oriented Programming (OOP)",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 5.2,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_A01",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "flowchart"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define flowchart."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_A02",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "algorithm",
+        "find",
+        "average",
+        "numbers"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "stem": "Write the algorithm to find the average of 3 numbers."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_A03",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "variables",
+        "python"
+      ],
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "stem": "Explain variables in Python."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_A04",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "output",
+        "following",
+        "program",
+        "student_list",
+        "john",
+        "kkg",
+        "jane"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "stem": "Write the output of the following program. Student_List=[ “John”, “KKG”, “Jane”] Student_List[0]"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_A05",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "python",
+        "libraries"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.577,
+      "match_state": "suggested",
+      "stem": "Name any two python libraries."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_A06",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "different",
+        "primitive",
+        "datatypes"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "stem": "What are the different primitive datatypes?"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_A07",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "characteristics",
+        "tuples"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "stem": "Give the Key Characteristics of Tuples."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_A08",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "try",
+        "block"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "stem": "What is the purpose of the try block? (1X5=5)"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_B09",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "differences",
+        "between",
+        "high",
+        "level",
+        "languages",
+        "low"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the differences between high-level languages and low-level languages."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_B10",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "logical",
+        "operators",
+        "example"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "Give any two logical operators and explain it with an example."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_B11",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "class",
+        "python"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a class in Python?"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_B12",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "functions",
+        "different",
+        "types"
+      ],
+      "nodes": [
+        "n0011",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "stem": "Define functions. What are the different types of functions?"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_B13",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "inheritance",
+        "python"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.659,
+      "match_state": "suggested",
+      "stem": "Discuss about inheritance in Python."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_B14",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "file",
+        "open",
+        "modes"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.677,
+      "match_state": "suggested",
+      "stem": "Explain any three different file open modes."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_B15",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "read",
+        "readline"
+      ],
+      "nodes": [
+        "n0011",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "stem": "What is the difference between read() and readline()?"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_B16",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "purpose",
+        "button_clear",
+        "function",
+        "provided",
+        "tkinter",
+        "program"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the purpose of the button_clear() function in the provided Tkinter program? (2X5=10)"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_C17",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "17",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "top",
+        "down",
+        "bottom",
+        "approach",
+        "its",
+        "advantages"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "stem": "Distinguish between top down and bottom-up approach and give its advantages."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_C18",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "18",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "algorithm",
+        "draw",
+        "flow",
+        "chart",
+        "find",
+        "factorial",
+        "number"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "stem": "Write the algorithm and draw the flow chart to find the factorial of a number."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_C19",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "select",
+        "insert",
+        "queries",
+        "you",
+        "integrate",
+        "query",
+        "python"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the SELECT and INSERT queries. How do you integrate this query in Python?"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_C20",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "tuples",
+        "python"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "stem": "Distinguish between list and tuples in python."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_C21",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "purpose",
+        "seek",
+        "tell",
+        "functions",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.452,
+      "match_state": "suggested",
+      "stem": "Explain the purpose of seek() and tell() functions with suitable examples."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_C22",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "file",
+        "modes",
+        "python",
+        "examples"
+      ],
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.33,
+      "match_state": "suggested",
+      "stem": "Explain different types of file modes in Python with examples. (5X4=20)"
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_D23",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "23",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "exceptions",
+        "are",
+        "handled",
+        "python"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "Explain how exceptions are handled in python."
+    },
+    {
+      "id": "SGB24CA202SE_202603_bda6f554_D24",
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "num": "24",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "string",
+        "manipulation",
+        "methods",
+        "python"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "Explain about different string manipulation methods in python. (10X1=10)"
+    }
+  ]
+}

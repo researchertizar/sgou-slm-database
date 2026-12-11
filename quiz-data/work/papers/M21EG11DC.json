@@ -1,0 +1,654 @@
+{
+  "schema": "papers/1",
+  "course": "M21EG11DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e83e796ec82046a77717b58f3fd52ea40609918857dc4c231bc63cc7f8c56473",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/5eGax7hYffUyM3K8CSPHmTeyhAHsRTJ9S21u1dCf.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Advanced Grammatical Theories",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 50,
+      "avg_marks": 50.0,
+      "mark_share_pct": 26.6,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Sentence Structure and Grammatical Categories",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 35,
+      "avg_marks": 35.0,
+      "mark_share_pct": 18.6,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Theoretical Approaches to Linguistics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 29,
+      "avg_marks": 29.0,
+      "mark_share_pct": 15.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Language Diversity and Variation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 12.8,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 2 Sentence Structure and Composition",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 9.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Phonology",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 3 Semantics and Pragmatics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.3,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Morphology",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 1 Traditional and Modern Grammer",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21EG11DC_202412_e83e796e_A01",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "dialect"
+      ],
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a dialect?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_A02",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "jargon"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Jargon?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_A03",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "langue",
+        "parole"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.667,
+      "match_state": "suggested",
+      "stem": "Distinguish between langue and Parole"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_A04",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "phonology"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is phonology?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_A05",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "diphthong"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is a diphthong?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_A06",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "semantics"
+      ],
+      "nodes": [
+        "n0007",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is semantics?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_A07",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "homonymy"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define homonymy."
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_A08",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "morpheme"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a morpheme? (2X5=10)"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B09",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "pidgin",
+        "creole"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "stem": "What is the difference between pidgin and creole?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B10",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "psycholinguistics"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Write a short note on Psycholinguistics."
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B11",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "compound",
+        "word",
+        "stress"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is compound word stress?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B12",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "grammaticality",
+        "acceptability",
+        "example"
+      ],
+      "nodes": [
+        "n0010",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.587,
+      "match_state": "suggested",
+      "stem": "Distinguish between grammaticality and acceptability with example."
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B13",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "clause",
+        "different",
+        "types",
+        "clauses"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "stem": "How do you define a clause? What are different types of clauses?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B14",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "limitations",
+        "analysis"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "What are the limitations of IC analysis?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B15",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "components",
+        "aspect",
+        "model"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the key components of aspect model."
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B16",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "deep",
+        "structure",
+        "surface"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.753,
+      "match_state": "suggested",
+      "stem": "Distinguish between deep structure and surface structure."
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B17",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "sentences"
+      ],
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the different types of sentences?"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_B18",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "cardinal",
+        "vowels"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a short note on cardinal vowels. (5X6=30)"
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_C19",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "differences",
+        "between",
+        "human",
+        "language",
+        "animal",
+        "communication"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.687,
+      "match_state": "suggested",
+      "stem": "Explain the differences between human language and animal communication."
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_C20",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "elaborate",
+        "contributions",
+        "noam",
+        "chomsky",
+        "linguistics"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "stem": "Briefly elaborate the contributions of Noam Chomsky on linguistics."
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_C21",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "classification",
+        "consonants",
+        "based",
+        "manner",
+        "articulation"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write an essay on the classification of consonants based on the manner of articulation."
+    },
+    {
+      "id": "M21EG11DC_202412_e83e796e_C22",
+      "paper_id": "M21EG11DC_202412_e83e796e",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "key",
+        "concepts",
+        "phase",
+        "structure",
+        "grammar"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "stem": "Write an essay on the key concepts of Phase Structure Grammar. (15X2=30)"
+    }
+  ]
+}

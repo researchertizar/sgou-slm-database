@@ -1,0 +1,659 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24HS101MD",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 44,
+  "papers": [
+    {
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 45,
+      "duration_hours": 2.0,
+      "sha256": "74b2e214fa0dbbc45979c2f4f4b2153ea280a7a45a490408edb2d90035769cfd",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/xxilLH7pt3MsmfRV3EKCHeCSr5VDei3w2WTrwAfN.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/7U6ZgR8mmuEgtHYFvsXNO3g18XvJpXpg5ILVxf1C.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 0,
+          "choose": 6,
+          "total": 6
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 2,
+          "total": 2
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Foreign Travellers in India and their Accounts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 39.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 1 Religious and Cultural Destinations in India and their Significance 66 Unit 2 Historical Destinations in India and their Significance",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 22.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 What is Historical Tourism?",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 20.8,
+      "sec_types": [
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Historical Destinations of Kerala",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Sacred Geography",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_A01",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "was",
+        "ruling",
+        "kanauj",
+        "hiuen",
+        "tsang",
+        "visited",
+        "palace"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Who was ruling Kanauj when Hiuen Tsang visited the palace?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_A02",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "was",
+        "founder",
+        "maurya",
+        "dynasty"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "Who was the founder of Maurya dynasty?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_A03",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "wrote",
+        "tahqiq",
+        "hind"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.744,
+      "match_state": "suggested",
+      "stem": "Who wrote ‘Tahqiq- i- Hind’?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_A04",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "first",
+        "discovered",
+        "bhimbetka"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.609,
+      "match_state": "suggested",
+      "stem": "Who first discovered Bhimbetka?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_A05",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "invented",
+        "tabla"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Who invented Tabla?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_A06",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "attacked",
+        "cheraman",
+        "mosque"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.688,
+      "match_state": "suggested",
+      "stem": "Who attacked the Cheraman Mosque?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_A07",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fort",
+        "called",
+        "tipu"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.588,
+      "match_state": "suggested",
+      "stem": "Which fort is called Tipu’s Fort?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_A08",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "was",
+        "instrumental",
+        "founding",
+        "french",
+        "east",
+        "india",
+        "company"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.288,
+      "match_state": "suggested",
+      "stem": "Who was instrumental in founding the French East India Company? (1X5=5)"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_B09",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "major",
+        "challenges",
+        "faced",
+        "medieval",
+        "travellers",
+        "india"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.305,
+      "match_state": "suggested",
+      "stem": "What were the major challenges faced by the medieval travellers in India?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_B10",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "prepare",
+        "report",
+        "haridwar"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Prepare a brief report on Haridwar."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_B11",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "importance",
+        "thiruchirappalli",
+        "rock",
+        "fort"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the importance of Thiruchirappalli rock fort?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_B12",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "narrate",
+        "importance",
+        "kodungallore",
+        "bhagawathi",
+        "temple"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly narrate the importance of Kodungallore Bhagawathi temple."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_B13",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "amir",
+        "khusaru"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Give a brief note on Amir Khusaru."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_B14",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "harshavardhan"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a brief note on Harshavardhan."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_B15",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "palakkad",
+        "fort",
+        "kerala",
+        "history"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.471,
+      "match_state": "suggested",
+      "stem": "Discuss the importance of Palakkad Fort in Kerala history."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_B16",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "william",
+        "hawkins"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.364,
+      "match_state": "suggested",
+      "stem": "Make a note on William Hawkins. (2X5=10)"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_C17",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "17",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "analyse",
+        "religious",
+        "significance",
+        "thirupathi"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically analyse the religious significance of Thirupathi."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_C18",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "18",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "importance",
+        "bhimbethka"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly explain the importance of Bhimbethka."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_C19",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "sketch",
+        "edward",
+        "terry"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Give a brief sketch on Edward Terry."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_C20",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "prepare",
+        "edakkal",
+        "caves"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "stem": "Prepare a brief note on Edakkal caves."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_C21",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "bekal",
+        "fort",
+        "help",
+        "reconstruct",
+        "history",
+        "kerala"
+      ],
+      "nodes": [
+        "n0010",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.312,
+      "match_state": "suggested",
+      "stem": "How does Bekal Fort help to reconstruct history of Kerala?"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_C22",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "narrate",
+        "cultural",
+        "significance",
+        "sabarimala"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly narrate the cultural significance of Sabarimala. (5X4=20)"
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_D23",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "23",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "mughal",
+        "travelogues",
+        "depiction",
+        "polity",
+        "economy",
+        "cultural",
+        "aspects"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.251,
+      "match_state": "suggested",
+      "stem": "Briefly discuss the Mughal travelogues and their depiction of polity, economy and cultural aspects of India."
+    },
+    {
+      "id": "SGB24HS101MD_202504_74b2e214_D24",
+      "paper_id": "SGB24HS101MD_202504_74b2e214",
+      "num": "24",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "historical",
+        "destinations",
+        "india",
+        "importance"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "stem": "Evaluate the historical destinations in India and their importance. (1X10=10)"
+    }
+  ]
+}

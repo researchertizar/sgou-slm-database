@@ -1,0 +1,1259 @@
+{
+  "schema": "papers/1",
+  "course": "B21SO05DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 125,
+  "papers": [
+    {
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "0bbe39bcb283251f803ada277686ee87b231a1d2ec8334df3c8fb669b24b0798",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/bBfHiTAWQkjdb6AKwI2Q7FHgH9sbDSBoD6C0Ssr2.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0019",
+      "title": "Unit 1 Gender and Violence",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 29,
+      "avg_marks": 29.0,
+      "mark_share_pct": 13.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Feminist Perspectives",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 11.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Gender Studies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 10.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Waves of Feminism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 3 Ecofeminism and Black Feminism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Basic Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 7.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 2 Cultural Construction of Gender",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 7.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 1 Feminist Movements in India",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 7.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 1 Gender Socialization Theory",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 1 Social Institutions and Gender Reproduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 2 Gender and Economy",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 3 Queer Theory Politics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 3 Gender Polity",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 2 Issues of Sexual Minorities",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.9,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A01",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gender"
+      ],
+      "nodes": [
+        "n0019",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Gender."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A02",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "example",
+        "gender",
+        "based",
+        "violence"
+      ],
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.462,
+      "match_state": "suggested",
+      "stem": "Mention one example of Gender-based Violence."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A03",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "feminism"
+      ],
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.294,
+      "match_state": "suggested",
+      "stem": "What is meant by Feminism?"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A04",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "gendered",
+        "division",
+        "labour"
+      ],
+      "nodes": [
+        "n0005",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "What is meant by Gendered Division of Labour?"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A05",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "lgbtiq"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand LGBTIQ."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A06",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "sex",
+        "gender"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.456,
+      "match_state": "suggested",
+      "stem": "Distinguish between Sex and Gender."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A07",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "gender",
+        "socialisation",
+        "theory"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "stem": "Who proposed the Gender Socialisation Theory?"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A08",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "queer",
+        "theory"
+      ],
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Queer Theory?"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A09",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "glass",
+        "ceiling"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "stem": "What is meant by Glass Ceiling?"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A10",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gender",
+        "stereotype"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Gender Stereotype."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A11",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gender",
+        "identity"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.851,
+      "match_state": "suggested",
+      "stem": "Define Gender Identity."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A12",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "form",
+        "domestic",
+        "violence"
+      ],
+      "nodes": [
+        "n0020",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.432,
+      "match_state": "suggested",
+      "stem": "Name any one form of domestic violence."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A13",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "gender",
+        "studies"
+      ],
+      "nodes": [
+        "n0016",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "What is meant by Gender Studies?"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A14",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "heteronormativity"
+      ],
+      "nodes": [
+        "n0005",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Heteronormativity."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_A15",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gender",
+        "discrimination"
+      ],
+      "nodes": [
+        "n0019",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.846,
+      "match_state": "suggested",
+      "stem": "What is Gender Discrimination? (1X10=10)"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B16",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "caste",
+        "gender",
+        "reproduction"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "stem": "Explain the role of caste in gender reproduction."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B17",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "liberal",
+        "feminism"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "stem": "Briefly explain Liberal Feminism."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B18",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ann",
+        "oakley",
+        "view",
+        "gender",
+        "socialisation"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "stem": "Describe Ann Oakley’s view on gender socialisation."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B19",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "differentiate",
+        "women",
+        "studies",
+        "gender"
+      ],
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "stem": "Differentiate Women’s Studies and Gender Studies."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B20",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "queer",
+        "politics"
+      ],
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Write a short note on Queer Politics."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B21",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "gender",
+        "stereotypes",
+        "example"
+      ],
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Explain the concept of Gender Stereotypes with an example."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B22",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "73rd",
+        "constitutional",
+        "amendment"
+      ],
+      "nodes": [
+        "n0019",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.521,
+      "match_state": "suggested",
+      "stem": "Write a note on the 73rd Constitutional Amendment."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B23",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "radical",
+        "feminism"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "stem": "Write a note on Radical Feminism."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B24",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "eco",
+        "feminism"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.579,
+      "match_state": "suggested",
+      "stem": "What is Eco-feminism?"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B25",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "gender",
+        "wage",
+        "gap",
+        "india"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.444,
+      "match_state": "suggested",
+      "stem": "Briefly explain Gender Wage Gap in India."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B26",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "genesis",
+        "gender",
+        "studies"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.747,
+      "match_state": "suggested",
+      "stem": "Explain the genesis of Gender Studies."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B27",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "marxist",
+        "feminism"
+      ],
+      "nodes": [
+        "n0007",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.847,
+      "match_state": "suggested",
+      "stem": "Explain Marxist Feminism."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B28",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "gender",
+        "discrimination",
+        "everyday",
+        "life"
+      ],
+      "nodes": [
+        "n0019",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "stem": "Describe Gender Discrimination in everyday life."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B29",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "simone",
+        "beauvoir",
+        "contribution",
+        "gender",
+        "theory"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "Explain Simone de Beauvoir’s contribution to gender theory."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_B30",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "black",
+        "feminism"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Explain Black Feminism. (2X10=20)"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C31",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "trace",
+        "development",
+        "gender",
+        "studies",
+        "discipline"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.297,
+      "match_state": "suggested",
+      "stem": "Trace the development of Gender Studies as a discipline."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C32",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "concepts",
+        "gender",
+        "studies"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.808,
+      "match_state": "suggested",
+      "stem": "Discuss basic concepts of Gender Studies."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C33",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "waves",
+        "feminism"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.919,
+      "match_state": "suggested",
+      "stem": "Explain different waves of Feminism."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C34",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "socialist",
+        "feminist",
+        "perspective"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.605,
+      "match_state": "suggested",
+      "stem": "Discuss Socialist Feminist perspective."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C35",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "gender",
+        "socialisation",
+        "theory"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "stem": "Discuss Gender Socialisation Theory."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C36",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "process",
+        "cultural",
+        "construction",
+        "gender"
+      ],
+      "nodes": [
+        "n0010",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.687,
+      "match_state": "suggested",
+      "stem": "Explain the process of cultural construction of gender."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C37",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "queer",
+        "theory"
+      ],
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.681,
+      "match_state": "suggested",
+      "stem": "Discuss the significance of Queer Theory."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C38",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "trace",
+        "growth",
+        "feminist",
+        "movements",
+        "19th",
+        "century",
+        "india"
+      ],
+      "nodes": [
+        "n0013",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "stem": "Trace the growth of Feminist movements in 19th century India."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C39",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "women",
+        "role",
+        "freedom",
+        "movement",
+        "india"
+      ],
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.416,
+      "match_state": "suggested",
+      "stem": "Examine women’s role in the freedom movement in India."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_C40",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "relationship",
+        "between",
+        "gender",
+        "caste"
+      ],
+      "nodes": [
+        "n0016",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "stem": "Discuss the relationship between gender and caste. (4X5=20)"
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_D41",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "feminist",
+        "perspectives",
+        "its",
+        "impact",
+        "features"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Critically examine the major feminist perspectives with its impact and features."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_D42",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "gender",
+        "issues",
+        "contemporary",
+        "indian",
+        "society",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0019",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.339,
+      "match_state": "suggested",
+      "stem": "Discuss the major gender issues in contemporary Indian society with suitable examples from real life situations."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_D43",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "origin",
+        "spread",
+        "impact",
+        "different",
+        "waves",
+        "feminism"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.374,
+      "match_state": "suggested",
+      "stem": "Examine the origin, spread and impact of different waves of Feminism."
+    },
+    {
+      "id": "B21SO05DC_202602_0bbe39bc_D44",
+      "paper_id": "B21SO05DC_202602_0bbe39bc",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "domestic",
+        "violence",
+        "major",
+        "gender",
+        "issue",
+        "out",
+        "different",
+        "types"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "stem": "Discuss domestic violence as a major gender issue and list out different types of domestic violence with examples. (10X2=20)"
+    }
+  ]
+}

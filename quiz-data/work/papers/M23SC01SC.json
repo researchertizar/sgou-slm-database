@@ -1,0 +1,668 @@
+{
+  "schema": "papers/1",
+  "course": "M23SC01SC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "496069ae3a3220d66d9e76ed8af4071fb03cbc4deb9cd2145c80d96e413f37b8",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/cn0TyfhGAIXoMvk7unOGmrWVAVWHX4kd6KvG0GGE.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0011",
+      "title": "Unit 3: Advaita tradition of Kerala",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 34,
+      "avg_marks": 34.0,
+      "mark_share_pct": 27.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 4: Neo Vedanta, Chattampi Swamikal, Brahmananda Sivayogi,",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 34,
+      "avg_marks": 34.0,
+      "mark_share_pct": 27.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit : 2",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 19.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit : 4",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 9.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit : 3",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 5.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 1: Vedic tradition and Pūrva Mim̊āmsa school of Philosophy",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 5.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 2: Lineage of Nyāya Philosophy",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 5.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23SC01SC_202603_496069ae_A01",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "significance",
+        "ayurveda",
+        "upaveda"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.528,
+      "match_state": "suggested",
+      "stem": "What is the significance of Ayurveda as an Upaveda?"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_A02",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "panchabhuta",
+        "siddhanta"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.485,
+      "match_state": "suggested",
+      "stem": "Explain the concept of Panchabhuta Siddhanta."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_A03",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "features",
+        "kerala",
+        "temple",
+        "architecture"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.366,
+      "match_state": "suggested",
+      "stem": "What are the key features of Kerala’s temple architecture?"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_A04",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "importance",
+        "sulbasutras",
+        "indian",
+        "mathematics"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.345,
+      "match_state": "suggested",
+      "stem": "What is the importance of Sulbasutras in Indian mathematics?"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_A05",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "pratyaksha",
+        "nyaya",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "What is meant by Pratyaksha in Nyaya philosophy?"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_A06",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "was",
+        "gangesa",
+        "upadhyaya",
+        "his",
+        "contribution",
+        "nyaya"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "stem": "Who was Gangesa Upadhyaya and what was his contribution to Nyaya?"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_A07",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "essential",
+        "teachings",
+        "brahmananda",
+        "sivayogi"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.529,
+      "match_state": "suggested",
+      "stem": "What are the essential teachings of Brahmananda Sivayogi?"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_A08",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "sree",
+        "narayana",
+        "guru",
+        "contribution",
+        "social",
+        "reforms",
+        "kerala"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain Sree Narayana Guru’s contribution to social reforms in Kerala. (2X5 = 10)"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B09",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "relationship",
+        "between",
+        "ayurveda",
+        "atharvaveda"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Discuss the relationship between Ayurveda and Atharvaveda."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B10",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "basic",
+        "principles",
+        "vāstu",
+        "sāstra",
+        "relevance",
+        "today"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "Explain the basic principles of Vāstu Sāstra and their relevance today."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B11",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "contributions",
+        "aryabhata",
+        "bhaskara",
+        "indian",
+        "astronomy"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "Examine the contributions of Aryabhata and Bhaskara to Indian astronomy."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B12",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "philosophical",
+        "ideas",
+        "purva",
+        "mimamsa"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "stem": "What are the key philosophical ideas of Purva Mimamsa?"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B13",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "epistemological",
+        "foundations",
+        "nyaya",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.67,
+      "match_state": "suggested",
+      "stem": "Explain the epistemological foundations of Nyaya philosophy."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B14",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "advaita",
+        "philosophy",
+        "sankaracharya",
+        "its",
+        "impact",
+        "kerala"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "Discuss the Advaita philosophy of Sankaracharya and its impact on Kerala."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B15",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "philosophical",
+        "views",
+        "chattampi",
+        "swamikal",
+        "vagbhatananda"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.33,
+      "match_state": "suggested",
+      "stem": "Compare the philosophical views of Chattampi Swamikal and Vagbhatananda."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B16",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "did",
+        "mathematics",
+        "support",
+        "astronomical",
+        "discoveries",
+        "ancient",
+        "india"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.312,
+      "match_state": "suggested",
+      "stem": "How did mathematics support astronomical discoveries in ancient India?"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B17",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "kerala",
+        "contributions",
+        "sanskrit",
+        "technical",
+        "literature"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.317,
+      "match_state": "suggested",
+      "stem": "Write a note on Kerala’s contributions to Sanskrit technical literature."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_B18",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "role",
+        "nitya",
+        "chaitanya",
+        "yati",
+        "modern",
+        "vedantic",
+        "thought"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyse the role of Nitya Chaitanya Yati in modern Vedantic thought. (5X6 = 30)"
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_C19",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "development",
+        "ayurveda",
+        "reference",
+        "charaka",
+        "susruta",
+        "ashtangahridaya"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Discuss the development of Ayurveda with reference to Charaka, Susruta, and Ashtangahridaya."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_C20",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "interrelationship",
+        "between",
+        "architecture",
+        "astronomy",
+        "kerala",
+        "tradition"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Elaborate on the interrelationship between architecture & astronomy, in Kerala tradition."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_C21",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "mimamsa",
+        "theory",
+        "pramanas",
+        "its",
+        "contribution",
+        "epistemology"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Critically examine the Mimamsa theory of Pramanas and its contribution to epistemology."
+    },
+    {
+      "id": "M23SC01SC_202603_496069ae_C22",
+      "paper_id": "M23SC01SC_202603_496069ae",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "philosophical",
+        "social",
+        "legacy",
+        "sree",
+        "narayana",
+        "guru",
+        "kerala"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate the philosophical and social legacy of Sree Narayana Guru in Kerala’s renaissance. (15X2= 30)"
+    }
+  ]
+}

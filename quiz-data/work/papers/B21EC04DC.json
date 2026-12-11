@@ -1,0 +1,2292 @@
+{
+  "schema": "papers/1",
+  "course": "B21EC04DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 249,
+  "papers": [
+    {
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "fb3d08c908ed6caa04b89048cf446159a2f08160f2255cbe7a7b20df76803896",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/oFLcC9zD2NzXFF1MtIG8b91rCV7UogtMO03irR9j.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/SA6H316T0e7TyRX98HR9Wz8thG9QrhnguxY0DMoQ.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 14,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "a5af654d17b5e159f878d1a9c6404f1d2a15f47c40c6980bab65ed67fef55e1f",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/FFdb842p81cwOvrJzFGGIW74k7Ev3cdmSub4pjut.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Basics of Index number",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 65,
+      "avg_marks": 32.5,
+      "mark_share_pct": 15.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Methods of Sampling",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 48,
+      "avg_marks": 24.0,
+      "mark_share_pct": 11.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Measures of Dispersion",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 41,
+      "avg_marks": 20.5,
+      "mark_share_pct": 9.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Probability Distributions and Distribution Functions",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 38,
+      "avg_marks": 19.0,
+      "mark_share_pct": 9.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 1 Regression",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 37,
+      "avg_marks": 18.5,
+      "mark_share_pct": 8.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Mean, Median & Mode",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 35,
+      "avg_marks": 17.5,
+      "mark_share_pct": 8.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Measure of Correlation",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 34,
+      "avg_marks": 17.0,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 Regression Coefficient",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 32,
+      "avg_marks": 16.0,
+      "mark_share_pct": 7.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Test of Index numbers and CPI, WPI",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 31,
+      "avg_marks": 15.5,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Non-Probability Sampling Methods",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 28,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Basic Concepts of Probability",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 20,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Correlation Analysis",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 10,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 1.5,
+      "topic_hint": "least square method",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "index numbers",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A02",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "variance"
+      ],
+      "nodes": [
+        "n0018",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Variance."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A03",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "scatter",
+        "diagram"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Scatter diagram."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A04",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "correlation"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Correlation."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A05",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "explanatory",
+        "variable"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.513,
+      "match_state": "suggested",
+      "stem": "Explanatory variable."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A06",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "least",
+        "square",
+        "method"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": "f01",
+      "match_score": 0.516,
+      "match_state": "suggested",
+      "stem": "Least square method."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A07",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "regression"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Regression."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A08",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": "f02",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Index numbers."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A09",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "splicing"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Splicing."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A10",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "population"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Population."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A11",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "probability",
+        "sampling"
+      ],
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Probability Sampling."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A12",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "consumer",
+        "price",
+        "index"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "stem": "Consumer Price Index."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A13",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "random",
+        "sampling"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.864,
+      "match_state": "suggested",
+      "stem": "Random Sampling."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A14",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "probability"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Probability."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_A15",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mutually",
+        "exclusive",
+        "events"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Mutually Exclusive events. (1X10=10)"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B16",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "find",
+        "median",
+        "following",
+        "data",
+        "class",
+        "interval",
+        "frequency"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "stem": "Find the median for the following data. Class Interval: 0-5 5-10 10-15 15-20 20-25 Frequency: 5 10 15 12 8"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B17",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "calculate",
+        "mean",
+        "class",
+        "frequency"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "stem": "Calculate mean. Class 0-10 10-20 20-30 30-40 40-50 Frequency: 8 12 20 6 4"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B18",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "scatter",
+        "diagram"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Scatter Diagram."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B19",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "spearman",
+        "rank",
+        "correlation"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.828,
+      "match_state": "suggested",
+      "stem": "Spearman’s Rank Correlation."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B20",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "partial",
+        "correlation"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.844,
+      "match_state": "suggested",
+      "stem": "Partial correlation."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B21",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "least",
+        "square",
+        "method"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.516,
+      "match_state": "suggested",
+      "stem": "Least Square Method."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B22",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "regression",
+        "coefficient"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Regression Coefficient."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B23",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "index",
+        "numbers",
+        "briefly",
+        "uses"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "What are Index numbers? Discuss briefly the uses of index numbers?"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B24",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "fisher",
+        "ideal",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.879,
+      "match_state": "suggested",
+      "stem": "Fisher’s ideal Index numbers."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B25",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "purchasing",
+        "power",
+        "money",
+        "year",
+        "price",
+        "index"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "stem": "Find purchasing power of money for the year 2023, if the price index =125."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B26",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "population",
+        "sample"
+      ],
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.516,
+      "match_state": "suggested",
+      "stem": "Distinguish between population and sample."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B27",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "non",
+        "probability",
+        "sampling"
+      ],
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Non-Probability Sampling."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B28",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "important",
+        "features",
+        "simple",
+        "random",
+        "sampling"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.622,
+      "match_state": "suggested",
+      "stem": "Explain important features of simple random sampling."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B29",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "random",
+        "experiment"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.671,
+      "match_state": "suggested",
+      "stem": "What is random experiment?"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_B30",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "classical",
+        "approach"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Classical Approach. (2X10=20)"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C31",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "quartile",
+        "deviation",
+        "given",
+        "data",
+        "set",
+        "months",
+        "students"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Calculate Quartile deviation on the given data set Months: 1 2 3 4 5 6 7 8 9 10 11 No. of students 239 250 251 251 257 258 260 261 262 262 273"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C32",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "properties",
+        "coefficient",
+        "correlation"
+      ],
+      "nodes": [
+        "n0006",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.405,
+      "match_state": "suggested",
+      "stem": "Explain the various properties of coefficient of correlation."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C33",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "correlation",
+        "regression"
+      ],
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.678,
+      "match_state": "suggested",
+      "stem": "Distinguish between correlation and regression."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C34",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "consumer",
+        "price",
+        "index"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "stem": "Explain consumer price index."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C35",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "point",
+        "out",
+        "steps",
+        "problems",
+        "involved",
+        "construction",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0011",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "stem": "Point out the steps and problems involved in the construction of index numbers."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C36",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "fisher",
+        "index",
+        "number",
+        "called",
+        "ideal"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.709,
+      "match_state": "suggested",
+      "stem": "Why Fisher’s Index Number is called as an ideal index? Explain."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C37",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "population",
+        "sample",
+        "data"
+      ],
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.52,
+      "match_state": "suggested",
+      "stem": "Distinguish between population and sample data."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C38",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "cluster",
+        "sampling"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.853,
+      "match_state": "suggested",
+      "stem": "Explain cluster sampling."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C39",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "probability",
+        "sampling",
+        "methods"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Explain probability sampling methods."
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_C40",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "sample",
+        "space",
+        "point",
+        "mutually",
+        "exhaustive",
+        "events",
+        "equally"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the concept of a) Sample Space b) Sample point c) Mutually Exhaustive events d) Equally likely events (4X5=20) QP CODE H1016"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_D41",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "important",
+        "measures",
+        "central",
+        "tendency"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "Explain important measures of central tendency"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_D42",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "calculate",
+        "karl",
+        "person",
+        "correlation",
+        "coefficient",
+        "between",
+        "following",
+        "data"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.582,
+      "match_state": "suggested",
+      "stem": "Calculate Karl Person’s correlation coefficient between X and Y from the following data n=10, ∑x=35, ∑ y=28, ∑ x2=203,∑y2=140,∑xy=168"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_D43",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "find",
+        "regression",
+        "equations",
+        "following",
+        "data"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "stem": "Find the two regression equations from the following data X: 57 58 59 59 60 61 62 64 Y: 77 78 75 78 82 82 79 81"
+    },
+    {
+      "id": "B21EC04DC_202602_fb3d08c9_D44",
+      "paper_id": "B21EC04DC_202602_fb3d08c9",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "consider",
+        "random",
+        "experiment",
+        "throwing",
+        "dice",
+        "together",
+        "answer",
+        "following"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "Consider the random experiment of throwing two dice together and answer the following questions. a) Write down the sample space. b) What is the probability of getting a sum 6. c) What is the probability of getting a doublet. d) Write any two events which are mutually exclusive and exhaustive in the above experiment. (10X2=20)"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A01",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "measures",
+        "central",
+        "tendency"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "What is meant by measures of Central tendency?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A02",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "scatter",
+        "diagram"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "stem": "What do you mean by Scatter diagram?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A03",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mean",
+        "deviation"
+      ],
+      "nodes": [
+        "n0002",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.666,
+      "match_state": "suggested",
+      "stem": "Define Mean deviation."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A04",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "regression"
+      ],
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "stem": "What is the meaning of Regression?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A05",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "functions",
+        "national",
+        "sample",
+        "survey"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "stem": "List out two functions of National sample survey"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A06",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "conditional",
+        "probability"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.853,
+      "match_state": "suggested",
+      "stem": "Define Conditional probability."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A07",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": "f02",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Index numbers?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A08",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "line",
+        "regression"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.445,
+      "match_state": "suggested",
+      "stem": "What is the meaning of line of regression of y on x?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A09",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mutually",
+        "exclusive",
+        "event"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "stem": "Define mutually exclusive event."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A10",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "base",
+        "shifting"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "What is Base shifting?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A11",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "sampling",
+        "frame"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "stem": "What is meant by Sampling frame?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A12",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "multiple",
+        "correlation"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.853,
+      "match_state": "suggested",
+      "stem": "Define multiple correlation."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A13",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "know",
+        "coefficient",
+        "range"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "stem": "What do you know about Coefficient of range?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A14",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "weighted",
+        "arithmetic",
+        "mean",
+        "calculated"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "How weighted arithmetic mean is calculated?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_A15",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "condition",
+        "factor",
+        "reversal",
+        "test"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "stem": "State the condition of factor reversal test (1X10=10)"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B16",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "positional",
+        "average",
+        "mathematical"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the difference between positional average and mathematical average?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B17",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "axiomatic",
+        "approach",
+        "probability"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.833,
+      "match_state": "suggested",
+      "stem": "Define the axiomatic approach of probability."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B18",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "sample",
+        "size",
+        "items",
+        "has",
+        "mean",
+        "another",
+        "find",
+        "combined"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.254,
+      "match_state": "suggested",
+      "stem": "If a sample of size 22 items has a mean of 15 and another sample of size 18 items has a mean of 20, find the mean of the combined sample."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B19",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mathematical",
+        "properties",
+        "standard",
+        "deviation"
+      ],
+      "nodes": [
+        "n0018",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "What are the mathematical properties of standard deviation?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B20",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "interpret",
+        "sign",
+        "magnitude",
+        "coefficient",
+        "correlation"
+      ],
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "stem": "How do you interpret the sign and magnitude of the coefficient of correlation?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B21",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "principles",
+        "upon",
+        "theory",
+        "sampling",
+        "based"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the two key principles upon which the theory of sampling is based?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B22",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "bias",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "What is meant by bias in index numbers?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B23",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "normal",
+        "distribution",
+        "its",
+        "properties"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.462,
+      "match_state": "suggested",
+      "stem": "Define normal distribution. State its properties."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B24",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "quartile",
+        "deviation",
+        "following",
+        "values"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "stem": "Find the quartile deviation for the following values: 28,32,25,42,55,82,10,25,40,38,39"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B25",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "types",
+        "random",
+        "variables",
+        "probability"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.392,
+      "match_state": "suggested",
+      "stem": "What are the two main types of random variables in probability?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B26",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "merits",
+        "demerits",
+        "rank",
+        "correlation"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the main merits and demerits of rank correlation."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B27",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "construct",
+        "consumer",
+        "price",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.514,
+      "match_state": "suggested",
+      "stem": "How do you construct consumer price index numbers?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B28",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "method",
+        "least",
+        "square"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": "f01",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the method of least square."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B29",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "down",
+        "features",
+        "simple",
+        "random",
+        "sampling"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.626,
+      "match_state": "suggested",
+      "stem": "Write down the features of simple random sampling."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_B30",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "understand",
+        "equally",
+        "likely",
+        "events"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.336,
+      "match_state": "suggested",
+      "stem": "What do you understand by equally likely events? (2X10=20)"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C31",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "empirical",
+        "approach",
+        "probability",
+        "differs",
+        "classical"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.511,
+      "match_state": "suggested",
+      "stem": "Explain the empirical approach to probability. How it differs from classical approach?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C32",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "coefficient",
+        "variation",
+        "its",
+        "uses"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "stem": "What is coefficient of variation? What are its uses?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C33",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "following",
+        "data",
+        "values",
+        "find",
+        "regression",
+        "equation"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.547,
+      "match_state": "suggested",
+      "stem": "From the following data of values of x and y, find the regression equation of y on x. x : 2 3 4 5 6 y : 3 5 4 8 9"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C34",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "are",
+        "index",
+        "numbers",
+        "constructed",
+        "different",
+        "methods",
+        "used"
+      ],
+      "nodes": [
+        "n0011",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "How are index numbers constructed? Explain the different methods used."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C35",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "bag",
+        "contains",
+        "white",
+        "black",
+        "balls",
+        "are",
+        "drawn",
+        "together"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "stem": "A bag contains 7 white and 9 black balls. 3 balls are drawn together. What is the probability that (1) all are black (2) all are white (3) 1 white and 2 black (4) 2 white and 1 black"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C36",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "compute",
+        "median",
+        "class",
+        "frequency"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.409,
+      "match_state": "suggested",
+      "stem": "Compute median Class : 0-10 10-20 20-30 30-40 40-50 50-60 60-70 Frequency: 8 12 20 23 18 7 2"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C37",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "correlation",
+        "regression",
+        "analysis",
+        "indicate",
+        "utility",
+        "economic"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.294,
+      "match_state": "suggested",
+      "stem": "Distinguish between correlation and regression analysis and indicate the utility of regression analysis in economic activities."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C38",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "example",
+        "harmonic",
+        "mean",
+        "used",
+        "measure",
+        "central",
+        "tendency"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "stem": "Give an example where harmonic mean is used as a measure of central tendency."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C39",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "sampling",
+        "over",
+        "census",
+        "method",
+        "data",
+        "collection"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the benefits of sampling over census method of data collection."
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_C40",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "standard",
+        "deviation",
+        "given",
+        "values",
+        "code",
+        "c1001"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Find Standard deviation of the given values 4,8,10,12,15,9,7,6,5,14 (4X5=20) QP CODE C1001"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_D41",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "find",
+        "out",
+        "arithmetic",
+        "mean",
+        "direct",
+        "method",
+        "step",
+        "deviation"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "stem": "Find out Arithmetic mean by direct method and step deviation method Class : 0-10 10-20 20-30 30-40 40-50 50-60 60-70 70-80 Frequency: 15 30 53 75 100 110 115 125"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_D42",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "various",
+        "methods",
+        "studying",
+        "correlation",
+        "uses"
+      ],
+      "nodes": [
+        "n0006",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.718,
+      "match_state": "suggested",
+      "stem": "Discuss the various methods of studying correlation. What are the uses of correlation?"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_D43",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "calculate",
+        "weighted",
+        "index",
+        "number",
+        "laspeyer",
+        "method",
+        "paasche",
+        "bowley"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "Calculate Weighted Index number by (1) Laspeyer’s method (2) Paasche’s method (3) Bowley-Dorbish method (4) Fisher’s method and (5) Marshall Edgeworth method, from the data given below. Price Quantity Commodity Base year Current year Base year Current year A 4 7 10 8 B 5 9 8 6 C 6 8 15 12 D 2 2 5 6"
+    },
+    {
+      "id": "B21EC04DC_202507_a5af654d_D44",
+      "paper_id": "B21EC04DC_202507_a5af654d",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "main",
+        "non",
+        "probability",
+        "sampling",
+        "techniques",
+        "examine",
+        "advantages",
+        "limitations"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.339,
+      "match_state": "suggested",
+      "stem": "Describe the main non-probability sampling techniques and examine their advantages and limitations. (10X2=20)"
+    }
+  ]
+}

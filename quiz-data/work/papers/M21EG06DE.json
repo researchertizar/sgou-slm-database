@@ -1,0 +1,1323 @@
+{
+  "schema": "papers/1",
+  "course": "M21EG06DE",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 252,
+  "papers": [
+    {
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "97b47ba72d6334620337350386f43210513d39a41737bd753d9f85215a423caf",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/DScHizO2F4HjNVQetA0SxBbNZzRSkUC5UR0AlsbJ.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "5515fc278a695be5924407dcbdd52f49a81f071916c55b2f00a62cb2dba5faa4",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/wu5uoVuCU7FZygmst20qhBRt1aPQReyMr55GLnvc.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0015",
+      "title": "Unit 3 Drama",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 45,
+      "avg_marks": 22.5,
+      "mark_share_pct": 17.7,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to Women’s Writing and Feminism",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 33,
+      "avg_marks": 16.5,
+      "mark_share_pct": 13.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Poetry - I",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 31,
+      "avg_marks": 15.5,
+      "mark_share_pct": 12.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 1 Fiction",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 31,
+      "avg_marks": 15.5,
+      "mark_share_pct": 12.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Poetry - II",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 29,
+      "avg_marks": 14.5,
+      "mark_share_pct": 11.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 1 Introduction to A Vindication of the Rights of Woman - Mary Wollstonecraft",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 29,
+      "avg_marks": 14.5,
+      "mark_share_pct": 11.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 2 Short Story",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 14,
+      "avg_marks": 7.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 We Should All Be Feminists (TED Talk) - Chimamanda Ngozi Adichie",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 12,
+      "avg_marks": 6.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 4 “Good Souls” - Dorothy Parker",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 12,
+      "avg_marks": 6.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Four Waves of Feminism",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 4.3,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 3 “Translation, Colonialism and Rise of English” - Tejaswini Niranjana",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 7,
+      "avg_marks": 3.5,
+      "mark_share_pct": 2.8,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 3.5,
+      "topic_hint": "significance title seventeen syllables",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M21EG06DE_202602_97b47ba7_A01",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "term",
+        "black",
+        "feminism"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "stem": "Briefly explain the term ‘Black Feminism’."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_A02",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "ladder",
+        "symbolize",
+        "adrienne",
+        "rich",
+        "diving",
+        "wreck"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "stem": "What does the “ladder” symbolize in Adrienne Rich’s “Diving into the Wreck”?"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_A03",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "wollstonecraft",
+        "critique",
+        "superficial",
+        "education",
+        "girls"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.659,
+      "match_state": "suggested",
+      "stem": "How does Wollstonecraft critique superficial education for girls?"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_A04",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "comment",
+        "few",
+        "rhetorical",
+        "strategies",
+        "used",
+        "adichie",
+        "feminists"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "stem": "Comment on a few rhetorical strategies used by Adichie’s “We Should All be Feminists”."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_A05",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "significance",
+        "title",
+        "seventeen",
+        "syllables"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": "f01",
+      "match_score": 0.677,
+      "match_state": "suggested",
+      "stem": "What is the significance of the title “Seventeen Syllables”?"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_A06",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "term",
+        "ecriture",
+        "feminine",
+        "mean",
+        "feminist",
+        "literature"
+      ],
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "What does the term ‘ecriture feminine’ mean in feminist literature?"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_A07",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "gender",
+        "equality",
+        "represented",
+        "carpenter",
+        "daughter"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.294,
+      "match_state": "suggested",
+      "stem": "How is gender equality represented in “The Carpenter’s daughter”?"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_A08",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "tejaswini",
+        "call",
+        "translation",
+        "politically",
+        "changed",
+        "practice"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Why does Tejaswini call translation as a politically changed practice? (2X5=10)"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B09",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "various",
+        "issues",
+        "addressed",
+        "fourth",
+        "wave",
+        "feminism"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.489,
+      "match_state": "suggested",
+      "stem": "Explain the various issues addressed by Fourth Wave Feminism."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B10",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "kamala",
+        "das",
+        "represent",
+        "struggles",
+        "marginalized",
+        "class",
+        "dance"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.328,
+      "match_state": "suggested",
+      "stem": "How does Kamala Das represent the struggles of marginalized class in “The Dance of the Eunuchs”?"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B11",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "compare",
+        "cultural",
+        "expectations",
+        "gender",
+        "roles",
+        "women",
+        "men",
+        "described"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "stem": "Compare the cultural expectations and gender roles on women and men as described by Adichie."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B12",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "analyse",
+        "character",
+        "sketch",
+        "devaki",
+        "manambally"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "stem": "Analyse the character sketch of Devaki Manambally."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B13",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "intersectionality",
+        "applied",
+        "feminist",
+        "literature"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define the concept of intersectionality as applied in feminist literature."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B14",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "top",
+        "girls",
+        "radical",
+        "feminist",
+        "play"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "Examine Top Girls as a radical feminist play."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B15",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "mahasweta",
+        "devi",
+        "portray",
+        "gender",
+        "discrimination"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "stem": "How does Mahasweta Devi portray gender discrimination?"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B16",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "historical",
+        "social",
+        "context",
+        "good",
+        "souls"
+      ],
+      "nodes": [
+        "n0011",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.579,
+      "match_state": "suggested",
+      "stem": "Briefly explain the historical and social context of “Good Souls”."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B17",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "maya",
+        "angelou",
+        "imagine",
+        "peaceful",
+        "future",
+        "harmonious",
+        "society"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does Maya Angelou imagine a peaceful future and harmonious society?"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_B18",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "sugathakumari",
+        "capture",
+        "essence",
+        "devadasi",
+        "spiritual",
+        "journey"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "How does Sugathakumari capture the essence of devadasi’s spiritual journey? (5X6=30)"
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_C19",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "women",
+        "writing",
+        "significant",
+        "feminist",
+        "strategy",
+        "assert",
+        "change",
+        "empowerment"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "stem": "Critically examine women’s writing as a significant feminist strategy to assert change and empowerment."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_C20",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "feminist",
+        "themes",
+        "works",
+        "kishwar",
+        "naheed",
+        "maya",
+        "angelou"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "stem": "Compare and contrast feminist themes in the works of Kishwar Naheed and Maya Angelou."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_C21",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "wollstonecraft",
+        "adichie",
+        "construct",
+        "feminist",
+        "argument",
+        "different",
+        "historical"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyze how Wollstonecraft and Adichie construct feminist argument from different historical and cultural contexts."
+    },
+    {
+      "id": "M21EG06DE_202602_97b47ba7_C22",
+      "paper_id": "M21EG06DE_202602_97b47ba7",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "authors",
+        "highlight",
+        "oppressive",
+        "social",
+        "structures",
+        "critique",
+        "patriarchal",
+        "norms"
+      ],
+      "nodes": [
+        "n0015",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.259,
+      "match_state": "suggested",
+      "stem": "How do the authors highlight oppressive social structures and critique patriarchal norms in Thirst and Top Girls. (15X2=30)"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_A01",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "made",
+        "early",
+        "woman",
+        "writers",
+        "publish",
+        "under",
+        "male",
+        "pseudonyms"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "stem": "What made early woman writers to publish under male pseudonyms?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_A02",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ecofeminism"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Ecofeminism."
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_A03",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "brave",
+        "startling",
+        "truth",
+        "maya",
+        "angelou",
+        "refers",
+        "her",
+        "poem"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "What is the “brave and startling truth” that Maya Angelou refers to in her poem?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_A04",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "others",
+        "respond",
+        "devadaasi",
+        "devotion"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "stem": "How does others respond to Devadaasi’s devotion?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_A05",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "niranjana",
+        "refute",
+        "argument",
+        "english",
+        "education",
+        "free",
+        "minds"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.503,
+      "match_state": "suggested",
+      "stem": "How does Niranjana refute the argument that English education would free the minds of Indians from the tyranny of their priests and develop individual consciences?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_A06",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "algonquin",
+        "round",
+        "table"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe Algonquin Round Table."
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_A07",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "doll",
+        "house",
+        "described",
+        "story"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.366,
+      "match_state": "suggested",
+      "stem": "What is the doll’s house described in the short story?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_A08",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "angie",
+        "mother",
+        "did",
+        "her",
+        "biological",
+        "abandon"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who is Angie’s mother and why did her biological mother abandon Angie? (2X5=10)"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B09",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "ecriture",
+        "feminine"
+      ],
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Ecriture Feminine"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B10",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "liberal",
+        "feminism",
+        "radical"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.327,
+      "match_state": "suggested",
+      "stem": "Distinguish between liberal feminism and radical feminism."
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B11",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "significance",
+        "speaker",
+        "journey",
+        "diving",
+        "wreck",
+        "adrienne",
+        "rich"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.664,
+      "match_state": "suggested",
+      "stem": "Discuss the significance of the speaker’s journey in “Diving into the Wreck” by Adrienne Rich."
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B12",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "comment",
+        "bonding",
+        "between",
+        "son",
+        "daughter",
+        "perunthachan"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Comment on the bonding between the son and daughter of Perunthachan."
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B13",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "wollstonecraft",
+        "problematize",
+        "addressing",
+        "women",
+        "rational",
+        "creatures"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.549,
+      "match_state": "suggested",
+      "stem": "What does Wollstonecraft problematize by addressing women as “rational creatures”?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B14",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "adichie",
+        "address",
+        "universality",
+        "feminism"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "stem": "How does Adichie address the universality of feminism?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B15",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "argument",
+        "niranjana",
+        "towards",
+        "william",
+        "jones",
+        "translation",
+        "indian",
+        "texts"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.516,
+      "match_state": "suggested",
+      "stem": "What is the argument of Niranjana towards William Jones’ translation of Indian texts?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B16",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "life",
+        "cycle",
+        "good",
+        "soul",
+        "explained",
+        "dorothy",
+        "parker"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "stem": "Write a short note on the life cycle of a Good Soul is explained by Dorothy Parker."
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B17",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "comment",
+        "significance",
+        "title",
+        "seventeen",
+        "syllables"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": "f01",
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "stem": "Comment on the significance of the title “Seventeen Syllables”."
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_B18",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "opening",
+        "scene",
+        "play",
+        "top",
+        "girls"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.75,
+      "match_state": "suggested",
+      "stem": "Explain the opening scene of the play Top Girls. (5X6=30)"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_C19",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "maya",
+        "angelou",
+        "convey",
+        "potential",
+        "human",
+        "unity",
+        "consequences"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does Maya Angelou convey the potential for human unity and the consequences of failing to recognize our shared humanity in the poem “A Brave and Starting Truth?”"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_C20",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "sugathakumari",
+        "devadaasi",
+        "offers",
+        "powerful",
+        "meditation",
+        "complexities",
+        "devotion",
+        "nature"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.593,
+      "match_state": "suggested",
+      "stem": "Sugathakumari’s “Devadaasi” offers a powerful meditation on the complexities of devotion, the nature of divine presence, and the struggle for spiritual fulfilment. Discuss."
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_C21",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "introduction",
+        "vindication",
+        "rights",
+        "woman",
+        "does",
+        "mary",
+        "wollstonecraft",
+        "construct"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.451,
+      "match_state": "suggested",
+      "stem": "In the introduction to A Vindication of the Rights of Woman, how does Mary Wollstonecraft construct her argument for women’s education as a foundational aspect of societal advancement?"
+    },
+    {
+      "id": "M21EG06DE_202412_5515fc27_C22",
+      "paper_id": "M21EG06DE_202412_5515fc27",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "explore",
+        "complex",
+        "portrayal",
+        "female",
+        "ambition",
+        "its",
+        "consequences",
+        "caryl"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "stem": "Explore the complex portrayal of female ambition and its consequences in Caryl Churchill's Top Girls. (15X2=30)"
+    }
+  ]
+}

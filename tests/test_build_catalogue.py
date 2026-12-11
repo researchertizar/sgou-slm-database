@@ -1,3 +1,5 @@
+"""Contract tests for catalogue generation: normalized shapes, counts, encoding, and validation failures."""
+
 import json
 import os
 import unittest

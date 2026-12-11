@@ -1,0 +1,286 @@
+{
+  "schema": "outline/1",
+  "course": "B21CA24DE",
+  "title": "Internet of Things",
+  "language": "en",
+  "source": {
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/dbEfiyDIDwvQsYeKylLNRNAo5ryiFB4DrHm8lZV6.pdf",
+    "sha256": "c869627b3706afa27f57fd62a579fcfd1adc7c5ba10154880df9012fddd26bbe",
+    "pages": 345,
+    "page_offset": 0,
+    "method": "contents",
+    "font_legacy": false
+  },
+  "nodes": [
+    {
+      "id": "n0001",
+      "parent": null,
+      "title": "BLOCK 1 IoT – Applications & Architectures",
+      "level": 0,
+      "role": "block",
+      "pdf": 1,
+      "printed": 1
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "UNIT 1 Introduction to IoT and its key features",
+      "level": 1,
+      "role": "unit",
+      "pdf": 2,
+      "printed": 2
+    },
+    {
+      "id": "n0003",
+      "parent": "n0001",
+      "title": "UNIT 2 IoT Applications",
+      "level": 1,
+      "role": "unit",
+      "pdf": 14,
+      "printed": 14
+    },
+    {
+      "id": "n0004",
+      "parent": "n0001",
+      "title": "UNIT 3 Convergence of IT and OT",
+      "level": 1,
+      "role": "unit",
+      "pdf": 22,
+      "printed": 22
+    },
+    {
+      "id": "n0005",
+      "parent": "n0001",
+      "title": "UNIT 4 IoT Architecture",
+      "level": 1,
+      "role": "unit",
+      "pdf": 31,
+      "printed": 31
+    },
+    {
+      "id": "n0006",
+      "parent": null,
+      "title": "BLOCK 2 Engineering IoT Networks",
+      "level": 0,
+      "role": "block",
+      "pdf": 41,
+      "printed": 41
+    },
+    {
+      "id": "n0007",
+      "parent": "n0006",
+      "title": "UNIT 1 Smart Objects",
+      "level": 1,
+      "role": "unit",
+      "pdf": 42,
+      "printed": 42
+    },
+    {
+      "id": "n0008",
+      "parent": "n0006",
+      "title": "UNIT 2 Communication Criteria",
+      "level": 1,
+      "role": "unit",
+      "pdf": 50,
+      "printed": 50
+    },
+    {
+      "id": "n0009",
+      "parent": "n0006",
+      "title": "UNIT 3 Communication Protocols",
+      "level": 1,
+      "role": "unit",
+      "pdf": 57,
+      "printed": 57
+    },
+    {
+      "id": "n0010",
+      "parent": "n0006",
+      "title": "UNIT 4 IoT Access Technologies",
+      "level": 1,
+      "role": "unit",
+      "pdf": 64,
+      "printed": 64
+    },
+    {
+      "id": "n0011",
+      "parent": null,
+      "title": "BLOCK 3 IP as IoT Network Layer",
+      "level": 0,
+      "role": "block",
+      "pdf": 71,
+      "printed": 71
+    },
+    {
+      "id": "n0012",
+      "parent": "n0011",
+      "title": "UNIT 1 Business Case for IP",
+      "level": 1,
+      "role": "unit",
+      "pdf": 72,
+      "printed": 72
+    },
+    {
+      "id": "n0013",
+      "parent": "n0011",
+      "title": "UNIT 2 IP Adoption or Adaptation for IoT",
+      "level": 1,
+      "role": "unit",
+      "pdf": 85,
+      "printed": 85
+    },
+    {
+      "id": "n0014",
+      "parent": "n0011",
+      "title": "UNIT 3 Need for Optimization of IP",
+      "level": 1,
+      "role": "unit",
+      "pdf": 99,
+      "printed": 99
+    },
+    {
+      "id": "n0015",
+      "parent": "n0011",
+      "title": "UNIT 4 Optimizing IP For IoT",
+      "level": 1,
+      "role": "unit",
+      "pdf": 111,
+      "printed": 111
+    },
+    {
+      "id": "n0016",
+      "parent": null,
+      "title": "BLOCK 4 Transport Layer & Application Protocols",
+      "level": 0,
+      "role": "block",
+      "pdf": 121,
+      "printed": 121
+    },
+    {
+      "id": "n0017",
+      "parent": "n0016",
+      "title": "UNIT 1Transport Layer",
+      "level": 1,
+      "role": "unit",
+      "pdf": 122,
+      "printed": 122
+    },
+    {
+      "id": "n0018",
+      "parent": "n0016",
+      "title": "UNIT 2 Supervisory Control and Data Acquisition (SCADA)",
+      "level": 1,
+      "role": "unit",
+      "pdf": 132,
+      "printed": 132
+    },
+    {
+      "id": "n0019",
+      "parent": "n0016",
+      "title": "UNIT 3 Generic Web-Based Protocols",
+      "level": 1,
+      "role": "unit",
+      "pdf": 141,
+      "printed": 141
+    },
+    {
+      "id": "n0020",
+      "parent": "n0016",
+      "title": "UNIT 4 IoT Application Layer Protocols",
+      "level": 1,
+      "role": "unit",
+      "pdf": 151,
+      "printed": 151
+    },
+    {
+      "id": "n0021",
+      "parent": null,
+      "title": "BLOCK 5 Data and Analytics for IoT",
+      "level": 0,
+      "role": "block",
+      "pdf": 160,
+      "printed": 160
+    },
+    {
+      "id": "n0022",
+      "parent": "n0021",
+      "title": "UNIT 1 Introduction to Data Analytics for IoT",
+      "level": 1,
+      "role": "unit",
+      "pdf": 161,
+      "printed": 161
+    },
+    {
+      "id": "n0023",
+      "parent": "n0021",
+      "title": "UNIT 2 Big Data Analytics Tools and Technology",
+      "level": 1,
+      "role": "unit",
+      "pdf": 172,
+      "printed": 172
+    },
+    {
+      "id": "n0024",
+      "parent": "n0021",
+      "title": "UNIT 3 Edge Streaming Analytics",
+      "level": 1,
+      "role": "unit",
+      "pdf": 183,
+      "printed": 183
+    },
+    {
+      "id": "n0025",
+      "parent": "n0021",
+      "title": "UNIT 4 Network Analytics",
+      "level": 1,
+      "role": "unit",
+      "pdf": 193,
+      "printed": 193
+    },
+    {
+      "id": "n0026",
+      "parent": null,
+      "title": "BLOCK 6 IoT Security & Introduction to Arduino and Raspberry Pi",
+      "level": 0,
+      "role": "block",
+      "pdf": 203,
+      "printed": 203
+    },
+    {
+      "id": "n0027",
+      "parent": "n0026",
+      "title": "UNIT 1 Common Challenges in Operational Technology (OT) Security 204 UNIT 2 Formal Risk Analysis Structures – OCTAVE & FAIR",
+      "level": 1,
+      "role": "unit",
+      "pdf": 234,
+      "printed": 234
+    },
+    {
+      "id": "n0028",
+      "parent": "n0026",
+      "title": "UNIT 3Arduino – Basics on Integration of Sensors and Actuators",
+      "level": 1,
+      "role": "unit",
+      "pdf": 267,
+      "printed": 267
+    },
+    {
+      "id": "n0029",
+      "parent": "n0026",
+      "title": "UNIT 4 Implementation of IoT using Raspberry Pi",
+      "level": 1,
+      "role": "unit",
+      "pdf": 305,
+      "printed": 305
+    },
+    {
+      "id": "n0030",
+      "parent": null,
+      "title": "Model Question Paper Sets",
+      "level": 0,
+      "role": "section",
+      "pdf": 330,
+      "printed": 330
+    }
+  ]
+}

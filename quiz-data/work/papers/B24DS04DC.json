@@ -1,0 +1,1242 @@
+{
+  "schema": "papers/1",
+  "course": "B24DS04DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "c4093b9536c34968107a07e72927ed58c19741d3aac38e7a6188f75200d8b31b",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/5eZlFrIkwnb8W9iT6LrZw6G2QwPpz4JBpPI25sMq.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0028",
+      "title": "Unit 2 Data Fragmentation and Replication",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 33,
+      "avg_marks": 33.0,
+      "mark_share_pct": 14.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0030",
+      "title": "Unit 4 Future Trends in Databases",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 28,
+      "avg_marks": 28.0,
+      "mark_share_pct": 12.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Database System Architecture",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 Types of NoSQL Databases",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 3 NoSQL Database Examples",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 ER Model",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.4,
+      "sec_types": [
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Introduction to PL/SQL",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Procedures and Functions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.3,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to DBMS",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 3.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 SQL Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Views and Transaction Control Commands",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Cursors",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0027",
+      "title": "Unit 1 Distributed Database Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Functional Dependency",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.6,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 Introduction to NoSQL",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0025",
+      "title": "Unit 4 NoSQL in Practice",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.6,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 ER Model to Database Schema",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Serializability",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Triggers",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Deadlocks",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.9,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0029",
+      "title": "Unit 3 Big data and Data bases",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.9,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Part - 2 Block 04 Transaction Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Introduction to Transaction Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B24DS04DC_202508_c4093b95_A01",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "independence"
+      ],
+      "nodes": [
+        "n0002",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define data independence."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A02",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "database"
+      ],
+      "nodes": [
+        "n0027",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define database."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A03",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concurrency",
+        "control"
+      ],
+      "nodes": [
+        "n0030",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is concurrency control?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A04",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "characteristics",
+        "application",
+        "programmers"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "Mention any two characteristics of application programmers."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A05",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ddl",
+        "stands"
+      ],
+      "nodes": [
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "stem": "DDL stands for?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A06",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sql",
+        "clause",
+        "used",
+        "order",
+        "tuples",
+        "result",
+        "query"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.808,
+      "match_state": "suggested",
+      "stem": "Which SQL clause is used to order the tuples in the result of a query?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A07",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "view"
+      ],
+      "nodes": [
+        "n0018",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define view."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A08",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "datatypes",
+        "sql"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "stem": "Give any two datatypes of PL/SQL."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A09",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cursor",
+        "sql"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a cursor in SQL?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A10",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "transaction"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define transaction."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A11",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "nosql",
+        "stand"
+      ],
+      "nodes": [
+        "n0030",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "stem": "What does NoSQL stand for?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A12",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "document",
+        "mongodb"
+      ],
+      "nodes": [
+        "n0023",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "stem": "Define a document in MongoDB."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A13",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "cql",
+        "provide"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What does CQL provide?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A14",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "storage",
+        "system",
+        "used",
+        "hadoop"
+      ],
+      "nodes": [
+        "n0029",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.619,
+      "match_state": "suggested",
+      "stem": "What is the main storage system used in Hadoop?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_A15",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dbaas"
+      ],
+      "nodes": [
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is DBaaS? (1X10=10)"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B16",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "data",
+        "models"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Name any four data models."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B17",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "tier",
+        "architecture"
+      ],
+      "nodes": [
+        "n0003",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "stem": "What is two tier architecture?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B18",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "functional",
+        "dependency",
+        "example"
+      ],
+      "nodes": [
+        "n0007",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.69,
+      "match_state": "suggested",
+      "stem": "Define Functional dependency. Give an example."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B19",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "command",
+        "used",
+        "permanently",
+        "delete",
+        "entire",
+        "database",
+        "write",
+        "its"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.464,
+      "match_state": "suggested",
+      "stem": "Which command is used to permanently delete entire database. Write its syntax."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B20",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "sql",
+        "block",
+        "print",
+        "hello",
+        "world"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.766,
+      "match_state": "suggested",
+      "stem": "Write a PL/SQL block to print Hello world."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B21",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "implicit",
+        "cursor",
+        "its",
+        "attributes"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "stem": "What is an implicit cursor? Give its two attributes."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B22",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "conditions",
+        "deadlock"
+      ],
+      "nodes": [
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the four conditions for deadlock?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B23",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "sql"
+      ],
+      "nodes": [
+        "n0022",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "Give any two characteristics of No SQL DB."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B24",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "cap",
+        "theorem"
+      ],
+      "nodes": [
+        "n0022",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain CAP Theorem."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_B25",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "data",
+        "replication",
+        "its",
+        "use"
+      ],
+      "nodes": [
+        "n0028",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "What is data replication? What is its use? (2X5=10)"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C26",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "database",
+        "anomalies"
+      ],
+      "nodes": [
+        "n0007",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "stem": "Explain Database Anomalies."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C27",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "constraints",
+        "types"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.474,
+      "match_state": "suggested",
+      "stem": "What are constraints? Explain three types of constraints."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C28",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "given",
+        "table",
+        "emp",
+        "empno",
+        "empname",
+        "designation",
+        "write",
+        "sql"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Given a table emp (empno, empname, designation).Write SQL queries to create the table and to display the details of all managers."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C29",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "views"
+      ],
+      "nodes": [
+        "n0010",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.834,
+      "match_state": "suggested",
+      "stem": "Give the advantages and disadvantages of views."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C30",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "special",
+        "operators",
+        "sql"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.633,
+      "match_state": "suggested",
+      "stem": "Explain special operators of PL/SQL."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C31",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "sql",
+        "procedures",
+        "its",
+        "parts"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "What is PL/SQL Procedures? Explain its three parts."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C32",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "sql",
+        "conditional",
+        "statements"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.722,
+      "match_state": "suggested",
+      "stem": "Explain any three PL/SQL conditional statements."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C33",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "parameter",
+        "modes",
+        "procedures"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.755,
+      "match_state": "suggested",
+      "stem": "What are parameter modes in procedures?"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C34",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "schedules",
+        "dbms"
+      ],
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.699,
+      "match_state": "suggested",
+      "stem": "Explain types of schedules in DBMS."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_C35",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "features",
+        "distributed",
+        "databases"
+      ],
+      "nodes": [
+        "n0027",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "stem": "Explain key features of distributed databases. (4X5=20)"
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_D36",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "model",
+        "its",
+        "various",
+        "components",
+        "draw",
+        "hospital",
+        "management",
+        "system"
+      ],
+      "nodes": [
+        "n0004",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 0.319,
+      "match_state": "suggested",
+      "stem": "What is an ER Model? Explain its various components. Draw an ER model for hospital management system."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_D37",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "concurrency",
+        "control",
+        "implemented",
+        "dbms"
+      ],
+      "nodes": [
+        "n0028",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "stem": "Explain how concurrency control is implemented in DBMS."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_D38",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "features",
+        "working",
+        "mongo"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "stem": "Explain the key features and working of Mongo DB."
+    },
+    {
+      "id": "B24DS04DC_202508_c4093b95_D39",
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "data",
+        "fragmentation",
+        "types",
+        "advantages",
+        "disadvantages",
+        "6marks"
+      ],
+      "nodes": [
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "stem": "a)What is data fragmentation? ( 3 marks) b) Explain the types of fragmentation. (6 marks) c) Explain the advantages and disadvantages of data fragmentation. (6marks) (15X2=30)"
+    }
+  ]
+}

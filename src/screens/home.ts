@@ -1,3 +1,4 @@
+/** Home states for discovery and return visits, including the explainable next-study-action card. */
 import { escHtml, fullUrl, LEVEL_INFO } from '../data/client';
 import { uiLabel } from '../i18n/labels';
 import type { AppStore } from '../state/store';

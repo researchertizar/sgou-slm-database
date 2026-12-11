@@ -1,0 +1,1069 @@
+{
+  "schema": "papers/1",
+  "course": "B21SO01DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 125,
+  "papers": [
+    {
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "fb6bfd85dde621df65bcfb2521ad1951118cce24a2b0b52d16a03ba8bd055723",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/QKyGfE0q7bVqd2NocVXSayM8VjmwDXCW3FnTtWuo.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0001",
+      "title": "B21SO01DC- Print",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 35,
+      "avg_marks": 35.0,
+      "mark_share_pct": 57.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "sociology-QP",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 26,
+      "avg_marks": 26.0,
+      "mark_share_pct": 42.6,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A01",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "socius",
+        "was",
+        "derived",
+        "language"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "The term “Socius” was derived from which language?"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A02",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "defined",
+        "sociology",
+        "science",
+        "social",
+        "phenomena",
+        "subject",
+        "natural"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "stem": "Who defined “Sociology as science of social phenomena subject to natural and invariable laws”?"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A03",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "individual",
+        "position",
+        "society",
+        "known"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Individual’s position in a society is known as."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A04",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "group",
+        "people",
+        "who",
+        "come",
+        "together",
+        "specific",
+        "purpose",
+        "period"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "A group of people who come together for specific purpose for a specific period of time is known as."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A05",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "defined",
+        "society",
+        "consisting",
+        "people",
+        "are",
+        "working",
+        "together"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who defined that “society is consisting of people who are working together for shared Goals”?"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A06",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "patrilocal",
+        "families",
+        "are",
+        "otherwise",
+        "known"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Patrilocal families are otherwise known as."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A07",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "hypergamous",
+        "marriage",
+        "are",
+        "also",
+        "known"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "The hypergamous marriage are also known as."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A08",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "primitive",
+        "belief",
+        "regarding",
+        "supernatural",
+        "forces",
+        "human",
+        "nature"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the primitive belief regarding supernatural forces or human nature connection."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A09",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "coined",
+        "term",
+        "reference",
+        "group",
+        "social",
+        "science"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.251,
+      "match_state": "suggested",
+      "stem": "Who coined the term “Reference group” in social science?"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A10",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "wrote",
+        "famous",
+        "book",
+        "folkways"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who wrote the famous book “Folkways” ?"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A11",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "process",
+        "brings",
+        "relative",
+        "permanent",
+        "changes",
+        "public",
+        "behavior",
+        "called"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "The process that brings relative or permanent changes in public behavior is called."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A12",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "said",
+        "culture",
+        "cumulative",
+        "creation",
+        "man"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who said culture is the cumulative creation of man?"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A13",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "process",
+        "individual",
+        "learns",
+        "behave",
+        "anticipate",
+        "behaviour",
+        "according",
+        "designated"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "The process by which an individual learns to behave and anticipate the behaviour according to designated role is called."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A14",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "defined",
+        "social",
+        "change",
+        "alternation",
+        "current",
+        "organization",
+        "structure"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who defined social change as “an alternation of current social organization structure and function of society”?"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_A15",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "introduced",
+        "term",
+        "challenges",
+        "responsibilities"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who introduced the term “Challenges and Responsibilities”? (1X10=10)"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B16",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "forces",
+        "scientific",
+        "revolution"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "stem": "Identify any two forces of Scientific Revolution."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B17",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "idealism",
+        "mention",
+        "its",
+        "importance",
+        "daily",
+        "life"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "stem": "Define Idealism, Mention its importance in daily life."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B18",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "role",
+        "strain",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by role strain? Give examples."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B19",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "social",
+        "system"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "stem": "List four features of Social System."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B20",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "modern",
+        "institutions",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define Modern institutions with suitable examples."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B21",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "identify",
+        "features",
+        "tertiary",
+        "kin"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Identify the features of Tertiary Kin."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B22",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "social",
+        "group",
+        "features"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.503,
+      "match_state": "suggested",
+      "stem": "Define Social Group. Give any two features."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B23",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "agencies",
+        "social",
+        "control",
+        "modern",
+        "life"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "List four Agencies of Social Control in modern social life."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B24",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "types",
+        "conformity"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "stem": "What are the major types of Conformity?"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B25",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "deviance",
+        "types"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "stem": "List four major deviance types."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B26",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "cultural",
+        "relativism"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "stem": "Define Cultural Relativism."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B27",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "multiculturalism",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define Multiculturalism. Give examples."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B28",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "adult",
+        "socialization"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define Adult Socialization."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B29",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "social",
+        "norms",
+        "mention",
+        "its",
+        "characteristics"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "stem": "Define Social Norms. Mention its characteristics."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_B30",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "density",
+        "civilization"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by Density of Civilization? (2X10=20)"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C31",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "sociological",
+        "background",
+        "french",
+        "revolution"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "Discuss the sociological background of French revolution."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C32",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "epistemological",
+        "background",
+        "sociology",
+        "political",
+        "science"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "stem": "Discuss the Epistemological background of Sociology and Political science."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C33",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "features",
+        "modern",
+        "cybernetic",
+        "society",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the features of modern cybernetic society with suitable examples."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C34",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "new",
+        "trends",
+        "marriage",
+        "practices",
+        "india"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically evaluate the new Trends of Marriage Practices in India."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C35",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "think",
+        "nuclear",
+        "family",
+        "more",
+        "suitable",
+        "join",
+        "current"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Do you think that nuclear family is more suitable than join family in current socio-cultural context ? Comment."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C36",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "features",
+        "theory",
+        "anomie"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Discuss the major features of ‘Theory of anomie’."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C37",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "cultural",
+        "diffusion",
+        "mention",
+        "stages"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define Cultural Diffusion. Mention the stages of Cultural Diffusion."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C38",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "internet",
+        "primary",
+        "socialization"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically examine the role of internet in Primary socialization."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C39",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "folkways",
+        "mention",
+        "its",
+        "nature",
+        "functions",
+        "modern",
+        "social",
+        "life"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define folkways. Mention its nature and functions in modern social life."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_C40",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "negative",
+        "consequence",
+        "social",
+        "mobility"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.251,
+      "match_state": "suggested",
+      "stem": "Examine negative consequence of social mobility. (4X5=20)"
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_D41",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "significance",
+        "sociological",
+        "imagination",
+        "thinking",
+        "sociologically"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.287,
+      "match_state": "suggested",
+      "stem": "Evaluate the significance of sociological imagination in thinking sociologically."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_D42",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "process",
+        "social",
+        "change",
+        "accordance",
+        "status",
+        "changes",
+        "contemporary"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the process of social change in accordance with status changes in contemporary Kerala."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_D43",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "role",
+        "religious",
+        "institutions",
+        "socio",
+        "cultural",
+        "fabrics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically evaluate the role of religious institutions in the socio-cultural fabrics of Kerala."
+    },
+    {
+      "id": "B21SO01DC_202405_fb6bfd85_D44",
+      "paper_id": "B21SO01DC_202405_fb6bfd85",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "role",
+        "formal",
+        "social",
+        "controlling",
+        "mechanisms",
+        "maintaining",
+        "equilibrium"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate the role of formal social controlling mechanisms in maintaining social equilibrium. (10X2=20)"
+    }
+  ]
+}

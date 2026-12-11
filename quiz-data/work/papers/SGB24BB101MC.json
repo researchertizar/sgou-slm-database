@@ -1,0 +1,719 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24BB101MC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 106,
+  "papers": [
+    {
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "ede5f9f5fa32c5212312f1c48271183e42c46d9acdea03e2a6b77956fc7c12f1",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/dvV5eq5LislRSim1cinOo2mw9T8ofGikbUNbtVHM.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0004",
+      "title": "Unit - 3",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 26,
+      "avg_marks": 26.0,
+      "mark_share_pct": 45.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit - 1 Controlling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 26,
+      "avg_marks": 26.0,
+      "mark_share_pct": 45.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit - 1 Directing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 8.8,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A01",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "features",
+        "management"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Write any two features of management."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A02",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "objectives",
+        "management"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "List any two objectives of management."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A03",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "name",
+        "management",
+        "principle",
+        "focuses",
+        "dividing",
+        "work",
+        "among"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention the name of the management principle that focuses on dividing work among individuals."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A04",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "father",
+        "human",
+        "relations",
+        "theory",
+        "management"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who is the father of Human Relations Theory of management?"
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A05",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "term",
+        "used",
+        "denote",
+        "general",
+        "programme",
+        "action",
+        "towards"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the term used to denote general programme of action towards the attainment of comprehensive objectives."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A06",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "know",
+        "job",
+        "specification"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you know about job specification?"
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A07",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "term",
+        "erg"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand the term ERG."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A08",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "purpose",
+        "trait",
+        "theory"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention the purpose of trait theory."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A09",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "factors",
+        "factor",
+        "theory"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the factors of two factor theory."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_A10",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "project",
+        "management",
+        "technique",
+        "used",
+        "controlling"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name a project management technique used for controlling. (1X8=8)"
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_B11",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "differences",
+        "between",
+        "policies",
+        "procedures"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "stem": "List out any two differences between policies and procedures."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_B12",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "essentials",
+        "good",
+        "plan"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mark any two essentials of a good plan."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_B13",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "delegation",
+        "authority"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is delegation of authority?"
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_B14",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "factors",
+        "influencing",
+        "job",
+        "design"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "List out the factors influencing job design."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_B15",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "objectives",
+        "manpower",
+        "planning"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the objectives of manpower planning?"
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_B16",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "qualities",
+        "good",
+        "leader"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention any two qualities of a good leader."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_B17",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "responsibility",
+        "accounting"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is responsibility accounting?"
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_B18",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "different",
+        "training",
+        "methods"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.312,
+      "match_state": "suggested",
+      "stem": "List out the different training methods. (2X6=12)"
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_C19",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "mintzberg",
+        "managerial",
+        "roles"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the Mintzberg’s managerial roles."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_C20",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "techniques",
+        "scientific",
+        "management"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the different techniques of scientific management."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_C21",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "likert",
+        "system",
+        "management"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a short on Likert’s four system of management."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_C22",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "organisations"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.261,
+      "match_state": "suggested",
+      "stem": "Describe the types of organisations."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_C23",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "23",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "limitations",
+        "external",
+        "recruitment"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the benefits and limitations of External recruitment."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_C24",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "24",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "elements",
+        "directing",
+        "function"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "Explain the elements of directing function."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_C25",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "25",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "obstacles",
+        "controlling"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the obstacles of controlling."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_C26",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "merits",
+        "budgetary",
+        "control"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the merits of budgetary control. (5X6=30)"
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_D27",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "27",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "performance",
+        "appraisal",
+        "elucidate",
+        "methods"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is Performance appraisal? Elucidate the methods of performance appraisal."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_D28",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "28",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "barriers",
+        "effective",
+        "communication",
+        "methods",
+        "overcome"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the barriers to effective communication and explain the methods to overcome the barriers."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_D29",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "29",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "techniques",
+        "controlling"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.633,
+      "match_state": "suggested",
+      "stem": "Compare and contrast the techniques of controlling."
+    },
+    {
+      "id": "SGB24BB101MC_202504_ede5f9f5_D30",
+      "paper_id": "SGB24BB101MC_202504_ede5f9f5",
+      "num": "30",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "responsibilities",
+        "functions",
+        "supervisors"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the responsibilities and functions of supervisors. (10X2=20)"
+    }
+  ]
+}

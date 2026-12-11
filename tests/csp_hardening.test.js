@@ -1,3 +1,4 @@
+// Regression coverage for Content Security Policy and unsafe inline/external resource behavior.
 const { test } = require('node:test');
 const assert = require('node:assert');
 const fs = require('fs');

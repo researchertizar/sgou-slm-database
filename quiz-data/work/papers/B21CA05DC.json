@@ -1,0 +1,2168 @@
+{
+  "schema": "papers/1",
+  "course": "B21CA05DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 270,
+  "papers": [
+    {
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "a514aea631b502727afae920e7794f168eb129cf9bff79c0068a78cd1bb779a2",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/pUogDpaexaMTC2TTsvI4Hy3iFd53XMbD8x6XO2l8.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "d7b3fe1fe5bd8973ef9900209a510e6b3894dd2b03beb24e142c02ae03ac45e8",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/0VbVWilQlIgqSrqnHUQkvl0KcwYSYxwEJosTi1pq.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 SQL Concepts",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 53,
+      "avg_marks": 26.5,
+      "mark_share_pct": 12.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Functional Dependency",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 51,
+      "avg_marks": 25.5,
+      "mark_share_pct": 12.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Database System Architecture",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 49,
+      "avg_marks": 24.5,
+      "mark_share_pct": 11.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to DBMS",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 45,
+      "avg_marks": 22.5,
+      "mark_share_pct": 10.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Digital Transmission Entity-Relationship Model",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 30,
+      "avg_marks": 15.0,
+      "mark_share_pct": 7.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Introduction to PL/SQL",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 27,
+      "avg_marks": 13.5,
+      "mark_share_pct": 6.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Views and Transaction Control Statement",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 26,
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 ER Model to Database Schema",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 21,
+      "avg_marks": 10.5,
+      "mark_share_pct": 5.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Cursors Unit 3 Procedures and Functions",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 20,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 1 Introduction to Transaction Management",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 20,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 2 Serializability",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 19,
+      "avg_marks": 9.5,
+      "mark_share_pct": 4.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 4 Deadlocks",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 15,
+      "avg_marks": 7.5,
+      "mark_share_pct": 3.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Built-in Functions",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 12,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0027",
+      "title": "Experiment 6 SQL Concepts: Views, Triggers, Procedures, Functions, and Cursors",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 2.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 3 Types of Failures and Recovery Outlines",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 9,
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 4 Triggers",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 8,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Experiment 2 Implementation of Basic Queries in SQL",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 3,
+      "avg_marks": 1.5,
+      "mark_share_pct": 0.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Experiment 3 Using Set Operations, Joins, Nesting of Queries",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 2,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.5,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0026",
+      "title": "Experiment 5 Using GROUP BY, HAVING, and SUBSTRING Functions",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 2,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.5,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "PART - II Block 04 Transaction Management",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 1,
+      "avg_marks": 0.5,
+      "mark_share_pct": 0.2,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "different types constraints",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "levels data abstraction",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "B21CA05DC_202602_a514aea6_A01",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "dbms"
+      ],
+      "nodes": [
+        "n0019",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "Define the term DBMS."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A02",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "objective",
+        "database",
+        "system"
+      ],
+      "nodes": [
+        "n0003",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.299,
+      "match_state": "suggested",
+      "stem": "Mention any one objective of a database system."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A03",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "functional",
+        "dependency"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define functional dependency."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A04",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "condition",
+        "first",
+        "normal",
+        "form"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.552,
+      "match_state": "suggested",
+      "stem": "State the condition of First Normal Form."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A05",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "purpose",
+        "attribute"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "stem": "Identify the purpose of an attribute."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A06",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "primary",
+        "key"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "Define the term primary key."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A07",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "weak",
+        "entity"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.557,
+      "match_state": "suggested",
+      "stem": "State the meaning of a weak entity."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A08",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "domain",
+        "sql"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "stem": "Discuss the role of a domain in SQL."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A09",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "view"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.634,
+      "match_state": "suggested",
+      "stem": "State the purpose of a view."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A10",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cursor",
+        "sql"
+      ],
+      "nodes": [
+        "n0013",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define a cursor in PL/SQL."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A11",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "trigger"
+      ],
+      "nodes": [
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "State the meaning of a trigger."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A12",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "transaction"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define a transaction."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A13",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "specify",
+        "meaning",
+        "lock"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Specify the meaning of a lock."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A14",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "logical",
+        "data",
+        "independence"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define logical data independence."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_A15",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "advantage",
+        "tier",
+        "architecture"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Mention any one advantage of three-tier architecture. (1X10=10)"
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B16",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "levels",
+        "data",
+        "abstraction"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": "f02",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe levels of data abstraction."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B17",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "compare",
+        "entity",
+        "relationship"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Compare entity and relationship."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B18",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "types",
+        "keys",
+        "examples"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "stem": "Discuss the types of keys with two examples."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B19",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "multivalued",
+        "attribute",
+        "example"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.549,
+      "match_state": "suggested",
+      "stem": "Describe multivalued attribute with a short example."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B20",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "different",
+        "types",
+        "failures",
+        "transaction"
+      ],
+      "nodes": [
+        "n0018",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "stem": "List the different types of failures in a transaction."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B21",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "classify",
+        "sql",
+        "data",
+        "types",
+        "examples"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "Classify SQL data types with examples."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B22",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "aggregate",
+        "functions"
+      ],
+      "nodes": [
+        "n0027",
+        "n0026"
+      ],
+      "family": null,
+      "match_score": 0.851,
+      "match_state": "suggested",
+      "stem": "Describe aggregate functions."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B23",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "use",
+        "parameter",
+        "sql"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "Explain the use of an IN parameter in PL/SQL."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B24",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "create",
+        "stored",
+        "procedure"
+      ],
+      "nodes": [
+        "n0027",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.356,
+      "match_state": "suggested",
+      "stem": "Illustrate the steps to create a stored procedure."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_B25",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "serializability"
+      ],
+      "nodes": [
+        "n0018",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "stem": "Describe the concept of serializability. (2X5=10)"
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C26",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "implicit",
+        "cursor",
+        "explicit"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.589,
+      "match_state": "suggested",
+      "stem": "Differentiate implicit cursor and explicit cursor."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C27",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "diagram",
+        "symbols"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "Explain ER diagram symbols."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C28",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "conditions",
+        "deadlock"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "Briefly explain the conditions for deadlock."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C29",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "constraints"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": "f01",
+      "match_score": 0.698,
+      "match_state": "suggested",
+      "stem": "List the different types of constraints and explain any two."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C30",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "commonly",
+        "used",
+        "sql",
+        "functions"
+      ],
+      "nodes": [
+        "n0010",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.636,
+      "match_state": "suggested",
+      "stem": "List and explain four commonly used SQL functions."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C31",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ddl",
+        "dml",
+        "operations",
+        "examples"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.305,
+      "match_state": "suggested",
+      "stem": "Describe DDL and DML operations with examples."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C32",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "explicit",
+        "cursor",
+        "working",
+        "steps"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "stem": "Explain explicit cursor working steps."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C33",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "creation",
+        "use",
+        "stored",
+        "function"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.258,
+      "match_state": "suggested",
+      "stem": "Illustrate creation and use of a stored function."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C34",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "deadlock",
+        "detection",
+        "resolution",
+        "techniques"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.555,
+      "match_state": "suggested",
+      "stem": "Describe deadlock detection and resolution techniques."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_C35",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "locking",
+        "types",
+        "used",
+        "concurrency",
+        "control"
+      ],
+      "nodes": [
+        "n0004",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "stem": "Explain locking types used in concurrency control. (4X5=20)"
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_D36",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "dbms",
+        "over",
+        "file",
+        "systems"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.49,
+      "match_state": "suggested",
+      "stem": "Describe advantages of DBMS over file systems."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_D37",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "normalization",
+        "process",
+        "example"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.317,
+      "match_state": "suggested",
+      "stem": "Explain the normalization process with example."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_D38",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "sql",
+        "trigger",
+        "structure",
+        "uses"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.329,
+      "match_state": "suggested",
+      "stem": "Describe PL/SQL trigger structure and uses."
+    },
+    {
+      "id": "B21CA05DC_202602_a514aea6_D39",
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "transaction",
+        "states",
+        "examples"
+      ],
+      "nodes": [
+        "n0010",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "Explain transaction states with examples. (15X2=30)"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A01",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "schema",
+        "describes",
+        "data",
+        "organized",
+        "stored",
+        "according",
+        "model",
+        "database"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.65,
+      "match_state": "suggested",
+      "stem": "Which schema describes how data is organized and stored according to the data model of the Database Management System?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A02",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "responsible",
+        "overall",
+        "management",
+        "maintenance",
+        "database"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.515,
+      "match_state": "suggested",
+      "stem": "Who is responsible for overall management and maintenance of database?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A03",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mechanism",
+        "used",
+        "control",
+        "simultaneous",
+        "access",
+        "data",
+        "multiple",
+        "transactions"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.614,
+      "match_state": "suggested",
+      "stem": "What mechanism is used to control simultaneous access to data by multiple transactions?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A04",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "weak",
+        "entity"
+      ],
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.859,
+      "match_state": "suggested",
+      "stem": "What is a weak entity?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A05",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "foreign",
+        "key"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a foreign key?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A06",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "smallest",
+        "unit",
+        "data",
+        "database"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.616,
+      "match_state": "suggested",
+      "stem": "What is the smallest unit of data in a database?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A07",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "domain"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a domain?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A08",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "functional",
+        "dependency",
+        "occurs",
+        "there",
+        "relationship",
+        "between",
+        "non",
+        "key"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.736,
+      "match_state": "suggested",
+      "stem": "Which functional dependency occurs when there is a relationship between non key attributes in a table?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A09",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "normal",
+        "form",
+        "eliminates",
+        "partial",
+        "dependency"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "Which normal form eliminates partial dependency?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A10",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "sql",
+        "clause",
+        "used",
+        "filter",
+        "records"
+      ],
+      "nodes": [
+        "n0022",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.489,
+      "match_state": "suggested",
+      "stem": "Name the SQL clause used to filter records?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A11",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sql",
+        "command",
+        "used",
+        "permanently",
+        "delete",
+        "table",
+        "database"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.659,
+      "match_state": "suggested",
+      "stem": "Which SQL command is used to permanently delete a table from a database?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A12",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "specify",
+        "command",
+        "used",
+        "undo",
+        "changes",
+        "made",
+        "dml",
+        "statements"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "Specify the command used to undo changes made by DML statements before a commit?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A13",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "length",
+        "function",
+        "return"
+      ],
+      "nodes": [
+        "n0027",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "stem": "What does the LENGTH () function return?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A14",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "keyword",
+        "used",
+        "reverse",
+        "order",
+        "iteration",
+        "loop"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Identify the keyword used to reverse the order of iteration in a loop?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_A15",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "types",
+        "cursors",
+        "sql"
+      ],
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "stem": "Name the two types of cursors in PL/SQL. (1X10=10)"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B16",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "levels",
+        "data",
+        "abstraction",
+        "dbms"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": "f02",
+      "match_score": 0.732,
+      "match_state": "suggested",
+      "stem": "What are the three levels of data abstraction in DBMS? Explain briefly."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B17",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "relationship",
+        "set"
+      ],
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "stem": "Define relationship and relationship set."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B18",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "generalization",
+        "specialization",
+        "modeling"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.482,
+      "match_state": "suggested",
+      "stem": "What is generalization and specialization in ER modeling?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B19",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "delete",
+        "truncate",
+        "commands",
+        "sql"
+      ],
+      "nodes": [
+        "n0022",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "Differentiate between DELETE and TRUNCATE commands in SQL."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B20",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "scalar",
+        "functions",
+        "sql"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "stem": "Explain any two scalar functions in SQL."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B21",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "parameter",
+        "modes",
+        "used",
+        "procedures"
+      ],
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "stem": "Explain the parameter modes used in procedures."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B22",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "conditions",
+        "deadlock"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "stem": "What are the conditions for deadlock?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B23",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "serializability",
+        "dbms"
+      ],
+      "nodes": [
+        "n0017",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "stem": "What is serializability in DBMS?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B24",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "properties",
+        "transaction",
+        "management"
+      ],
+      "nodes": [
+        "n0017",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What are the key properties in transaction management?"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_B25",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "sql",
+        "character",
+        "set"
+      ],
+      "nodes": [
+        "n0012",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "stem": "Explain about PL/SQL character set. (2X5=10)"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C26",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "data",
+        "independence",
+        "different",
+        "schema",
+        "levels"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.364,
+      "match_state": "suggested",
+      "stem": "What do you mean by data independence? Explain different schema levels."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C27",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "database",
+        "users"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.691,
+      "match_state": "suggested",
+      "stem": "Explain the different types of database users."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C28",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "structure",
+        "sql",
+        "block",
+        "example"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "stem": "Explain the structure of a PL/SQL block with an example."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C29",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "integrity",
+        "constraints"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": "f01",
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "stem": "Explain about different types of integrity constraints."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C30",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "sql",
+        "conditional",
+        "statements"
+      ],
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.628,
+      "match_state": "suggested",
+      "stem": "Explain PL/SQL conditional statements."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C31",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "database",
+        "triggers",
+        "example"
+      ],
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "stem": "What are database triggers? Explain with an example."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C32",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "types",
+        "failures",
+        "databases"
+      ],
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.639,
+      "match_state": "suggested",
+      "stem": "Discuss the various types of failures in databases."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C33",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "use",
+        "group",
+        "having",
+        "clauses",
+        "sql",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the use of GROUP BY and HAVING clauses in SQL with examples."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C34",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "undo",
+        "redo",
+        "operations",
+        "recovery"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Differentiate between undo and redo operations in recovery."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_C35",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "locks",
+        "shared",
+        "exclusive"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are locks? Explain shared and exclusive locks. (4X5=20)"
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_D36",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "data",
+        "models",
+        "detail"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "Explain different data models in detail."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_D37",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "normalization",
+        "1nf",
+        "2nf",
+        "3nf",
+        "suitable",
+        "example"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "What is normalization? Explain 1NF, 2NF and 3NF with suitable example."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_D38",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "sql",
+        "write",
+        "program",
+        "print",
+        "fibonacci",
+        "series"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "stem": "Discuss the advantages and disadvantages of PL/SQL. Write a program to print the Fibonacci series up to 10 terms."
+    },
+    {
+      "id": "B21CA05DC_202507_d7b3fe1f_D39",
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "pessimistic",
+        "optimistic",
+        "concurrency",
+        "control",
+        "methods",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compare and contrast pessimistic and optimistic concurrency control methods with examples. (15X2=30)"
+    }
+  ]
+}

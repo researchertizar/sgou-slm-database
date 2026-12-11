@@ -1,3 +1,4 @@
+/** Recoverable route and service failure screens; each state should offer a useful path back into the app. */
 import { escHtml } from '../data/client';
 import { icon } from '../ui/icons';
 

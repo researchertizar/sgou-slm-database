@@ -1,0 +1,1275 @@
+{
+  "course": "M21CM11DE",
+  "families": [
+    {
+      "avg_marks": 2.0,
+      "family": "f01",
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "media planning"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "0ae70aaa076909742adb1aa3baf4b2e837a7ef3f4eee6bcdd893c08f440cb230",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/sqNB9eBRFmpfajQMj6Mk94rtpYDFD7NzwWx2sCot.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "50e8727d4824c36d2bfd71a5d256da34c5f99a01dfaef22a9500474c006797c2",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/lS7U8WKiBnltytXFF3nvSs8NSuIb0HfFhsFYbH4g.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_A01",
+      "keywords": [
+        "agriculture",
+        "sector"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_A02",
+      "keywords": [
+        "agribusiness"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_A03",
+      "keywords": [
+        "liberalization"
+      ],
+      "marks": 2,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_A04",
+      "keywords": [
+        "mention",
+        "objective",
+        "public",
+        "distribution",
+        "system",
+        "pds"
+      ],
+      "marks": 2,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0014"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_A05",
+      "keywords": [
+        "rural",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0010"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_A06",
+      "keywords": [
+        "difference",
+        "between",
+        "rural",
+        "urban",
+        "consumers"
+      ],
+      "marks": 2,
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M21CM11DE_202603_0ae70aaa_A07",
+      "keywords": [
+        "media",
+        "planning"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_A08",
+      "keywords": [
+        "meant",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B09",
+      "keywords": [
+        "main",
+        "features",
+        "agricultural",
+        "sector",
+        "india"
+      ],
+      "marks": 5,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B10",
+      "keywords": [
+        "issues",
+        "agricultural",
+        "sector",
+        "india"
+      ],
+      "marks": 5,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B11",
+      "keywords": [
+        "impact",
+        "globalization",
+        "agribusiness"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B12",
+      "keywords": [
+        "role",
+        "agricultural",
+        "price",
+        "policies"
+      ],
+      "marks": 5,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B13",
+      "keywords": [
+        "characteristics",
+        "rural",
+        "consumers"
+      ],
+      "marks": 5,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B14",
+      "keywords": [
+        "scope",
+        "rural",
+        "marketing"
+      ],
+      "marks": 5,
+      "match_score": 0.88,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0004"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B15",
+      "keywords": [
+        "buying",
+        "decision",
+        "process",
+        "rural",
+        "consumers"
+      ],
+      "marks": 5,
+      "match_score": 0.669,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B16",
+      "keywords": [
+        "importance",
+        "promotion",
+        "rural",
+        "markets"
+      ],
+      "marks": 5,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0015"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B17",
+      "keywords": [
+        "role",
+        "commerce",
+        "rural",
+        "marketing"
+      ],
+      "marks": 5,
+      "match_score": 0.766,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0010"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_B18",
+      "keywords": [
+        "concept",
+        "digitalized",
+        "village"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_C19",
+      "keywords": [
+        "structure",
+        "agricultural",
+        "sector",
+        "india",
+        "its",
+        "linkages",
+        "agribusiness"
+      ],
+      "marks": 15,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_C20",
+      "keywords": [
+        "influence",
+        "liberalization",
+        "privatization",
+        "globalization",
+        "lpg",
+        "indian",
+        "agriculture"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_C21",
+      "keywords": [
+        "rural",
+        "marketing",
+        "detail",
+        "highlighting",
+        "its",
+        "features",
+        "significance",
+        "limitations"
+      ],
+      "marks": 15,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202603_0ae70aaa_C22",
+      "keywords": [
+        "promotion",
+        "distribution",
+        "strategies",
+        "rural",
+        "marketing",
+        "suitable",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202603_0ae70aaa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M21CM11DE_202507_50e8727d_A01",
+      "keywords": [
+        "media",
+        "planning"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_A02",
+      "keywords": [
+        "objectives",
+        "agricultural",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 0.894,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_A03",
+      "keywords": [
+        "agribusiness"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_A04",
+      "keywords": [
+        "you",
+        "mean",
+        "media",
+        "planning",
+        "rural",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_A05",
+      "keywords": [
+        "role",
+        "privatization",
+        "agriculture",
+        "sector"
+      ],
+      "marks": 2,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_A06",
+      "keywords": [
+        "limitations",
+        "rural",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 0.876,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0015"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_A07",
+      "keywords": [
+        "mention",
+        "components",
+        "rural",
+        "marketing",
+        "mix"
+      ],
+      "marks": 2,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_A08",
+      "keywords": [
+        "rural",
+        "urban",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 0.856,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0015"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B09",
+      "keywords": [
+        "innovations",
+        "can",
+        "used",
+        "rural",
+        "marketing"
+      ],
+      "marks": 5,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0015"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B10",
+      "keywords": [
+        "relevance",
+        "commerce",
+        "rural",
+        "marketing"
+      ],
+      "marks": 5,
+      "match_score": 0.511,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0010"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B11",
+      "keywords": [
+        "role",
+        "government",
+        "agency",
+        "development",
+        "agriculture",
+        "sector"
+      ],
+      "marks": 5,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B12",
+      "keywords": [
+        "main",
+        "components",
+        "agribusiness"
+      ],
+      "marks": 5,
+      "match_score": 0.451,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B13",
+      "keywords": [
+        "mention",
+        "major",
+        "challenges",
+        "faced",
+        "agricultural",
+        "sector",
+        "india"
+      ],
+      "marks": 5,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0002"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B14",
+      "keywords": [
+        "significance",
+        "agricultural",
+        "marketing",
+        "india"
+      ],
+      "marks": 5,
+      "match_score": 0.814,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B15",
+      "keywords": [
+        "are",
+        "different",
+        "pricing",
+        "strategies",
+        "used",
+        "rural",
+        "marketing"
+      ],
+      "marks": 5,
+      "match_score": 0.64,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B16",
+      "keywords": [
+        "emerging",
+        "trends",
+        "agricultural",
+        "marketing"
+      ],
+      "marks": 5,
+      "match_score": 0.596,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B17",
+      "keywords": [
+        "key",
+        "problems",
+        "faced",
+        "agricultural",
+        "marketing",
+        "india"
+      ],
+      "marks": 5,
+      "match_score": 0.455,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_B18",
+      "keywords": [
+        "has",
+        "globalisation",
+        "impacted",
+        "indian",
+        "agricultural",
+        "exports"
+      ],
+      "marks": 5,
+      "match_score": 0.291,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_C19",
+      "keywords": [
+        "significance",
+        "agriculture",
+        "sector",
+        "indian",
+        "economy"
+      ],
+      "marks": 15,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_C20",
+      "keywords": [
+        "assess",
+        "impact",
+        "economic",
+        "reforms",
+        "indian",
+        "agribusiness",
+        "has",
+        "lpg"
+      ],
+      "marks": 15,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_C21",
+      "keywords": [
+        "challenges",
+        "planning",
+        "distribution",
+        "channels",
+        "rural",
+        "markets",
+        "can",
+        "companies"
+      ],
+      "marks": 15,
+      "match_score": 0.4,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM11DE_202507_50e8727d_C22",
+      "keywords": [
+        "steps",
+        "involved",
+        "effective",
+        "media",
+        "planning",
+        "rural",
+        "markets"
+      ],
+      "marks": 15,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM11DE_202507_50e8727d",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 252,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 38.5,
+      "mark_share_pct": 18.2,
+      "node_id": "n0010",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Rural Marketing",
+      "total_marks": 77
+    },
+    {
+      "avg_marks": 33.0,
+      "mark_share_pct": 15.6,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Agriculture Sector",
+      "total_marks": 66
+    },
+    {
+      "avg_marks": 29.0,
+      "mark_share_pct": 13.7,
+      "node_id": "n0014",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Promotion and Communication Strategy",
+      "total_marks": 58
+    },
+    {
+      "avg_marks": 28.0,
+      "mark_share_pct": 13.3,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Agricultural Marketing",
+      "total_marks": 56
+    },
+    {
+      "avg_marks": 17.5,
+      "mark_share_pct": 8.3,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Economic Reforms and Indian Agriculture",
+      "total_marks": 35
+    },
+    {
+      "avg_marks": 14.5,
+      "mark_share_pct": 6.9,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Rural Consumers Vs Urban Consumers",
+      "total_marks": 29
+    },
+    {
+      "avg_marks": 14.5,
+      "mark_share_pct": 6.9,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Marketing Mix for Rural Market",
+      "total_marks": 29
+    },
+    {
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.2,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Innovations in Rural Marketing",
+      "total_marks": 26
+    },
+    {
+      "avg_marks": 9.5,
+      "mark_share_pct": 4.5,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Concept and Formulation",
+      "total_marks": 19
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.8,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Agricultural Price and Marketing Policies",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 5.5,
+      "mark_share_pct": 2.6,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Development of the Agricultural Sector",
+      "total_marks": 11
+    }
+  ]
+}

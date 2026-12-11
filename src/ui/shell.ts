@@ -1,3 +1,4 @@
+/** Shared app chrome: responsive navigation, theme application, top bar, clipboard helper, and transient feedback. */
 import { uiLabel } from '../i18n/labels';
 import type { ThemeMode, UiLang, WindowClass } from '../types/catalogue';
 import { icon, type IconName } from './icons';

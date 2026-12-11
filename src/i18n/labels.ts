@@ -1,3 +1,4 @@
+/** Small UI-label dictionary and language preference lookup; this is interface chrome copy, not catalogue translation. */
 import type { UiLang } from '../types/catalogue';
 
 const ML_DICT: Record<string, string> = {

@@ -1,0 +1,1097 @@
+{
+  "schema": "papers/1",
+  "course": "B21CA02SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "5b9ad62aa97cc2435d371b5203a993fed1c073b5e795f3a8e0efb9dadd088e32",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/S7kASYC0wCpBlM6oFZOR4XTs00xF58nw0KGrPbzW.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "UNIT 2 PHP Data Types, Control Structures and Functions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 51,
+      "avg_marks": 51.0,
+      "mark_share_pct": 24.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "UNIT 3 Web Application using PHP and MySQL",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 47,
+      "avg_marks": 47.0,
+      "mark_share_pct": 22.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "UNIT 3 Dynamic Web Forms with PHP",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 42,
+      "avg_marks": 42.0,
+      "mark_share_pct": 20.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "UNIT 2 Exception Handling and Web Data Interchange Technologies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 29,
+      "avg_marks": 29.0,
+      "mark_share_pct": 14.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "UNIT 4 Session Control in PHP",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 8.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "UNIT 1 Introduction to PHP",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "UNIT 1 Overview of MySQL",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A01",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "acronym",
+        "php",
+        "________________"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.264,
+      "match_state": "suggested",
+      "stem": "The acronym for PHP is ________________."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A02",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "software",
+        "handles",
+        "http",
+        "requests",
+        "xampp"
+      ],
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "Name the software that handles HTTP Requests in XAMPP."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A03",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "symbol",
+        "used",
+        "declare",
+        "variable",
+        "php"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.62,
+      "match_state": "suggested",
+      "stem": "Which symbol is used to declare a variable in PHP?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A04",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "expression",
+        "php"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by an expression in PHP?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A05",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "function",
+        "used",
+        "create",
+        "php",
+        "constants"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "Identify the function used to create PHP Constants."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A06",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "function",
+        "php",
+        "used",
+        "validate",
+        "mail",
+        "address"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "Mention the function in PHP that is used to validate an e-mail address."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A07",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "superglobal",
+        "array",
+        "used",
+        "store",
+        "session",
+        "variables"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.732,
+      "match_state": "suggested",
+      "stem": "Which superglobal array is used to store session variables?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A08",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "function",
+        "used",
+        "get",
+        "value",
+        "cookie",
+        "php"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.662,
+      "match_state": "suggested",
+      "stem": "Give the function used to get the value of a cookie in PHP."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A09",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "exception"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is an exception?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A10",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "throw",
+        "keyword",
+        "php"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.692,
+      "match_state": "suggested",
+      "stem": "What does the ‘throw’ keyword do in PHP?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A11",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "use",
+        "json_encode",
+        "function",
+        "php"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "stem": "Identify the use of json_encode( ) function in PHP."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A12",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "javascript",
+        "object",
+        "used",
+        "make",
+        "ajax",
+        "calls"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.576,
+      "match_state": "suggested",
+      "stem": "Which JavaScript object is used to make AJAX calls?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A13",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "web",
+        "application"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.283,
+      "match_state": "suggested",
+      "stem": "What do you mean by a Web Application?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A14",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "importance",
+        "model",
+        "view",
+        "controller",
+        "framework",
+        "architecture"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "Identify the importance of Model View Controller framework architecture."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_A15",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "laravel",
+        "built",
+        "object",
+        "relational",
+        "mapping",
+        "system"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the name of Laravel’s built-in Object Relational Mapping system? (1X10=10)"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B16",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "role",
+        "client",
+        "server",
+        "computing"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.41,
+      "match_state": "suggested",
+      "stem": "Identify the role of Client and Server in Client-Server Computing."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B17",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "features",
+        "php"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "What are the key features of PHP?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B18",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "php",
+        "script",
+        "prints",
+        "message",
+        "welcome"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "Write a PHP script that prints the message “Welcome”."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B19",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "basic",
+        "syntax",
+        "create",
+        "form",
+        "using",
+        "php"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Give the basic syntax to create a form using PHP."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B20",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "create",
+        "cookies",
+        "php"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.4,
+      "match_state": "suggested",
+      "stem": "How do you create a Cookies in PHP?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B21",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "relational",
+        "database",
+        "identify",
+        "key",
+        "feature"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "Define Relational Database. Identify the key feature of a Relational Database."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B22",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "identify",
+        "http",
+        "methods",
+        "used",
+        "reset",
+        "api"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Identify the HTTP methods used in RESET API."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B23",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "functional",
+        "non",
+        "requirements",
+        "web",
+        "application"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.39,
+      "match_state": "suggested",
+      "stem": "Differentiate functional and non-functional requirements of a Web Application."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B24",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "html",
+        "templates",
+        "css",
+        "styling",
+        "web",
+        "application",
+        "development"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.449,
+      "match_state": "suggested",
+      "stem": "What is the role of HTML templates and CSS styling in web application development?"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_B25",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "hosting",
+        "laravel",
+        "application"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the steps in hosting a Laravel application. (2X5=10)"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C26",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "variable",
+        "rules",
+        "followed",
+        "while",
+        "naming",
+        "php"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "stem": "Define a variable. Discuss the rules to be followed while naming a variable in PHP."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C27",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "scalar",
+        "composite",
+        "data",
+        "types",
+        "php",
+        "example"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "Describe the Scalar and Composite data types in PHP with an example."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C28",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "argument",
+        "passing",
+        "user",
+        "defined",
+        "function"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "Explain the types of argument passing to a user-defined function."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C29",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "get",
+        "post",
+        "methods",
+        "sending",
+        "form",
+        "data"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.71,
+      "match_state": "suggested",
+      "stem": "Discuss the GET and POST methods for sending form data."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C30",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "functionalities",
+        "session"
+      ],
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.605,
+      "match_state": "suggested",
+      "stem": "Explain the key functionalities of a session."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C31",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "block",
+        "diagram",
+        "php",
+        "database",
+        "connection",
+        "workflow",
+        "neat",
+        "sketch"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "stem": "Discuss the block diagram of PHP Database Connection workflow with a neat sketch."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C32",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "layers",
+        "api",
+        "security"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Explain the four key layers of API Security."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C33",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "pagination",
+        "its",
+        "importance",
+        "basic",
+        "implemented",
+        "php"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define pagination and explain its importance. Discuss how basic pagination is implemented in PHP."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C34",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "using",
+        "mvc",
+        "model",
+        "view",
+        "controller",
+        "framework",
+        "architecture"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "Explain the benefits of using MVC(Model-View-Controller) framework architecture."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_C35",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "features",
+        "codeigniter",
+        "framework",
+        "laravel"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the key features of the CodeIgniter framework and the Laravel framework. (4X5=20)"
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_D36",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "arithmetic",
+        "assignment",
+        "comparison",
+        "operators",
+        "used",
+        "php",
+        "appropriate",
+        "examples"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "Describe the Arithmetic, Assignment, and Comparison operators used in PHP. Illustrate each with appropriate examples."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_D37",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "loop",
+        "structures",
+        "supported",
+        "php",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "Explain the different types of Loop Structures supported by PHP with suitable examples."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_D38",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "tier",
+        "architecture",
+        "model",
+        "works",
+        "mvc",
+        "framework"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "Discuss the Three-Tier Architecture model and explain how it works with the MVC framework."
+    },
+    {
+      "id": "B21CA02SE_202603_5b9ad62a_D39",
+      "paper_id": "B21CA02SE_202603_5b9ad62a",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "stages",
+        "designing",
+        "developing",
+        "robust",
+        "database",
+        "system",
+        "web"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.631,
+      "match_state": "suggested",
+      "stem": "Explain the key stages in designing and developing a robust Database system for a Web Application. (15X2=30)"
+    }
+  ]
+}

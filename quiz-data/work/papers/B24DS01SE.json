@@ -1,0 +1,1063 @@
+{
+  "schema": "papers/1",
+  "course": "B24DS01SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B24DS01SE_202603_102da655",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "102da655e8fd773fd581facb3b907e2c5481efbe534f815057319dc454ed626f",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/8W2lHYRFOjUrB9vKcIHTkNnG0MPlaUayUt0yzqIF.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0011",
+      "title": "Model Questionpaper Sets",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 74,
+      "avg_marks": 74.0,
+      "mark_share_pct": 30.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "UNIT 2 Visual Perception and Cognitive Principles",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 47,
+      "avg_marks": 47.0,
+      "mark_share_pct": 19.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "UNIT 4 Power BI Deployment and Security",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 27,
+      "avg_marks": 27.0,
+      "mark_share_pct": 10.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "UNIT 1 Data Preparation and Integration in Power BI",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 10.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "UNIT 3 Designing for Different Audiences - Understanding Your Audience",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 8.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "UNIT 4 Visualization Best Practices and Trends",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "UNIT 2 Data Modelling and Dax Fundamentals",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "UNIT 3 Creating and Publishing Visual Reports",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "UNIT 1 Fundamentals of Data Visualization",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B24DS01SE_202603_102da655_A01",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.867,
+      "match_state": "suggested",
+      "stem": "Define Data Visualisation."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A02",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ensure",
+        "clarity",
+        "visual",
+        "designing"
+      ],
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.268,
+      "match_state": "suggested",
+      "stem": "Why do we ensure clarity in Visual designing?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A03",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "tufte",
+        "rule"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.336,
+      "match_state": "suggested",
+      "stem": "What is Tufte’s rule?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A04",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "ink",
+        "ratio"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Data-Ink Ratio."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A05",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "audience",
+        "analysis",
+        "data",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "stem": "What is the purpose of Audience analysis in Data Visualisation?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A06",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "story",
+        "telling",
+        "helps",
+        "data",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.441,
+      "match_state": "suggested",
+      "stem": "How Story telling helps in Data visualisation?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A07",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "use",
+        "interactive",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "What is the use of Interactive Visualisation?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A08",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "common",
+        "pitfalls",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0007",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "stem": "Write any two common pitfalls in Visualisation."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A09",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "power"
+      ],
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Power BI?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A10",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "data",
+        "connectors",
+        "power"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "stem": "Write any two data connectors in Power BI."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A11",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "modeling"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "stem": "What is Data Modeling?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A12",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "star",
+        "schema"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Star schema."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A13",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "dax"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand DAX."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A14",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "visual",
+        "reporting"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.844,
+      "match_state": "suggested",
+      "stem": "Define Visual Reporting."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_A15",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cognitive",
+        "load"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.86,
+      "match_state": "suggested",
+      "stem": "What is Cognitive Load? (1X10=10)"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B16",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "principles",
+        "visual",
+        "design"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.862,
+      "match_state": "suggested",
+      "stem": "What are the three principles of Visual Design?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B17",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "aesthetics",
+        "data",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0003",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is the role of Aesthetics in Data Visualisation?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B18",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "efficiency",
+        "visual",
+        "design",
+        "refer"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "stem": "What does efficiency in Visual design refer to?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B19",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "impact",
+        "well",
+        "told",
+        "story"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.669,
+      "match_state": "suggested",
+      "stem": "What is the impact of a well-told story?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B20",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "dax",
+        "data",
+        "modeling"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.724,
+      "match_state": "suggested",
+      "stem": "What is the importance of DAX in Data modeling?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B21",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "kpi"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is KPI?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B22",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "use",
+        "filters"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.26,
+      "match_state": "suggested",
+      "stem": "Write about the use of filters."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B23",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "drill",
+        "down",
+        "through"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.481,
+      "match_state": "suggested",
+      "stem": "Differentiate Drill Down and Drill Through."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B24",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "premises",
+        "data",
+        "gateway"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "stem": "Define on-premises Data Gateway."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_B25",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "power",
+        "service"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.848,
+      "match_state": "suggested",
+      "stem": "What is Power BI service? (2X5=10)"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C26",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "real",
+        "world",
+        "applications",
+        "data",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0011",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.552,
+      "match_state": "suggested",
+      "stem": "Write any four real world applications of Data Visualisation."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C27",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "historical",
+        "evolution",
+        "data",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.748,
+      "match_state": "suggested",
+      "stem": "Explain the historical evolution of Data Visualisation."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C28",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "down",
+        "names",
+        "stakeholders",
+        "primary",
+        "goal"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.253,
+      "match_state": "suggested",
+      "stem": "Write down the names of Stakeholders and their primary goal."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C29",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "annotations",
+        "balance",
+        "help",
+        "story",
+        "telling"
+      ],
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "stem": "How Annotations and Balance help in Story telling?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C30",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "stakeholders",
+        "groups",
+        "approach",
+        "data",
+        "visualisation"
+      ],
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "How do different Stakeholders groups approach data visualisation?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C31",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "flat",
+        "files",
+        "single",
+        "excel",
+        "approach",
+        "not",
+        "good"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Why is flat files/single Excel approach not good? Explain."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C32",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "measure",
+        "characteristics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is a measure and what are the characteristics of measure?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C33",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "time",
+        "intelligence",
+        "matters",
+        "retail"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "stem": "What is Time intelligence and why time intelligence matters in Retail?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C34",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "down",
+        "steps",
+        "publish",
+        "report"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "stem": "Write down the steps to publish a BI report."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_C35",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "dashboard",
+        "design",
+        "principles"
+      ],
+      "nodes": [
+        "n0011",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the Dashboard Design Principles? Explain. (4X5=20)"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_D36",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "gestalt",
+        "principles",
+        "examples"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.552,
+      "match_state": "suggested",
+      "stem": "Discuss in detail the Gestalt Principles with examples."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_D37",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "dashboard",
+        "principles"
+      ],
+      "nodes": [
+        "n0003",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "Describe the Dashboard Principles."
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_D38",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "use",
+        "data",
+        "preparation",
+        "key",
+        "benefits",
+        "power"
+      ],
+      "nodes": [
+        "n0007",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.639,
+      "match_state": "suggested",
+      "stem": "What is the use of Data Preparation and explain the key benefits of Data Preparation in Power BI?"
+    },
+    {
+      "id": "B24DS01SE_202603_102da655_D39",
+      "paper_id": "B24DS01SE_202603_102da655",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "workspace",
+        "roles",
+        "power"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "stem": "Write short notes on workspace and what are the roles of Power BI in workspace? (15X2=30)"
+    }
+  ]
+}

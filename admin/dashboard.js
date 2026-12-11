@@ -1,3 +1,4 @@
+// Admin dashboard controller: authenticates with the Worker, loads aggregate reports, and renders charts/tables.
 (function () {
   'use strict';
 

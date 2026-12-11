@@ -1,0 +1,751 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM11DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 111,
+  "papers": [
+    {
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "qp_code": "ENROLLMENT",
+      "session": "January 2026",
+      "exam_date": 202601,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "03ca2f701d203c425e4258f0779b9a52184859daee20096b39598f9d5118a1f5",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/74AwWkQGosxQWCAaVDAQ6qrCnJ1Rfr36T6guHeur.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 3,
+          "total": 3
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Transportation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 14.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 14.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Optimality Test",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 11.8,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Techniques of OR",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 10.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Linear Programming",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 8.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to Operations Research",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 5.9,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Assignment Problem",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 5.9,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Balanced and Unbalanced Assignment",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 5.9,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Decision Making under Uncertainty",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 1 Network Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 2 Slack",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 3 Game Theory",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 4 Payoff Matrix",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Decision Making Under Risk",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.4,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Simplex Method",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 5 Value of the Game",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21CM11DC_202601_03ca2f70_A01",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "simplex",
+        "method"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Simplex Method?"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_A02",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "pert"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is PERT?"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_A03",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "expected",
+        "value",
+        "perfect",
+        "information"
+      ],
+      "nodes": [
+        "n0013",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Give a short note on Expected Value of Perfect Information."
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_A04",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "operation",
+        "research"
+      ],
+      "nodes": [
+        "n0013",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "stem": "What do you mean by operation research?"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_A05",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "decision",
+        "tree",
+        "analysis"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.823,
+      "match_state": "suggested",
+      "stem": "What is Decision tree analysis?"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_A06",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "infeasible",
+        "solution"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.261,
+      "match_state": "suggested",
+      "stem": "What is the meaning of Infeasible solution?"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_A07",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "payoff",
+        "table"
+      ],
+      "nodes": [
+        "n0012",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is payoff table?"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_A08",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "transportation",
+        "problem"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "Write a note on transportation problem. (2X5=10)"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B09",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "solve",
+        "lpp",
+        "graphically",
+        "maximise",
+        "22x1",
+        "18x2",
+        "subject",
+        "3x1"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "Solve the LPP graphically. Maximise Z = 22X1 + 18X2 subject to: 3X1 + 2X2 ≤ 48 X1 + X2 ≤ 20 X1 ≥0 , X2 ≥ 0"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B10",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "solve",
+        "following",
+        "assignment",
+        "problem"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "stem": "Solve the following assignment problem. 1 2 3 4 A 10 12 19 11 B 5 10 7 8 C 12 14 13 11 D 8 15 11 9"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B11",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "maximin",
+        "maximax",
+        "criteria",
+        "decision",
+        "theory",
+        "nature",
+        "acts"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "stem": "Calculate Maximin and Maximax criteria of Decision theory. STATE OF NATURE ACTS A1 A2 A3 S1 25 -10 -125 S2 400 440 400 S3 650 740 750"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B12",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "draw",
+        "network",
+        "diagram",
+        "activity",
+        "time",
+        "duration"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.566,
+      "match_state": "suggested",
+      "stem": "Draw Network Diagram. Activity (i,j) 1-2 1-3 1-4 2-5 3-5 4-6 5-6 Time duration 2 4 3 1 6 5 7"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B13",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "solve",
+        "following",
+        "matrix",
+        "using",
+        "principle",
+        "dominance",
+        "code",
+        "h2010"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "stem": "Solve the following matrix using principle of Dominance. 8 10 9 14 10 11 8 12 13 12 14 13 QP CODE H2010"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B14",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 3,
+      "keywords": [
+        "merits"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the merits of OR."
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B15",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 3,
+      "keywords": [
+        "stages",
+        "decision",
+        "making"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "stem": "Explain the stages of Decision making."
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B16",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 3,
+      "keywords": [
+        "briefly",
+        "various",
+        "methods",
+        "initial",
+        "basic",
+        "feasible",
+        "solutions",
+        "transportation"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "Briefly explain various methods of initial basic feasible solutions in Transportation problem."
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B17",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 3,
+      "keywords": [
+        "features",
+        "game",
+        "theory"
+      ],
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.895,
+      "match_state": "suggested",
+      "stem": "Explain the features of Game theory."
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_B18",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 3,
+      "keywords": [
+        "transportation",
+        "assignment",
+        "problems"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.843,
+      "match_state": "suggested",
+      "stem": "Differentiate between Transportation and Assignment problems. (5X6=30)"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_C19",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "solve",
+        "following",
+        "transportation",
+        "problem",
+        "using",
+        "least",
+        "cost",
+        "method"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.753,
+      "match_state": "suggested",
+      "stem": "Solve the following Transportation problem using Least Cost method. D1 D2 D3 D4 supply O1 6 4 1 5 14 O2 8 9 2 7 16 O3 4 3 6 2 5 O4 3 2 5 1 9 Demand 6 10 15 4"
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_C20",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "various",
+        "models"
+      ],
+      "nodes": [
+        "n0012",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.375,
+      "match_state": "suggested",
+      "stem": "Explain various OR models."
+    },
+    {
+      "id": "M21CM11DC_202601_03ca2f70_C21",
+      "paper_id": "M21CM11DC_202601_03ca2f70",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "given",
+        "below",
+        "payoff",
+        "table",
+        "nature",
+        "act",
+        "suppose",
+        "probabilities"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Given below is a Payoff table: STATE OF NATURE ACT A1 A2 A3 S1 5 -1 -17 S2 18 28 30 S3 25 50 80 Suppose that the probabilities of the state of nature in this table are P(S1)=0.30; P(S2)=0.4 ; P(S3)=0.3. Find Optimal Decision if criterion follows EMV. 22.Find p, q and v from the following problem using game theory. PLAYER A PLAYER B -2 -1 2 3 (15X2=30)"
+    }
+  ]
+}

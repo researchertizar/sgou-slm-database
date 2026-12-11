@@ -132,8 +132,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Stale-while-revalidate for catalogue data
-  if (url.pathname === '/data/data.json' || url.pathname === '/data/manifest.json') {
+  // Stale-while-revalidate for catalogue & practice index metadata
+  if (url.pathname === '/data/data.json' || url.pathname === '/data/manifest.json' || url.pathname === '/data/practice/index.json') {
     event.respondWith(
       caches.open(CACHE).then(async (cache) => {
         const cached = await cache.match(req);
@@ -193,7 +193,7 @@ self.addEventListener('fetch', (event) => {
         if (cached) return cached;
         return fetch(req)
           .then((resp) => {
-            if (resp && resp.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/pdfjs/') || url.pathname.startsWith('/js/') || url.pathname.startsWith('/data/practice/outline/'))) {
+            if (resp && resp.ok && (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/pdfjs/') || url.pathname.startsWith('/js/') || url.pathname.startsWith('/data/practice/outline/') || url.pathname.startsWith('/data/practice/papers/'))) {
               const copy = resp.clone();
               void caches.open(CACHE).then((cache) => cache.put(req, copy));
             }

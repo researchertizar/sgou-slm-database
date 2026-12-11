@@ -1,0 +1,97 @@
+{
+  "schema": "outline/1",
+  "course": "M23AR01DC",
+  "title": "Arabic Syntax",
+  "language": "ar",
+  "source": {
+    "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/9kXJwX7hlGkxjKlxKhCKSQR74zWjFkyq04RDRsMB.pdf",
+    "sha256": "3c30dc4c171379b5b77b973075a2095a78ca6b25a6f2266acd18dc6fb6ae4079",
+    "pages": 238,
+    "page_offset": 0,
+    "method": "bookmarks",
+    "font_legacy": false
+  },
+  "nodes": [
+    {
+      "id": "n0001",
+      "parent": null,
+      "title": "M23AR01DC-Print",
+      "level": 0,
+      "role": "block",
+      "pdf": 1,
+      "printed": null
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "cover",
+      "level": 1,
+      "role": "unit",
+      "pdf": 1,
+      "printed": null
+    },
+    {
+      "id": "n0003",
+      "parent": "n0001",
+      "title": "M23AR01DC-Print",
+      "level": 1,
+      "role": "unit",
+      "pdf": 2,
+      "printed": null
+    },
+    {
+      "id": "n0004",
+      "parent": null,
+      "title": "documentation",
+      "level": 0,
+      "role": "block",
+      "pdf": 4,
+      "printed": null
+    },
+    {
+      "id": "n0005",
+      "parent": null,
+      "title": "M23AR01DC-Print",
+      "level": 0,
+      "role": "block",
+      "pdf": 5,
+      "printed": null
+    },
+    {
+      "id": "n0006",
+      "parent": "n0005",
+      "title": "M23AR01DC-Print",
+      "level": 1,
+      "role": "unit",
+      "pdf": 1,
+      "printed": null
+    },
+    {
+      "id": "n0007",
+      "parent": "n0006",
+      "title": "Binder1",
+      "level": 2,
+      "role": "topic",
+      "pdf": 6,
+      "printed": null
+    },
+    {
+      "id": "n0008",
+      "parent": "n0007",
+      "title": "documentation",
+      "level": 3,
+      "role": "subtopic",
+      "pdf": 235,
+      "printed": null
+    },
+    {
+      "id": "n0009",
+      "parent": "n0006",
+      "title": "documentation",
+      "level": 2,
+      "role": "topic",
+      "pdf": 237,
+      "printed": null
+    }
+  ]
+}

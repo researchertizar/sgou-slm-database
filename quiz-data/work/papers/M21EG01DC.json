@@ -1,0 +1,154 @@
+{
+  "schema": "papers/1",
+  "course": "M21EG01DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 25,
+  "papers": [
+    {
+      "paper_id": "M21EG01DC_202405_78324408",
+      "qp_code": "T5001",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "7832440832d595f0c10aef2a3c1958b6e8e4f4e98be8ce6c11830914b9b61b42",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/CXolmqDsAAKy48LBAdgpHX29aonoPdbB7jMgFrvD.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 1,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 0,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG01DC_202311_ff570683",
+      "qp_code": "S8001",
+      "session": "November 2023",
+      "exam_date": 202311,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "ff570683604149cf79c65ba3de09c22f6a1e603a8039422d165e081ed7722b0d",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/YtoH0y0LJgafcUfLC5Z92J2eh8h3FQz29Zq8zZst.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 1,
+          "total": 9
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 1,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG01DC_202405_64ab2c01",
+      "qp_code": null,
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": null,
+      "duration_hours": null,
+      "sha256": null,
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/E4vT5zofoMWZH6Ek3gStWpTKVr2WedesHiOA3kSS.pdf"
+      ],
+      "status": "flagged_wrong_file",
+      "flag_reason": "University portal serves M.A. Economics (M23EC01DC) paper under this M21EG01DC link.",
+      "ocr_used": false,
+      "sections": []
+    }
+  ],
+  "unit_weights": [],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21EG01DC_202405_78324408_B15",
+      "paper_id": "M21EG01DC_202405_78324408",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "significance",
+        "experience",
+        "london",
+        "narrated",
+        "hythloday",
+        "utopia",
+        "characters",
+        "everyman"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "(5x6=30) (15x2=30) What is the significance of the experience in London narrated by Hythloday in \"Utopia\"? Describe the characters in \"Everyman in His Humour\". How does Kyd use death in \"The Spanish Tragedy\"?"
+    },
+    {
+      "id": "M21EG01DC_202311_ff570683_B17",
+      "paper_id": "M21EG01DC_202311_ff570683",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "18. 1 (5x6=30) (15x2=30)"
+    },
+    {
+      "id": "M21EG01DC_202311_ff570683_C21",
+      "paper_id": "M21EG01DC_202311_ff570683",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "22. 2"
+    }
+  ]
+}

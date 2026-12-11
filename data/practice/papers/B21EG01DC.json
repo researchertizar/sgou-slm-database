@@ -1,0 +1,144 @@
+{
+  "course": "B21EG01DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202405,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EG01DC_202405_e7156639",
+      "qp_code": "T6004",
+      "sections": [
+        {
+          "choose": 0,
+          "marks_each": 1,
+          "name": "A",
+          "total": 0
+        },
+        {
+          "choose": 1,
+          "marks_each": 2,
+          "name": "B",
+          "total": 11
+        },
+        {
+          "choose": 0,
+          "marks_each": 5,
+          "name": "C",
+          "total": 0
+        },
+        {
+          "choose": 0,
+          "marks_each": 10,
+          "name": "D",
+          "total": 10
+        }
+      ],
+      "session": "May 2024",
+      "sha256": "e71566390aa7bf3a2f2178467612b707ae44e817659fa332004ac9945485312c",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/UrnXZZ0otoArnHbvnxlb2ttknKoFrrBqMe1Ovcv6.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202308,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EG01DC_202308_984c9555",
+      "qp_code": "S9004",
+      "sections": [
+        {
+          "choose": 0,
+          "marks_each": 1,
+          "name": "A",
+          "total": 0
+        },
+        {
+          "choose": 1,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 0,
+          "marks_each": 5,
+          "name": "C",
+          "total": 0
+        },
+        {
+          "choose": 0,
+          "marks_each": 10,
+          "name": "D",
+          "total": 11
+        }
+      ],
+      "session": "August 2023",
+      "sha256": "984c9555b8b05f2b8d09df27dd70069bf0cfcee730bfe1185253645c32e66070",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/hD4HEk2EC3McQYOtRJNjbZx4Ogle0MIbsmB7AFYc.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21EG01DC_202405_e7156639_B21",
+      "keywords": [
+        "genesis",
+        "poem",
+        "kubla",
+        "khan",
+        "yeoman",
+        "represented",
+        "sir",
+        "roger"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21EG01DC_202405_e7156639",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EG01DC_202308_984c9555_B19",
+      "keywords": [
+        "gothic",
+        "novels",
+        "comment",
+        "setting",
+        "coleridge",
+        "poem",
+        "kubla",
+        "khan"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EG01DC_202308_984c9555",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 4,
+  "unique_sessions": 2,
+  "unit_weights": []
+}

@@ -1,0 +1,729 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24UC201SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 74,
+  "papers": [
+    {
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 45,
+      "duration_hours": 2.0,
+      "sha256": "a3b22e10d1876f14ffa3557c0de0231dd9181f917b88ed1a6893c9a95edca5a8",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/nzYWBPisQIYs0hWf2DHmP3xWP0TUfFcrDAN1d8at.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/qMOuDKV0FlQrrkVoTsI3yzTaVct3AyU8BGeBmpbi.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/peCdTqEfgFw9e1O1QMZu6V2lCT2GY8TmB0PRRHqf.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/EQCre6CiBfwfVq0ET870ZtS2HEFsOElK0Y6wpKIL.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/6SLxqHQij6yKKLBA0pi3xANaaS1biACdmczwMkV2.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/KZDMw6IEawCHMNiPxahrp1Z2fTW1ml2R5Cpof4Ik.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 6,
+          "total": 6
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 2,
+          "total": 2
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Foundational Terms",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 28.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Logic: An Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 13.6,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 1 Introduction to Symbolic Logic",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 13.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 2 Verbal Reasoning",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 13.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 11.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 1 Types of Reasoning",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 11.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 3 Syllogism Rules & Fallacies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 5.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 3 Non-Verbal Reasoning",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_A01",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "indian",
+        "philosophy",
+        "term",
+        "complete",
+        "trust",
+        "faith",
+        "preceptor"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.437,
+      "match_state": "suggested",
+      "stem": "In Indian philosophy, what is the term for complete trust and faith in a preceptor?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_A02",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "many",
+        "chapters",
+        "are",
+        "contained",
+        "dhammapada"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "stem": "How many chapters are contained in the Dhammapada?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_A03",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "according",
+        "narayana",
+        "guru",
+        "sole",
+        "cause",
+        "miseries"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.534,
+      "match_state": "suggested",
+      "stem": "According to Narayana Guru, what is the sole cause of all miseries?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_A04",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "many",
+        "tirthankaras",
+        "are",
+        "recognized",
+        "jain",
+        "tradition"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "stem": "How many Tirthankaras are recognized in Jain tradition?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_A05",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "hallmark",
+        "principle",
+        "jain",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "stem": "What is the hallmark principle of Jain philosophy?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_A06",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "syllogism"
+      ],
+      "nodes": [
+        "n0007",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is a syllogism?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_A07",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cardinal",
+        "directions",
+        "used",
+        "direction",
+        "test"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.455,
+      "match_state": "suggested",
+      "stem": "What are the four cardinal directions used in a Direction Test?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_A08",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "material",
+        "truth",
+        "formal",
+        "validity"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "What is the difference between \"material truth\" and \"formal validity\"? (1X5=5)"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_B09",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "structure",
+        "dhammapada"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly describe the structure of the Dhammapada."
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_B10",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "core",
+        "teaching",
+        "narayana",
+        "guru",
+        "anukampadasakam"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "What is the core teaching of Narayana Guru’s 'Anukampadasakam'?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_B11",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "characteristics",
+        "logic"
+      ],
+      "nodes": [
+        "n0013",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.349,
+      "match_state": "suggested",
+      "stem": "Describe the characteristics of Logic."
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_B12",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "fallacy",
+        "terms"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is the \"Fallacy of Four Terms\"?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_B13",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "truth",
+        "functionality",
+        "propositional",
+        "logic"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.498,
+      "match_state": "suggested",
+      "stem": "What is meant by \"truth-functionality\" in propositional logic?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_B14",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "material",
+        "truth",
+        "formal",
+        "validity"
+      ],
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "Distinguish between \"Material Truth\" and \"Formal Validity.\""
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_B15",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "concept",
+        "reasoning"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly define the concept of reasoning."
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_B16",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "skills",
+        "involved",
+        "non",
+        "verbal",
+        "reasoning"
+      ],
+      "nodes": [
+        "n0015",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "stem": "List two key skills involved in non-verbal reasoning. (2X5=10)"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_C17",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "17",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "six",
+        "phases",
+        "shadbhavavikara",
+        "described",
+        "narayana",
+        "guru"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.464,
+      "match_state": "suggested",
+      "stem": "What are the six phases (Shadbhavavikara) described by Narayana Guru?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_C18",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "18",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "components",
+        "categorical",
+        "proposition"
+      ],
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.49,
+      "match_state": "suggested",
+      "stem": "Explain the four key components of a categorical proposition."
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_C19",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "logic",
+        "scientific",
+        "research"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "stem": "Explain the role of logic in scientific research."
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_C20",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "reasoning",
+        "human",
+        "life"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.415,
+      "match_state": "suggested",
+      "stem": "Discuss the importance of reasoning in human life."
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_C21",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "reading",
+        "comprehension",
+        "considered",
+        "vital",
+        "part",
+        "verbal",
+        "reasoning"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "stem": "Why is reading comprehension considered a vital part of verbal reasoning?"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_C22",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "circular",
+        "arrangement",
+        "method",
+        "differs",
+        "linear",
+        "arrangements"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.476,
+      "match_state": "suggested",
+      "stem": "Explain the \"Circular Arrangement Method\" and how it differs from linear arrangements. (5X4=20)"
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_D23",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "23",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "concepts",
+        "agape",
+        "rahma",
+        "anukampa"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "Compare and contrast the concepts of 'Agape', 'Rahma', and 'Anukampa'."
+    },
+    {
+      "id": "SGB24UC201SE_202603_a3b22e10_D24",
+      "paper_id": "SGB24UC201SE_202603_a3b22e10",
+      "num": "24",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "logic",
+        "language",
+        "pure",
+        "reason",
+        "evaluate",
+        "statement",
+        "based",
+        "its"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "\"Logic is the language of pure reason.\" Evaluate this statement based on its objective nature. (10X1=10)"
+    }
+  ]
+}

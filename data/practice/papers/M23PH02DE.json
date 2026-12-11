@@ -1,0 +1,2031 @@
+{
+  "course": "M23PH02DE",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "9a02660cb77f27fc7503c795cfdf9a0ffa2a9ec703b5376aab4e4b6a8adb362a",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/vY8AT7YiU1bkuQVdsWW1gkg50P9YJ7MHbZdWgisA.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "77b1095e6716c37ce7924c73682e7e86bb4f6d6e382bc72ddeba3506bd62107e",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/RvA1dhoXR2exmYLRny4IorXwSOtuyAJz4pw42X7O.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A01",
+      "keywords": [
+        "ecology"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0016"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A02",
+      "keywords": [
+        "anthropocentrism"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A03",
+      "keywords": [
+        "ecosystem"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A04",
+      "keywords": [
+        "notion",
+        "vasudhaiva",
+        "kudumbakam"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A05",
+      "keywords": [
+        "environmental",
+        "philosophy"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0016"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A06",
+      "keywords": [
+        "who",
+        "proposed",
+        "notion",
+        "deep",
+        "ecology"
+      ],
+      "marks": 1,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A07",
+      "keywords": [
+        "who",
+        "articulated",
+        "philosophy",
+        "animal",
+        "rights"
+      ],
+      "marks": 1,
+      "match_score": 0.468,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0015"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A08",
+      "keywords": [
+        "sentientism"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A09",
+      "keywords": [
+        "name",
+        "exponent",
+        "deontological",
+        "ethics"
+      ],
+      "marks": 1,
+      "match_score": 0.273,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A10",
+      "keywords": [
+        "who",
+        "proposed",
+        "land",
+        "ethic"
+      ],
+      "marks": 1,
+      "match_score": 0.528,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A11",
+      "keywords": [
+        "who",
+        "used",
+        "metaphor",
+        "think",
+        "like",
+        "mountain"
+      ],
+      "marks": 1,
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A12",
+      "keywords": [
+        "considered",
+        "manifesto",
+        "biodiversity"
+      ],
+      "marks": 1,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A13",
+      "keywords": [
+        "name",
+        "ecofeminist",
+        "thinkers"
+      ],
+      "marks": 1,
+      "match_score": 0.256,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0002"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A14",
+      "keywords": [
+        "case",
+        "animal",
+        "rights",
+        "was",
+        "written"
+      ],
+      "marks": 1,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0006"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_A15",
+      "keywords": [
+        "name",
+        "india",
+        "first",
+        "environmental",
+        "protest",
+        "movement"
+      ],
+      "marks": 1,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B16",
+      "keywords": [
+        "biotic",
+        "community"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B17",
+      "keywords": [
+        "write",
+        "arne",
+        "naess",
+        "deep",
+        "ecology"
+      ],
+      "marks": 2,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0002"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B18",
+      "keywords": [
+        "buddhist",
+        "environmental",
+        "ethics"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B19",
+      "keywords": [
+        "environmental",
+        "degradation"
+      ],
+      "marks": 2,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0002"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B20",
+      "keywords": [
+        "examine",
+        "notion",
+        "enlightened",
+        "anthropocentrism"
+      ],
+      "marks": 2,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B21",
+      "keywords": [
+        "central",
+        "tenet",
+        "preference",
+        "utilitarianism"
+      ],
+      "marks": 2,
+      "match_score": 0.628,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B22",
+      "keywords": [
+        "compare",
+        "biocentrism",
+        "anthropocentrism"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B23",
+      "keywords": [
+        "meant",
+        "inherent",
+        "value",
+        "biocentrism"
+      ],
+      "marks": 2,
+      "match_score": 0.371,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B24",
+      "keywords": [
+        "write",
+        "chipko",
+        "movement"
+      ],
+      "marks": 2,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0011"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_B25",
+      "keywords": [
+        "mention",
+        "contribution",
+        "greta",
+        "gaard",
+        "ecological",
+        "sustainability"
+      ],
+      "marks": 2,
+      "match_score": 0.326,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_C26",
+      "keywords": [
+        "distinguish",
+        "between",
+        "environmental",
+        "pluralism",
+        "pragmatism"
+      ],
+      "marks": 4,
+      "match_score": 0.636,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_C27",
+      "keywords": [
+        "sustainability",
+        "emerged",
+        "idea",
+        "environmental",
+        "ethics"
+      ],
+      "marks": 4,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0002"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_C28",
+      "keywords": [
+        "role",
+        "technology",
+        "environmental",
+        "degradation"
+      ],
+      "marks": 4,
+      "match_score": 0.587,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0002"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_C29",
+      "keywords": [
+        "distinguish",
+        "between",
+        "animal",
+        "rights",
+        "welfare"
+      ],
+      "marks": 4,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0006"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_C30",
+      "keywords": [
+        "briefly",
+        "silent",
+        "valley",
+        "movement"
+      ],
+      "marks": 4,
+      "match_score": 0.525,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_C31",
+      "keywords": [
+        "moral",
+        "issues",
+        "concerning",
+        "factory",
+        "farming"
+      ],
+      "marks": 4,
+      "match_score": 0.286,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_C32",
+      "keywords": [
+        "animal",
+        "testing",
+        "unnecessary",
+        "inhumane"
+      ],
+      "marks": 4,
+      "match_score": 0.706,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_C33",
+      "keywords": [
+        "write",
+        "ecofeminism",
+        "green",
+        "revolution"
+      ],
+      "marks": 4,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_D34",
+      "keywords": [
+        "philosophical",
+        "foundation",
+        "eight",
+        "point",
+        "platform"
+      ],
+      "marks": 10,
+      "match_score": 0.75,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_D35",
+      "keywords": [
+        "main",
+        "principles",
+        "eco",
+        "centric",
+        "approach"
+      ],
+      "marks": 10,
+      "match_score": 0.749,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_D36",
+      "keywords": [
+        "does",
+        "ecofeminism",
+        "differ",
+        "mainstream",
+        "environmentalism",
+        "its",
+        "approach"
+      ],
+      "marks": 10,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_D37",
+      "keywords": [
+        "examine",
+        "biocentrism",
+        "rejects",
+        "anthropocentric",
+        "ethical",
+        "theories"
+      ],
+      "marks": 10,
+      "match_score": 0.346,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0012"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_D38",
+      "keywords": [
+        "fridays",
+        "future",
+        "green",
+        "movement"
+      ],
+      "marks": 10,
+      "match_score": 0.471,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202603_9a02660c_D39",
+      "keywords": [
+        "humans",
+        "are",
+        "ethical",
+        "participants",
+        "land",
+        "community",
+        "comment"
+      ],
+      "marks": 10,
+      "match_score": 0.506,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202603_9a02660c",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A01",
+      "keywords": [
+        "who",
+        "author",
+        "silent",
+        "spring"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A02",
+      "keywords": [
+        "movement",
+        "associated",
+        "kenya",
+        "tree",
+        "planting"
+      ],
+      "marks": 1,
+      "match_score": 0.371,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A03",
+      "keywords": [
+        "who",
+        "wrote",
+        "practical",
+        "ethics"
+      ],
+      "marks": 1,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A04",
+      "keywords": [
+        "name",
+        "indian",
+        "concepts",
+        "denote",
+        "universal",
+        "oneness"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A05",
+      "keywords": [
+        "name",
+        "idea",
+        "critiqued",
+        "context",
+        "capitalism"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A06",
+      "keywords": [
+        "non",
+        "anthropocentrism"
+      ],
+      "marks": 1,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A07",
+      "keywords": [
+        "briefly",
+        "light",
+        "pollution"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A08",
+      "keywords": [
+        "bio",
+        "centrism"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A09",
+      "keywords": [
+        "analyse",
+        "eco",
+        "centrism"
+      ],
+      "marks": 1,
+      "match_score": 0.538,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A10",
+      "keywords": [
+        "who",
+        "related",
+        "deep",
+        "ecology"
+      ],
+      "marks": 1,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A11",
+      "keywords": [
+        "greenhouse",
+        "effect"
+      ],
+      "marks": 1,
+      "match_score": 0.261,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A12",
+      "keywords": [
+        "waste"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A13",
+      "keywords": [
+        "examine",
+        "concept",
+        "speciesism"
+      ],
+      "marks": 1,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0002"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A14",
+      "keywords": [
+        "chipko",
+        "movement"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0011"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_A15",
+      "keywords": [
+        "who",
+        "founded",
+        "social",
+        "ecology"
+      ],
+      "marks": 1,
+      "match_score": 0.322,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B16",
+      "keywords": [
+        "write",
+        "silent",
+        "valley",
+        "movement"
+      ],
+      "marks": 2,
+      "match_score": 0.506,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B17",
+      "keywords": [
+        "distinguish",
+        "between",
+        "extrinsic",
+        "intrinsic",
+        "values"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B18",
+      "keywords": [
+        "anthropocentrism"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B19",
+      "keywords": [
+        "write",
+        "central",
+        "tenet",
+        "peter",
+        "singer",
+        "preference",
+        "utilitarianism"
+      ],
+      "marks": 2,
+      "match_score": 0.622,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B20",
+      "keywords": [
+        "meant",
+        "transpersonal",
+        "ecology"
+      ],
+      "marks": 2,
+      "match_score": 0.292,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0004"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B21",
+      "keywords": [
+        "arne",
+        "naess",
+        "concept",
+        "deep",
+        "ecology"
+      ],
+      "marks": 2,
+      "match_score": 0.633,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B22",
+      "keywords": [
+        "distinguishes",
+        "eco",
+        "centric",
+        "approach",
+        "bio",
+        "ethics"
+      ],
+      "marks": 2,
+      "match_score": 0.833,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B23",
+      "keywords": [
+        "ecosophy"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0004"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B24",
+      "keywords": [
+        "significance",
+        "animal",
+        "rights",
+        "environmental",
+        "philosophy"
+      ],
+      "marks": 2,
+      "match_score": 0.506,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0015"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_B25",
+      "keywords": [
+        "justice"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_C26",
+      "keywords": [
+        "distinguish",
+        "between",
+        "classical",
+        "utilitarianism",
+        "peter",
+        "singer",
+        "preference"
+      ],
+      "marks": 4,
+      "match_score": 0.807,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_C27",
+      "keywords": [
+        "analyse",
+        "importance",
+        "green",
+        "belt",
+        "movement"
+      ],
+      "marks": 4,
+      "match_score": 0.434,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_C28",
+      "keywords": [
+        "account",
+        "land",
+        "ethics",
+        "basic",
+        "principles"
+      ],
+      "marks": 4,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_C29",
+      "keywords": [
+        "differentiate",
+        "green",
+        "house",
+        "white",
+        "effect"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_C30",
+      "keywords": [
+        "evaluate",
+        "relevance",
+        "eco",
+        "feminism"
+      ],
+      "marks": 4,
+      "match_score": 0.694,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_C31",
+      "keywords": [
+        "evaluate",
+        "industrialization",
+        "affects",
+        "our",
+        "environment",
+        "remedies",
+        "overcome",
+        "circumstance"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_C32",
+      "keywords": [
+        "examine",
+        "environmental",
+        "movements",
+        "impact",
+        "nature"
+      ],
+      "marks": 4,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0010"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_C33",
+      "keywords": [
+        "briefly",
+        "difference",
+        "between",
+        "human",
+        "centred",
+        "life",
+        "eco",
+        "views"
+      ],
+      "marks": 4,
+      "match_score": 0.476,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_D34",
+      "keywords": [
+        "critically",
+        "evaluate",
+        "concept",
+        "deep",
+        "ecology"
+      ],
+      "marks": 10,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0002"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_D35",
+      "keywords": [
+        "evaluate",
+        "relevance",
+        "vedanta",
+        "buddhism",
+        "shaping",
+        "contemporary",
+        "environmental",
+        "movements"
+      ],
+      "marks": 10,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_D36",
+      "keywords": [
+        "strength",
+        "weakness",
+        "deontological",
+        "approaches",
+        "environment",
+        "ethics"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_D37",
+      "keywords": [
+        "critically",
+        "analyse",
+        "singer",
+        "contribution",
+        "animal",
+        "ethics"
+      ],
+      "marks": 10,
+      "match_score": 0.591,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_D38",
+      "keywords": [
+        "account",
+        "different",
+        "approaches",
+        "environmental",
+        "ethics"
+      ],
+      "marks": 10,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23PH02DE_202507_77b1095e_D39",
+      "keywords": [
+        "nature",
+        "scope",
+        "environmental",
+        "philosophy"
+      ],
+      "marks": 10,
+      "match_score": 0.497,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23PH02DE_202507_77b1095e",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 254,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 29.0,
+      "mark_share_pct": 16.5,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Nature and Meaning of Environmental Philosophy",
+      "total_marks": 58
+    },
+    {
+      "avg_marks": 21.5,
+      "mark_share_pct": 12.2,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Eco-Centric Approach, Holistic Approach, Land Ethic of Aldo Leopold",
+      "total_marks": 43
+    },
+    {
+      "avg_marks": 21.0,
+      "mark_share_pct": 11.9,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Deep Ecology",
+      "total_marks": 42
+    },
+    {
+      "avg_marks": 18.5,
+      "mark_share_pct": 10.5,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Deontology / Bio-Centrism: The Ethics of Respect for Nature",
+      "total_marks": 37
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 9.7,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Environmental Movements",
+      "total_marks": 34
+    },
+    {
+      "avg_marks": 13.5,
+      "mark_share_pct": 7.7,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Eco-feminism",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 13.0,
+      "mark_share_pct": 7.4,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Consequentialism (Sentientism): Preference Utilitarianism of Peter Singer",
+      "total_marks": 26
+    },
+    {
+      "avg_marks": 12.0,
+      "mark_share_pct": 6.8,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Environmental Pluralism, Pragmatism and Sustainability",
+      "total_marks": 24
+    },
+    {
+      "avg_marks": 11.5,
+      "mark_share_pct": 6.5,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Anthropocentric and Non-Anthropocentric Debate in Environmental Ethics",
+      "total_marks": 23
+    },
+    {
+      "avg_marks": 9.5,
+      "mark_share_pct": 5.4,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Animal Rights",
+      "total_marks": 19
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.4,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Approaches of Vedanta and Buddhism to Nature",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 3.5,
+      "mark_share_pct": 2.0,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Impact of Industrialisation and Capitalism in Environment",
+      "total_marks": 7
+    }
+  ]
+}

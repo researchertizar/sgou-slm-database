@@ -1,0 +1,952 @@
+{
+  "schema": "papers/1",
+  "course": "B21CM01SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "a06ffa7adf57bca8701a61212f4a017dfaa69a84ac909e3adcd78089f8e27760",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/SUaUSzqboBUHIoJZZeBzzcbbWmj9KGRAtCsjr3LU.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 45,
+      "avg_marks": 45.0,
+      "mark_share_pct": 25.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 E-commerce",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 39,
+      "avg_marks": 39.0,
+      "mark_share_pct": 21.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Application of E-business in industries",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 39,
+      "avg_marks": 39.0,
+      "mark_share_pct": 21.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 E-business tools",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 14.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 4 E-Governance",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 E-learning",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 5.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Digital Marketing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A01",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "business"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is E- business?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A02",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "online",
+        "travel",
+        "booking",
+        "platform"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "stem": "Name two online travel booking platform."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A03",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "example",
+        "business",
+        "platform"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.429,
+      "match_state": "suggested",
+      "stem": "Give one example of an E-Business platform."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A04",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ict"
+      ],
+      "nodes": [
+        "n0009",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is ICT?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A05",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "advantages",
+        "learning"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.273,
+      "match_state": "suggested",
+      "stem": "Write any two advantages of e-learning."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A06",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "primary",
+        "purpose",
+        "g2c",
+        "services"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.563,
+      "match_state": "suggested",
+      "stem": "What is the primary purpose of G2C services?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A07",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "book"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is E-Book?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A08",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "digital",
+        "marketing"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is digital marketing?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A09",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "c2c"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is C2C?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A10",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "commerce"
+      ],
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is E-commerce?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A11",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "online",
+        "banking"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is online banking?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A12",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "virtual",
+        "reality"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Virtual Reality?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A13",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "supply",
+        "chain",
+        "management"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define supply chain management."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A14",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "electronic",
+        "fund",
+        "transfer"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "Write a note on electronic fund transfer."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_A15",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "popular",
+        "internet",
+        "browsers"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name any two popular internet browsers. (1X10=10)"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B16",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "b2b",
+        "b2c",
+        "commerce",
+        "models"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.69,
+      "match_state": "suggested",
+      "stem": "Explain the difference between B2B and B2C E-Commerce models."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B17",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "advantages",
+        "commerce"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "stem": "Mention two advantages of E-Commerce."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B18",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "content",
+        "marketing"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.319,
+      "match_state": "suggested",
+      "stem": "What do you mean by Content Marketing?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B19",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "uses",
+        "ict"
+      ],
+      "nodes": [
+        "n0004",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "stem": "Explain the uses of ICT."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B20",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "differentiate",
+        "commerce",
+        "business"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "stem": "Differentiate E -commerce and E- business."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B21",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "erp"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is ERP?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B22",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mobile",
+        "marketing"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.855,
+      "match_state": "suggested",
+      "stem": "Explain Mobile Marketing."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B23",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "learning",
+        "management",
+        "systems"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "stem": "Write short note on Learning Management Systems."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B24",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "crm"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is CRM?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_B25",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "scope",
+        "erp",
+        "system"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.704,
+      "match_state": "suggested",
+      "stem": "Explain the scope of ERP system. (2X5=10)"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_C26",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "business"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "stem": "What are the benefits of E-Business?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_C27",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "challenges",
+        "business"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.85,
+      "match_state": "suggested",
+      "stem": "Discuss the challenges of E-Business."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_C28",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "benefits",
+        "learning"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "stem": "Briefly explain the benefits of E-learning."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_C29",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "components",
+        "crm"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the components of CRM."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_C30",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "components",
+        "supply",
+        "chain",
+        "management"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.75,
+      "match_state": "suggested",
+      "stem": "What are the key components of E-Supply Chain Management?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_C31",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "governance"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.883,
+      "match_state": "suggested",
+      "stem": "Explain the benefits of E-Governance."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_C32",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "types",
+        "banking",
+        "services"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.543,
+      "match_state": "suggested",
+      "stem": "What are the various types of E-Banking services?"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_C33",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "different",
+        "governance",
+        "services",
+        "available",
+        "citizens"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.329,
+      "match_state": "suggested",
+      "stem": "Elaborate on different E-Governance services available to citizens. (5X4=20)"
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_D34",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "governance",
+        "concepts",
+        "limitations"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is E- Governance? Explain the concepts and limitations of E- Governance."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_D35",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "stake",
+        "holders",
+        "development",
+        "tourism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the role of stake holders in the development of E-tourism."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_D36",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "commerce",
+        "models"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.531,
+      "match_state": "suggested",
+      "stem": "Discuss about various E- Commerce models."
+    },
+    {
+      "id": "B21CM01SE_202507_a06ffa7a_D37",
+      "paper_id": "B21CM01SE_202507_a06ffa7a",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "features",
+        "business"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.499,
+      "match_state": "suggested",
+      "stem": "Explain the various features of E- Business. (15X2=30)"
+    }
+  ]
+}

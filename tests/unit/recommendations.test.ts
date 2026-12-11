@@ -1,3 +1,4 @@
+/** Verifies next-action ranking, explanation text, and safe fallback cases. */
 import { describe, expect, it } from 'vitest';
 import { deriveNextAction } from '../../src/state/recommendations';
 import { sanitizeTelemetryEvent } from '../../src/telemetry/analytics';
