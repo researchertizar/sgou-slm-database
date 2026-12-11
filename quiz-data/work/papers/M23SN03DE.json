@@ -1,0 +1,981 @@
+{
+  "schema": "papers/1",
+  "course": "M23SN03DE",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 0,
+  "papers": [
+    {
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "d3c29df1cefb9178042195ed075adaf8f6df64ffb7bac2e1e10ccb1543acb0d9",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/bWXj63EeHESbJZ12zf08lsWfv18xvQ062xiDd7Gc.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 0,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 0,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 0,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "d5f1117a43cc8e346b8d6baa3b8717b1aa96cc436559b1b0474fcac1d85d6524",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/U3hRtzPjoIKWCdISWTl6oUFtOUbkcP0MfHKyGpi5.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 0,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 0,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 0,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23SN03DE_202603_d3c29df1_A01",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "महाभाष्यस्य",
+        "लक्षणं",
+        "ककम्"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "महाभाष्यस्य लक्षणं ककम् ?"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_A02",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "सर्वैरङ्गीकृतं",
+        "प्रमाणं",
+        "ककम्"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "सर्वैरङ्गीकृतं प्रमाणं ककम् ?"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_A03",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "व्याकरणर्ास्त्रे",
+        "र्वाक्यिदीयस्य",
+        "प्राधान्यं",
+        "ललखत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "व्याकरणर्ास्त्रे र्वाक्यिदीयस्य प्राधान्यं ललखत।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_A04",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "ककं",
+        "नाम",
+        "व्याकरणम्"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ककं नाम व्याकरणम् ?"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_A05",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "र्वाक्यिदीये",
+        "कलत",
+        "काड्ााः",
+        "सलन्त"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "र्वाक्यिदीये कलत काड्ााः सलन्त ? ते के ?"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_A06",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "लसद्धान्तकौमुद्ााः",
+        "कताश",
+        "काः"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "लसद्धान्तकौमुद्ााः कताश काः ?"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_A07",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "भार्वलर्वकारााः",
+        "कलत"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "भार्वलर्वकारााः कलत ? के च ते ?"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_A08",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "लर्वद्ाभेदााः"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "लर्वद्ाभेदााः के ? (2X5=10)"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B09",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "गौररत्यत्र",
+        "काः",
+        "र्ब्दाः"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "गौररत्यत्र काः र्ब्दाः ?"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B10",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "भाष्यानुसारं",
+        "अनुबन्धचतुष्ठयं",
+        "लर्वर्वृणुत"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "भाष्यानुसारं अनुबन्धचतुष्ठयं लर्वर्वृणुत ।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B11",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "तद्वारमिर्वगशस्य",
+        "र्वाङ्मनसां",
+        "लचककलत्सतम्",
+        "िलर्वत्रं",
+        "सर्वशलर्वद्ानामलधलर्वद्ं",
+        "प्रकार्ते",
+        "काररकां",
+        "व्याख्यात"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "तद्वारमिर्वगशस्य र्वाङ्मनसां लचककलत्सतम् । िलर्वत्रं सर्वशलर्वद्ानामलधलर्वद्ं प्रकार्ते ।। काररकां व्याख्यात ।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B12",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "इदं",
+        "िुडयं",
+        "िािं",
+        "इत्येतलस्मन्",
+        "िदद्वये",
+        "आचडिालं",
+        "मनुष्याणामल्िं",
+        "र्ास्त्रप्रयोजनम्"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "इदं िुडयं इदं िािं इत्येतलस्मन् िदद्वये । आचडिालं मनुष्याणामल्िं र्ास्त्रप्रयोजनम् ।। काररकां व्याख्यात ।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B13",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "अनाकदलनधनं",
+        "ब्रह्म",
+        "र्ब्दतत्र्वं",
+        "यदक्षरम्",
+        "लर्वर्वतशतेऽर्शभार्वेन",
+        "प्रकिया",
+        "जगतो",
+        "यताः"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "अनाकदलनधनं ब्रह्म र्ब्दतत्र्वं यदक्षरम् । लर्वर्वतशतेऽर्शभार्वेन प्रकिया जगतो यताः ।। काररकां व्याख्यात ।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B14",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "एकयस्य",
+        "सर्वशबीजस्य",
+        "यस्य",
+        "चेयमनेकधा।",
+        "भोक्तृभोक्तव्यरूिेण",
+        "भोगरूिेण",
+        "लस्र्लताः।।",
+        "काररकां"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "एकयस्य सर्वशबीजस्य यस्य चेयमनेकधा। भोक्तृभोक्तव्यरूिेण भोगरूिेण च लस्र्लताः।। काररकां व्याख्यात ।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B15",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "लसद्धे",
+        "र्ब्देऽर्े",
+        "सम्बन्धे",
+        "चेलत",
+        "आर्यं",
+        "ललखत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "लसद्धे र्ब्देऽर्े सम्बन्धे चेलत – आर्यं ललखत।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B16",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "आगमप्रमाणस्य",
+        "प्रामाडयं",
+        "ललखत"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "आगमप्रमाणस्य प्रामाडयं ललखत ।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B17",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "लक्ष्यलक्षणे",
+        "व्याकरणम्",
+        "आर्यं",
+        "ललखत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "लक्ष्यलक्षणे व्याकरणम् – आर्यं ललखत।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_B18",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "व्याख्यानतो",
+        "लर्वर्ेषप्रलतिलत्ताः",
+        "नलह",
+        "सन्देहादलक्षणम्",
+        "लर्वर्दयत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "व्याख्यानतो लर्वर्ेषप्रलतिलत्ताः नलह सन्देहादलक्षणम् – लर्वर्दयत। (5X6=30)"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_C19",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "व्याकणाध्ययनस्य",
+        "मुख्यप्रयोजनालन",
+        "कालन",
+        "लर्वर्दयत"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "व्याकणाध्ययनस्य मुख्यप्रयोजनालन कालन? लर्वर्दयत ।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_C20",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "स्फोटस्य",
+        "ध्र्वनेाः",
+        "काः",
+        "भेदाः",
+        "लर्वर्दयत"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "स्फोटस्य ध्र्वनेाः च काः भेदाः ? लर्वर्दयत ।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_C21",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "संस्कृतव्याकरणे",
+        "महाभाष्यस्य",
+        "योगदानं",
+        "लर्वर्वृणुत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "संस्कृतव्याकरणे महाभाष्यस्य योगदानं लर्वर्वृणुत।"
+    },
+    {
+      "id": "M23SN03DE_202603_d3c29df1_C22",
+      "paper_id": "M23SN03DE_202603_d3c29df1",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "र्वाक्यिदीयकदर्ा",
+        "र्ब्दस्र्वरूिं",
+        "व्याख्यात।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "र्वाक्यिदीयकदर्ा र्ब्दस्र्वरूिं व्याख्यात। (15X2=30)"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_A01",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "व्याकरण",
+        "र्ब्दस्य",
+        "लनष्िलत्ताः",
+        "कथम्"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "व्याकरण-र्ब्दस्य लनष्िलत्ताः कथम्?"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_A02",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "र्वाक्यिदीयस्य",
+        "चत्र्वारर",
+        "व्याख्यानालन",
+        "ललखत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "र्वाक्यिदीयस्य चत्र्वारर व्याख्यानालन ललखत।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_A03",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "ितञ्जललना",
+        "महाभाष्यरचना",
+        "ककमथं",
+        "कृतम्"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ितञ्जललना महाभाष्यरचना ककमथं कृतम्?"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_A04",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "ितञ्जललाः",
+        "र्ास्त्रारम्भप्रलतज्ञाभाष्यम्",
+        "कथम्",
+        "आरभते"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ितञ्जललाः र्ास्त्रारम्भप्रलतज्ञाभाष्यम् कथम् आरभते ?"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_A05",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "महाभाष्यानुसारं",
+        "र्वैकदकर्ब्दानां",
+        "चत्र्वारर",
+        "उदाहरणालन",
+        "ललखत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "महाभाष्यानुसारं र्वैकदकर्ब्दानां चत्र्वारर उदाहरणालन ललखत।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_A06",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "अनाकदलनधनं",
+        "ककं",
+        "भर्वलत"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "अनाकदलनधनं ककं भर्वलत ?"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_A07",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "र्वाक्यिदीयकदर्ा",
+        "महषशयाः",
+        "व्याकरणं",
+        "कीदृर्लमलत",
+        "र्वदलतत"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "र्वाक्यिदीयकदर्ा महषशयाः व्याकरणं कीदृर्लमलत र्वदलतत?"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_A08",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "जतमादयो",
+        "लर्वकारााः",
+        "षट्",
+        "भार्वभेदस्य",
+        "योनयाः।",
+        "भार्वलर्वकारााः"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "‘जतमादयो लर्वकारााः षट् भार्वभेदस्य योनयाः।’ के ते भार्वलर्वकारााः? (2X5=10)"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B09",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "तेऽसुरााः",
+        "इलत",
+        "आनुषलगगक",
+        "प्रयोजनं",
+        "लर्वर्दयत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "‘तेऽसुरााः’ इलत आनुषलगगक-प्रयोजनं लर्वर्दयत।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B10",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "आगमाः",
+        "इलत",
+        "मुख्य",
+        "प्रयोजनं",
+        "लर्वर्दयत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "‘आगमाः’ इलत मुख्य-प्रयोजनं लर्वर्दयत।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B11",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "ककं",
+        "िुनाः",
+        "आकृलताः",
+        "िदाथशाः",
+        "आहोलस्र्वत्",
+        "द्रव्यम्",
+        "लर्वर्दयत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "“ककं िुनाः आकृलताः िदाथशाः, आहोलस्र्वत् द्रव्यम्?” लर्वर्दयत।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B12",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "लसद्धे",
+        "र्ब्दाथशसम्बतधे",
+        "इत्यत्र",
+        "लसद्ध",
+        "र्ब्दस्य",
+        "मगगलाथशत्र्वम्",
+        "कथम्"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "‘लसद्धे र्ब्दाथशसम्बतधे’ इत्यत्र लसद्ध-र्ब्दस्य मगगलाथशत्र्वम् कथम्?"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B13",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "चत्र्वारर",
+        "र्वाक्यिररलमता",
+        "िदालन",
+        "व्याख्यात।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "‘चत्र्वारर र्वाक्यिररलमता िदालन’ - व्याख्यात।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B14",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "र्ब्दब्रह्मणाः",
+        "प्राप्त्युिायाः",
+        "काः"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "र्ब्दब्रह्मणाः प्राप्त्युिायाः काः?"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B15",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "व्याकरणर्ास्त्रस्य",
+        "अलधलर्वद्यं",
+        "कथं",
+        "प्रकार्ते"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "व्याकरणर्ास्त्रस्य अलधलर्वद्यं कथं प्रकार्ते ?"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B16",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "तां",
+        "लोकप्रलसद्धात्र्वात्",
+        "कलित्तकेण",
+        "बाधते।",
+        "लर्वर्दयत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "“न तां लोकप्रलसद्धात्र्वात् कलित्तकेण बाधते।” लर्वर्दयत।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B17",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "लनत्यत्र्वे",
+        "कृतकत्र्वे",
+        "र्वा",
+        "तेषामलि",
+        "लर्वद्यते",
+        "प्रालणनालमर्व",
+        "चैषा",
+        "व्यर्वस्था"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "लनत्यत्र्वे कृतकत्र्वे र्वा तेषामलि लर्वद्यते । प्रालणनालमर्व सा चैषा व्यर्वस्था लनत्यतोच्यते ॥ काररकां व्याख्यात ।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_B18",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "आषशज्ञानम्",
+        "अनुमानेन",
+        "कथं",
+        "बाध्यते"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "आषशज्ञानम् अनुमानेन कथं न बाध्यते ? (5X6=30)"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_C19",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "र्ब्दानुर्ासनस्य",
+        "प्रयोजनालन।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "र्ब्दानुर्ासनस्य प्रयोजनालन।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_C20",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "व्याकरणर्ास्रेलतहासे",
+        "मुलनत्रयस्य",
+        "प्राधातयम्।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "व्याकरणर्ास्रेलतहासे मुलनत्रयस्य प्राधातयम्।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_C21",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "र्वाक्यिदीये",
+        "अष्टिदाथशलनरूिणम्।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "र्वाक्यिदीये अष्टिदाथशलनरूिणम्।"
+    },
+    {
+      "id": "M23SN03DE_202507_d5f1117a_C22",
+      "paper_id": "M23SN03DE_202507_d5f1117a",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "र्वाक्यिदीयस्य",
+        "दार्शनीकत्र्वं",
+        "ब्रह्मकाडिमलधकृत्य",
+        "लर्वर्दयत।"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "र्वाक्यिदीयस्य दार्शनीकत्र्वं ब्रह्मकाडिमलधकृत्य लर्वर्दयत। (15X2=30)"
+    }
+  ]
+}

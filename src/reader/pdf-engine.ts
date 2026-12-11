@@ -1,3 +1,4 @@
+/** PDF.js adapter: resolves sources and schedules bounded page rendering, text search, and outline extraction. */
 import { getWorkerBase } from '../data/client';
 import { isPdfMagicHeader, OFFLINE_CACHE_NAME } from '../offline/downloads';
 

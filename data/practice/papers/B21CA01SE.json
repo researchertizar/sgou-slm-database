@@ -1,0 +1,2021 @@
+{
+  "course": "B21CA01SE",
+  "families": [
+    {
+      "avg_marks": 3.0,
+      "family": "f01",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "java data types"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "1f5a0dcf9a4f087e72e29165f572891924e4e105ffbca44dc3270d40cea65f54",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/U1M82VK7KcNG8FCKarwwTRvqTWSgMx7ENQJvNYNI.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "e22503d5bf9fa691796eeed03a39f6aedb6ad3b5dca472e977e0189c3fe668e9",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/zgiUj6EzIvOHuycS2VMTEMQU22xM7DHxV6hR8GA8.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A01",
+      "keywords": [
+        "expand",
+        "ide"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A02",
+      "keywords": [
+        "name",
+        "numeric",
+        "data",
+        "types"
+      ],
+      "marks": 1,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A03",
+      "keywords": [
+        "operator",
+        "java",
+        "used",
+        "calculate",
+        "remainder"
+      ],
+      "marks": 1,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A04",
+      "keywords": [
+        "object",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A05",
+      "keywords": [
+        "array"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A06",
+      "keywords": [
+        "interface"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A07",
+      "keywords": [
+        "mention",
+        "method",
+        "overloading"
+      ],
+      "marks": 1,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A08",
+      "keywords": [
+        "final",
+        "keyword"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A09",
+      "keywords": [
+        "stringbuffer"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A10",
+      "keywords": [
+        "purpose",
+        "throw",
+        "keyword",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.32,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A11",
+      "keywords": [
+        "multithreading"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A12",
+      "keywords": [
+        "write",
+        "definition",
+        "runnable",
+        "interface"
+      ],
+      "marks": 1,
+      "match_score": 0.4,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A13",
+      "keywords": [
+        "applet"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A14",
+      "keywords": [
+        "event",
+        "listener",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.594,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_A15",
+      "keywords": [
+        "java",
+        "package",
+        "contains",
+        "classes",
+        "interfaces",
+        "jdbc"
+      ],
+      "marks": 1,
+      "match_score": 0.512,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B16",
+      "keywords": [
+        "java",
+        "called",
+        "platform",
+        "independent"
+      ],
+      "marks": 2,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B17",
+      "keywords": [
+        "access",
+        "specifiers"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B18",
+      "keywords": [
+        "packages",
+        "java",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.774,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B19",
+      "keywords": [
+        "abstract",
+        "class",
+        "interface",
+        "java"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B20",
+      "keywords": [
+        "briefly",
+        "different",
+        "ways",
+        "compare",
+        "strings",
+        "java"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B21",
+      "keywords": [
+        "steps",
+        "involved",
+        "creating",
+        "starting",
+        "thread",
+        "java",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B22",
+      "keywords": [
+        "delegation",
+        "event",
+        "model"
+      ],
+      "marks": 2,
+      "match_score": 0.843,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B23",
+      "keywords": [
+        "jdbc",
+        "driver"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B24",
+      "keywords": [
+        "start",
+        "method",
+        "thread"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_B25",
+      "keywords": [
+        "concept",
+        "method",
+        "overriding",
+        "java"
+      ],
+      "marks": 2,
+      "match_score": 0.625,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21CA01SE_202603_1f5a0dcf_C26",
+      "keywords": [
+        "java",
+        "data",
+        "types"
+      ],
+      "marks": 4,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C27",
+      "keywords": [
+        "constructors",
+        "types"
+      ],
+      "marks": 4,
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C28",
+      "keywords": [
+        "write",
+        "java",
+        "program",
+        "read",
+        "print",
+        "integers"
+      ],
+      "marks": 4,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C29",
+      "keywords": [
+        "abstraction",
+        "java"
+      ],
+      "marks": 4,
+      "match_score": 0.724,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C30",
+      "keywords": [
+        "different",
+        "types",
+        "operators",
+        "java",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.492,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C31",
+      "keywords": [
+        "common",
+        "methods",
+        "used",
+        "string",
+        "manipulation",
+        "java"
+      ],
+      "marks": 4,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C32",
+      "keywords": [
+        "different",
+        "types",
+        "exceptions",
+        "java"
+      ],
+      "marks": 4,
+      "match_score": 0.421,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C33",
+      "keywords": [
+        "multitasking",
+        "java",
+        "its",
+        "types",
+        "benefits",
+        "multithreading"
+      ],
+      "marks": 4,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C34",
+      "keywords": [
+        "event",
+        "handling",
+        "java"
+      ],
+      "marks": 4,
+      "match_score": 0.931,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_C35",
+      "keywords": [
+        "rowset",
+        "objects",
+        "java",
+        "types",
+        "uses"
+      ],
+      "marks": 4,
+      "match_score": 0.481,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_D36",
+      "keywords": [
+        "constructors",
+        "differ",
+        "ordinary",
+        "methods",
+        "concept",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_D37",
+      "keywords": [
+        "concept",
+        "inheritance",
+        "its",
+        "types",
+        "java"
+      ],
+      "marks": 15,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_D38",
+      "keywords": [
+        "write",
+        "essay",
+        "exception",
+        "handling",
+        "detail",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.349,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202603_1f5a0dcf_D39",
+      "keywords": [
+        "jdbc",
+        "connectivity",
+        "steps",
+        "program"
+      ],
+      "marks": 15,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202603_1f5a0dcf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A01",
+      "keywords": [
+        "expand",
+        "ide",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A02",
+      "keywords": [
+        "name",
+        "non",
+        "primitive",
+        "data",
+        "type",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.566,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A03",
+      "keywords": [
+        "does",
+        "jdk",
+        "used",
+        "java",
+        "applications"
+      ],
+      "marks": 1,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0009"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A04",
+      "keywords": [
+        "use",
+        "final",
+        "method",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.593,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A05",
+      "keywords": [
+        "import",
+        "statement",
+        "used",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.582,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A06",
+      "keywords": [
+        "does",
+        "method",
+        "signature",
+        "java",
+        "consist"
+      ],
+      "marks": 1,
+      "match_score": 0.398,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A07",
+      "keywords": [
+        "interface",
+        "allows",
+        "outputstream",
+        "flush",
+        "its",
+        "data"
+      ],
+      "marks": 1,
+      "match_score": 0.599,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A08",
+      "keywords": [
+        "purpose",
+        "using",
+        "method",
+        "overriding",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A09",
+      "keywords": [
+        "interface",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0009"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A10",
+      "keywords": [
+        "identify",
+        "output",
+        "following",
+        "code",
+        "string",
+        "str",
+        "java",
+        "system"
+      ],
+      "marks": 1,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A11",
+      "keywords": [
+        "technique",
+        "used",
+        "handle",
+        "runtime",
+        "errors",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.601,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A12",
+      "keywords": [
+        "default",
+        "priority",
+        "thread",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.581,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A13",
+      "keywords": [
+        "identify",
+        "object",
+        "describes",
+        "change",
+        "source",
+        "java"
+      ],
+      "marks": 1,
+      "match_score": 0.559,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A14",
+      "keywords": [
+        "name",
+        "package",
+        "java",
+        "used",
+        "creating",
+        "applet"
+      ],
+      "marks": 1,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0004"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_A15",
+      "keywords": [
+        "purpose",
+        "jdbc"
+      ],
+      "marks": 1,
+      "match_score": 0.564,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21CA01SE_202507_e22503d5_B16",
+      "keywords": [
+        "data",
+        "types",
+        "java",
+        "sizes"
+      ],
+      "marks": 2,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B17",
+      "keywords": [
+        "write",
+        "data",
+        "abstraction"
+      ],
+      "marks": 2,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0004"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B18",
+      "keywords": [
+        "mention",
+        "access",
+        "modifiers",
+        "java",
+        "levels",
+        "accessibility"
+      ],
+      "marks": 2,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B19",
+      "keywords": [
+        "name",
+        "key",
+        "subclasses",
+        "inputstream",
+        "java",
+        "uses"
+      ],
+      "marks": 2,
+      "match_score": 0.254,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B20",
+      "keywords": [
+        "mention",
+        "purpose",
+        "jvm",
+        "java"
+      ],
+      "marks": 2,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B21",
+      "keywords": [
+        "write",
+        "java",
+        "program",
+        "find",
+        "area",
+        "circle"
+      ],
+      "marks": 2,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B22",
+      "keywords": [
+        "name",
+        "commonly",
+        "used",
+        "methods",
+        "stringbuffer",
+        "class",
+        "java",
+        "mention"
+      ],
+      "marks": 2,
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B23",
+      "keywords": [
+        "can",
+        "you",
+        "initialize",
+        "array"
+      ],
+      "marks": 2,
+      "match_score": 0.553,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B24",
+      "keywords": [
+        "key",
+        "differences",
+        "between",
+        "abstract",
+        "class",
+        "interface",
+        "java"
+      ],
+      "marks": 2,
+      "match_score": 0.668,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_B25",
+      "keywords": [
+        "write",
+        "compile",
+        "time",
+        "polymorphism"
+      ],
+      "marks": 2,
+      "match_score": 0.327,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C26",
+      "keywords": [
+        "compile",
+        "execute",
+        "java",
+        "programs"
+      ],
+      "marks": 4,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C27",
+      "keywords": [
+        "concept",
+        "packages",
+        "java",
+        "its",
+        "types",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.474,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C28",
+      "keywords": [
+        "key",
+        "features",
+        "jdbc"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C29",
+      "keywords": [
+        "write",
+        "java",
+        "program",
+        "reads",
+        "ten",
+        "integer",
+        "values",
+        "user"
+      ],
+      "marks": 4,
+      "match_score": 0.277,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C30",
+      "keywords": [
+        "inheritance",
+        "java",
+        "its",
+        "types",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.36,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C31",
+      "keywords": [
+        "method",
+        "overloading",
+        "java",
+        "different",
+        "ways",
+        "overload",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C32",
+      "keywords": [
+        "equals",
+        "equalsignorecase",
+        "compareto",
+        "methods",
+        "java",
+        "strings",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C33",
+      "keywords": [
+        "exception",
+        "handling",
+        "java",
+        "mention",
+        "its",
+        "importance",
+        "key",
+        "keywords"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C34",
+      "keywords": [
+        "thread",
+        "java",
+        "ways",
+        "create",
+        "start",
+        "suitable",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_C35",
+      "keywords": [
+        "life",
+        "cycle",
+        "applet",
+        "java"
+      ],
+      "marks": 4,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_D36",
+      "keywords": [
+        "constructors",
+        "java",
+        "its",
+        "types",
+        "suitable",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.255,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_D37",
+      "keywords": [
+        "various",
+        "features",
+        "java",
+        "programming",
+        "language"
+      ],
+      "marks": 15,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_D38",
+      "keywords": [
+        "write",
+        "essay",
+        "delegation",
+        "event",
+        "model",
+        "java",
+        "its",
+        "key"
+      ],
+      "marks": 15,
+      "match_score": 0.371,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA01SE_202507_e22503d5_D39",
+      "keywords": [
+        "stored",
+        "procedures",
+        "detail",
+        "are",
+        "used",
+        "outline",
+        "steps",
+        "involved"
+      ],
+      "marks": 15,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA01SE_202507_e22503d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 270,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 43.5,
+      "mark_share_pct": 20.9,
+      "node_id": "n0004",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Abstraction Inheritance Overriding and Overloading",
+      "total_marks": 87
+    },
+    {
+      "avg_marks": 42.0,
+      "mark_share_pct": 20.2,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Java Database Connectivity",
+      "total_marks": 84
+    },
+    {
+      "avg_marks": 37.0,
+      "mark_share_pct": 17.8,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 String and String Buffer Class, Exception Handling",
+      "total_marks": 74
+    },
+    {
+      "avg_marks": 31.0,
+      "mark_share_pct": 14.9,
+      "node_id": "n0002",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Understanding Java, Data Types and Setting up Java Environment 2 Unit 2 Class, Objects and Methods",
+      "total_marks": 62
+    },
+    {
+      "avg_marks": 23.5,
+      "mark_share_pct": 11.3,
+      "node_id": "n0003",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Packages, I/O stream and Arrays",
+      "total_marks": 47
+    },
+    {
+      "avg_marks": 23.5,
+      "mark_share_pct": 11.3,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Applets and Event Handling",
+      "total_marks": 47
+    },
+    {
+      "avg_marks": 7.5,
+      "mark_share_pct": 3.6,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Multithreading",
+      "total_marks": 15
+    }
+  ]
+}

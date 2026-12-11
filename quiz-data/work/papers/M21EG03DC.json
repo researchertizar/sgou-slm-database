@@ -1,0 +1,863 @@
+{
+  "schema": "papers/1",
+  "course": "M21EG03DC",
+  "mode": "full",
+  "unique_sessions": 3,
+  "tier": 2,
+  "total_marks_observed": 151,
+  "papers": [
+    {
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "fe2436af0a2a130ab950540041d79a9892bb2cbc5a9baf40e2bc07c545f9a118",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/1Jf1WmRi0gIFzhhPJwfenU0geTwZiwCcmChzwZgY.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG03DC_202405_bdba5c7e",
+      "qp_code": "T5005",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "bdba5c7eba1d4eb4d216049dbef47e04d0c6bf3dac3d2f88c5d534c0f5a373e1",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/QbLduoeC72e6uDeUE5EUnG0GsGGfbK2TTluUf0iR.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 1,
+          "total": 9
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 0,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "paper_id": "M21EG03DC_202311_ec477712",
+      "qp_code": "S8003",
+      "session": "November 2023",
+      "exam_date": 202311,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "ec47771214477cf75105b5d6afd9240efcd3632bb7b416dfdbb517d1a5f7ac4f",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/C0TDWLrAXCFLReDHnvEi6ICL8uI0RgCh66ews392.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 1,
+          "total": 9
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 1,
+          "total": 2
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Poetry from the Age of Milton to Pre-Romantics",
+      "sessions_hit": 2,
+      "sessions_total": 3,
+      "total_marks": 47,
+      "avg_marks": 15.7,
+      "mark_share_pct": 23.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Prose",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 35,
+      "avg_marks": 11.7,
+      "mark_share_pct": 17.7,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Poetry",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 17,
+      "avg_marks": 5.7,
+      "mark_share_pct": 8.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 4 Drama",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 17,
+      "avg_marks": 5.7,
+      "mark_share_pct": 8.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 3 Restoration Drama",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 17,
+      "avg_marks": 5.7,
+      "mark_share_pct": 8.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 4 Prose",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 12,
+      "avg_marks": 4.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Poetry",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 12,
+      "avg_marks": 4.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 3 Poetry",
+      "sessions_hit": 2,
+      "sessions_total": 3,
+      "total_marks": 11,
+      "avg_marks": 3.7,
+      "mark_share_pct": 5.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 3 Fiction",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 9,
+      "avg_marks": 3.0,
+      "mark_share_pct": 4.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 4 Periodical Essays",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 9,
+      "avg_marks": 3.0,
+      "mark_share_pct": 4.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 3 Drama",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 5,
+      "avg_marks": 1.7,
+      "mark_share_pct": 2.5,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Prose",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 5,
+      "avg_marks": 1.7,
+      "mark_share_pct": 2.5,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 The Rise of the English Novel",
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "total_marks": 2,
+      "avg_marks": 0.7,
+      "mark_share_pct": 1.0,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21EG03DC_202405_fe2436af_A01",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "oliver",
+        "cromwell",
+        "regarded",
+        "unique",
+        "english",
+        "history"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Why is Oliver Cromwell regarded as unique in English history?"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_A02",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mock",
+        "epic"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Mock –epic."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_A03",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "milton",
+        "invocation",
+        "muse",
+        "paradise",
+        "lost"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.611,
+      "match_state": "suggested",
+      "stem": "Milton’s invocation of the muse in Paradise Lost"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_A04",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "epilogue",
+        "school",
+        "scandal"
+      ],
+      "nodes": [
+        "n0016",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "Epilogue in School for Scandal."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_A05",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "did",
+        "pope",
+        "write",
+        "rape",
+        "lock"
+      ],
+      "nodes": [
+        "n0017",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.39,
+      "match_state": "suggested",
+      "stem": "Why did Pope write Rape of the Lock?"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_A06",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "inspired",
+        "defoe",
+        "pen",
+        "robinson",
+        "crusoe"
+      ],
+      "nodes": [
+        "n0012",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "What inspired Defoe to pen Robinson Crusoe?"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_A07",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "epistolary",
+        "novel"
+      ],
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Epistolary novel."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_A08",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "blake",
+        "regarded",
+        "first",
+        "romantics"
+      ],
+      "nodes": [
+        "n0014",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.745,
+      "match_state": "suggested",
+      "stem": "Why is Blake regarded as ‘the first of Romantics’? (2X5=10)"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B09",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "sentimental",
+        "comedy"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "stem": "Write a note on sentimental comedy."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B10",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "comment",
+        "influence",
+        "18th",
+        "century",
+        "women",
+        "writers",
+        "development",
+        "english"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "Comment on the influence of 18th century women writers in the development of English fiction."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B11",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "dryden",
+        "characterization",
+        "shadwell",
+        "mac",
+        "flecknoe"
+      ],
+      "nodes": [
+        "n0014",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "Dryden’s characterization of Shadwell in Mac Flecknoe."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B12",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "blake",
+        "thematically",
+        "link",
+        "lamb",
+        "tyger"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does Blake thematically link “The Lamb” and “The Tyger”?"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B13",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "attempt",
+        "character",
+        "sketch",
+        "sir",
+        "andrew",
+        "freeport",
+        "spectator",
+        "club"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.471,
+      "match_state": "suggested",
+      "stem": "Attempt a character sketch of Sir Andrew Freeport of “The Spectator’s Club”"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B14",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "age",
+        "enlightenment"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "stem": "Briefly describe the age of enlightenment."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B15",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "spider",
+        "bee",
+        "episode",
+        "battle",
+        "books"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.451,
+      "match_state": "suggested",
+      "stem": "Write a note on the spider-bee episode in The Battle of the Books."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B16",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "screen",
+        "scene",
+        "school",
+        "scandal"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "stem": "Screen-scene in The School for Scandal."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B17",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "themes",
+        "discussed",
+        "robinson",
+        "crusoe"
+      ],
+      "nodes": [
+        "n0012",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "stem": "What are the major themes discussed in Robinson Crusoe?"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_B18",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "dryden",
+        "pope",
+        "satirists"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate Dryden and Pope as satirists. (5X6=30)"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_C19",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "milton",
+        "portrayal",
+        "satan",
+        "paradise",
+        "lost",
+        "book"
+      ],
+      "nodes": [
+        "n0005",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "Critically examine Milton’s portrayal of Satan in Paradise Lost, Book I"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_C20",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "humans",
+        "justify",
+        "cowardice",
+        "absurd",
+        "excuses",
+        "elaborate",
+        "reference",
+        "johnson"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.299,
+      "match_state": "suggested",
+      "stem": "‘Humans justify cowardice with absurd excuses’. Elaborate with reference to Dr. Johnson’s “On Procrastination”."
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_C21",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "trace",
+        "development",
+        "drama",
+        "during",
+        "restoration",
+        "period"
+      ],
+      "nodes": [
+        "n0016",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "stem": "Trace the development of drama during the restoration period"
+    },
+    {
+      "id": "M21EG03DC_202405_fe2436af_C22",
+      "paper_id": "M21EG03DC_202405_fe2436af",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "attempt",
+        "essay",
+        "pre",
+        "romantic",
+        "poetry"
+      ],
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "Attempt an essay on pre romantic poetry. (15X2=30)"
+    },
+    {
+      "id": "M21EG03DC_202405_bdba5c7e_B17",
+      "paper_id": "M21EG03DC_202405_bdba5c7e",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "neoclassical",
+        "age"
+      ],
+      "nodes": [
+        "n0014",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "(5x6=30) (15x2=30) Neoclassical Age."
+    },
+    {
+      "id": "M21EG03DC_202311_ec477712_B17",
+      "paper_id": "M21EG03DC_202311_ec477712",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "18. 1 (15x2=30)"
+    },
+    {
+      "id": "M21EG03DC_202311_ec477712_C21",
+      "paper_id": "M21EG03DC_202311_ec477712",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "22. 2"
+    }
+  ]
+}

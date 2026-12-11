@@ -1,0 +1,1163 @@
+{
+  "course": "B21CA07DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202602,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "February 2026",
+      "sha256": "4c700d3907f8c0972dcacc74a46c2cb15e3ec3ec3d790bae047c3fccd38dff7f",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/2u9HCGZBTJsAtCl68lD60Yb0w0vD3QY5WIbxKvPD.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A01",
+      "keywords": [
+        "python",
+        "programming",
+        "language"
+      ],
+      "marks": 1,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A02",
+      "keywords": [
+        "purpose",
+        "arithmetic",
+        "operators",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.692,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A03",
+      "keywords": [
+        "different",
+        "tuple",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.514,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A04",
+      "keywords": [
+        "does",
+        "append",
+        "method",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.51,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0013"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A05",
+      "keywords": [
+        "loop",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A06",
+      "keywords": [
+        "generator",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.395,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A07",
+      "keywords": [
+        "arguments",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 0.636,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0013"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A08",
+      "keywords": [
+        "purpose",
+        "file",
+        "handling",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.583,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A09",
+      "keywords": [
+        "class",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.677,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0014"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A10",
+      "keywords": [
+        "meant",
+        "encapsulation"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A11",
+      "keywords": [
+        "you",
+        "raise",
+        "custom",
+        "exception",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A12",
+      "keywords": [
+        "does",
+        "special",
+        "sequence",
+        "match"
+      ],
+      "marks": 1,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A13",
+      "keywords": [
+        "negative",
+        "indexing"
+      ],
+      "marks": 1,
+      "match_score": 0.549,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A14",
+      "keywords": [
+        "purpose",
+        "pie",
+        "chart",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.402,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_A15",
+      "keywords": [
+        "advantage",
+        "pandas",
+        "over",
+        "python",
+        "lists"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B16",
+      "keywords": [
+        "assignment",
+        "operators",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.842,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B17",
+      "keywords": [
+        "array",
+        "slicing",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.332,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B18",
+      "keywords": [
+        "write",
+        "use",
+        "get",
+        "method",
+        "dictionaries"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B19",
+      "keywords": [
+        "break",
+        "continue"
+      ],
+      "marks": 2,
+      "match_score": 0.663,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B20",
+      "keywords": [
+        "python",
+        "ide"
+      ],
+      "marks": 2,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B21",
+      "keywords": [
+        "file",
+        "renamed",
+        "python"
+      ],
+      "marks": 2,
+      "match_score": 0.254,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B22",
+      "keywords": [
+        "abstraction",
+        "oops"
+      ],
+      "marks": 2,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B23",
+      "keywords": [
+        "zero",
+        "division",
+        "error"
+      ],
+      "marks": 2,
+      "match_score": 0.411,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0010"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B24",
+      "keywords": [
+        "numpy",
+        "array",
+        "created",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.438,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_B25",
+      "keywords": [
+        "does",
+        "plt",
+        "show",
+        "matplotlib",
+        "explanation"
+      ],
+      "marks": 2,
+      "match_score": 0.414,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C26",
+      "keywords": [
+        "different",
+        "arithmetic",
+        "operators",
+        "python",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C27",
+      "keywords": [
+        "tuples",
+        "python",
+        "characteristics",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C28",
+      "keywords": [
+        "write",
+        "program",
+        "reverse",
+        "number",
+        "using",
+        "while",
+        "loop"
+      ],
+      "marks": 4,
+      "match_score": 0.27,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C29",
+      "keywords": [
+        "args",
+        "kwargs",
+        "allow",
+        "variable",
+        "length",
+        "arguments",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C30",
+      "keywords": [
+        "important",
+        "functions",
+        "math",
+        "module",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C31",
+      "keywords": [
+        "different",
+        "modes",
+        "opening",
+        "file",
+        "python",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C32",
+      "keywords": [
+        "difference",
+        "between",
+        "metacharacters",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0009"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C33",
+      "keywords": [
+        "crud",
+        "operations",
+        "database",
+        "programming",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.476,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0002"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C34",
+      "keywords": [
+        "array",
+        "indexing",
+        "slicing",
+        "numpy",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.414,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_C35",
+      "keywords": [
+        "difference",
+        "between",
+        "series",
+        "dataframe",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_D36",
+      "keywords": [
+        "python",
+        "built",
+        "data",
+        "types",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.496,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_D37",
+      "keywords": [
+        "differentiate",
+        "dict",
+        "set",
+        "generator",
+        "examples",
+        "methods"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_D38",
+      "keywords": [
+        "python",
+        "file",
+        "handling",
+        "detail",
+        "working",
+        "open",
+        "read",
+        "write"
+      ],
+      "marks": 15,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA07DC_202602_4c700d39_D39",
+      "keywords": [
+        "database",
+        "programming",
+        "python",
+        "detail",
+        "steps",
+        "involved",
+        "establishing",
+        "connection"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA07DC_202602_4c700d39",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 135,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 26.0,
+      "mark_share_pct": 15.1,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Object-Oriented Programming",
+      "total_marks": 26
+    },
+    {
+      "avg_marks": 25.0,
+      "mark_share_pct": 14.5,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Functions",
+      "total_marks": 25
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 9.9,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Built-in Methods of Data Structures",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 9.3,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 File Handling",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 12.0,
+      "mark_share_pct": 7.0,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Introduction to Matplotlib",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 5.8,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Operators in Python",
+      "total_marks": 10
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 5.2,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Data Types in Python",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 5.2,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Database Programming",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 5.2,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Familiarising NumPy",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.7,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Comprehensions",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Introduction to Python",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Decision Making and Loops",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "node_id": "n0020",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Introduction to Pandas",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.5,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Modules & Packages",
+      "total_marks": 6
+    },
+    {
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.7,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Regular Expressions",
+      "total_marks": 3
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Exception Handling and Regular Expressions",
+      "total_marks": 1
+    }
+  ]
+}

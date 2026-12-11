@@ -1,0 +1,1102 @@
+{
+  "schema": "papers/1",
+  "course": "B21SO02SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 125,
+  "papers": [
+    {
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "24c67e7aae491e0dbd276d434fd94f5a9928e63137557cd0553e52646f1f9350",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/hLQPbXXR622857MYCrN1kyYBGW1AE3eZ71QeNGrO.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Records to Reports",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 37,
+      "avg_marks": 37.0,
+      "mark_share_pct": 32.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Field Report Writing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 29,
+      "avg_marks": 29.0,
+      "mark_share_pct": 25.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Field Work Plans",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 26,
+      "avg_marks": 26.0,
+      "mark_share_pct": 22.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Skills and Techniques for Field Work",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 10.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Field Work: Basic Concept",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 5.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Field Experiences and Life Experiences",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 3.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A01",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "focal",
+        "sampling"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Focal Sampling?"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A02",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "census",
+        "conducted",
+        "india",
+        "normally",
+        "within",
+        "interval",
+        "years"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "stem": "Census is conducted in India normally within the interval of ….. years."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A03",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "bibliography"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define bibliography."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A04",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "field"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Describe field."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A05",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "has",
+        "authored",
+        "andaman",
+        "islanders",
+        "study",
+        "social",
+        "anthropology"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who has authored the ‘the Andaman Islanders: A Study in Social Anthropology?"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A06",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "considered",
+        "father",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.556,
+      "match_state": "suggested",
+      "stem": "Who is considered as the father of fieldwork?"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A07",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "year",
+        "bronislaw",
+        "malinowski",
+        "published",
+        "his",
+        "seminal",
+        "work",
+        "argonauts"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "In which year Bronislaw Malinowski published his seminal work ‘the Argonauts of the Western Pacific’?"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A08",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "considered",
+        "pioneer",
+        "fieldwork",
+        "india"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "stem": "Who is considered as the pioneer of fieldwork in India?"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A09",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "qualitative",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "stem": "Explain Qualitative Fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A10",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "social",
+        "network",
+        "analysis",
+        "sna"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe ‘Social Network Analysis’(SNA)."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A11",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "quantitative",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Illustrate quantitative fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A12",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "direct",
+        "lobbying",
+        "field",
+        "work"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "stem": "Describe Direct Lobbying in field work."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A13",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "participatory",
+        "rural",
+        "appraisal"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.485,
+      "match_state": "suggested",
+      "stem": "Discuss Participatory Rural Appraisal."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A14",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "analytical",
+        "induction"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe Analytical Induction."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_A15",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "critical",
+        "ethnography"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Critical Ethnography. (1X10=10)"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B16",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B17",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "grounded",
+        "theorizing",
+        "analytical",
+        "induction"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.651,
+      "match_state": "suggested",
+      "stem": "Differentiate between Grounded Theorizing and Analytical Induction."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B18",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "case",
+        "study",
+        "method"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.432,
+      "match_state": "suggested",
+      "stem": "Explain Case Study method."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B19",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "response",
+        "rate",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.588,
+      "match_state": "suggested",
+      "stem": "Describe ‘Response Rate’ in fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B20",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "ethical",
+        "sensitivity",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "Elaborate on Ethical Sensitivity in fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B21",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "role",
+        "rapport",
+        "building",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "stem": "Elaborate on the role of rapport building in fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B22",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "reflexivity",
+        "fieldwork"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine Reflexivity in fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B23",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "key",
+        "qualities",
+        "good",
+        "observer",
+        "field"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.373,
+      "match_state": "suggested",
+      "stem": "List out key qualities for a good observer in the field."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B24",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "direct",
+        "indirect",
+        "lobbying",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "stem": "Differentiate direct and indirect lobbying in fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B25",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "scan",
+        "sampling"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe Scan Sampling."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B26",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "sanskritization"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe Sanskritization."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B27",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "informational",
+        "report",
+        "analytical"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "Difference between Informational Report and Analytical Report."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B28",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "joking",
+        "relationship"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain Joking Relationship."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B29",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "instantaneous",
+        "observation",
+        "scan",
+        "sampling"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.342,
+      "match_state": "suggested",
+      "stem": "Distinguish Instantaneous Observation with Scan Sampling."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_B30",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "book",
+        "view",
+        "field"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Illustrate Book View and Field View. (2X10=20)"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C31",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "components",
+        "field",
+        "administration",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.514,
+      "match_state": "suggested",
+      "stem": "Discuss the components of field administration in fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C32",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "takeaways",
+        "fieldwork",
+        "can",
+        "offer",
+        "researcher"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the takeaways a fieldwork can offer to a researcher?"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C33",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "methods",
+        "checking",
+        "quality",
+        "interviews"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.498,
+      "match_state": "suggested",
+      "stem": "Illustrate methods for checking the quality of interviews."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C34",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "explore",
+        "essential",
+        "components",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "stem": "Explore essential components of a fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C35",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "observation",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.328,
+      "match_state": "suggested",
+      "stem": "Discuss the role of observation in fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C36",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "account",
+        "focus",
+        "group",
+        "interviews"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Give an account on Focus Group Interviews."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C37",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "explore",
+        "different",
+        "measures",
+        "fieldworker",
+        "can",
+        "adopt",
+        "better",
+        "access"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explore different measures a fieldworker can adopt for better access into this/her field of study."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C38",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "observation",
+        "technique",
+        "fieldwork"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "stem": "Write a note on observation technique in fieldwork."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C39",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "major",
+        "methods",
+        "recording",
+        "observations"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.294,
+      "match_state": "suggested",
+      "stem": "Elaborate major methods for recording observations."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_C40",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "idea",
+        "thick",
+        "description"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyse the idea of Thick Description. (4X5=20)"
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_D41",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "provide",
+        "overview",
+        "ethnography"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Provide an overview of Ethnography."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_D42",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "role",
+        "electronic",
+        "media",
+        "field",
+        "observations"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.277,
+      "match_state": "suggested",
+      "stem": "Analyse the role of electronic media on field observations."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_D43",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "software",
+        "used",
+        "qualitative",
+        "data",
+        "analysis"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.416,
+      "match_state": "suggested",
+      "stem": "Write a note on any three-software used for qualitative data analysis."
+    },
+    {
+      "id": "B21SO02SE_202603_24c67e7a_D44",
+      "paper_id": "B21SO02SE_202603_24c67e7a",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "questionnaire",
+        "overview",
+        "structured",
+        "unstructured",
+        "questionnaires"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define questionnaire. Give an overview on structured and unstructured questionnaires. (10X2=20)"
+    }
+  ]
+}

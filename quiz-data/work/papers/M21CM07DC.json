@@ -1,0 +1,1289 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM07DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 252,
+  "papers": [
+    {
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "2949eca0c38560b3601b00e070aafdcd69f5d4c1cb394773563c6c2c2f2a59e2",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/YKE5wlDbW0Wra0ntORosIug3EkPHHIo87l6icarX.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "210e4b91840a325128504a63aa270a5d75bbb493af59f95e195016d198c062ae",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/AoYwKQAqvlPvanFMrlSEu3Nba33Raj9pngT5oVhc.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Quality Control Techniques",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 52,
+      "avg_marks": 26.0,
+      "mark_share_pct": 14.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Correlation",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 49,
+      "avg_marks": 24.5,
+      "mark_share_pct": 13.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Parametric Tests",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 47,
+      "avg_marks": 23.5,
+      "mark_share_pct": 13.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Normal Distribution",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 43,
+      "avg_marks": 21.5,
+      "mark_share_pct": 12.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Non-Parametric Test",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 39,
+      "avg_marks": 19.5,
+      "mark_share_pct": 10.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Regression",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 37,
+      "avg_marks": 18.5,
+      "mark_share_pct": 10.3,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Poisson Distribution",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 32,
+      "avg_marks": 16.0,
+      "mark_share_pct": 8.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Basic Concepts",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 29,
+      "avg_marks": 14.5,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Binomial Distribution",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 3.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Statistical Quality Control",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 3.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to Quantitative Techniques",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 7,
+      "avg_marks": 3.5,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Statistical Tables",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 2,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21CM07DC_202508_2949eca0_A01",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "statistical",
+        "quality",
+        "control",
+        "sqc"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.924,
+      "match_state": "suggested",
+      "stem": "Define Statistical Quality Control (SQC)."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_A02",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "addition",
+        "theorem",
+        "probability"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "State Addition Theorem of probability."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_A03",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "differences",
+        "between",
+        "test"
+      ],
+      "nodes": [
+        "n0007",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "stem": "Mention any two differences between t test and z test."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_A04",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "dependent",
+        "variables",
+        "independent"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "stem": "Differentiate between dependent variables and independent variables."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_A05",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "type",
+        "control",
+        "chart",
+        "attributes"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.606,
+      "match_state": "suggested",
+      "stem": "Name the type of control chart for attributes."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_A06",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "partial",
+        "correlation",
+        "multiple"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "stem": "Differentiate between partial correlation and multiple correlation."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_A07",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "drawbacks",
+        "non",
+        "parametric",
+        "test"
+      ],
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "stem": "What are the drawbacks of Non – parametric test?"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_A08",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "assumptions",
+        "binomial",
+        "distributions"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.545,
+      "match_state": "suggested",
+      "stem": "State the assumptions of binomial distributions. (2X5=10)"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B09",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "utilities",
+        "normal",
+        "distribution",
+        "statistical",
+        "analysis",
+        "decision",
+        "making"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.652,
+      "match_state": "suggested",
+      "stem": "What are the utilities of the normal distribution in statistical analysis and decision making?"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B10",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "evaluate",
+        "different",
+        "methods",
+        "studying",
+        "correlation"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.465,
+      "match_state": "suggested",
+      "stem": "Evaluate the different methods of studying correlation."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B11",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "correlation",
+        "regression"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.51,
+      "match_state": "suggested",
+      "stem": "Distinguish between correlation and regression."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B12",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "statistical",
+        "quality",
+        "control",
+        "help",
+        "minimizing",
+        "defects",
+        "rework"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "How does statistical quality control help in minimizing defects and rework in manufacturing process? Explain with examples."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B13",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "bag",
+        "contains",
+        "white",
+        "balls",
+        "black",
+        "yellow",
+        "red",
+        "ball"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "stem": "A bag contains 4 white balls, 5 black balls, 3 yellow balls and 2 red balls. If one ball is drawn at random what is the probability that ball is not black or yellow?"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B14",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "probability",
+        "most",
+        "defective",
+        "bolts",
+        "found",
+        "box",
+        "bolt"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Find the probability that at most 5 defective bolts will be found in a box of 200 bolt, if it is known that 2% of such bolt are expected to be defective? (e-4 =0.0183)"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B15",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "whether",
+        "significant",
+        "difference",
+        "existing",
+        "between",
+        "height",
+        "weight"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Find whether any significant difference existing between height and weight given below; Height (inch) 57 59 62 63 64 65 55 58 57 Weight (IBS) 113 117 126 126 130 129 111 116 112"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B16",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "mean",
+        "life",
+        "random",
+        "sample",
+        "tyres",
+        "manufacturer",
+        "claims",
+        "average"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "stem": "The mean life of random sample of 64 tyres is 40800 km. The manufacturer claims that the average life of tyres manufactured by the company 41000 km with a standard deviation of 320 km. Test the validity of the company’s claims at 5% of level of significance."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B17",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "found",
+        "out",
+        "units",
+        "product",
+        "produced",
+        "machine",
+        "are",
+        "defectives"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "stem": "It is found that out of 500 units of a product produced by a machine 30 are defectives. Test whether the machine produces 2 % defectives items on an average."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_B18",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "scores",
+        "made",
+        "candidate",
+        "certain",
+        "test",
+        "are",
+        "normally",
+        "distributed"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "A scores made by a candidate in a certain test are normally distributed with mean 500 and standard deviation 100. What percent of candidates receive scores? a) Less than 400 b) Between 400 and 600 (Area between z=-1 and z=0 is 0.34134) (5X6=30)"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_C19",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "binomial",
+        "poisson",
+        "normal",
+        "distributions",
+        "assumptions",
+        "constructs",
+        "uses"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Explain the Binomial, Poisson and Normal distributions with their Assumptions, Constructs and uses."
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_C20",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "concepts",
+        "statistical",
+        "process",
+        "control",
+        "code",
+        "c2118"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "stem": "Discuss in detail the concepts of Statistical Process Control. QP CODE C2118"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_C21",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "obtain",
+        "regression",
+        "equation",
+        "estimate",
+        "following",
+        "data"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.591,
+      "match_state": "suggested",
+      "stem": "Obtain regression equation of y on x and estimate y when x= 55, from the following data;"
+    },
+    {
+      "id": "M21CM07DC_202508_2949eca0_C22",
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "test",
+        "was",
+        "given",
+        "students",
+        "class",
+        "schools",
+        "town",
+        "individual"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "A test was given to 5 students from the V th class of 3 schools of a town, the individual score are; School 1 9 7 6 5 8 School 2 7 9 5 4 5 School 3 6 5 6 7 6 Carry out Analysis of Variance. (15X2=30) X 40 50 38 60 65 50 35 Y 38 60 55 70 60 48 30"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_A01",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "probability",
+        "distribution"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.848,
+      "match_state": "suggested",
+      "stem": "What is a probability distribution?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_A02",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "bernoulli",
+        "trial"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "stem": "What is a Bernoulli's trial?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_A03",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "binomial",
+        "distribution"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Binomial distribution."
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_A04",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "producer",
+        "risk",
+        "sqc"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "stem": "What is meant by Producer's risk in SQC?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_A05",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "normal",
+        "distribution"
+      ],
+      "nodes": [
+        "n0005",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is normal distribution?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_A06",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "assignable",
+        "causes"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is assignable causes?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_A07",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "control",
+        "charts"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "stem": "What is a control charts?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_A08",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "null",
+        "hypothesis"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is null hypothesis? (2X5=10)"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B09",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "level",
+        "significance",
+        "confidence"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "stem": "Distinguish between level of significance and level of confidence."
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B10",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "uses",
+        "chi",
+        "square",
+        "test"
+      ],
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.715,
+      "match_state": "suggested",
+      "stem": "What are the uses of Chi-square test?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B11",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "different",
+        "types",
+        "correlation"
+      ],
+      "nodes": [
+        "n0011",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "stem": "Describe the different types of correlation."
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B12",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "find",
+        "karl",
+        "pearsons",
+        "correlation",
+        "coefficient"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "stem": "Find Karl pearsons correlation coefficient X 20 24 32 44 50 60 Y 9 10 11 12 13 14"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B13",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "correlation",
+        "regression"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.769,
+      "match_state": "suggested",
+      "stem": "What are the difference between correlation and regression?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B14",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "out",
+        "spearman",
+        "correlation",
+        "coefficient"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Find out Spearman's correlation coefficient."
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B15",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "poisson",
+        "distribution"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.906,
+      "match_state": "suggested",
+      "stem": "Explain the characteristics of poisson distribution?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B16",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "statistic",
+        "parameter"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "stem": "What is the difference between a statistic and a parameter?"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B17",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "obtain",
+        "binomial",
+        "distribution",
+        "mean",
+        "variance"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "stem": "Obtain the Binomial distribution with mean 3 and variance 2."
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_B18",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "height",
+        "school",
+        "children",
+        "institution",
+        "normally",
+        "distributed",
+        "mean",
+        "inches"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "The height of the school children in one institution is normally distributed with a mean of 54 inches and standard deviation 12 inches. What percentage of students have height between 46 and 56 inches? (5X6=30)"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_C19",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "fit",
+        "binomial",
+        "distribution",
+        "given",
+        "data",
+        "also",
+        "find",
+        "expected"
+      ],
+      "nodes": [
+        "n0009",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "stem": "Fit a binomial distribution for the given data and also find the expected frequencies. X 0 1 2 3 4 5 F 6 20 28 12 8 6"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_C20",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "sample",
+        "size",
+        "was",
+        "drawn",
+        "mean",
+        "found",
+        "test",
+        "whether"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "stem": "A sample of size 324 was drawn and the sample mean was found to be 99. Test whether this sample could have come from the normal population with mean = 100 and S.D. = 6 at 5% level of significance. X 5 10 15 20 25 Y 20 40 30 60 50"
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_C21",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "statistical",
+        "process",
+        "control",
+        "spc",
+        "application",
+        "major",
+        "tools",
+        "used"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "stem": "Explain Statistical Process Control (SPC) and it's application. Enumerate the major tools used in SPC."
+    },
+    {
+      "id": "M21CM07DC_202412_210e4b91_C22",
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "procedure",
+        "testing",
+        "hypothesis"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.706,
+      "match_state": "suggested",
+      "stem": "Describe the procedure for testing of hypothesis (15X2=30) X 50 60 65 50 55 60 50 30 40 Y 10 20 25 15 20 30 35 5 7"
+    }
+  ]
+}

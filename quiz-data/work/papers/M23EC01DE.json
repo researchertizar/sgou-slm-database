@@ -1,0 +1,1801 @@
+{
+  "schema": "papers/1",
+  "course": "M23EC01DE",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 254,
+  "papers": [
+    {
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e1de8dfd7a36b8d9d41763174822b787e3bd76265c058cf89f87874633fa8a83",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/dAR7ifaBPpLxIyP6thGnpnLYnU0Nr0AEOhB8KnS6.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "054a97aca0432af2e7629926490802bbba491da1784cbaf2fb53a74b27d92699",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/phLyDiwlHkccDNewtSooRfsgcandHdefS6LN3zaI.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0007",
+      "title": "Block 03",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 26,
+      "avg_marks": 13.0,
+      "mark_share_pct": 50.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Block 04",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 26,
+      "avg_marks": 13.0,
+      "mark_share_pct": 50.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "who coined term dismal",
+      "nodes": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A01",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "ancient",
+        "egyptian",
+        "economic",
+        "thought"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.292,
+      "match_state": "suggested",
+      "stem": "What is the meaning of Ma’at in ancient Egyptian economic thought?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A02",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "author",
+        "arthashastra"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the author of Arthashastra."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A03",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "public",
+        "choice"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by Public Choice?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A04",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "was",
+        "core",
+        "belief",
+        "mercantilism",
+        "regarding",
+        "national",
+        "wealth"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What was the core belief of Mercantilism regarding national wealth?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A05",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "invisible",
+        "hand",
+        "used",
+        "adam",
+        "smith"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define \"invisible hand\" as used by Adam Smith."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A06",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "malthus",
+        "view",
+        "population",
+        "growth"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State Malthus’s view on population growth."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A07",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "say",
+        "law",
+        "market"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is Say’s Law of market?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A08",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "legislation",
+        "institutionalised",
+        "currency",
+        "school",
+        "principles",
+        "britain"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the 1844 legislation that institutionalised Currency School Principles in Britain."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A09",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "coined",
+        "term",
+        "dismal",
+        "science"
+      ],
+      "nodes": [],
+      "family": "f01",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who coined the term “the dismal science”?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A10",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "central",
+        "concept",
+        "jevons",
+        "utility",
+        "theory"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the central concept in Jevons’s utility theory?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A11",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "consumer",
+        "surplus",
+        "introduced",
+        "marshall"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define consumer surplus as introduced by Marshall."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A12",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "natural",
+        "rate",
+        "interest",
+        "according",
+        "wicksell"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the “natural rate of interest” according to Wicksell?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A13",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "was",
+        "mises",
+        "main",
+        "argument",
+        "against",
+        "socialist",
+        "economic",
+        "calculation"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What was Mises’s main argument against socialist economic calculation?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A14",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "founder",
+        "public",
+        "choice",
+        "theory"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the founder of Public Choice Theory."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_A15",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "swadeshi",
+        "mean",
+        "gandhian",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What does “Swadeshi” mean in Gandhian economics? (1X10=10)"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B16",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "did",
+        "confucianism",
+        "influence",
+        "ancient",
+        "chinese",
+        "economic",
+        "policy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How did Confucianism influence ancient Chinese economic policy?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B17",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "islamic",
+        "prohibition",
+        "riba"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the Islamic prohibition of Riba."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B18",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "features",
+        "cameralism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What were the key features of Cameralism?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B19",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "oikonomia",
+        "chrematistics",
+        "aristotle",
+        "thought"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Differentiate between oikonomia and chrematistics in Aristotle’s thought."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B20",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "did",
+        "entrepreneur",
+        "play",
+        "cantillon",
+        "economic",
+        "system"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What role did the entrepreneur play in Cantillon’s economic system?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B21",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "did",
+        "ricardo",
+        "differential",
+        "rent"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How did Ricardo define differential rent?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B22",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "highlight",
+        "critiques",
+        "ricardian",
+        "economics",
+        "anti",
+        "ricardians"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Highlight two critiques of Ricardian economics by the Anti-Ricardians."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B23",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "epistemology"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Give a note on Epistemology?"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B24",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "contributions",
+        "nassau",
+        "senior",
+        "early",
+        "marginalist",
+        "thought"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State two contributions of Nassau Senior to early marginalist thought."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_B25",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "principle",
+        "effective",
+        "demand",
+        "keynesian",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is the principle of effective demand in Keynesian economics? (2X5=10)"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_C26",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "economic",
+        "role",
+        "temples",
+        "ancient",
+        "egypt"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "Discuss the economic role of temples in ancient Egypt."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_C27",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "doctrine",
+        "just",
+        "price",
+        "writings",
+        "thomas",
+        "aquinas"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the doctrine of “just price” in the writings of Thomas Aquinas."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_C28",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "physiocrats",
+        "view",
+        "agriculture",
+        "sole",
+        "source",
+        "surplus"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyse the Physiocrats’ view on agriculture as the sole source of surplus."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_C29",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "value",
+        "theories",
+        "adam",
+        "smith",
+        "david",
+        "ricardo"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compare the value theories of Adam Smith and David Ricardo."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_C30",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "origin",
+        "political",
+        "economy"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "stem": "Give a note on the origin of political economy."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_C31",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "marginal",
+        "revolution"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the Marginal Revolution."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_C32",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "hayek",
+        "argument",
+        "knowledge",
+        "dispersion",
+        "market",
+        "coordination"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe Hayek’s argument on knowledge dispersion and market coordination."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_C33",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "relevance",
+        "gandhian",
+        "economics",
+        "addressing",
+        "modern",
+        "ecological",
+        "crises"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate the relevance of Gandhian economics in addressing modern ecological crises. (4X5=20)"
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_D34",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "trace",
+        "development",
+        "economic",
+        "thought",
+        "ancient",
+        "civilisations",
+        "egypt",
+        "china"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Trace the development of economic thought in ancient civilisations (Egypt, China, India, Greece, and Rome), highlighting their core ethical and institutional features."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_D35",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "adam",
+        "smith",
+        "contributions",
+        "classical",
+        "economics",
+        "including",
+        "his",
+        "methodology"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically examine Adam Smith’s contributions to classical economics, including his methodology influenced by Newtonian science."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_D36",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "banking",
+        "school",
+        "currency",
+        "debate",
+        "its",
+        "implications",
+        "modern"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyse the Banking School–Currency School debate and its implications for modern central banking."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_D37",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "karl",
+        "marx",
+        "critique",
+        "classical",
+        "political",
+        "economy",
+        "focusing",
+        "surplus"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss Karl Marx’s critique of classical political economy, focusing on surplus value and historical materialism."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_D38",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "core",
+        "tenets",
+        "post",
+        "keynesian",
+        "economics",
+        "challenge",
+        "neoclassical"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate the core tenets of Post-Keynesian economics and how they challenge neoclassical equilibrium assumptions."
+    },
+    {
+      "id": "M23EC01DE_202603_e1de8dfd_D39",
+      "paper_id": "M23EC01DE_202603_e1de8dfd",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "milton",
+        "friedman",
+        "monetarism",
+        "keynesian",
+        "macroeconomic",
+        "policy",
+        "reference",
+        "stagflation"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compare and contrast Milton Friedman’s monetarism with Keynesian macroeconomic policy, with reference to stagflation and fiscal intervention. (10X3=30)"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A01",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "rationalism"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What is rationalism?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A02",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "zakat",
+        "islam"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain Zakat in Islam."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A03",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "free",
+        "trade"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "What is free trade?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A04",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "utilitarianism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain utilitarianism."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A05",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "scottish",
+        "enlightenment"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "Explain Scottish enlightenment."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A06",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "famous",
+        "work",
+        "kautilya"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Which is the famous work of Kautilya?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A07",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "coined",
+        "term",
+        "dismal",
+        "science"
+      ],
+      "nodes": [],
+      "family": "f01",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Who coined the term ‘Dismal Science’?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A08",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "class",
+        "war",
+        "marxian",
+        "terminology"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is class war in Marxian terminology?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A09",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "full",
+        "cost",
+        "pricing"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is full cost pricing?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A10",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fiscal",
+        "policy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define fiscal policy."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A11",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "economic",
+        "modelling"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain economic modelling."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A12",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "public",
+        "choice",
+        "theory"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is Public Choice theory?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A13",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "most",
+        "important",
+        "feature",
+        "perfect",
+        "competition"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the most important feature of perfect Competition."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A14",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "general",
+        "equilibrium"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "Explain General Equilibrium."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_A15",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "commodity",
+        "fetishism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is commodity fetishism? (1X10=10)"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B16",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "point",
+        "out",
+        "major",
+        "differences",
+        "between",
+        "rationalists",
+        "empiricists"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Point out the major differences between rationalists and empiricists."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B17",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "maát",
+        "core",
+        "concept",
+        "ancient",
+        "egyptian",
+        "life"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.254,
+      "match_state": "suggested",
+      "stem": "Explain Maát a core concept in ancient Egyptian life."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B18",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "reasons",
+        "economic",
+        "decline",
+        "ancient",
+        "roman",
+        "empire"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Enumerate the reasons for the economic decline of ancient Roman empire"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B19",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "major",
+        "ideas",
+        "john",
+        "stuart",
+        "mill"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the major ideas of John Stuart Mill."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B20",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "elaborate",
+        "adam",
+        "smith",
+        "concept",
+        "invisible",
+        "hand"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Elaborate on Adam Smith’s concept of Invisible Hand."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B21",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "major",
+        "ideas",
+        "carl",
+        "menger"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.264,
+      "match_state": "suggested",
+      "stem": "Explain the major ideas of Carl Menger."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B22",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "liquidity",
+        "preference",
+        "theory"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain liquidity preference theory."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B23",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "feminist",
+        "economics"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "What is feminist economics?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B24",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "features",
+        "heterodox",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the major features of Heterodox Economics."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_B25",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "major",
+        "principles",
+        "chicago",
+        "school",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "List out the major principles of Chicago School of Economics. (2X5=10)"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_C26",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "subject",
+        "matter",
+        "behavioral",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the major subject matter of Behavioral Economics."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_C27",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "deductive",
+        "inductive",
+        "method",
+        "reasoning"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Explain the deductive and inductive method of reasoning."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_C28",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "stages",
+        "theory",
+        "social",
+        "development",
+        "evolved",
+        "during",
+        "scottish"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Elaborate on the “four stages theory” of social development evolved during Scottish Enlightenment."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_C29",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "ideas",
+        "currency",
+        "banking",
+        "school",
+        "mid",
+        "19th",
+        "century"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the major ideas of Currency and Banking school of mid-19th century"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_C30",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "difference",
+        "between",
+        "marginal",
+        "pricing",
+        "full",
+        "cost"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the key difference between marginal pricing and full cost pricing."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_C31",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "contribution",
+        "irving",
+        "fisher"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the contribution of Irving Fisher."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_C32",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "criticisms",
+        "limitations",
+        "mathematical",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the major criticisms and limitations of mathematical economics?"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_C33",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the quantity theory of money. (4X5=20)"
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_D34",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "elements",
+        "kautilya",
+        "economic",
+        "thought"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the key elements of Kautilya’s economic thought."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_D35",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "david",
+        "ricardo",
+        "theory",
+        "comparative",
+        "advantage"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain David Ricardo’s theory of Comparative Advantage."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_D36",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "physiocrats",
+        "model",
+        "income",
+        "circulation",
+        "emphasis",
+        "agriculture"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Elaborate on the Physiocrats model of income circulation and their emphasis on agriculture."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_D37",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "alfred",
+        "marshal",
+        "integrated",
+        "classical",
+        "marginal",
+        "ideas",
+        "unified",
+        "neo"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain how Alfred Marshal integrated classical and marginal ideas into a unified neo classical framework."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_D38",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "key",
+        "ideas",
+        "concepts",
+        "keynisian",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Elaborate on the key ideas and concepts of Keynisian economics."
+    },
+    {
+      "id": "M23EC01DE_202507_054a97ac_D39",
+      "paper_id": "M23EC01DE_202507_054a97ac",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "core",
+        "principles",
+        "gandhian",
+        "economics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the core principles of Gandhian Economics. (10X3=30)"
+    }
+  ]
+}

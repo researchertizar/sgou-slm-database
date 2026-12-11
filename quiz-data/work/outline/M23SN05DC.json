@@ -2,19 +2,28 @@
   "schema": "outline/1",
   "course": "M23SN05DC",
   "title": "संस्कृतनाटकम ्",
-  "language": "en",
+  "language": "sa",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/v2HQsBMVVJb2NPNwBm8eA638ZC1u9rvZtoKL8698.pdf",
     "sha256": "551fc7a58ed7a79aab397842885c8bd8462c285db966b1f7c10a680c8015fa81",
     "pages": 321,
     "page_offset": 0,
     "method": "headings",
-    "font_legacy": false
+    "font_legacy": true
   },
   "nodes": [
     {
       "id": "n0001",
       "parent": null,
+      "title": "BLOCK - 1सं᭭कृतनाटकम्",
+      "level": 0,
+      "role": "block",
+      "pdf": 6,
+      "printed": null
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
       "title": "Unit - 1 नाटकं दशᱨपकं च - सामा᭠या᭟ययनम्",
       "level": 1,
       "role": "unit",
@@ -22,8 +31,8 @@
       "printed": null
     },
     {
-      "id": "n0002",
-      "parent": null,
+      "id": "n0003",
+      "parent": "n0001",
       "title": "Unit - 2 सं᭭कृतनाटकम्, भासः, कािल",
       "level": 1,
       "role": "unit",
@@ -31,18 +40,9 @@
       "printed": null
     },
     {
-      "id": "n0003",
-      "parent": null,
-      "title": "Unit - 3 नाटकावतरणम्। .............",
-      "level": 1,
-      "role": "unit",
-      "pdf": 6,
-      "printed": null
-    },
-    {
       "id": "n0004",
-      "parent": null,
-      "title": "Unit - 4 सं᭭कृते राजनैितकनाटकािन।",
+      "parent": "n0001",
+      "title": "Unit - 3 नाटकावतरणम्।",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -50,8 +50,8 @@
     },
     {
       "id": "n0005",
-      "parent": null,
-      "title": "Unit - 1 मुᮤाराᭃसे ᮧथमः अ᭑कः। ...",
+      "parent": "n0001",
+      "title": "Unit - 4 सं᭭कृते राजनैितकनाटकािन।",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -60,16 +60,16 @@
     {
       "id": "n0006",
       "parent": null,
-      "title": "Unit - 2 मुᮤाराᭃसे ि᳇तीयः अ᭑कः। .",
-      "level": 1,
-      "role": "unit",
+      "title": "BLOCK - 2 मुᮤाराᭃसम् 1- 4अ᭑काः",
+      "level": 0,
+      "role": "block",
       "pdf": 6,
       "printed": null
     },
     {
       "id": "n0007",
-      "parent": null,
-      "title": "Unit - 3 मुᮤाराᭃसे तृतीयः अ᭑कः। ..",
+      "parent": "n0006",
+      "title": "Unit - 1 मुᮤाराᭃसे ᮧथमः अ᭑कः।",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -77,8 +77,8 @@
     },
     {
       "id": "n0008",
-      "parent": null,
-      "title": "Unit - 4 मुᮤाराᭃसे चतुथᭅः अ᭑कः ....",
+      "parent": "n0006",
+      "title": "Unit - 2 मुᮤाराᭃसे ि᳇तीयः अ᭑कः।",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -86,8 +86,8 @@
     },
     {
       "id": "n0009",
-      "parent": null,
-      "title": "Unit - 1 मुᮤाराᭃसे पᲱमः अ᭑कः। ..",
+      "parent": "n0006",
+      "title": "Unit - 3 मुᮤाराᭃसे तृतीयः अ᭑कः।",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -95,8 +95,8 @@
     },
     {
       "id": "n0010",
-      "parent": null,
-      "title": "Unit - 2 मुᮤाराᭃसे ष᳧ः अ᭑कः। ....",
+      "parent": "n0006",
+      "title": "Unit - 4 मुᮤाराᭃसे चतुथᭅः अ᭑कः",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -105,16 +105,16 @@
     {
       "id": "n0011",
       "parent": null,
-      "title": "Unit - 3 मुᮤाराᭃसे स᳙मः अ᭑कः। ..",
-      "level": 1,
-      "role": "unit",
+      "title": "BLOCK - 3मुᮤाराᭃम् 5 - 7अ᭑काः",
+      "level": 0,
+      "role": "block",
       "pdf": 6,
       "printed": null
     },
     {
       "id": "n0012",
-      "parent": null,
-      "title": "Unit - 1 ᮧहसनपᳯरचयः। ...............",
+      "parent": "n0011",
+      "title": "Unit - 1 मुᮤाराᭃसे पᲱमः अ᭑कः।",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -122,8 +122,8 @@
     },
     {
       "id": "n0013",
-      "parent": null,
-      "title": "Unit - 2 सं᭭कृते ᮧहसनािन।............",
+      "parent": "n0011",
+      "title": "Unit - 2 मुᮤाराᭃसे ष᳧ः अ᭑कः।",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -131,8 +131,8 @@
     },
     {
       "id": "n0014",
-      "parent": null,
-      "title": "Unit - 3 मᱫिवलासᮧहसनम्। .........",
+      "parent": "n0011",
+      "title": "Unit - 3 मुᮤाराᭃसे स᳙मः अ᭑कः।",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -141,6 +141,42 @@
     {
       "id": "n0015",
       "parent": null,
+      "title": "BLOCK - 4मᱫिवलासᮧहसनम्",
+      "level": 0,
+      "role": "block",
+      "pdf": 6,
+      "printed": null
+    },
+    {
+      "id": "n0016",
+      "parent": "n0015",
+      "title": "Unit - 1 ᮧहसनपᳯरचयः।",
+      "level": 1,
+      "role": "unit",
+      "pdf": 6,
+      "printed": null
+    },
+    {
+      "id": "n0017",
+      "parent": "n0015",
+      "title": "Unit - 2 सं᭭कृते ᮧहसनािन।",
+      "level": 1,
+      "role": "unit",
+      "pdf": 6,
+      "printed": null
+    },
+    {
+      "id": "n0018",
+      "parent": "n0015",
+      "title": "Unit - 3 मᱫिवलासᮧहसनम्।",
+      "level": 1,
+      "role": "unit",
+      "pdf": 6,
+      "printed": null
+    },
+    {
+      "id": "n0019",
+      "parent": "n0015",
       "title": "Unit - 1 नाटकं दशᱨपकं च सामा᭠या᭟ययनम्",
       "level": 1,
       "role": "unit",
@@ -148,8 +184,8 @@
       "printed": null
     },
     {
-      "id": "n0016",
-      "parent": null,
+      "id": "n0020",
+      "parent": "n0015",
       "title": "Unit - 2 सं᭭कृतनाटकम्, भासः, कािलदासः,भवभूितः।",
       "level": 1,
       "role": "unit",
@@ -157,8 +193,8 @@
       "printed": null
     },
     {
-      "id": "n0017",
-      "parent": null,
+      "id": "n0021",
+      "parent": "n0015",
       "title": "Unit - 3 नाटकावतरणम्",
       "level": 1,
       "role": "unit",
@@ -166,8 +202,8 @@
       "printed": null
     },
     {
-      "id": "n0018",
-      "parent": null,
+      "id": "n0022",
+      "parent": "n0015",
       "title": "Unit - 4 सं᭭कृते राजनैितकनाटकािन",
       "level": 1,
       "role": "unit",
@@ -175,8 +211,17 @@
       "printed": null
     },
     {
-      "id": "n0019",
+      "id": "n0023",
       "parent": null,
+      "title": "BLOCK - 2",
+      "level": 0,
+      "role": "block",
+      "pdf": 78,
+      "printed": null
+    },
+    {
+      "id": "n0024",
+      "parent": "n0023",
       "title": "Unit - 1 मुᮤाराᭃसं ᮧथमः अ᭑कः",
       "level": 1,
       "role": "unit",
@@ -184,8 +229,8 @@
       "printed": null
     },
     {
-      "id": "n0020",
-      "parent": null,
+      "id": "n0025",
+      "parent": "n0023",
       "title": "Unit - 2 मुᮤाराᭃसं ि᳇तीयः अ᭑कः।",
       "level": 1,
       "role": "unit",
@@ -193,8 +238,8 @@
       "printed": null
     },
     {
-      "id": "n0021",
-      "parent": null,
+      "id": "n0026",
+      "parent": "n0023",
       "title": "Unit - 3 मुᮤाराᭃसं तृतीयः अ᭑कः।",
       "level": 1,
       "role": "unit",
@@ -202,8 +247,8 @@
       "printed": null
     },
     {
-      "id": "n0022",
-      "parent": null,
+      "id": "n0027",
+      "parent": "n0023",
       "title": "Unit - 4 मुᮤाराᭃसं चतुथᭅः अ᭑कः",
       "level": 1,
       "role": "unit",
@@ -211,8 +256,8 @@
       "printed": null
     },
     {
-      "id": "n0023",
-      "parent": null,
+      "id": "n0028",
+      "parent": "n0023",
       "title": "Unit - 1 मुᮤाराᭃसं पᲱमः अ᭑कः",
       "level": 1,
       "role": "unit",
@@ -220,8 +265,8 @@
       "printed": null
     },
     {
-      "id": "n0024",
-      "parent": null,
+      "id": "n0029",
+      "parent": "n0023",
       "title": "Unit - 2 मुᮤाराᭃसं ष᳥ः अ᭑कः",
       "level": 1,
       "role": "unit",
@@ -229,8 +274,8 @@
       "printed": null
     },
     {
-      "id": "n0025",
-      "parent": null,
+      "id": "n0030",
+      "parent": "n0023",
       "title": "Unit - 3 मुᮤाराᭃसं स᳙मः अ᭑कः",
       "level": 1,
       "role": "unit",
@@ -238,8 +283,17 @@
       "printed": null
     },
     {
-      "id": "n0026",
+      "id": "n0031",
       "parent": null,
+      "title": "BLOCK – 4मᱫिवलासᮧहसनम्",
+      "level": 0,
+      "role": "block",
+      "pdf": 272,
+      "printed": null
+    },
+    {
+      "id": "n0032",
+      "parent": "n0031",
       "title": "Unit - 1 ᮧहसनपᳯरचयः",
       "level": 1,
       "role": "unit",
@@ -247,8 +301,8 @@
       "printed": null
     },
     {
-      "id": "n0027",
-      "parent": null,
+      "id": "n0033",
+      "parent": "n0031",
       "title": "Unit - 2 सं᭭कृते ᮧहसनािन",
       "level": 1,
       "role": "unit",
@@ -256,8 +310,8 @@
       "printed": null
     },
     {
-      "id": "n0028",
-      "parent": null,
+      "id": "n0034",
+      "parent": "n0031",
       "title": "Unit - 3 मᱫिवलासᮧहसनम्",
       "level": 1,
       "role": "unit",

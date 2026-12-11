@@ -39,6 +39,28 @@ def validate_outline_doc(doc: dict[str, Any], schemas_dir: Path) -> list[str]:
     return errors
 
 
+def validate_papers_doc(doc: dict[str, Any], schemas_dir: Path) -> list[str]:
+    """Validate a papers/1 document against schema and structural invariants."""
+    errors: list[str] = []
+    schema = load_schema(schemas_dir, "papers.schema.json")
+    validator = jsonschema.Draft202012Validator(schema)
+    for err in validator.iter_errors(doc):
+        errors.append(f"schema: {err.message}")
+
+    non_parsed_pids = {
+        p["paper_id"] for p in doc.get("papers", []) if p.get("status") != "parsed"
+    }
+    seen_qids: set[str] = set()
+    for q in doc.get("questions", []):
+        qid = q.get("id", "")
+        if qid in seen_qids:
+            errors.append(f"duplicate question id: {qid}")
+        seen_qids.add(qid)
+        if q.get("paper_id") in non_parsed_pids:
+            errors.append(f"question {qid} belongs to non-parsed paper {q.get('paper_id')}")
+    return errors
+
+
 def validate_index_doc(doc: dict[str, Any], schemas_dir: Path) -> list[str]:
     schema = load_schema(schemas_dir, "index.schema.json")
     validator = jsonschema.Draft202012Validator(schema)

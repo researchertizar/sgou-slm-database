@@ -1,0 +1,3429 @@
+{
+  "schema": "papers/1",
+  "course": "B21EC03DC",
+  "mode": "full",
+  "unique_sessions": 3,
+  "tier": 2,
+  "total_marks_observed": 375,
+  "papers": [
+    {
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "3ee5607d09612dcb6e2f8f94cc2c03afeffc1ee1f738a54c030ccd52905498f8",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/mkJSXjxVTD2nPcSLpW2BViadlVxKMUihYguq5Qaa.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/61J3TQgm8R8EztRmrXHIoaGohh2IrwMyjRyhSGJo.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "c78c60887c7d75c8dfaacfdea1e71ebab8b372604d2989e3cc3f20e6da075810",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/XeD2c01V5boQivFVVf68S9RM2QwOWPKuQoGbh9sl.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "fc0f4f1dcb03a95e388cd1d077432bcffa5160b87dc0fe44abeb7b6c580b03c8",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/DGdQ34Ij636KDuZxEAkZamykJmUEfrCjxU7VJ2D3.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Theories of Interest",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 74,
+      "avg_marks": 24.7,
+      "mark_share_pct": 10.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Profit, Risk and Uncertainty",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 68,
+      "avg_marks": 22.7,
+      "mark_share_pct": 9.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Efficiency And Social Welfare",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 66,
+      "avg_marks": 22.0,
+      "mark_share_pct": 9.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Monopolistic Competition",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 57,
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0021",
+      "title": "Unit 2 Externalities",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 55,
+      "avg_marks": 18.3,
+      "mark_share_pct": 8.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Introduction to Welfare Economics",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 51,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Theories of Rent",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 43,
+      "avg_marks": 14.3,
+      "mark_share_pct": 6.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 3 Wage Determination",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 43,
+      "avg_marks": 14.3,
+      "mark_share_pct": 6.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Oligopoly",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 42,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Imperfect Competition",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 38,
+      "avg_marks": 12.7,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 1 Public and Private Good",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 37,
+      "avg_marks": 12.3,
+      "mark_share_pct": 5.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Collusive Oligopoly",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 34,
+      "avg_marks": 11.3,
+      "mark_share_pct": 4.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "BLOCK",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 26,
+      "avg_marks": 8.7,
+      "mark_share_pct": 3.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Marginal Productivity Theory of Distribution",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 22,
+      "avg_marks": 7.3,
+      "mark_share_pct": 3.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Non-Collusive Oligopoly",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 21,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Perfect Competition",
+      "sessions_hit": 2,
+      "sessions_total": 3,
+      "total_marks": 13,
+      "avg_marks": 4.3,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 7.0,
+      "topic_hint": "neo classical theory interest",
+      "nodes": [
+        "n0015",
+        "n0014"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "analyse marginal productivity theory",
+      "nodes": [
+        "n0010",
+        "n0014"
+      ]
+    },
+    {
+      "family": "f03",
+      "sessions_count": 2,
+      "avg_marks": 1.5,
+      "topic_hint": "welfare economics",
+      "nodes": [
+        "n0017",
+        "n0018"
+      ]
+    },
+    {
+      "family": "f04",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "meant free rider problem",
+      "nodes": [
+        "n0021",
+        "n0020"
+      ]
+    },
+    {
+      "family": "f05",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "market failure",
+      "nodes": [
+        "n0021",
+        "n0018"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A01",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "free",
+        "rider",
+        "problem"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": "f04",
+      "match_score": 0.481,
+      "match_state": "suggested",
+      "stem": "What is meant by free rider problem?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A02",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "know",
+        "bentham",
+        "criterion",
+        "welfare"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "What do you know about Bentham’s Criterion of welfare?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A03",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "value",
+        "judgment"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by value judgment?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A04",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cartel"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define cartel."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A05",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "time",
+        "preference",
+        "theory",
+        "interest"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.547,
+      "match_state": "suggested",
+      "stem": "What is meant by time preference theory of interest?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A06",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "monopsony"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define monopsony."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A07",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "non",
+        "collusive",
+        "oligopoly"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.541,
+      "match_state": "suggested",
+      "stem": "What is meant by non-collusive oligopoly?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A08",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "derived",
+        "demand"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by derived demand?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A09",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "know",
+        "perfect",
+        "price",
+        "discrimination"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.492,
+      "match_state": "suggested",
+      "stem": "What do you know about perfect price discrimination?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A10",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "productivity"
+      ],
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define marginal productivity."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A11",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dominant",
+        "price",
+        "leadership"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain dominant price leadership."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A12",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "examples",
+        "positive",
+        "externality"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "stem": "List out the examples of positive externality."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A13",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "transfer",
+        "earning"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define transfer earning."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A14",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "social",
+        "indifference",
+        "curve"
+      ],
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "stem": "What is meant by social indifference curve?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_A15",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "innovation",
+        "theory",
+        "profit"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain innovation theory of profit. (1X10=10)"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B16",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "features",
+        "oligopoly",
+        "market"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "What are the features of oligopoly market?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B17",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "price",
+        "discrimination"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "stem": "What is meant by price discrimination?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B18",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "economic",
+        "rent"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the concept of economic rent."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B19",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "conditions",
+        "equilibrium",
+        "firm"
+      ],
+      "nodes": [
+        "n0004",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "stem": "List out the conditions of equilibrium of a firm."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B20",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "collusive",
+        "oligopoly"
+      ],
+      "nodes": [
+        "n0007",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.371,
+      "match_state": "suggested",
+      "stem": "What is do you mean by collusive oligopoly?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B21",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "private",
+        "good",
+        "public"
+      ],
+      "nodes": [
+        "n0020",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "stem": "Distinguish between private good and public good."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B22",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "selling",
+        "costs"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are selling costs?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B23",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "second",
+        "degree",
+        "price",
+        "discrimination"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.66,
+      "match_state": "suggested",
+      "stem": "Make a short note on second degree price discrimination."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B24",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "welfare",
+        "economics"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": "f03",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define welfare economics."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B25",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "market",
+        "failure"
+      ],
+      "nodes": [
+        "n0021",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "stem": "Explain the concept of market failure."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B26",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "positive",
+        "externality",
+        "negative"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "stem": "Distinguish between positive externality and negative externality."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B27",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "models",
+        "price",
+        "leadership"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.572,
+      "match_state": "suggested",
+      "stem": "What are the different models of price leadership?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B28",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "important",
+        "models",
+        "cartels"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "stem": "Write two important models of cartels."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B29",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "cardinalist",
+        "ciriterion",
+        "welfare"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the cardinalist ciriterion of welfare."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_B30",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "liquidity",
+        "trap"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "stem": "What is meant by liquidity trap? (2X10=20)"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C31",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "rent",
+        "reward",
+        "difference",
+        "fertility",
+        "soil"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "stem": "Explain rent as the reward for difference in the fertility of soil."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C32",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "keynesian",
+        "theory",
+        "interest"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.833,
+      "match_state": "suggested",
+      "stem": "Discuss the Keynesian theory of interest."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C33",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "determination",
+        "wage",
+        "under",
+        "imperfectly",
+        "competitive",
+        "labour",
+        "market"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.708,
+      "match_state": "suggested",
+      "stem": "Analyse the determination of wage under imperfectly competitive labour market."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C34",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "cournot",
+        "model",
+        "oligopoly",
+        "non",
+        "collusive"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "stem": "Explain the Cournot model of oligopoly as a non-collusive model of oligopoly."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C35",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "reasons",
+        "emergence",
+        "monopoly",
+        "economy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "stem": "Examine the reasons for the emergence of monopoly in an economy."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C36",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "pareto",
+        "optimality",
+        "examine",
+        "conditions"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "stem": "What is meant by Pareto optimality and examine the conditions of Pareto optimality?"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C37",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "externality",
+        "consumption",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "Make a short note on externality in consumption with suitable examples."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C38",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "marginal",
+        "productivity",
+        "theory",
+        "distribution"
+      ],
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "family": "f02",
+      "match_score": 0.848,
+      "match_state": "suggested",
+      "stem": "Analyse the marginal productivity theory of distribution."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C39",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "neo",
+        "classical",
+        "theory",
+        "interest"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": "f01",
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "stem": "Write a short note on neo classical theory of interest."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_C40",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "assessment",
+        "bergson",
+        "social",
+        "welfare",
+        "function"
+      ],
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "stem": "Make an assessment of the Bergson social welfare function. (4X5=20)"
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_D41",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "factor",
+        "production",
+        "can",
+        "earn",
+        "rent",
+        "according",
+        "modern",
+        "theory"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.395,
+      "match_state": "suggested",
+      "stem": "Any factor of production can earn rent according to modern theory of rent-substantiate the statement."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_D42",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "equilibrium",
+        "monopolistic",
+        "competitive",
+        "firm",
+        "run",
+        "long"
+      ],
+      "nodes": [
+        "n0004",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.634,
+      "match_state": "suggested",
+      "stem": "Explain the equilibrium of the monopolistic competitive firm in the short run and long run."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_D43",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "externalities",
+        "production",
+        "consumption",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.517,
+      "match_state": "suggested",
+      "stem": "Discuss different types of externalities in production and consumption with suitable examples."
+    },
+    {
+      "id": "B21EC03DC_202507_3ee5607d_D44",
+      "paper_id": "B21EC03DC_202507_3ee5607d",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "various",
+        "theories",
+        "profit",
+        "determination"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "Evaluate various theories of profit determination. (10X2=20)"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A01",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "shape",
+        "demand",
+        "curve",
+        "under",
+        "perfect",
+        "competition"
+      ],
+      "nodes": [
+        "n0002",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "stem": "What is the shape of the demand curve under perfect competition?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A02",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "market",
+        "structure",
+        "characterized",
+        "single",
+        "seller",
+        "large",
+        "number",
+        "buyers"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "stem": "Which is the market structure characterized by a single seller and large number of buyers?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A03",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "duopoly",
+        "model"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is duopoly model?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A04",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "example",
+        "cartel"
+      ],
+      "nodes": [
+        "n0010",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.517,
+      "match_state": "suggested",
+      "stem": "Give an example of a cartel."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A05",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "functional",
+        "distribution",
+        "income"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "Define functional distribution of income."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A06",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "differential",
+        "rent"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.852,
+      "match_state": "suggested",
+      "stem": "What is differential rent?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A07",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "labour"
+      ],
+      "nodes": [
+        "n0023",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is labour?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A08",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "transaction",
+        "motive",
+        "money"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.574,
+      "match_state": "suggested",
+      "stem": "What is transaction motive of money?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A09",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "introduced",
+        "dynamic",
+        "theory",
+        "profit"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "Who introduced the dynamic theory of profit?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A10",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "call",
+        "application",
+        "scientific",
+        "discovery",
+        "invention",
+        "economic",
+        "purpose"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "stem": "What do you call the application of a scientific discovery or invention for economic purpose?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A11",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "non",
+        "rival",
+        "good"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a non-rival good?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A12",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examples",
+        "private",
+        "goods"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.699,
+      "match_state": "suggested",
+      "stem": "Give any two examples of private goods."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A13",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examples",
+        "negative",
+        "production",
+        "externalities"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "stem": "Give two examples of negative production externalities."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A14",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "market",
+        "failure"
+      ],
+      "nodes": [
+        "n0021",
+        "n0018"
+      ],
+      "family": "f05",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is market failure?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_A15",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "mrts"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.383,
+      "match_state": "suggested",
+      "stem": "Expand MRTS. (1X10=10)"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B16",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "features",
+        "perfect",
+        "competition"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.7,
+      "match_state": "suggested",
+      "stem": "What are the features of perfect competition?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B17",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "conditions",
+        "satisfied",
+        "monopolists",
+        "maximising",
+        "its",
+        "run",
+        "profits"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.393,
+      "match_state": "suggested",
+      "stem": "What are the two conditions to be satisfied by the monopolists for maximising its short- run profits?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B18",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "collusive",
+        "non",
+        "oligopoly"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.624,
+      "match_state": "suggested",
+      "stem": "Distinguish between collusive and non-collusive oligopoly."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B19",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "fundamental",
+        "assumptions",
+        "ricardian",
+        "theory",
+        "rent"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.675,
+      "match_state": "suggested",
+      "stem": "State the fundamental assumptions of Ricardian theory of rent."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B20",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "financial",
+        "physical",
+        "capital"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "stem": "Distinguish between financial and physical capital."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B21",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "reasons",
+        "given",
+        "bawerk",
+        "origin",
+        "interest",
+        "rates"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "stem": "State the three reasons given by Bawerk for the origin of interest rates."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B22",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "motives",
+        "hold",
+        "money",
+        "put",
+        "forward",
+        "keynes"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.256,
+      "match_state": "suggested",
+      "stem": "What are the three motives to hold money as put forward by Keynes?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B23",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "innovations",
+        "increase",
+        "demand",
+        "goods"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the innovations which increase the demand for goods?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B24",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "greatest",
+        "happiness",
+        "principle",
+        "welfare",
+        "economics"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.704,
+      "match_state": "suggested",
+      "stem": "What is the Greatest Happiness Principle in welfare economics?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B25",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "pareto",
+        "efficiency",
+        "marginal",
+        "conditions"
+      ],
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.639,
+      "match_state": "suggested",
+      "stem": "State the three Pareto efficiency marginal conditions."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B26",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "non",
+        "excludable",
+        "good",
+        "example"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.619,
+      "match_state": "suggested",
+      "stem": "What is a non-excludable good? Give an example."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B27",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "reasons",
+        "market",
+        "failure"
+      ],
+      "nodes": [
+        "n0021",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.498,
+      "match_state": "suggested",
+      "stem": "State any three reasons for market failure."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B28",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "homogenous",
+        "product",
+        "examples"
+      ],
+      "nodes": [
+        "n0023",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.429,
+      "match_state": "suggested",
+      "stem": "What is a homogenous product? Give examples."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B29",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "natural",
+        "monopoly"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is natural monopoly?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_B30",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "product",
+        "differentiation"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is product differentiation? (2X10=20)"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C31",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "demand",
+        "curve",
+        "perfectly",
+        "competitive",
+        "firm"
+      ],
+      "nodes": [
+        "n0023",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Write a short note on the demand curve of a perfectly competitive firm."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C32",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "reasons",
+        "emergence",
+        "monopoly",
+        "economy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.353,
+      "match_state": "suggested",
+      "stem": "Briefly explain the reasons for the emergence of a monopoly in an economy."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C33",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "diagrammatically",
+        "long",
+        "run",
+        "equilibrium",
+        "under",
+        "monopolistic",
+        "competition"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.579,
+      "match_state": "suggested",
+      "stem": "Diagrammatically explain the long-run equilibrium under monopolistic competition."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C34",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "kinked",
+        "demand",
+        "curve",
+        "model"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the kinked demand curve model."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C35",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "components",
+        "supply",
+        "loanable",
+        "funds"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "Write a brief note on the components of supply of loanable funds."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C36",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "knight",
+        "theory",
+        "profit"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.55,
+      "match_state": "suggested",
+      "stem": "Explain Knight’s theory of profit."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C37",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "aspects",
+        "bentham",
+        "welfare",
+        "criterion"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.456,
+      "match_state": "suggested",
+      "stem": "What are the key aspects of Bentham’s welfare criterion?"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C38",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "externalities"
+      ],
+      "nodes": [
+        "n0021",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.759,
+      "match_state": "suggested",
+      "stem": "Explain the different types of externalities."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C39",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "characteristics",
+        "public",
+        "goods",
+        "using",
+        "examples"
+      ],
+      "nodes": [
+        "n0020",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "stem": "Briefly explain the characteristics of public goods using examples."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_C40",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "low",
+        "cost",
+        "price",
+        "leadership",
+        "models"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the low cost price leadership models. (4X5=20)"
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_D41",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "pareto",
+        "optimality"
+      ],
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "stem": "Explain the concept of Pareto optimality."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_D42",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "neo",
+        "classical",
+        "theory",
+        "interest"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": "f01",
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "stem": "Discuss the neo-classical theory of interest."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_D43",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "determination",
+        "wage",
+        "under",
+        "monopsony",
+        "labour",
+        "market",
+        "perfect",
+        "competition"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.789,
+      "match_state": "suggested",
+      "stem": "Explain the determination of wage under monopsony in the labour market and perfect competition in the product market."
+    },
+    {
+      "id": "B21EC03DC_202412_c78c6088_D44",
+      "paper_id": "B21EC03DC_202412_c78c6088",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "monopolistic",
+        "competition",
+        "diagrammatically",
+        "run",
+        "equilibrium",
+        "firm",
+        "under"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.451,
+      "match_state": "suggested",
+      "stem": "Define monopolistic competition. Diagrammatically explain the short-run equilibrium of a firm under monopolistic competition. (10X2=20)"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A01",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "differential",
+        "surplus"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "What is Differential Surplus?"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A02",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "rent"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Rent?"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A03",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "find",
+        "meaning",
+        "equilibrium"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Find the meaning of Equilibrium."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A04",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "inputs",
+        "production"
+      ],
+      "nodes": [
+        "n0015",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.51,
+      "match_state": "suggested",
+      "stem": "What are the inputs in Production?"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A05",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "monopolistic",
+        "competition"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Describe Monopolistic competition."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A06",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "collusive",
+        "oligopoly"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Collusive oligopoly."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A07",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "price",
+        "leadership"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe Price Leadership."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A08",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "express",
+        "meaning",
+        "distribution"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Express the meaning of Distribution."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A09",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "welfare",
+        "economics"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": "f03",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Welfare economics."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A10",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "pareto",
+        "criterion"
+      ],
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "State Pareto criterion."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A11",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "public",
+        "good"
+      ],
+      "nodes": [
+        "n0020",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.91,
+      "match_state": "suggested",
+      "stem": "Describe Public good."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A12",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "externalities"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State the meaning of Externalities."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A13",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "price",
+        "discrimination"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Price discrimination."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A14",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "market",
+        "failure"
+      ],
+      "nodes": [
+        "n0021",
+        "n0018"
+      ],
+      "family": "f05",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "State Market failure."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_A15",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "free",
+        "rider",
+        "problem"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": "f04",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe Free rider problem. (1X10=10)"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B16",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "social",
+        "welfare",
+        "function"
+      ],
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.912,
+      "match_state": "suggested",
+      "stem": "What is Social Welfare Function?"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B17",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "shape",
+        "demand",
+        "curve",
+        "perfect",
+        "competition",
+        "substantiate"
+      ],
+      "nodes": [
+        "n0002",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.374,
+      "match_state": "suggested",
+      "stem": "Illustrate the shape of demand curve in perfect competition. Substantiate."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B18",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "negative",
+        "externality"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Negative Externality?"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B19",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "under",
+        "perfect",
+        "competition",
+        "justify"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "If the MR=20, what is the AR under perfect competition. Justify."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B20",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "equilibrium",
+        "firm"
+      ],
+      "nodes": [
+        "n0023",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Briefly describe the equilibrium of the firm."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B21",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "revenue",
+        "productivity",
+        "mrp"
+      ],
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "stem": "What is Marginal Revenue Productivity (MRP)?"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B22",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "cardinalist",
+        "criterion",
+        "welfare"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.742,
+      "match_state": "suggested",
+      "stem": "Cardinalist criterion of welfare."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B23",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "narrate",
+        "characteristics",
+        "oligopoly"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "stem": "Narrate the characteristics of oligopoly."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B24",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "positive",
+        "negative",
+        "externalities"
+      ],
+      "nodes": [
+        "n0021",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.476,
+      "match_state": "suggested",
+      "stem": "Distinguish between positive and negative externalities."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B25",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "bentham",
+        "criterion"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.473,
+      "match_state": "suggested",
+      "stem": "Describe the characteristics Bentham’s criterion."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B26",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "uncertainty",
+        "theory",
+        "profit"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.473,
+      "match_state": "suggested",
+      "stem": "Briefly describe uncertainty theory of profit."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B27",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "relationship",
+        "between",
+        "innovation",
+        "profit"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.52,
+      "match_state": "suggested",
+      "stem": "Explain the relationship between innovation and profit."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B28",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "non",
+        "rivalry",
+        "excludability"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "stem": "Explain non-rivalry and non-excludability."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B29",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "term",
+        "differential",
+        "rent"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "stem": "Describe the term differential rent."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_B30",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "price",
+        "rigidity",
+        "kinked",
+        "demand",
+        "theory"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.601,
+      "match_state": "suggested",
+      "stem": "Explain Price rigidity in Kinked demand theory. (2X10=20)"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C31",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "loanable",
+        "fund",
+        "theory",
+        "interest"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "stem": "Examine loanable fund theory of interest."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C32",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "scope",
+        "welfare",
+        "economics"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.709,
+      "match_state": "suggested",
+      "stem": "Discuss the scope of Welfare Economics."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C33",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "public",
+        "goods",
+        "private"
+      ],
+      "nodes": [
+        "n0020",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "stem": "Distinguish between Public Goods and Private Goods."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C34",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "run",
+        "equilibrium",
+        "under",
+        "monopoly"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.744,
+      "match_state": "suggested",
+      "stem": "Illustrate short run equilibrium under monopoly."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C35",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "marginal",
+        "productivity",
+        "theory",
+        "distribution"
+      ],
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "family": "f02",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Marginal Productivity Theory of Distribution?"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C36",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "cartels"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.616,
+      "match_state": "suggested",
+      "stem": "Explain different types of cartels."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C37",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "conditions",
+        "under",
+        "firm",
+        "maximise",
+        "profit",
+        "input",
+        "markets"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.39,
+      "match_state": "suggested",
+      "stem": "Describe the conditions under which a firm maximise profit in input markets."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C38",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "ricardian",
+        "theory",
+        "rent"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.574,
+      "match_state": "suggested",
+      "stem": "Describe the characteristics of Ricardian theory of rent."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C39",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "externalities",
+        "production",
+        "consumption"
+      ],
+      "nodes": [
+        "n0021",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.837,
+      "match_state": "suggested",
+      "stem": "Discuss in brief the Externalities in Production and Consumption."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_C40",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "classical",
+        "theory",
+        "interest"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Critically evaluate classical theory of interest. (4X5=20)"
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_D41",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "criteria",
+        "welfare",
+        "economics"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "stem": "Critically examine various criteria in welfare economics."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_D42",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "various",
+        "theories",
+        "profit"
+      ],
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.411,
+      "match_state": "suggested",
+      "stem": "Examine various theories of profit."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_D43",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "run",
+        "long",
+        "equilibrium",
+        "under",
+        "monopolistic"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "stem": "Illustrate short run and long run equilibrium under monopolistic equilibrium."
+    },
+    {
+      "id": "B21EC03DC_202602_fc0f4f1d_D44",
+      "paper_id": "B21EC03DC_202602_fc0f4f1d",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "non",
+        "collusive",
+        "oligopoly",
+        "models"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.693,
+      "match_state": "suggested",
+      "stem": "Critically examine various non-collusive oligopoly models. (10X2=20)"
+    }
+  ]
+}

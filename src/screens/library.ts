@@ -1,3 +1,4 @@
+/** Saved and downloaded material view, including local storage usage and download actions. */
 import { escHtml } from '../data/client';
 import { uiLabel } from '../i18n/labels';
 import type { AppStore } from '../state/store';

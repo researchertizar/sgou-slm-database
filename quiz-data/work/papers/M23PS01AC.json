@@ -1,0 +1,1059 @@
+{
+  "schema": "papers/1",
+  "course": "M23PS01AC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "4c5f2e1cbfa71d89e7b062ccae5982473fa3613083c0a857ecdd7742ba9523ab",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/UBkazMfPi3tTdnmYu6f1kiHqItGZ4JnQ1r19mdsj.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 International Conventions and Approaches to Sustainable Development",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 70,
+      "avg_marks": 70.0,
+      "mark_share_pct": 42.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Interrelationship among Development, Sustainability, and Climate Change 65 Unit 2 Gender and Sustainability",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 36,
+      "avg_marks": 36.0,
+      "mark_share_pct": 22.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Major Components and Goals of Sustainable Development",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 31,
+      "avg_marks": 31.0,
+      "mark_share_pct": 18.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Meaning, Nature and Scope of Sustainable Development",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 23,
+      "avg_marks": 23.0,
+      "mark_share_pct": 14.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 3 Concept of Global Commons and Climate Change",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.4,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A01",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sustainable",
+        "development"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Sustainable Development."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A02",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "intergenerational",
+        "justice"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Intergenerational Justice."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A03",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "concept",
+        "environmental",
+        "justice"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the concept of environmental justice."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A04",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "relevance",
+        "nationally",
+        "determined",
+        "contributions",
+        "ndc"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.328,
+      "match_state": "suggested",
+      "stem": "Examine the relevance of Nationally Determined Contributions (NDC)."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A05",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "climate",
+        "change",
+        "threat",
+        "sustainability",
+        "comment"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "stem": "Climate change is a threat to sustainability. Comment."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A06",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "triple",
+        "bottom",
+        "line",
+        "approach",
+        "tbl"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.679,
+      "match_state": "suggested",
+      "stem": "Explain Triple Bottom Line Approach (TBL)."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A07",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "precautionary",
+        "principle"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Precautionary Principle."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A08",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "aichi",
+        "biodiversity",
+        "targets"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.336,
+      "match_state": "suggested",
+      "stem": "Examine the Aichi Biodiversity Targets."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A09",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "climate",
+        "governance"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.852,
+      "match_state": "suggested",
+      "stem": "Define Climate Governance."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A10",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "unfccc"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "What is the role of UNFCCC?"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A11",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "logic",
+        "behind",
+        "common",
+        "but",
+        "differentiated",
+        "responsibilities"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "stem": "Explain the logic behind Common But Differentiated Responsibilities."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A12",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "green",
+        "climate",
+        "fund"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.599,
+      "match_state": "suggested",
+      "stem": "Define Green Climate Fund."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A13",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "major",
+        "female",
+        "faces",
+        "behind",
+        "success",
+        "chipko",
+        "movement"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.271,
+      "match_state": "suggested",
+      "stem": "List the major female faces behind the success of Chipko Movement."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A14",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "role",
+        "civil",
+        "society",
+        "organisations",
+        "advocating",
+        "inclusion",
+        "gender"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.474,
+      "match_state": "suggested",
+      "stem": "Examine the role of Civil Society Organisations in advocating for the inclusion of gender in climate policies."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_A15",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "global",
+        "commons"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define the concept of Global Commons. (1X10=10)"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B16",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "relevance",
+        "elinor",
+        "ostrom",
+        "views",
+        "collective",
+        "action"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the relevance of Elinor Ostrom’s views on collective action."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B17",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "key",
+        "components",
+        "environmental",
+        "conservation"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Examine the key components of environmental conservation."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B18",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "significance",
+        "indigenous",
+        "knowledge",
+        "attaining",
+        "sustainable",
+        "development"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "Examine the significance of Indigenous knowledge in attaining sustainable development."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B19",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "examine",
+        "role",
+        "played",
+        "rio",
+        "earth",
+        "summit",
+        "shaping",
+        "sustainable"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.398,
+      "match_state": "suggested",
+      "stem": "Examine the role played by Rio Earth Summit in shaping sustainable development."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B20",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "green",
+        "economy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "stem": "Write a note on Green Economy."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B21",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "poverty",
+        "threat",
+        "sustainability",
+        "comment"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Poverty is a threat to sustainability. Comment."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B22",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "major",
+        "contributions",
+        "kyoto",
+        "protocol"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "Examine the major contributions of Kyoto Protocol."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B23",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "key",
+        "dimensions",
+        "global",
+        "inequality",
+        "threat",
+        "sustainability"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the key dimensions of global inequality as a threat to sustainability."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B24",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "are",
+        "major",
+        "barriers",
+        "climate",
+        "governance"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "Which are the major barriers to climate governance?"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_B25",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "make",
+        "connection",
+        "between",
+        "international",
+        "solar",
+        "alliance",
+        "global",
+        "climate"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Make a connection between International Solar Alliance and global climate justice very briefly. (2X5=10)"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_C26",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "major",
+        "aspects",
+        "sustainable",
+        "development"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "Examine the major aspects of sustainable development"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_C27",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "analyse",
+        "challenges",
+        "achieving",
+        "sustainable",
+        "development",
+        "developing",
+        "countries"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.43,
+      "match_state": "suggested",
+      "stem": "Critically analyse the challenges of achieving sustainable development in developing countries"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_C28",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "relevance",
+        "our",
+        "common",
+        "future"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.36,
+      "match_state": "suggested",
+      "stem": "Examine the relevance of Our Common Future"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_C29",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "assess",
+        "relevance",
+        "education",
+        "sustainable",
+        "development"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "Assess the relevance of education for sustainable development"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_C30",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "major",
+        "contributions",
+        "initiatives",
+        "india",
+        "mitigate",
+        "impact",
+        "climate"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "Evaluate the major contributions and initiatives of India to mitigate the impact of climate change."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_C31",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "role",
+        "science",
+        "technology",
+        "fight",
+        "against",
+        "issues",
+        "climate"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.374,
+      "match_state": "suggested",
+      "stem": "Examine the role of science and technology to fight against the issues of climate change"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_C32",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "major",
+        "role",
+        "played",
+        "paris",
+        "agreement",
+        "bottom",
+        "approach"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "Examine the major role played by Paris Agreement with a bottom- up approach"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_C33",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "analyse",
+        "impact",
+        "trump",
+        "administration",
+        "climate",
+        "change",
+        "sustainable"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.296,
+      "match_state": "suggested",
+      "stem": "How do you analyse the impact of Trump administration on climate change and sustainable development (4X5=20)"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_D34",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "sustainable",
+        "development",
+        "analyse",
+        "detail",
+        "goals"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "stem": "Explain briefly the concept of sustainable development and analyse in detail the Sustainable Development Goals"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_D35",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "key",
+        "features",
+        "innovations",
+        "paris",
+        "agreement",
+        "role",
+        "india"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "stem": "Examine the key features and innovations of Paris Agreement. What role India plays for its success?"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_D36",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "link",
+        "between",
+        "development",
+        "sustainability",
+        "climate",
+        "change",
+        "suggestions"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "stem": "Examine the link between development, sustainability and climate change. Give your suggestions to make sustainable development a reality."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_D37",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "concept",
+        "climate",
+        "justice",
+        "relevant",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the concept of climate justice with relevant examples."
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_D38",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "major",
+        "global",
+        "initiatives",
+        "india",
+        "achieve",
+        "sustainable",
+        "development"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.326,
+      "match_state": "suggested",
+      "stem": "Analyse the major global initiatives of India to achieve sustainable development and to mitigate the impact of climate change"
+    },
+    {
+      "id": "M23PS01AC_202504_4c5f2e1c_D39",
+      "paper_id": "M23PS01AC_202504_4c5f2e1c",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "development",
+        "made",
+        "possible",
+        "keeping",
+        "mind",
+        "climate",
+        "justice",
+        "precautionary"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Development should be made possible keeping in mind climate justice, precautionary principle and polluter pays principle. Comment with relevant examples. (10X3=30)"
+    }
+  ]
+}

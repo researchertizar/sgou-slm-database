@@ -2,7 +2,7 @@
   "schema": "outline/1",
   "course": "M23AR08DC",
   "title": "Appreciating Arabic Drama",
-  "language": "en",
+  "language": "ar",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/XQ4Xo5YYLVFLSFFE9IkZ17UnaOEUgviQsvylyXil.pdf",
     "sha256": "2c6e238d1d0c5249172fec59e3a07fdeb4e9df215fd434c118f2d5d8a2960077",
@@ -23,17 +23,17 @@
     },
     {
       "id": "n0002",
-      "parent": null,
-      "title": "Block 2",
-      "level": 0,
-      "role": "block",
+      "parent": "n0001",
+      "title": "UNIT 1",
+      "level": 1,
+      "role": "unit",
       "pdf": 6,
       "printed": null
     },
     {
       "id": "n0003",
-      "parent": "n0002",
-      "title": "Unit 1",
+      "parent": "n0001",
+      "title": "UNIT 2",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -42,6 +42,15 @@
     {
       "id": "n0004",
       "parent": null,
+      "title": "Block 2",
+      "level": 0,
+      "role": "block",
+      "pdf": 6,
+      "printed": null
+    },
+    {
+      "id": "n0005",
+      "parent": null,
       "title": "Block 3",
       "level": 0,
       "role": "block",
@@ -49,17 +58,8 @@
       "printed": null
     },
     {
-      "id": "n0005",
-      "parent": "n0004",
-      "title": "Unit 2",
-      "level": 1,
-      "role": "unit",
-      "pdf": 8,
-      "printed": null
-    },
-    {
       "id": "n0006",
-      "parent": "n0004",
+      "parent": "n0005",
       "title": "Unit 3",
       "level": 1,
       "role": "unit",

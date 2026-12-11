@@ -1,0 +1,1037 @@
+{
+  "schema": "papers/1",
+  "course": "B21PH06DE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 125,
+  "papers": [
+    {
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "a2370fefea172ca516eb41dc8d032ca030e8d2e95f1348ae7df2f47a48a512dd",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/2NDXJIiLa1ZOAA61escGMAXHuIpFX32GNWAhvFnd.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0001",
+      "title": "3645b454a07064e80bfb54d7ca0bec63f173bd55ff00d501de5f67e88fdc55b3.pdf",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 68,
+      "avg_marks": 68.0,
+      "mark_share_pct": 59.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "3937a08d46bd20432118b14d2e18930630375fb8a9e6d2f9420d510b0bf38a89.pdf",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 46,
+      "avg_marks": 46.0,
+      "mark_share_pct": 40.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21PH06DE_202603_a2370fef_A01",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "definition",
+        "kavya"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "Definition of kavya."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A02",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sahitya",
+        "indian",
+        "poetics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Define Sahitya in Indian poetics."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A03",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "alamkaras",
+        "mentioned",
+        "natyasastra"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the Alamkaras mentioned in Natyasastra ."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A04",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "jagannatha",
+        "panditaraja",
+        "definition",
+        "kavyam"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State Jagannatha Panditaraja’s definition of Kavyam."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A05",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sahrudaya",
+        "according",
+        "rajashekhara"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.656,
+      "match_state": "suggested",
+      "stem": "Define Sahrudaya according to Rajashekhara."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A06",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "quality",
+        "poetic",
+        "genius",
+        "according",
+        "abhinavagupta"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "stem": "Identify one quality of poetic genius according to Abhinavagupta."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A07",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "vyangartha"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State the meaning of Vyangartha."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A08",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "bharata",
+        "view",
+        "purpose",
+        "poetry"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "stem": "Identify Bharata’s view on the purpose of poetry."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A09",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sthayibhava"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define Sthayibhava."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A10",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dhanyalok",
+        "book",
+        "by___________"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Dhanyalok is the book by___________ ."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A11",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "vibhava"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Define Vibhava."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A12",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "sphota",
+        "theory",
+        "language"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.332,
+      "match_state": "suggested",
+      "stem": "Identify Sphota theory in language."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A13",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "alankara",
+        "according",
+        "bhamaha"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.312,
+      "match_state": "suggested",
+      "stem": "Define Alankara according to Bhamaha."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A14",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "definition",
+        "upama"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Definition of Upama."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_A15",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "classical",
+        "metre",
+        "used",
+        "guru"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "Identify a classical metre used by Guru. (1X10=10)"
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B16",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "philosophical",
+        "basis",
+        "guru",
+        "poetic",
+        "vision"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "stem": "Explain the philosophical basis of Guru’s poetic vision."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B17",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "nature",
+        "scope",
+        "indian",
+        "literary",
+        "criticism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the nature and scope of Indian literary criticism."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B18",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "relation",
+        "between",
+        "kavi",
+        "rishi",
+        "indian",
+        "thought"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the relation between Kavi and Rishi in Indian thought."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B19",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "dandin",
+        "view",
+        "poetry"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "stem": "Discuss Dandin’s view of poetry."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B20",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "vaman",
+        "view",
+        "prathibha"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain Vaman’s view on Prathibha."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B21",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "abhinavagupta",
+        "idea",
+        "poetic",
+        "genius"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine Abhinavagupta’s idea of poetic genius."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B22",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "vyutpatti",
+        "abhyasa"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Distinguish between Vyutpatti and Abhyasa."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B23",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "poetry",
+        "moral",
+        "instruction",
+        "guru",
+        "works"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.32,
+      "match_state": "suggested",
+      "stem": "Explain poetry as moral instruction in Guru’s works."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B24",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "bhukti",
+        "vada",
+        "theory",
+        "enjoyment"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain Bhukti vada or theory of enjoyment."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B25",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "navarasa",
+        "natyasasthra"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss navarasa in Natyasasthra."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B26",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "dhwani",
+        "soul",
+        "poetry"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "stem": "Explain Dhwani as the soul of poetry."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B27",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "vedangas",
+        "its",
+        "categories"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain Vedangas and its categories."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B28",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "prasam",
+        "poetic",
+        "composition"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the importance of Prasam in poetic composition."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B29",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "chandas",
+        "poetic",
+        "discipline"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Explain Chandas as a poetic discipline."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_B30",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "influence",
+        "dravidian",
+        "literary",
+        "tradition",
+        "guru"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "Examine the influence of Dravidian literary tradition on Guru. (2X10=20)"
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C31",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "guru",
+        "poetry",
+        "expression",
+        "advaita",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.336,
+      "match_state": "suggested",
+      "stem": "Analyze Guru’s poetry as an expression of Advaita philosophy."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C32",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "purpose",
+        "poetry",
+        "according",
+        "indian",
+        "poetics"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.366,
+      "match_state": "suggested",
+      "stem": "Evaluate the purpose of poetry according to Indian poetics."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C33",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "rasa",
+        "theory",
+        "reference",
+        "guru",
+        "poems"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.336,
+      "match_state": "suggested",
+      "stem": "Analyze Rasa theory with reference to Guru’s poems."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C34",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "riti",
+        "vamana",
+        "aesthetic",
+        "framework",
+        "poetry"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine Riti of Vamana as an aesthetic Framework in poetry."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C35",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "arthalankaras",
+        "guru",
+        "poetry"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Discuss the role of Arthalankaras in Guru’s poetry."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C36",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "arthalamkara",
+        "sabdalamkara"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Differentiate between Arthalamkara and Sabdalamkara."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C37",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "role",
+        "metre",
+        "enhancing",
+        "meaning"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyze the role of metre in enhancing meaning."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C38",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "dravidian",
+        "poetic",
+        "features",
+        "guru",
+        "works"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the Dravidian poetic features in Guru’s works."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C39",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "sahrudaya",
+        "indian",
+        "poetics"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "stem": "Discuss the concept of Sahrudaya in Indian poetics."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_C40",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "dhwani",
+        "theory",
+        "proposed",
+        "anandavardhana"
+      ],
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.332,
+      "match_state": "suggested",
+      "stem": "Explain Dhwani theory as proposed by Anandavardhana. (4X5=20)"
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_D41",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "guru",
+        "poetry",
+        "light",
+        "indian",
+        "aesthetic",
+        "theories"
+      ],
+      "nodes": [
+        "n0001",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "stem": "Critically evaluate Guru’s poetry in the light of Indian aesthetic theories."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_D42",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "rasa",
+        "dhwani",
+        "theories",
+        "reference",
+        "guru",
+        "poems"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.314,
+      "match_state": "suggested",
+      "stem": "Discuss Rasa and Dhwani theories with reference to Guru’s poems."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_D43",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "poetic",
+        "diction",
+        "becomes",
+        "basic",
+        "components",
+        "guru",
+        "poetry"
+      ],
+      "nodes": [
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.277,
+      "match_state": "suggested",
+      "stem": "Examine poetic diction and how it becomes the basic components of Guru’s poetry."
+    },
+    {
+      "id": "B21PH06DE_202603_a2370fef_D44",
+      "paper_id": "B21PH06DE_202603_a2370fef",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "analyse",
+        "dravidian",
+        "poetics",
+        "sanskrit",
+        "tradition"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically analyse Dravidian poetics with Sanskrit tradition. (10X2=20)"
+    }
+  ]
+}

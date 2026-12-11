@@ -1,0 +1,2000 @@
+{
+  "schema": "papers/1",
+  "course": "M21SO01AC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 254,
+  "papers": [
+    {
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "qp_code": "ENROLLMENT",
+      "session": "June 2025",
+      "exam_date": 202506,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "52adfce18fdae0cce207a1a23b26e3b9f14aa5837643c96127ffdb932cbf625b",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/ALVSvzXunQOAqMj49bBQ9twwRtgvskcwhoP8NxGp.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "32aa59340d8d5d0049abfe3b03c5828445551444e59a419279e1ecfd4c8f16d0",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/sAgfqE17snBEqUzYQlhj6ahubEIdjGL2pq8XwlaD.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "UNIT-2 Project Identification",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 79,
+      "avg_marks": 39.5,
+      "mark_share_pct": 19.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0008",
+      "title": "UNIT-3 Final Steps in Project Planning",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 75,
+      "avg_marks": 37.5,
+      "mark_share_pct": 18.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0004",
+      "title": "UNIT-3 Project work plan and time frame",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 69,
+      "avg_marks": 34.5,
+      "mark_share_pct": 16.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "UNIT-1 Basic concepts",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 64,
+      "avg_marks": 32.0,
+      "mark_share_pct": 15.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "UNIT-2 Project Monitoring and Evaluation",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 64,
+      "avg_marks": 32.0,
+      "mark_share_pct": 15.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "UNIT-1 Major Components",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 59,
+      "avg_marks": 29.5,
+      "mark_share_pct": 14.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 3.0,
+      "topic_hint": "examine human aspects project",
+      "nodes": [
+        "n0006",
+        "n0003"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M21SO01AC_202506_52adfce1_A01",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "pert"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand PERT"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A02",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "approach",
+        "project",
+        "management",
+        "begin",
+        "final",
+        "goal",
+        "break",
+        "down"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "stem": "In ………………… approach of project management, we begin with final goal and break it down to smaller tasks"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A03",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "introduced",
+        "bar",
+        "charts",
+        "project",
+        "schedule"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "stem": "Who introduced Bar Charts to illustrate Project Schedule"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A04",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "study",
+        "aimed",
+        "assessing",
+        "practicality",
+        "expected",
+        "risks",
+        "project",
+        "called"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "A study aimed at assessing the practicality and expected risks of a project is called…………"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A05",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "planned",
+        "undertaking",
+        "set",
+        "interrelated",
+        "activities",
+        "achieve",
+        "specific",
+        "outcomes"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "stem": "A ……………..is a planned undertaking of a set of interrelated activities to achieve specific outcomes within a given time frame and a budget."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A06",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "involves",
+        "carrying",
+        "out",
+        "proposed",
+        "activities",
+        "outlined",
+        "project"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.617,
+      "match_state": "suggested",
+      "stem": "………… involves carrying out the proposed activities outlined in the project"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A07",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "factors",
+        "project",
+        "scope",
+        "time",
+        "cost",
+        "are",
+        "called"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.41,
+      "match_state": "suggested",
+      "stem": "The three factors of a project- scope, time and cost- are called…………."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A08",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "refers",
+        "process",
+        "overseeing",
+        "implementation",
+        "project",
+        "order",
+        "ensure",
+        "track"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "stem": "…………….. refers to the process of overseeing the implementation of a project in order to ensure that it is on track and achieves its desired outcomes."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A09",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "monitoring",
+        "evaluation",
+        "impacts",
+        "project",
+        "plan",
+        "management",
+        "communication",
+        "performance"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.551,
+      "match_state": "suggested",
+      "stem": "The monitoring and evaluation of the impacts of a project or plan for the management and communication about, the performance of that project or plan is called……………….."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A10",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concise",
+        "summary",
+        "report"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.713,
+      "match_state": "suggested",
+      "stem": "……………………. is a concise summary of a report"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A11",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "supplementary",
+        "information",
+        "not",
+        "directly",
+        "related",
+        "main",
+        "body",
+        "report"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.529,
+      "match_state": "suggested",
+      "stem": "supplementary information that is not directly related to the main body of the report are included in ………………"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A12",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "kdisc"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand KDISC"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A13",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "first",
+        "stage",
+        "project",
+        "cycle"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.497,
+      "match_state": "suggested",
+      "stem": "Name the first Stage in a Project Cycle"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A14",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "statement",
+        "gratitude",
+        "appreciation",
+        "those",
+        "who",
+        "contributed",
+        "assisted",
+        "project"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "……………. is a statement of gratitude and appreciation to those who have contributed and assisted in the project."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_A15",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "person",
+        "responsible",
+        "organising",
+        "carrying",
+        "out",
+        "managing",
+        "research",
+        "grants"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.498,
+      "match_state": "suggested",
+      "stem": "The person responsible for organising, carrying out and managing research grants is called…………. (1X10=10)"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B16",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "project"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define project."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B17",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "understand",
+        "legal",
+        "feasibility"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "stem": "What do you understand by legal feasibility?"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B18",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "major",
+        "methods",
+        "network",
+        "analysis"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.464,
+      "match_state": "suggested",
+      "stem": "List out the two major methods for Network Analysis."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B19",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "pra"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "Define PRA."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B20",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "steps",
+        "project",
+        "cycle"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.536,
+      "match_state": "suggested",
+      "stem": "List out the four steps of project cycle."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B21",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "who",
+        "principal",
+        "investigator"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "stem": "Who is a Co-principal investigator?"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B22",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "bibliography"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define bibliography."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B23",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "reader",
+        "friendliness",
+        "report"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by reader-friendliness of a report?"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B24",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "project",
+        "implementation"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "stem": "Define project implementation."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_B25",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "responsibilities",
+        "principal",
+        "investigator"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "List out any four responsibilities of Principal Investigator. (2X5=10)"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_C26",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "project"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss the characteristics of a project."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_C27",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "rra",
+        "rua"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Differentiate RRA and RUA."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_C28",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "importance",
+        "studying",
+        "economic",
+        "feasibility",
+        "project"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "Examine the importance of studying economic feasibility of a project."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_C29",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "outcome",
+        "oriented",
+        "goals",
+        "process"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.561,
+      "match_state": "suggested",
+      "stem": "Differentiate outcome-oriented goals and process-oriented goals."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_C30",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "milestone",
+        "chart"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "stem": "Write a note on Milestone Chart."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_C31",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "types",
+        "project",
+        "appraisal"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "stem": "Discuss various types of project appraisal."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_C32",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "human",
+        "aspects",
+        "project",
+        "management"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": "f01",
+      "match_score": 0.525,
+      "match_state": "suggested",
+      "stem": "Examine the human aspects of project management."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_C33",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "importance",
+        "preparation",
+        "project",
+        "report"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "stem": "Analyse the importance of preparation of project report. (4X5=20)"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_D34",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "top",
+        "down",
+        "bottom",
+        "approaches",
+        "project",
+        "identification"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.588,
+      "match_state": "suggested",
+      "stem": "Compare and contrast top-down and bottom-up approaches of project identification"
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_D35",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "project",
+        "management",
+        "tools"
+      ],
+      "nodes": [
+        "n0004",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.631,
+      "match_state": "suggested",
+      "stem": "Discuss different project management tools."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_D36",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "responsibilities",
+        "post",
+        "doctoral",
+        "research",
+        "associates",
+        "project",
+        "management"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.393,
+      "match_state": "suggested",
+      "stem": "Discuss the role and responsibilities of Post-Doctoral Research Associates in project management."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_D37",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "importance",
+        "project",
+        "evaluation"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.565,
+      "match_state": "suggested",
+      "stem": "Examine the importance of project evaluation."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_D38",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "format",
+        "research",
+        "report"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Illustrate the format of a research report."
+    },
+    {
+      "id": "M21SO01AC_202506_52adfce1_D39",
+      "paper_id": "M21SO01AC_202506_52adfce1",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "suppose",
+        "you",
+        "are",
+        "running",
+        "ngo",
+        "prepare",
+        "proposal",
+        "water"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Suppose that you are running an NGO. Prepare a proposal for a ‘water conservation programme’ to be implemented in a village. (10X3=30)"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A01",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "project"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "stem": "Define the concept ‘Project’."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A02",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "enlist",
+        "characteristics",
+        "project",
+        "planning"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "stem": "Enlist any two characteristics of project planning."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A03",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ppm"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is PPM?"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A04",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "project",
+        "management"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.867,
+      "match_state": "suggested",
+      "stem": "Define Project Management."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A05",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "feasibility",
+        "study"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is feasibility study?"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A06",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "workflow",
+        "project",
+        "management"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "stem": "Explain workflow in project management."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A07",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "tracking",
+        "real",
+        "time",
+        "performance"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "stem": "What is meant by tracking real time performance?"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A08",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "bibliography"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.276,
+      "match_state": "suggested",
+      "stem": "Explain the term Bibliography."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A09",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "project",
+        "initiation"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "stem": "What is meant by project initiation?"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A10",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "participatory",
+        "rural",
+        "urban",
+        "appraisal"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.687,
+      "match_state": "suggested",
+      "stem": "Explain Participatory Rural/ Urban Appraisal."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A11",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "example",
+        "operational",
+        "objective",
+        "project"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.274,
+      "match_state": "suggested",
+      "stem": "Give an example for operational objective of project."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A12",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "type",
+        "chart",
+        "used",
+        "task",
+        "allocations",
+        "calendar",
+        "time",
+        "days"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "stem": "Which type of chart is used for task allocations in calendar time in days, weeks or months?"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A13",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "root",
+        "cause",
+        "analysis"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain root cause analysis."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A14",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "roles",
+        "principal",
+        "investigator"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.577,
+      "match_state": "suggested",
+      "stem": "List out any two roles of co-principal investigator."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_A15",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "general",
+        "opportunity",
+        "study"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain General Opportunity Study. (1X10=10)"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B16",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "efficient",
+        "money",
+        "management",
+        "always",
+        "major",
+        "priority"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "stem": "“Efficient money management is always the major priority”. Why?"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B17",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "bottom",
+        "approach",
+        "project",
+        "management"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.758,
+      "match_state": "suggested",
+      "stem": "Explain Bottom-Up approach in project management."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B18",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "network",
+        "chart"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.534,
+      "match_state": "suggested",
+      "stem": "Explain the term Network Chart."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B19",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "advantages",
+        "project",
+        "goal",
+        "setting"
+      ],
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.614,
+      "match_state": "suggested",
+      "stem": "List out any two advantages of project goal setting."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B20",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "areas",
+        "focus",
+        "feasibility",
+        "study",
+        "project"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.597,
+      "match_state": "suggested",
+      "stem": "Explain any two of the areas of the focus of feasibility study in Project."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B21",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "scope",
+        "project"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "stem": "Examine the scope of project."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B22",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "human",
+        "aspects",
+        "project",
+        "management"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": "f01",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain any of the two human aspects of project management."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B23",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "responsibilities",
+        "post",
+        "doctoral",
+        "research",
+        "associates"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.308,
+      "match_state": "suggested",
+      "stem": "What are the responsibilities of Post-Doctoral Research Associates?"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B24",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "project",
+        "management"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain any two characteristics of project management."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_B25",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "project",
+        "report"
+      ],
+      "nodes": [
+        "n0008",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.86,
+      "match_state": "suggested",
+      "stem": "What is Project Report? (2X5=10)"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_C26",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "principal",
+        "investigator",
+        "central",
+        "success",
+        "research",
+        "project"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.68,
+      "match_state": "suggested",
+      "stem": "“The role of Principal Investigator is central to the success of the research project”. Explain."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_C27",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "top",
+        "down",
+        "approach",
+        "project",
+        "management",
+        "tools",
+        "techniques",
+        "involved"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "stem": "Explain the Top- Down Approach in Project Management with tools and techniques involved."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_C28",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "risk",
+        "management",
+        "tools",
+        "project"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.708,
+      "match_state": "suggested",
+      "stem": "Analyse the risk management tools in project management."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_C29",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "important",
+        "steps",
+        "project",
+        "monitoring"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.786,
+      "match_state": "suggested",
+      "stem": "Explain the important steps of project monitoring."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_C30",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "project",
+        "planning",
+        "its",
+        "features"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "Explain project planning and its features."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_C31",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "outline",
+        "project",
+        "report",
+        "format"
+      ],
+      "nodes": [
+        "n0008",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.764,
+      "match_state": "suggested",
+      "stem": "Explain the outline of project report format."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_C32",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "horizontal",
+        "elements",
+        "ppm"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.545,
+      "match_state": "suggested",
+      "stem": "Examine the horizontal elements of PPM."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_C33",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "role",
+        "opportunity",
+        "study",
+        "project"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "stem": "Evaluate the role of opportunity study in a project. (4X5=20)"
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_D34",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "process",
+        "project",
+        "proposal",
+        "formulation",
+        "suitable",
+        "example"
+      ],
+      "nodes": [
+        "n0008",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.328,
+      "match_state": "suggested",
+      "stem": "Examine the process of project proposal formulation with a suitable example."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_D35",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "goals",
+        "objectives",
+        "project"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "stem": "Analyse the goals and objectives of Project."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_D36",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "detail",
+        "project",
+        "appraisal",
+        "techniques"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.613,
+      "match_state": "suggested",
+      "stem": "Explain in detail the Project Appraisal Techniques."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_D37",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "fundamental",
+        "steps",
+        "considerations",
+        "involved",
+        "initiating",
+        "project",
+        "evaluation",
+        "monitoring"
+      ],
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "Discuss the fundamental steps and considerations involved in initiating project evaluation and monitoring processes."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_D38",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "reporting",
+        "writing",
+        "project",
+        "indispensable",
+        "sometimes",
+        "challenging",
+        "stimulating",
+        "task"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "stem": "“Reporting or writing project is an indispensable and sometimes challenging or stimulating task”. Explain."
+    },
+    {
+      "id": "M21SO01AC_202405_32aa5934_D39",
+      "paper_id": "M21SO01AC_202405_32aa5934",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "essential",
+        "aspects",
+        "reporting",
+        "project"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.678,
+      "match_state": "suggested",
+      "stem": "Describe the essential aspects of reporting in project. (10X3=30)"
+    }
+  ]
+}

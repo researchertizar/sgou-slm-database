@@ -1,0 +1,1360 @@
+{
+  "course": "M21CM01DE",
+  "families": [
+    {
+      "avg_marks": 10.0,
+      "family": "f01",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "importance human resource accounting"
+    },
+    {
+      "avg_marks": 2.0,
+      "family": "f02",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "human resource accounting"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 7,
+          "marks_each": 15,
+          "name": "C",
+          "total": 7
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "d995f72d79619b4c7cfd3aa134c6bce29a20fb42eacc79ef0c3ad8a69266da17",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/PVmOt10g3pRAG1JyxcIQU2AnpMZ25PBQFJDbsJze.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "076477d0c2a13ee4ae071e2acc8e5e97450de70205f2e4460646a721ed8151fa",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/NTmlcXciZowvawO7TlDL1aV1uIxLw7mbO7aaf79q.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_A01",
+      "keywords": [
+        "meant",
+        "accounting",
+        "standard"
+      ],
+      "marks": 2,
+      "match_score": 0.326,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_A02",
+      "keywords": [
+        "holding",
+        "company"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_A03",
+      "keywords": [
+        "who",
+        "are",
+        "contributories"
+      ],
+      "marks": 2,
+      "match_score": 0.7,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M21CM01DE_202603_d995f72d_A04",
+      "keywords": [
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_A05",
+      "keywords": [
+        "features",
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 2,
+      "match_score": 0.642,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_A06",
+      "keywords": [
+        "historical",
+        "cost",
+        "approach",
+        "valuation"
+      ],
+      "marks": 2,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_A07",
+      "keywords": [
+        "limitations",
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 2,
+      "match_score": 0.715,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_A08",
+      "keywords": [
+        "mention",
+        "objections",
+        "against",
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 2,
+      "match_score": 0.477,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B09",
+      "keywords": [
+        "advantages",
+        "holding",
+        "companies"
+      ],
+      "marks": 5,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B10",
+      "keywords": [
+        "present",
+        "value",
+        "approach",
+        "human",
+        "resource",
+        "valuation"
+      ],
+      "marks": 5,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B11",
+      "keywords": [
+        "consolidation",
+        "procedure",
+        "holding",
+        "subsidiary",
+        "companies"
+      ],
+      "marks": 5,
+      "match_score": 0.704,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M21CM01DE_202603_d995f72d_B12",
+      "keywords": [
+        "importance",
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 5,
+      "match_score": 0.937,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B13",
+      "keywords": [
+        "concept",
+        "minority",
+        "interest",
+        "its",
+        "calculation",
+        "treatment",
+        "consolidated",
+        "balance"
+      ],
+      "marks": 5,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B14",
+      "keywords": [
+        "features",
+        "insolvency",
+        "bankruptcy",
+        "code"
+      ],
+      "marks": 5,
+      "match_score": 0.714,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B15",
+      "keywords": [
+        "advantages",
+        "historical",
+        "cost",
+        "approach"
+      ],
+      "marks": 5,
+      "match_score": 0.733,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B16",
+      "keywords": [
+        "following",
+        "information",
+        "extracted",
+        "balance",
+        "sheet",
+        "limited",
+        "31st",
+        "march"
+      ],
+      "marks": 5,
+      "match_score": 0.343,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B17",
+      "keywords": [
+        "procedure",
+        "winding",
+        "company",
+        "court"
+      ],
+      "marks": 5,
+      "match_score": 0.564,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_B18",
+      "keywords": [
+        "opportunity",
+        "cost",
+        "method",
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 5,
+      "match_score": 0.809,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_C19",
+      "keywords": [
+        "following",
+        "balance",
+        "sheets",
+        "relate",
+        "ltd",
+        "march",
+        "sheet",
+        "liabilities"
+      ],
+      "marks": 15,
+      "match_score": 0.328,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_C01",
+      "keywords": [
+        "calculate",
+        "purchase",
+        "consideration"
+      ],
+      "marks": 15,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_C02",
+      "keywords": [
+        "pass",
+        "journal",
+        "entries",
+        "books",
+        "ltd"
+      ],
+      "marks": 15,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_C03",
+      "keywords": [
+        "prepare",
+        "opening",
+        "balance",
+        "sheet",
+        "ltd",
+        "after",
+        "amalgamation"
+      ],
+      "marks": 15,
+      "match_score": 0.438,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_C20",
+      "keywords": [
+        "objectives",
+        "functions",
+        "accounting",
+        "standards",
+        "board",
+        "indian"
+      ],
+      "marks": 15,
+      "match_score": 0.721,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_C21",
+      "keywords": [
+        "meaning",
+        "importance",
+        "modes",
+        "liquidation",
+        "company",
+        "procedure"
+      ],
+      "marks": 15,
+      "match_score": 0.496,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202603_d995f72d_C22",
+      "keywords": [
+        "following",
+        "balance",
+        "sheet",
+        "ltd",
+        "31st",
+        "march",
+        "particulars",
+        "liabilities"
+      ],
+      "marks": 15,
+      "match_score": 0.478,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202603_d995f72d",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M21CM01DE_202507_076477d0_A01",
+      "keywords": [
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_A02",
+      "keywords": [
+        "who",
+        "contributory"
+      ],
+      "marks": 2,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_A03",
+      "keywords": [
+        "you",
+        "understand",
+        "minority",
+        "interest"
+      ],
+      "marks": 2,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_A04",
+      "keywords": [
+        "aim",
+        "ifrs"
+      ],
+      "marks": 2,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_A05",
+      "keywords": [
+        "meant",
+        "asb"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_A06",
+      "keywords": [
+        "partly",
+        "owned",
+        "subsidiary",
+        "company"
+      ],
+      "marks": 2,
+      "match_score": 0.872,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_A07",
+      "keywords": [
+        "you",
+        "understand",
+        "unsecured",
+        "creditors"
+      ],
+      "marks": 2,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_A08",
+      "keywords": [
+        "replacement",
+        "cost",
+        "approach",
+        "human",
+        "resources",
+        "accounting"
+      ],
+      "marks": 2,
+      "match_score": 0.694,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B09",
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "historical",
+        "cost",
+        "approach",
+        "valuation",
+        "human",
+        "resources"
+      ],
+      "marks": 5,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B10",
+      "keywords": [
+        "write",
+        "objectives",
+        "insolvency",
+        "bankruptcy",
+        "board",
+        "india",
+        "ibbi"
+      ],
+      "marks": 5,
+      "match_score": 0.595,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B11",
+      "keywords": [
+        "briefly",
+        "objectives",
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 5,
+      "match_score": 0.661,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B12",
+      "keywords": [
+        "calculate",
+        "liquidator",
+        "commission",
+        "following",
+        "information",
+        "unsecured",
+        "creditors",
+        "amount"
+      ],
+      "marks": 5,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B13",
+      "keywords": [
+        "insolvency",
+        "liquidation"
+      ],
+      "marks": 5,
+      "match_score": 0.701,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B14",
+      "keywords": [
+        "ltd",
+        "purchased",
+        "goods",
+        "value",
+        "charged",
+        "profit",
+        "cost",
+        "worth"
+      ],
+      "marks": 5,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B15",
+      "keywords": [
+        "conditions",
+        "satisfied",
+        "amalgamation",
+        "nature",
+        "merger"
+      ],
+      "marks": 5,
+      "match_score": 0.583,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B16",
+      "keywords": [
+        "applicability",
+        "ind"
+      ],
+      "marks": 5,
+      "match_score": 0.665,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B17",
+      "keywords": [
+        "write",
+        "different",
+        "types",
+        "holding",
+        "companies"
+      ],
+      "marks": 5,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_B18",
+      "keywords": [
+        "benefits",
+        "ifrs",
+        "india"
+      ],
+      "marks": 5,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_C19",
+      "keywords": [
+        "following",
+        "calculate",
+        "preferential",
+        "payments",
+        "under",
+        "companies",
+        "act",
+        "case"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_C20",
+      "keywords": [
+        "following",
+        "balance",
+        "sheet",
+        "ltd",
+        "31st",
+        "march",
+        "liabilities",
+        "assets"
+      ],
+      "marks": 15,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM01DE_202507_076477d0_C21",
+      "keywords": [
+        "you",
+        "understand",
+        "consolidation",
+        "financial",
+        "statements",
+        "stages",
+        "process"
+      ],
+      "marks": 15,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M21CM01DE_202507_076477d0_C22",
+      "keywords": [
+        "importance",
+        "human",
+        "resource",
+        "accounting"
+      ],
+      "marks": 15,
+      "match_score": 0.937,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM01DE_202507_076477d0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 297,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 47.5,
+      "mark_share_pct": 20.2,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Amalgamation, Absorption and Reconstruction",
+      "total_marks": 95
+    },
+    {
+      "avg_marks": 32.0,
+      "mark_share_pct": 13.6,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Accounts of Holding Company and Subsidiary Company",
+      "total_marks": 64
+    },
+    {
+      "avg_marks": 29.5,
+      "mark_share_pct": 12.5,
+      "node_id": "n0013",
+      "repeat_count": 2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Introduction to Human Resource Accounting",
+      "total_marks": 59
+    },
+    {
+      "avg_marks": 29.5,
+      "mark_share_pct": 12.5,
+      "node_id": "n0014",
+      "repeat_count": 2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Methods and models of HR Accounting",
+      "total_marks": 59
+    },
+    {
+      "avg_marks": 21.5,
+      "mark_share_pct": 9.1,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Holding Company and Subsidiary Company",
+      "total_marks": 43
+    },
+    {
+      "avg_marks": 21.0,
+      "mark_share_pct": 8.9,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 International Financial Reporting System (IFRS)",
+      "total_marks": 42
+    },
+    {
+      "avg_marks": 19.5,
+      "mark_share_pct": 8.3,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Accounting Standards",
+      "total_marks": 39
+    },
+    {
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.6,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Liquidation",
+      "total_marks": 36
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.6,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Preparation of Statement of Affairs",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.6,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Insolvency and Bankruptcy Code 2016",
+      "total_marks": 17
+    }
+  ]
+}

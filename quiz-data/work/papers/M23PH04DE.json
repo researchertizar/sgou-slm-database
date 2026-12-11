@@ -1,0 +1,2057 @@
+{
+  "schema": "papers/1",
+  "course": "M23PH04DE",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 254,
+  "papers": [
+    {
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "62f86283467dda04aa10d6e4fae546067db436b99ece7de717c28e738c5033df",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/SxpWalQ89XmaC96hsuVSSRJN3x3nbgQDryG2reJ0.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "673f4857ecd9bf9828e65eb6bdf4e23776b24f82c90ae850bfc4b18a2c9143ed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/d6iFWQGogfPm9Q8ezC5j5X0koAbbY1fQjModFNjR.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0008",
+      "title": "Unit 1 Information Ethics",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 80,
+      "avg_marks": 40.0,
+      "mark_share_pct": 24.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 3 Ethics in Business",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 52,
+      "avg_marks": 26.0,
+      "mark_share_pct": 15.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Issues in Bioethics",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 48,
+      "avg_marks": 24.0,
+      "mark_share_pct": 14.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Ethical Principles",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 46,
+      "avg_marks": 23.0,
+      "mark_share_pct": 14.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Moral Reasoning and Ethical Theories",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 41,
+      "avg_marks": 20.5,
+      "mark_share_pct": 12.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Legal Ethics",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 30,
+      "avg_marks": 15.0,
+      "mark_share_pct": 9.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 Ethical Challenges in the Digital Sphere",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 3.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Gender Ethics",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 3.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Issues in Medical Ethics",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 10,
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "distinguish between cyberbullying online",
+      "nodes": [
+        "n0009"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "meant subjectivism ethics",
+      "nodes": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "M23PH04DE_202603_62f86283_A01",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "moral",
+        "reasoning"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "What is meant by moral reasoning?"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A02",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "good",
+        "ethical",
+        "argument"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly explain a good ethical argument."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A03",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ethical",
+        "theory"
+      ],
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "stem": "What is an ethical theory?"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A04",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "subjectivism",
+        "ethics"
+      ],
+      "nodes": [],
+      "family": "f02",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by subjectivism in ethics?"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A05",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "information",
+        "ethics"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "stem": "What is meant by information ethics?"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A06",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "theory",
+        "categorical",
+        "imperative"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "Who proposed the theory of categorical imperative?"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A07",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "procedural",
+        "justice"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "stem": "Write a note on procedural justice."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A08",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "genetic",
+        "testing",
+        "screening"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a note on genetic testing and screening."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A09",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "euthanasia"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a note on Euthanasia."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A10",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "surrogacy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by surrogacy?"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A11",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "ethical",
+        "issue",
+        "human",
+        "cloning"
+      ],
+      "nodes": [
+        "n0005",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.4,
+      "match_state": "suggested",
+      "stem": "Identify one ethical issue in human cloning."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A12",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "media",
+        "ethics"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "stem": "What is media ethics?"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A13",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "principle",
+        "neutrality",
+        "central",
+        "media",
+        "ethics"
+      ],
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Explain the principle of neutrality central to media ethics."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A14",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gender",
+        "ethics"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define gender ethics."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_A15",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "global",
+        "caring",
+        "business",
+        "ethics"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "stem": "Write a note on global caring in Business ethics. (1X10=10)"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B16",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "bring",
+        "out",
+        "role",
+        "reason",
+        "moral",
+        "judgement"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.259,
+      "match_state": "suggested",
+      "stem": "Bring out the role of reason in moral judgement."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B17",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ethical",
+        "issues",
+        "related",
+        "digital",
+        "media"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "stem": "Describe ethical issues related to digital media."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B18",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "beneficence",
+        "ethical",
+        "principle"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.698,
+      "match_state": "suggested",
+      "stem": "Explain briefly beneficence as an ethical principle."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B19",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "nature",
+        "applied",
+        "ethics"
+      ],
+      "nodes": [
+        "n0003",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.672,
+      "match_state": "suggested",
+      "stem": "Explain the nature of applied ethics."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B20",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "moral",
+        "concerns",
+        "regarding",
+        "ivf"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Describe the moral concerns regarding IVF."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B21",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "account",
+        "ethical",
+        "bearings",
+        "doctor",
+        "patient",
+        "relationship"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "Give an account of the ethical bearings in doctor-patient relationship."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B22",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "cyberbullying",
+        "online",
+        "harassment"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": "f01",
+      "match_score": 0.468,
+      "match_state": "suggested",
+      "stem": "Distinguish between cyberbullying and online harassment."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B23",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "bring",
+        "out",
+        "relevance",
+        "professional",
+        "responsibility",
+        "ethical",
+        "practice"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.308,
+      "match_state": "suggested",
+      "stem": "Bring out the relevance of professional responsibility as an ethical practice."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B24",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "gender",
+        "sex"
+      ],
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Distinguish between gender and sex."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_B25",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "gender",
+        "sensitization"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is gender sensitization? (2X5=10)"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_C26",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "ethical",
+        "principles"
+      ],
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.538,
+      "match_state": "suggested",
+      "stem": "Explain various ethical principles."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_C27",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "cultural",
+        "moral",
+        "subjectivism",
+        "ethical",
+        "statements"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "Distinguish between Cultural and Moral subjectivism in ethical statements."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_C28",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ethical",
+        "impacts",
+        "telemedicine"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the ethical impacts of telemedicine."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_C29",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "deontology",
+        "theory"
+      ],
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.418,
+      "match_state": "suggested",
+      "stem": "Describe Deontology theory."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_C30",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "bring",
+        "out",
+        "ethical",
+        "issues",
+        "genetics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Bring out the ethical issues in genetics."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_C31",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "relevance",
+        "confidentiality",
+        "health",
+        "care"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Examine the relevance of confidentiality in health care."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_C32",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ethical",
+        "principles",
+        "legal",
+        "ethics"
+      ],
+      "nodes": [
+        "n0012",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "stem": "Explain ethical principles in legal ethics."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_C33",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "myths",
+        "business",
+        "ethics"
+      ],
+      "nodes": [
+        "n0010",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "stem": "Explain four myths of business ethics. (4X5=20)"
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_D34",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "kant",
+        "differentiates",
+        "between",
+        "moral",
+        "obligation",
+        "freedom",
+        "regard",
+        "autonomy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "Explain how Kant differentiates between moral obligation and freedom in regard to autonomy."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_D35",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "justice",
+        "different",
+        "types"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "stem": "Define Justice. Describe different types of justice."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_D36",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "moral",
+        "ethical",
+        "questions",
+        "involved",
+        "euthanasia"
+      ],
+      "nodes": [
+        "n0005",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "Discuss the moral and ethical questions involved in Euthanasia."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_D37",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "ethical",
+        "issues",
+        "digital",
+        "media"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "stem": "Examine the ethical issues in digital media."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_D38",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "ethical",
+        "issues",
+        "related",
+        "social",
+        "media"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.622,
+      "match_state": "suggested",
+      "stem": "Explain the ethical issues related to social media."
+    },
+    {
+      "id": "M23PH04DE_202603_62f86283_D39",
+      "paper_id": "M23PH04DE_202603_62f86283",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "core",
+        "ethical",
+        "principles",
+        "may",
+        "function",
+        "guidelines",
+        "legal",
+        "practitioners"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "stem": "Discuss the core ethical principles that may function as guidelines for Legal practitioners. How do these principles foster integrity, fairness, and public confidence in the justice system? (10X3=30)"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A01",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "act",
+        "utilitarianism"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.628,
+      "match_state": "suggested",
+      "stem": "Define Act utilitarianism."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A02",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "medical",
+        "ethical",
+        "pillar",
+        "known",
+        "informational",
+        "privacy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Which medical ethical pillar is known as ‘informational privacy’?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A03",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "information",
+        "dissemination"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.844,
+      "match_state": "suggested",
+      "stem": "Define Information dissemination."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A04",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "government",
+        "surveillance",
+        "ethics",
+        "primarily",
+        "focus"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "Government surveillance ethics primarily focus on…………"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A05",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ethical",
+        "theory",
+        "focuses",
+        "duties",
+        "rather",
+        "consequences"
+      ],
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "Which ethical theory focuses on duties rather than consequences?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A06",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "principle",
+        "non",
+        "maleficence",
+        "means"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.718,
+      "match_state": "suggested",
+      "stem": "The principle of non-maleficence means………"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A07",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "therapeutic",
+        "cloning"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.588,
+      "match_state": "suggested",
+      "stem": "Describe the term Therapeutic cloning."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A08",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "voluntary",
+        "euthanasia"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "stem": "What is voluntary euthanasia?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A09",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "digital",
+        "divide"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.856,
+      "match_state": "suggested",
+      "stem": "Define Digital Divide."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A10",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "misinformation"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "stem": "What is meant by Misinformation?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A11",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "ethical",
+        "pillar",
+        "involves",
+        "personal",
+        "rights",
+        "freedom",
+        "ability",
+        "decide"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "……………is the ethical pillar which involves personal rights, freedom, and the ability to decide without interference from others."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A12",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "subjectivism",
+        "ethics"
+      ],
+      "nodes": [],
+      "family": "f02",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by subjectivism in ethics?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A13",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "society",
+        "culture",
+        "personal",
+        "viewpoints",
+        "influence",
+        "moral",
+        "standards",
+        "considered"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.611,
+      "match_state": "suggested",
+      "stem": "How do society, culture, and personal viewpoints influence moral standards of what is considered right or wrong?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A14",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "intellectual",
+        "cultural",
+        "property"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.492,
+      "match_state": "suggested",
+      "stem": "What is meant by intellectual and cultural property?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_A15",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "moral",
+        "reasoning"
+      ],
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Moral reasoning. (1X10=10)"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B16",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "rule",
+        "utilitarianism"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "stem": "Explain Rule utilitarianism."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B17",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "decision",
+        "making",
+        "influence",
+        "various",
+        "aspects",
+        "business",
+        "operations"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "stem": "How does decision-making influence various aspects of business operations?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B18",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "ethical",
+        "implications",
+        "information",
+        "technology",
+        "education"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.588,
+      "match_state": "suggested",
+      "stem": "Briefly explain the ethical implications of information technology on education."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B19",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "online",
+        "harassment",
+        "cyberbullying"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": "f01",
+      "match_score": 0.511,
+      "match_state": "suggested",
+      "stem": "Distinguish between online harassment and cyberbullying?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B20",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ethical",
+        "concept",
+        "human",
+        "dignity",
+        "context",
+        "cloning"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Discuss the ethical concept of human dignity in the context of cloning."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B21",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ethically",
+        "analyze",
+        "digital",
+        "challenges",
+        "intellectual",
+        "property"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "stem": "Ethically analyze the digital challenges to intellectual property."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B22",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "key",
+        "ethical",
+        "issues",
+        "surrounding",
+        "process",
+        "informed",
+        "consent"
+      ],
+      "nodes": [
+        "n0005",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.514,
+      "match_state": "suggested",
+      "stem": "Examine the key ethical issues surrounding the process of informed consent."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B23",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "analyse",
+        "moral",
+        "implications",
+        "abortion",
+        "light",
+        "sanctity",
+        "life"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "stem": "Critically analyse the moral implications of abortion in light of the sanctity of life"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B24",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "kant",
+        "categorical",
+        "imperative",
+        "guide",
+        "moral",
+        "decision",
+        "making"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.49,
+      "match_state": "suggested",
+      "stem": "How does Kant’s categorical imperative guide moral decision-making?"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_B25",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "ivf",
+        "raise",
+        "moral",
+        "ethical",
+        "concerns",
+        "contemporary",
+        "bioethics"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "How does IVF raise moral and ethical concerns in contemporary bioethics? (2X5=10)"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_C26",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "moral",
+        "implications",
+        "surrogacy",
+        "perspectives",
+        "surrogate",
+        "intended",
+        "parents"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "stem": "Evaluate the moral implications of surrogacy from the perspectives of the surrogate, intended parents, and the child."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_C27",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "maintain",
+        "confidentiality",
+        "medical",
+        "profession"
+      ],
+      "nodes": [
+        "n0006",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Explain the importance to maintain confidentiality in medical profession."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_C28",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "are",
+        "moral",
+        "standards",
+        "not",
+        "considered",
+        "universal",
+        "rules",
+        "but"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.554,
+      "match_state": "suggested",
+      "stem": "Why are moral standards not considered universal rules but instead shaped by personal feelings, preferences, or attitudes? -explain."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_C29",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "concept",
+        "justice",
+        "equity",
+        "basis",
+        "medical",
+        "ethical",
+        "perspective"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.302,
+      "match_state": "suggested",
+      "stem": "Analyse the concept of justice and equity on the basis of medical ethical perspective."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_C30",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "key",
+        "ethical",
+        "principles",
+        "doctor",
+        "patient",
+        "relationship"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the key ethical principles of doctor patient relationship."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_C31",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "moral",
+        "dilemmas",
+        "involved",
+        "balancing",
+        "woman",
+        "autonomy",
+        "foetus",
+        "right"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.32,
+      "match_state": "suggested",
+      "stem": "Discuss the moral dilemmas involved in balancing a woman's autonomy with the foetus's right to life."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_C32",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "ethical",
+        "dimensions",
+        "stem",
+        "cell",
+        "therapy",
+        "regard",
+        "human"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "stem": "Analyze the ethical dimensions of stem cell therapy with regard to human dignity and medical progress."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_C33",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ethical",
+        "theory",
+        "subjectivism",
+        "its",
+        "implications",
+        "moral",
+        "judgment"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "stem": "Critically examine the ethical theory of subjectivism and its implications for moral judgment. (4X5=20)"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_D34",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "relevance",
+        "medical",
+        "ethical",
+        "principles",
+        "addressing",
+        "modern",
+        "healthcare"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.255,
+      "match_state": "suggested",
+      "stem": "Evaluate the relevance of medical ethical principles in addressing modern healthcare dilemmas."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_D35",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "ethical",
+        "dimensions",
+        "ivf",
+        "accessibility",
+        "through",
+        "lens",
+        "social"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyze the ethical dimensions of IVF accessibility through the lens of social and economic fairness."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_D36",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "applied",
+        "ethics",
+        "examine",
+        "its",
+        "nature",
+        "scope",
+        "addressing",
+        "real"
+      ],
+      "nodes": [
+        "n0010",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "stem": "What is applied ethics? Examine its nature and scope in addressing real-world moral issues."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_D37",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "ethical",
+        "responsibilities",
+        "truthful",
+        "information",
+        "creation"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.696,
+      "match_state": "suggested",
+      "stem": "Evaluate the Ethical responsibilities in truthful information creation."
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_D38",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "traditional",
+        "gestational",
+        "surrogacy",
+        "evaluate",
+        "ethical",
+        "implications"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "stem": "Distinguish between traditional and gestational surrogacy and evaluate their ethical implications. Explain"
+    },
+    {
+      "id": "M23PH04DE_202507_673f4857_D39",
+      "paper_id": "M23PH04DE_202507_673f4857",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "moral",
+        "obligations",
+        "doctors",
+        "toward",
+        "patients",
+        "light",
+        "professional"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate the moral obligations of doctors toward patients in light of professional medical ethics. (10X3=30)"
+    }
+  ]
+}

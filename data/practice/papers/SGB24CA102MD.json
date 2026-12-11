@@ -1,0 +1,839 @@
+{
+  "course": "SGB24CA102MD",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 2.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 45,
+      "ocr_used": false,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 1,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "B",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 5,
+          "name": "C",
+          "total": 6
+        },
+        {
+          "choose": 2,
+          "marks_each": 10,
+          "name": "D",
+          "total": 2
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "3969aa48ce024eaf9c47f9b4180facd94cbb4d1c3b2bfbf6e419aac06d13ae3b",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/soExctKRFkioNdqW6lVymjCRLxykm5IiL2divTTg.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_A01",
+      "keywords": [
+        "you",
+        "mean",
+        "machine",
+        "learning"
+      ],
+      "marks": 1,
+      "match_score": 0.353,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_A02",
+      "keywords": [
+        "neural",
+        "network"
+      ],
+      "marks": 1,
+      "match_score": 0.864,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0010"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_A03",
+      "keywords": [
+        "identify",
+        "applications",
+        "classification"
+      ],
+      "marks": 1,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_A04",
+      "keywords": [
+        "overfitting"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0019"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_A05",
+      "keywords": [
+        "mention",
+        "name",
+        "tree",
+        "like",
+        "diagram",
+        "used",
+        "hierarchical",
+        "clustering"
+      ],
+      "marks": 1,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_A06",
+      "keywords": [
+        "primary",
+        "purpose",
+        "recommender",
+        "systems"
+      ],
+      "marks": 1,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_A07",
+      "keywords": [
+        "nlp"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0020"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_A08",
+      "keywords": [
+        "main",
+        "components",
+        "transformer",
+        "model"
+      ],
+      "marks": 1,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_B09",
+      "keywords": [
+        "validation",
+        "dataset",
+        "testing"
+      ],
+      "marks": 2,
+      "match_score": 0.593,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_B10",
+      "keywords": [
+        "parts",
+        "biological",
+        "neuron"
+      ],
+      "marks": 2,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_B11",
+      "keywords": [
+        "express",
+        "bayes",
+        "theorem"
+      ],
+      "marks": 2,
+      "match_score": 0.414,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_B12",
+      "keywords": [
+        "differentiate",
+        "simple",
+        "multiple",
+        "linear",
+        "regression"
+      ],
+      "marks": 2,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_B13",
+      "keywords": [
+        "identify",
+        "benefits",
+        "singular",
+        "value",
+        "decomposition"
+      ],
+      "marks": 2,
+      "match_score": 0.521,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_B14",
+      "keywords": [
+        "key",
+        "components",
+        "nlp"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_B15",
+      "keywords": [
+        "compare",
+        "word",
+        "tokenization",
+        "character"
+      ],
+      "marks": 2,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_B16",
+      "keywords": [
+        "text",
+        "generative",
+        "model",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.393,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_C17",
+      "keywords": [
+        "performance",
+        "evaluation",
+        "metrics",
+        "accuracy",
+        "precision",
+        "recall",
+        "score"
+      ],
+      "marks": 5,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_C18",
+      "keywords": [
+        "basic",
+        "structure",
+        "multi",
+        "layer",
+        "perceptron"
+      ],
+      "marks": 5,
+      "match_score": 0.621,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_C19",
+      "keywords": [
+        "decision",
+        "tree",
+        "classification",
+        "method"
+      ],
+      "marks": 5,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_C20",
+      "keywords": [
+        "role",
+        "pca",
+        "dimensionality",
+        "reduction"
+      ],
+      "marks": 5,
+      "match_score": 0.513,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_C21",
+      "keywords": [
+        "computer",
+        "vision",
+        "its",
+        "components"
+      ],
+      "marks": 5,
+      "match_score": 0.579,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_C22",
+      "keywords": [
+        "does",
+        "self",
+        "attention",
+        "work",
+        "sentence",
+        "cat",
+        "sat",
+        "mat"
+      ],
+      "marks": 5,
+      "match_score": 0.705,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_D23",
+      "keywords": [
+        "different",
+        "types",
+        "machine",
+        "learning"
+      ],
+      "marks": 10,
+      "match_score": 0.772,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA102MD_202507_3969aa48_D24",
+      "keywords": [
+        "working",
+        "means",
+        "clustering",
+        "example"
+      ],
+      "marks": 10,
+      "match_score": 0.568,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 74,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 10.1,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Classification",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 10.1,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Transformers",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 13.0,
+      "mark_share_pct": 8.8,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Partition Clustering: K-means Clustering, K-Medoid",
+      "total_marks": 13
+    },
+    {
+      "avg_marks": 12.0,
+      "mark_share_pct": 8.1,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Types of Machine Learning",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 12.0,
+      "mark_share_pct": 8.1,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Introduction to Generative AI",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 11.0,
+      "mark_share_pct": 7.4,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Hierarchical Clustering",
+      "total_marks": 11
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 6.8,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Machine Learning: Foundations and Concepts",
+      "total_marks": 10
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 6.1,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Overfitting, Underfitting and Regularization",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 6.1,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Dimensionality Reduction – Principal Component Analysis, Singular Value Decomposition",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 5.4,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Cross Validation Techniques, Bias-Variance Tradeoff",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 5.4,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Basics of Neural Networks",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 5.4,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 NLP and Computer Vision",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.7,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Introduction to Reinforcement Learning, Markov Decision Processes (MDPs)",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.4,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Performance Evaluation Metrics",
+      "total_marks": 5
+    },
+    {
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.7,
+      "node_id": "n0020",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Introduction to Recommender System and Time Series Analysis",
+      "total_marks": 4
+    },
+    {
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.4,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Regression",
+      "total_marks": 2
+    }
+  ]
+}

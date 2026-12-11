@@ -1,0 +1,647 @@
+{
+  "schema": "papers/1",
+  "course": "M23SN01AC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M23SN01AC_202510_91d2b506",
+      "qp_code": "ENROLLMENT",
+      "session": "October 2025",
+      "exam_date": 202510,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "91d2b5064ac333b9c08523378d25e212fa51581e598b85b38d2b08dfcc26524f",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/m5NLahGtFTVV5LX4gIypRM7qiv4MIkpgp1FhG6MY.pdf"
+      ],
+      "status": "needs_ocr",
+      "flag_reason": "missing_sa_script",
+      "ocr_used": false,
+      "sections": []
+    },
+    {
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "qp_code": null,
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": null,
+      "duration_hours": null,
+      "sha256": "fce32ebcca73602f0a6894267c47845ac6b08d60b4f2e8359ba1d6d2d78e266f",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/6qzXoePgnulXNHgnl4Tfq8lsguXuHsGMwAWE7qxM.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": true,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "Unit - 2 Sanskrit E-Resources and Online Resources",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 36,
+      "avg_marks": 36.0,
+      "mark_share_pct": 16.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Computational Application of Sanskrit Grammar",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 35,
+      "avg_marks": 35.0,
+      "mark_share_pct": 16.2,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Major task in NLP and The Future of NLP",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 34,
+      "avg_marks": 34.0,
+      "mark_share_pct": 15.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit -",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 29,
+      "avg_marks": 29.0,
+      "mark_share_pct": 13.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Natural Language Processing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 27,
+      "avg_marks": 27.0,
+      "mark_share_pct": 12.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Artificial Intelligence",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 9.3,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit - 3 Sanskrit Software",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit -",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit - 4 Sanskrit Fonts, Unicode Fonts, DTP in Sanskrit",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23SN01AC_202405_fce32ebc_A01",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "smt"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is SMT?"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_A02",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "tdil"
+      ],
+      "nodes": [
+        "n0013",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is TDIL?"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_A03",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "journal"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by E-Journal?"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_A04",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "sanscript"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Sanscript?"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_A05",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "ocr"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by OCR?"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_A06",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "anuvadini"
+      ],
+      "nodes": [
+        "n0013",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What 15 Anuvadini?"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_A07",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "bhasha",
+        "ime"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is Bhasha IME?"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_A08",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "syntax",
+        "parsing"
+      ],
+      "nodes": [
+        "n0008",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Syntax Parsing? (2X5=10)"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B09",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "use",
+        "input",
+        "method",
+        "editor"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.635,
+      "match_state": "suggested",
+      "stem": "What is the use of Input Method Editor?"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B10",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "mobile",
+        "application"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Mobile Application."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B11",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "isc"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ISC II."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B12",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "nlp",
+        "tasks",
+        "sanskrit"
+      ],
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "stem": "NLP tasks and Sanskrit."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B13",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "artificial",
+        "intelligence",
+        "language"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.817,
+      "match_state": "suggested",
+      "stem": "Artificial Intelligence in Language."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B14",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "machine",
+        "translation"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Machine Translation"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B15",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "morphological",
+        "segmentation"
+      ],
+      "nodes": [
+        "n0012",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Morphological segmentation."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B16",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "technical",
+        "terms",
+        "languages",
+        "paninian",
+        "grammar"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.605,
+      "match_state": "suggested",
+      "stem": "Technical terms and technical Languages of Paninian grammar."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B17",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "sanskrit",
+        "resources"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Sanskrit E resources."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_B18",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "transliteration",
+        "tools"
+      ],
+      "nodes": [
+        "n0003",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "stem": "Transliteration tools. (5X6=30)"
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_C19",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "computational",
+        "process",
+        "paninian",
+        "grammar"
+      ],
+      "nodes": [
+        "n0014",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.833,
+      "match_state": "suggested",
+      "stem": "Computational process of Paninian grammar."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_C20",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "features",
+        "nlp"
+      ],
+      "nodes": [
+        "n0010",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.346,
+      "match_state": "suggested",
+      "stem": "Main Features of NLP."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_C21",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "techniques",
+        "systems"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Different techniques of MT systems."
+    },
+    {
+      "id": "M23SN01AC_202405_fce32ebc_C22",
+      "paper_id": "M23SN01AC_202405_fce32ebc",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "important",
+        "sanskrit",
+        "computational",
+        "tools"
+      ],
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.567,
+      "match_state": "suggested",
+      "stem": "Important Sanskrit computational tools. (15X2=30)"
+    }
+  ]
+}

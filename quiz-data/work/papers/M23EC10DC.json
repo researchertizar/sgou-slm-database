@@ -1,0 +1,1144 @@
+{
+  "schema": "papers/1",
+  "course": "M23EC10DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e0b662f97249cd3f0df20bff4a9ddf4f491854df54778f2e9afe9747063a7611",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/HhloH40Rggb2GksqbYkMjXfhe6HUqeTQoffDgLBn.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 14,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Matrix Applications in Economic Modeling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 30,
+      "avg_marks": 30.0,
+      "mark_share_pct": 16.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Determinants and Hessian Matrix",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 9.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 First Order Differential Equations",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 9.8,
+      "sec_types": [
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 4 Correlation and Regression Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 9.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Matrix Operations",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 8.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Measures of Central Tendency",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 8.7,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 3 Skewness and Kurtosis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 7.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Applications of Difference Equations in Economics – Dynamic Stability Conditions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 1 Probability",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 3 Applications of Discrete Distributions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 4 Continuous Probability Distributions: Foundations and Applications",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 4.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 2 Probability and Random Variables",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Introduction to Statistics and Data Collection",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.2,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 4 Cobb-Web and Harrod model- Lagged Income Determination Model",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.1,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Solutions of First-Order Linear Difference Equations",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.5,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A01",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "rank",
+        "matrix"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.862,
+      "match_state": "suggested",
+      "stem": "Rank of a matrix"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A02",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "hawkin",
+        "simon",
+        "condition"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.64,
+      "match_state": "suggested",
+      "stem": "Hawkin Simon Condition"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A03",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "lorenz",
+        "curve"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Lorenz Curve"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A05",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sample",
+        "space"
+      ],
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Sample Space"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A06",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "conditional",
+        "probability"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.859,
+      "match_state": "suggested",
+      "stem": "Conditional Probability"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A07",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "skewness"
+      ],
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Skewness"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A08",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mathematical",
+        "expectation"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Mathematical expectation"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A09",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "random",
+        "variable"
+      ],
+      "nodes": [
+        "n0017",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.865,
+      "match_state": "suggested",
+      "stem": "Random variable"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A10",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "regression"
+      ],
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Regression"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A11",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dynamic",
+        "stability"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Dynamic stability"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A12",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "first",
+        "order",
+        "linear",
+        "difference",
+        "equation"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.95,
+      "match_state": "suggested",
+      "stem": "First order linear difference equation"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A13",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "inverse",
+        "matrix"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.855,
+      "match_state": "suggested",
+      "stem": "Inverse of a matrix"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A14",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "rank",
+        "correlation"
+      ],
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.866,
+      "match_state": "suggested",
+      "stem": "Rank correlation"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_A15",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "input",
+        "output",
+        "model"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Input output model (1X10=10)"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B16",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "singular",
+        "non",
+        "matrices",
+        "examples"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.363,
+      "match_state": "suggested",
+      "stem": "Distinguish between singular and non-singular matrices with examples"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B17",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "given",
+        "mode",
+        "distribution",
+        "median",
+        "find",
+        "mean"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "Given that the mode of a distribution is 20 and the median is 22, find the mean."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B18",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "3x3",
+        "5x2",
+        "find"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "y= 3x3+5x2-4x+7. Find 𝒅𝒚 𝒅𝒙"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B19",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "outline",
+        "assumptions",
+        "harrod",
+        "domar",
+        "growth",
+        "model"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Outline any 2 assumptions of the Harrod-Domar growth model."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B20",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "positive",
+        "negative",
+        "correlation",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compare positive and negative correlation with suitable examples."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B21",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "classical",
+        "empirical",
+        "probability",
+        "using",
+        "examples"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.286,
+      "match_state": "suggested",
+      "stem": "Distinguish between classical and empirical probability using examples."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B22",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mutually",
+        "exclusive",
+        "events"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define mutually exclusive events"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B23",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "standard",
+        "deviation"
+      ],
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define standard deviation"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B24",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "indicate",
+        "relevance",
+        "input",
+        "output",
+        "tables",
+        "inter",
+        "industry",
+        "analysis"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "stem": "Indicate the relevance of input-output tables in inter-industry analysis."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_B25",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "normal",
+        "distribution",
+        "economics"
+      ],
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.319,
+      "match_state": "suggested",
+      "stem": "What is the importance of normal distribution in economics? (2X5=10)"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_C26",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "inverse",
+        "matrix"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "Find the inverse of the matrix A =[4 7 2 6]"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_C27",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "higher",
+        "order",
+        "differential",
+        "3x4",
+        "2x3"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "stem": "Find the higher order differential for y = x5- 3x4 + 2x3- x2 + x - 7"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_C28",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "binomial",
+        "poisson",
+        "distribution"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Differentiate between binomial and poisson distribution"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_C29",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "given",
+        "data",
+        "set",
+        "compute",
+        "pearson",
+        "correlation",
+        "coefficient"
+      ],
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "Given the data set X: 2 4 6 8 Y: 5 9 12 15 Compute the Pearson correlation coefficient."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_C30",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "following",
+        "grouped",
+        "data",
+        "calculate",
+        "mode",
+        "class",
+        "interval",
+        "frequency"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.304,
+      "match_state": "suggested",
+      "stem": "From the following grouped data, calculate the mode Class Interval Frequency 10 – 20 5 20 – 30 8 30 – 40 12 40 – 50 20 50 – 60 10 60 – 70 5"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_C31",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "uses",
+        "regression",
+        "analysis",
+        "economic",
+        "research",
+        "forecasting"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "stem": "Analyse the uses of regression analysis in economic research and forecasting."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_C32",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "concepts",
+        "set",
+        "theory",
+        "code",
+        "c2020"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the major concepts of set theory QP CODE C2020"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_C33",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 3,
+      "keywords": [
+        "find",
+        "determinant"
+      ],
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "A= [ 2 −1 0 4 2 −4 3 3 −2 ] Find the determinant (4X5=20)"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_D34",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "using",
+        "leontief",
+        "input",
+        "output",
+        "model",
+        "sectoral",
+        "interdependence",
+        "can"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.336,
+      "match_state": "suggested",
+      "stem": "Using Leontief’s input-output model, explain how sectoral interdependence can be captured in a two-sector economy. Present a numerical example and interpret the results"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_D35",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "following",
+        "frequency",
+        "table",
+        "compute",
+        "mean",
+        "standard",
+        "deviation",
+        "coefficient"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "stem": "From the following frequency table, compute the mean, standard deviation, and coefficient of variation: Class Intervals: 10–20, 20–30, 30–40, 40–50 Frequencies: 5 10 15 10"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_D36",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "compute",
+        "interpret",
+        "pearson",
+        "correlation",
+        "coefficient",
+        "using",
+        "following",
+        "data"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.26,
+      "match_state": "suggested",
+      "stem": "Compute and interpret the Pearson correlation coefficient using the following data: X 2 4 6 8 10 Y 5 9 12 15 20 Calculate the Pearson correlation coefficient (r). Interpret the strength and direction of the relationship between X and Y. Explain the economic relevance of correlation in this context."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_D37",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "role",
+        "significance",
+        "differential",
+        "equations",
+        "economic",
+        "analysis",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "Explain the role and significance of differential equations in economic analysis with suitable examples."
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_D38",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "solve",
+        "following",
+        "system",
+        "equations",
+        "using",
+        "cramer",
+        "rule"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.647,
+      "match_state": "suggested",
+      "stem": "Solve the following system of equations using Cramer’s Rule x+2y+3z=14 2x+y+z=10 3x+2y+z= 14"
+    },
+    {
+      "id": "M23EC10DC_202507_e0b662f9_D39",
+      "paper_id": "M23EC10DC_202507_e0b662f9",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "manufacturer",
+        "knows",
+        "items",
+        "produced",
+        "factory",
+        "are",
+        "defective",
+        "random"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "A manufacturer knows that 2% of the items produced in a factory are defective. A random sample of 10 items is selected for inspection. Using the binomial distribution, Calculate the probability that: i) Exactly one item is defective ii) At most two items are defective iii) No item is defective (10X3=30)"
+    }
+  ]
+}

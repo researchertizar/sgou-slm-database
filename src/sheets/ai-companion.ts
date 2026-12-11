@@ -1,3 +1,4 @@
+/** Optional AI study companion: presents requests, caches bounded results, and sends only the selected study context. */
 import { escHtml, getWorkerBase } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { AiMode, Doc } from '../types/catalogue';

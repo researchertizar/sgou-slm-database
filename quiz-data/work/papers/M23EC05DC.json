@@ -1,0 +1,2256 @@
+{
+  "schema": "papers/1",
+  "course": "M23EC05DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 254,
+  "papers": [
+    {
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "c0da9fdfd2a2556595f522dd925f66a76408b4bff92acbeb5ed046c419b478c3",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/n72hdxTDrPUFSo7ZCzcc4zRTHQ7FPFvZ4l8yAoWK.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "a630780654a0a40a18b6f55d7888e572816e72fac648116158ad832914f2146a",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/gQtaETwPBT6aF5PsnvY1xcexqG8W7mNa3SefCqzg.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0023",
+      "title": "Unit 3 Asymmetric Information",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 37,
+      "avg_marks": 18.5,
+      "mark_share_pct": 8.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0001",
+      "title": "Block 1 Theories of Distribution",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 35,
+      "avg_marks": 17.5,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 4 Moral Hazards - The Principal - Agent Problems",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 35,
+      "avg_marks": 17.5,
+      "mark_share_pct": 8.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Block 3 Externalities and Public Goods",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 34,
+      "avg_marks": 17.0,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 2 Market Failure and Externalities in Resource Allocation",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 32,
+      "avg_marks": 16.0,
+      "mark_share_pct": 7.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 3
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Welfare Theories",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 29,
+      "avg_marks": 14.5,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 3 Welfare Theories II",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 28,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 3 Public Goods and Market Challenges",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 27,
+      "avg_marks": 13.5,
+      "mark_share_pct": 6.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 6 Macro Theories of Distributions",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 23,
+      "avg_marks": 11.5,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 2 Risk and Insurance",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 23,
+      "avg_marks": 11.5,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 1 Micro Theories of Distributions",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 20,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Block 2 General Equilibrium and Welfare Economics",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 18,
+      "avg_marks": 9.0,
+      "mark_share_pct": 4.3,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 2 Wages",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 15,
+      "avg_marks": 7.5,
+      "mark_share_pct": 3.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 4 Theories of Interest",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 15,
+      "avg_marks": 7.5,
+      "mark_share_pct": 3.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 1 Positive and Negative Externalities",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 12,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Block 4 Economics of Uncertainty",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 12,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 3 Rent",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 9,
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 General Equilibrium",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 9,
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 5 Profit",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 8,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0021",
+      "title": "Unit 1 Risk and Uncertainty",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 1,
+      "avg_marks": 0.5,
+      "mark_share_pct": 0.2,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 5.5,
+      "topic_hint": "arrow impossibility theorem",
+      "nodes": [
+        "n0013"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "free rider problem",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ]
+    },
+    {
+      "family": "f03",
+      "sessions_count": 2,
+      "avg_marks": 2.5,
+      "topic_hint": "sen capability theory",
+      "nodes": [
+        "n0013"
+      ]
+    },
+    {
+      "family": "f04",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "tragedy commons",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ]
+    },
+    {
+      "family": "f05",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "walrasian system",
+      "nodes": [
+        "n0011",
+        "n0009"
+      ]
+    },
+    {
+      "family": "f06",
+      "sessions_count": 2,
+      "avg_marks": 1.5,
+      "topic_hint": "theory second best",
+      "nodes": [
+        "n0012",
+        "n0023"
+      ]
+    },
+    {
+      "family": "f07",
+      "sessions_count": 2,
+      "avg_marks": 1.5,
+      "topic_hint": "market failure",
+      "nodes": [
+        "n0017",
+        "n0018"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A01",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "wage",
+        "under",
+        "monopsony"
+      ],
+      "nodes": [
+        "n0004",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Wage under monopsony."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A02",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "scarcity",
+        "rent"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "stem": "Scarcity rent."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A03",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "neo",
+        "classical",
+        "theory",
+        "interest"
+      ],
+      "nodes": [
+        "n0006",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.819,
+      "match_state": "suggested",
+      "stem": "Neo-classical theory of interest."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A04",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "surplus",
+        "value"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Surplus value."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A05",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "arrow",
+        "impossibility",
+        "theorem"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": "f01",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Arrow’s impossibility theorem."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A06",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sen",
+        "capability",
+        "theory"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": "f03",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Sen’s capability theory."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A07",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "welfare",
+        "maximization"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "stem": "Welfare maximization."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A08",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "theory",
+        "second",
+        "best"
+      ],
+      "nodes": [
+        "n0012",
+        "n0023"
+      ],
+      "family": "f06",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Theory of second best."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A09",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "negative",
+        "externality",
+        "production"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "stem": "Negative externality in production."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A10",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "market",
+        "failure"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": "f07",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Market failure."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A11",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "common",
+        "property",
+        "resources"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Common property resources."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A12",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "pareto",
+        "efficiency"
+      ],
+      "nodes": [
+        "n0018",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Pareto efficiency."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A13",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "risk",
+        "spreading"
+      ],
+      "nodes": [
+        "n0022",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.847,
+      "match_state": "suggested",
+      "stem": "Risk spreading."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A14",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "asymmetric",
+        "information"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Asymmetric information."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_A15",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "speculative",
+        "motive"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Speculative motive. (1X10=10)"
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B16",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "features",
+        "imperfect",
+        "labour",
+        "markets"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "stem": "Features of imperfect labour markets."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B17",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "elements",
+        "classical",
+        "interest",
+        "theory"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "stem": "Key elements in the classical interest theory."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B18",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "private",
+        "public",
+        "goods"
+      ],
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "stem": "Private and public goods."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B19",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "common",
+        "property",
+        "resources"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Common property resources."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B20",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "reasons",
+        "moral",
+        "hazard",
+        "occurs"
+      ],
+      "nodes": [
+        "n0024",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "Major reasons why moral hazard occurs."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B21",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "effects",
+        "information",
+        "asymmetry",
+        "markets"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.46,
+      "match_state": "suggested",
+      "stem": "Effects of information asymmetry in markets."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B22",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "quasi",
+        "rent",
+        "examples"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "stem": "Quasi-rent with examples."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B23",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "equity",
+        "efficiency",
+        "trade",
+        "off",
+        "example"
+      ],
+      "nodes": [
+        "n0013",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.64,
+      "match_state": "suggested",
+      "stem": "Explain the equity-efficiency trade-off with example."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B24",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "tragedy",
+        "commons"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": "f04",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the tragedy of the commons."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_B25",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "walrasian",
+        "system"
+      ],
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "family": "f05",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Walrasian system. (2X5=10)"
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_C26",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "schumpeter",
+        "theory",
+        "profit"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "stem": "Write a short note on Schumpeter’s theory of profit."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_C27",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "adding",
+        "problem",
+        "marginal",
+        "productivity",
+        "theory"
+      ],
+      "nodes": [
+        "n0003",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.644,
+      "match_state": "suggested",
+      "stem": "Adding-up problem in marginal productivity theory."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_C28",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "kaldor",
+        "hicks",
+        "compensation",
+        "criterion"
+      ],
+      "nodes": [
+        "n0012",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.557,
+      "match_state": "suggested",
+      "stem": "Briefly explain the Kaldor-Hicks compensation criterion."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_C29",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "perfect",
+        "competition",
+        "achieving",
+        "pareto",
+        "efficiency"
+      ],
+      "nodes": [
+        "n0018",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "The role of perfect competition in achieving Pareto efficiency?"
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_C30",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "lindahl",
+        "pricing"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "stem": "Discuss the concept of Lindahl pricing."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_C31",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "free",
+        "rider",
+        "problem"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": "f02",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Write a short note on the free rider problem."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_C32",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "risk",
+        "aversion",
+        "suitable",
+        "diagram"
+      ],
+      "nodes": [
+        "n0019",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "Explain the concept of risk aversion with suitable diagram."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_C33",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "insurance",
+        "risk",
+        "management"
+      ],
+      "nodes": [
+        "n0022",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "stem": "Discuss the role of insurance in risk management. (4X5=20)"
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_D34",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "kalecki",
+        "kaldor",
+        "theory",
+        "distribution"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Kalecki and Kaldor’s theory of distribution."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_D35",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "arrow",
+        "debreu",
+        "social",
+        "welfare",
+        "function"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.759,
+      "match_state": "suggested",
+      "stem": "Critically examine the Arrow and Debreu social welfare function."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_D36",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "positive",
+        "negative",
+        "externalities",
+        "production",
+        "consumption"
+      ],
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.926,
+      "match_state": "suggested",
+      "stem": "Explain positive and negative externalities in production and consumption."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_D37",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "issues",
+        "adverse",
+        "selection",
+        "moral",
+        "hazard",
+        "insurance",
+        "market"
+      ],
+      "nodes": [
+        "n0024",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "Examine the issues of adverse selection and moral hazard in the insurance market."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_D38",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "determination",
+        "wages",
+        "under",
+        "perfectly",
+        "competitive",
+        "market",
+        "run",
+        "long"
+      ],
+      "nodes": [
+        "n0004",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "stem": "Explain the determination of wages under perfectly competitive market under short run and long run equilibrium."
+    },
+    {
+      "id": "M23EC05DC_202508_c0da9fdf_D39",
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "principal",
+        "agent",
+        "problem",
+        "its",
+        "implications",
+        "markets"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "Explain the principal agent problem and its implications in markets. (10X3=30)"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A01",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "reward",
+        "risk"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.644,
+      "match_state": "suggested",
+      "stem": "The reward for risk is ……………."
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A02",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "introduced",
+        "concept",
+        "quasi",
+        "rent"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "stem": "Who introduced the concept of quasi-rent?"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A03",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "unpriced",
+        "effects",
+        "actions",
+        "others"
+      ],
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.563,
+      "match_state": "suggested",
+      "stem": "The unpriced effects of actions on others is………"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A04",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "financial",
+        "burden",
+        "can",
+        "mitigated",
+        "through"
+      ],
+      "nodes": [
+        "n0022",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.611,
+      "match_state": "suggested",
+      "stem": "Financial burden can be mitigated through……."
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A05",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dynamic",
+        "theory",
+        "profit",
+        "was",
+        "introduced",
+        "whom"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "Dynamic Theory of Profit was introduced by whom………….."
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A06",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "time",
+        "effort",
+        "resources",
+        "including",
+        "money",
+        "used",
+        "consumers",
+        "seeking"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "stem": "The time, effort, and resources (including money) used by consumers when seeking information about a product or service before making a purchase is……...."
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A07",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "discussed",
+        "first",
+        "concept",
+        "information",
+        "asymmetry"
+      ],
+      "nodes": [
+        "n0023",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "Who discussed first the concept of Information asymmetry"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A08",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "suggested",
+        "method",
+        "screening",
+        "can",
+        "help",
+        "reduce",
+        "effect"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.565,
+      "match_state": "suggested",
+      "stem": "Who suggested that the method of screening can help reduce the effect of asymmetric information"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A09",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "refers",
+        "situation",
+        "there",
+        "more",
+        "possible",
+        "outcome",
+        "decision",
+        "but"
+      ],
+      "nodes": [
+        "n0021",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What refers to the situation where there is more than one possible outcome of a decision but where the probability of occurrence of each particular outcome is not known or cannot even be estimated?"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A10",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "financial",
+        "aids",
+        "given",
+        "governments",
+        "support",
+        "businesses",
+        "individuals",
+        "producing"
+      ],
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "stem": "Financial aids given by governments to support businesses or individuals in producing or purchasing things that benefit society is called……………"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A11",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "refers",
+        "imbalance",
+        "information",
+        "between",
+        "parties",
+        "engaged",
+        "economic",
+        "activity"
+      ],
+      "nodes": [
+        "n0023",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.647,
+      "match_state": "suggested",
+      "stem": "What refers to an imbalance of information between two parties engaged in economic activity?"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A12",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "market",
+        "signalling",
+        "was",
+        "first",
+        "developed"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "The concept of market signalling was first developed by……….."
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A13",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "developed",
+        "concept",
+        "pareto",
+        "optimal",
+        "risk",
+        "exchange"
+      ],
+      "nodes": [
+        "n0019",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.49,
+      "match_state": "suggested",
+      "stem": "Who developed the concept of Pareto-optimal risk exchange"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A14",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "gain",
+        "finding",
+        "lower",
+        "price",
+        "product",
+        "through",
+        "additional",
+        "searching"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.702,
+      "match_state": "suggested",
+      "stem": "The gain from finding a lower price product through additional searching is..."
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_A15",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "solution",
+        "asymmetric",
+        "information",
+        "labor",
+        "market"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.817,
+      "match_state": "suggested",
+      "stem": "The solution to asymmetric information in the labor market is…………. (1X10=10)"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B16",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "understand",
+        "total",
+        "revenue",
+        "product"
+      ],
+      "nodes": [
+        "n0003",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "What do you understand by Total Revenue Product?"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B17",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "schumpeter",
+        "theory",
+        "profits"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Schumpeter’s Theory of Profits"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B18",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "market",
+        "failure"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": "f07",
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Market Failure"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B19",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "understand",
+        "free",
+        "rider",
+        "problem"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "What do you understand by free rider problem"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B20",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "tragedy",
+        "commons"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": "f04",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss Tragedy of Commons"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B21",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "theory",
+        "second",
+        "best"
+      ],
+      "nodes": [
+        "n0012",
+        "n0023"
+      ],
+      "family": "f06",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the theory of Second best"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B22",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "walrasian",
+        "system"
+      ],
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "family": "f05",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Walrasian System"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B23",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "understand",
+        "externalities"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.456,
+      "match_state": "suggested",
+      "stem": "What do understand by externalities?"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B24",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "organic",
+        "composition",
+        "capital"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define Organic Composition of Capital"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_B25",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "public",
+        "goods",
+        "its",
+        "characteristics"
+      ],
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.625,
+      "match_state": "suggested",
+      "stem": "Define Public goods? What are its characteristics? (2X5=10)"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_C26",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "adding",
+        "problem",
+        "product",
+        "exhaustion",
+        "theorem"
+      ],
+      "nodes": [
+        "n0003",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.754,
+      "match_state": "suggested",
+      "stem": "Explain Adding up Problem or Product Exhaustion Theorem"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_C27",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "lemon",
+        "problem",
+        "introduced",
+        "george",
+        "akerlof"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.709,
+      "match_state": "suggested",
+      "stem": "Explain the “lemon problem” as introduced by George Akerlof"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_C28",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ricardian",
+        "theory",
+        "rent"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "stem": "Explain Ricardian Theory of Rent?"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_C29",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "understand",
+        "coase",
+        "theorem"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "stem": "What do you understand by Coase Theorem"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_C30",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "solutions",
+        "free",
+        "rider",
+        "problem"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": "f02",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss solutions to Free Rider Problem"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_C31",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "understand",
+        "moralhazard"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you understand by moralhazard?"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_C32",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "sen",
+        "capability",
+        "theory"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": "f03",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss Sen’s Capability Theory."
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_C33",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "wage",
+        "determination",
+        "run",
+        "long",
+        "equilibrium",
+        "conditions",
+        "under",
+        "perfect"
+      ],
+      "nodes": [
+        "n0004",
+        "n0001"
+      ],
+      "family": null,
+      "match_score": 0.686,
+      "match_state": "suggested",
+      "stem": "Explain wage determination for short run and long run equilibrium conditions under perfect competition. (4X5=20)"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_D34",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "marxian",
+        "theory",
+        "distribution"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "stem": "Briefly discuss Marxian Theory of Distribution"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_D35",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "pareto",
+        "optimality",
+        "criterion"
+      ],
+      "nodes": [
+        "n0012",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss Pareto Optimality Criterion"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_D36",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "principal",
+        "agent",
+        "problem",
+        "relates",
+        "asymmetric",
+        "information",
+        "impact",
+        "does"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "stem": "Define the principal-agent problem and explain how it relates to asymmetric information. What impact does it create in market mechanism? How can we solve this problem?"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_D37",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "arrow",
+        "impossibility",
+        "theorem"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": "f01",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain Arrow’s Impossibility Theorem"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_D38",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "keynesian",
+        "liquidity",
+        "preference",
+        "theory",
+        "interest"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.574,
+      "match_state": "suggested",
+      "stem": "Critically discuss Keynesian Liquidity Preference Theory of Interest"
+    },
+    {
+      "id": "M23EC05DC_202412_a6307806_D39",
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "marginal",
+        "productivity",
+        "theory",
+        "distribution"
+      ],
+      "nodes": [
+        "n0001",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.821,
+      "match_state": "suggested",
+      "stem": "Discuss the Marginal Productivity Theory of Distribution (10X3=30)"
+    }
+  ]
+}

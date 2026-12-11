@@ -1,0 +1,1157 @@
+{
+  "course": "M23EC11DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202601,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "January 2026",
+      "sha256": "5ca1177364c04b8d4836e07b3d5fc165ec058967b64168610d0ad1782324c1a3",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/bWCSCltK8HgusUDf86aA91FmCNYHcK6ThNi9UzLm.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A01",
+      "keywords": [
+        "term",
+        "econometrics"
+      ],
+      "marks": 1,
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A02",
+      "keywords": [
+        "meant",
+        "stationarity",
+        "time",
+        "series",
+        "analysis"
+      ],
+      "marks": 1,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A03",
+      "keywords": [
+        "multicollinearity"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0013"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A04",
+      "keywords": [
+        "meant",
+        "population",
+        "regression",
+        "function",
+        "prf"
+      ],
+      "marks": 1,
+      "match_score": 0.518,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A05",
+      "keywords": [
+        "meaning",
+        "log",
+        "regression",
+        "model"
+      ],
+      "marks": 1,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A06",
+      "keywords": [
+        "standard",
+        "error",
+        "context",
+        "ols"
+      ],
+      "marks": 1,
+      "match_score": 0.312,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0006"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A07",
+      "keywords": [
+        "name",
+        "qualitative",
+        "response",
+        "models"
+      ],
+      "marks": 1,
+      "match_score": 0.73,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0015"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A08",
+      "keywords": [
+        "meant",
+        "autocorrelation",
+        "econometric",
+        "analysis"
+      ],
+      "marks": 1,
+      "match_score": 0.279,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A09",
+      "keywords": [
+        "measurement",
+        "errors"
+      ],
+      "marks": 1,
+      "match_score": 0.707,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0015"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A10",
+      "keywords": [
+        "dummy",
+        "variable"
+      ],
+      "marks": 1,
+      "match_score": 0.872,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0017"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A11",
+      "keywords": [
+        "ancova",
+        "model"
+      ],
+      "marks": 1,
+      "match_score": 0.641,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A12",
+      "keywords": [
+        "coefficient",
+        "determination"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A13",
+      "keywords": [
+        "random",
+        "walk",
+        "model"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A14",
+      "keywords": [
+        "unit",
+        "root"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_A15",
+      "keywords": [
+        "panel",
+        "data"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B16",
+      "keywords": [
+        "distinguish",
+        "between",
+        "sample",
+        "regression",
+        "function",
+        "population"
+      ],
+      "marks": 2,
+      "match_score": 0.438,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B17",
+      "keywords": [
+        "briefly",
+        "piecewise",
+        "linear",
+        "regression"
+      ],
+      "marks": 2,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B18",
+      "keywords": [
+        "gauss",
+        "markov",
+        "theorem"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B19",
+      "keywords": [
+        "mention",
+        "consequences",
+        "multicollinearity"
+      ],
+      "marks": 2,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B20",
+      "keywords": [
+        "underfitting",
+        "overfitting",
+        "model"
+      ],
+      "marks": 2,
+      "match_score": 0.579,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B21",
+      "keywords": [
+        "dummy",
+        "variable",
+        "trap"
+      ],
+      "marks": 2,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B22",
+      "keywords": [
+        "briefly",
+        "linear",
+        "probability",
+        "model",
+        "lpm"
+      ],
+      "marks": 2,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0015"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B23",
+      "keywords": [
+        "distinguish",
+        "between",
+        "stationarity",
+        "non"
+      ],
+      "marks": 2,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B24",
+      "keywords": [
+        "concept",
+        "integrated",
+        "process",
+        "time",
+        "series"
+      ],
+      "marks": 2,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_B25",
+      "keywords": [
+        "main",
+        "difference",
+        "between",
+        "fixed",
+        "effects",
+        "random",
+        "models"
+      ],
+      "marks": 2,
+      "match_score": 0.639,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0003"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_C26",
+      "keywords": [
+        "methodology",
+        "econometrics"
+      ],
+      "marks": 4,
+      "match_score": 0.912,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_C27",
+      "keywords": [
+        "briefly",
+        "way",
+        "anova"
+      ],
+      "marks": 4,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_C28",
+      "keywords": [
+        "remedial",
+        "measures",
+        "heteroscedasticity"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_C29",
+      "keywords": [
+        "briefly",
+        "unit",
+        "root",
+        "tests"
+      ],
+      "marks": 4,
+      "match_score": 0.512,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_C30",
+      "keywords": [
+        "estimation",
+        "partial",
+        "regression",
+        "coefficients",
+        "variable",
+        "model"
+      ],
+      "marks": 4,
+      "match_score": 0.684,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_C31",
+      "keywords": [
+        "logit",
+        "probit",
+        "models"
+      ],
+      "marks": 4,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0015"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_C32",
+      "keywords": [
+        "arima",
+        "modelling",
+        "approach"
+      ],
+      "marks": 4,
+      "match_score": 0.346,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_C33",
+      "keywords": [
+        "fixed",
+        "effects",
+        "approach",
+        "lsdv",
+        "panel",
+        "data",
+        "regression"
+      ],
+      "marks": 4,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0003"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_D34",
+      "keywords": [
+        "nature",
+        "sources",
+        "data",
+        "econometric",
+        "analysis",
+        "contribution",
+        "methods",
+        "development"
+      ],
+      "marks": 10,
+      "match_score": 0.604,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_D35",
+      "keywords": [
+        "functional",
+        "forms",
+        "regression",
+        "models",
+        "specifically",
+        "detailing",
+        "log",
+        "lin"
+      ],
+      "marks": 10,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_D36",
+      "keywords": [
+        "multicollinearity",
+        "detailing",
+        "its",
+        "nature",
+        "consequences",
+        "detection",
+        "remedial",
+        "measures"
+      ],
+      "marks": 10,
+      "match_score": 0.431,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_D37",
+      "keywords": [
+        "elaborate",
+        "model",
+        "specification",
+        "errors",
+        "consequences",
+        "concepts",
+        "underfitting",
+        "overfitting"
+      ],
+      "marks": 10,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_D38",
+      "keywords": [
+        "use",
+        "dummy",
+        "variables",
+        "regression",
+        "analysis",
+        "including",
+        "applications",
+        "anova"
+      ],
+      "marks": 10,
+      "match_score": 0.522,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC11DC_202601_5ca11773_D39",
+      "keywords": [
+        "time",
+        "series",
+        "analysis",
+        "specific",
+        "focus",
+        "unit",
+        "root",
+        "tests"
+      ],
+      "marks": 10,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC11DC_202601_5ca11773",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 127,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 35.0,
+      "mark_share_pct": 14.9,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Regression Functions and Functional Forms",
+      "total_marks": 35
+    },
+    {
+      "avg_marks": 27.0,
+      "mark_share_pct": 11.5,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Qualitative Response Models",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 27.0,
+      "mark_share_pct": 11.5,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Time Series Properties and Autocorrelation",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 24.0,
+      "mark_share_pct": 10.2,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Unit Root Testing and ARIMA Models",
+      "total_marks": 24
+    },
+    {
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.1,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Dummy Variables and ANOVA Models",
+      "total_marks": 19
+    },
+    {
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.7,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Model Specification and Errors",
+      "total_marks": 18
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.2,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Multicollinearity",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.2,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Panel Data Models: Fixed and Random Effects",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.8,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 OLS Estimation and Hypothesis Testing",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 6.8,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 The Three Variable Model",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 11.0,
+      "mark_share_pct": 4.7,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Autocorrelation",
+      "total_marks": 11
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Scope, Methodology and Limitations of Econometrics",
+      "total_marks": 5
+    },
+    {
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.3,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Heteroscedasticity",
+      "total_marks": 3
+    }
+  ]
+}

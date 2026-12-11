@@ -1,0 +1,1202 @@
+{
+  "schema": "papers/1",
+  "course": "B24DS05DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "8b6cc71fd12c3e39b816ae52b6b7bf27cd2a70c7287bad4c599a0c056f9a4749",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/IDqiUOs7isp84gE4QAykAWzLbhL8iSpaCmcQDw2l.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0028",
+      "title": "Unit 3 Heap Data Structure",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 13.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 3 Linked List Representation of Stack and Queue",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 12.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 4 Minimum Cost Spanning Trees",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 12.0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Introduction to Data Structures",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 11.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Operations on Linked List",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 3 Balanced Binary Tree",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Linked List Basics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 4 Linked List Types",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 4 Graphs",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 1 Trees",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0026",
+      "title": "Unit 1 Introduction to Advanced Data Structures",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 4 Queue",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 3 Divide and Conquer Algorithms: Minmax, Binary Search, Quicksort",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Stack",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 2 Searching and Sorting",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0027",
+      "title": "Unit 2 Introduction to Hashing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Array as a Data Structure",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Pointers and Structures in C",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.1,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Dynamic memory allocation in C",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.1,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0029",
+      "title": "Unit 4 Priority Queues",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.1,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0021",
+      "title": "Unit 1 Complexity of Algorithms",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A01",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "data",
+        "structure"
+      ],
+      "nodes": [
+        "n0028",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Data Structure."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A02",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "function",
+        "stack"
+      ],
+      "nodes": [
+        "n0013",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.414,
+      "match_state": "suggested",
+      "stem": "Give the function of Stack."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A03",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "binary",
+        "tree"
+      ],
+      "nodes": [
+        "n0018",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.65,
+      "match_state": "suggested",
+      "stem": "State the concept of binary tree."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A04",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "clear",
+        "definition",
+        "graph"
+      ],
+      "nodes": [
+        "n0019",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "stem": "Give a clear definition of graph."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A05",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "hashing"
+      ],
+      "nodes": [
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "stem": "Describe the purpose of hashing."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A06",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "solution",
+        "collision"
+      ],
+      "nodes": [
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.251,
+      "match_state": "suggested",
+      "stem": "Give one solution to collision."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A07",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "property",
+        "avl",
+        "tree"
+      ],
+      "nodes": [
+        "n0018",
+        "n0026"
+      ],
+      "family": null,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "stem": "List the main property of AVL tree."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A08",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "node",
+        "linked"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.852,
+      "match_state": "suggested",
+      "stem": "Define node in linked list."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A09",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "concept",
+        "queue"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention the concept of queue."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A10",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examples",
+        "linear",
+        "data",
+        "structure"
+      ],
+      "nodes": [
+        "n0006",
+        "n0026"
+      ],
+      "family": null,
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "stem": "List any two examples for linear data structure."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A11",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "type",
+        "queue",
+        "allows",
+        "insertion",
+        "deletion",
+        "both",
+        "ends"
+      ],
+      "nodes": [
+        "n0009",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.608,
+      "match_state": "suggested",
+      "stem": "Name the type of queue that allows insertion and deletion from both ends."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A12",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "disadvantage",
+        "doubly",
+        "linked"
+      ],
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "stem": "List one disadvantage of doubly linked list."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A13",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "adt"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.431,
+      "match_state": "suggested",
+      "stem": "State the concept of ADT."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A14",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "recursion"
+      ],
+      "nodes": [
+        "n0023",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define recursion."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_A15",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "concept",
+        "full",
+        "binary",
+        "tree"
+      ],
+      "nodes": [
+        "n0016",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.405,
+      "match_state": "suggested",
+      "stem": "Mention the concept of full binary tree. (1X10=10)"
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B16",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "dimensional",
+        "array"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "Illustrate one-dimensional array."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B17",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "priority",
+        "queue"
+      ],
+      "nodes": [
+        "n0029",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.868,
+      "match_state": "suggested",
+      "stem": "Explain priority queue."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B18",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "dynamic",
+        "memory",
+        "allocation"
+      ],
+      "nodes": [
+        "n0004",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.794,
+      "match_state": "suggested",
+      "stem": "Discuss the concept of dynamic memory allocation."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B19",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "description",
+        "bfs",
+        "traversal"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Give a brief description about BFS traversal."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B20",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "degree",
+        "vertex",
+        "graph"
+      ],
+      "nodes": [
+        "n0019",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe the degree of vertex in a graph."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B21",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "polish",
+        "notation",
+        "example"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "What is polish notation? Give an example."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B22",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "bfs",
+        "dfs"
+      ],
+      "nodes": [
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "Compare BFS and DFS."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B23",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "clarify",
+        "self",
+        "referential",
+        "structure"
+      ],
+      "nodes": [
+        "n0011",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.476,
+      "match_state": "suggested",
+      "stem": "Clarify Self Referential Structure."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B24",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "single",
+        "doubly",
+        "linked"
+      ],
+      "nodes": [
+        "n0011",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "stem": "Differentiate between single and doubly linked list."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_B25",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "collision",
+        "hashing"
+      ],
+      "nodes": [
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 0.554,
+      "match_state": "suggested",
+      "stem": "Explain collision in hashing. (2X5=10)"
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C26",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "operations",
+        "singly",
+        "linked"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "stem": "Explain the operations on singly linked list."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C27",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "traversal",
+        "techniques",
+        "binary",
+        "trees"
+      ],
+      "nodes": [
+        "n0016",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "stem": "Describe the traversal techniques in binary trees."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C28",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "array",
+        "representation",
+        "stacks",
+        "queues"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "stem": "Discuss the array representation of stacks and queues."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C29",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "adjacency",
+        "matrix",
+        "graphs"
+      ],
+      "nodes": [
+        "n0019",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.681,
+      "match_state": "suggested",
+      "stem": "Explain the Adjacency Matrix and Adjacency list of graphs."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C30",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "algorithm",
+        "binary",
+        "search",
+        "example"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "stem": "Write the algorithm for binary search with example."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C31",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "concepts",
+        "rotation",
+        "avl",
+        "trees"
+      ],
+      "nodes": [
+        "n0018",
+        "n0026"
+      ],
+      "family": null,
+      "match_score": 0.348,
+      "match_state": "suggested",
+      "stem": "Briefly explain the concepts of rotation in AVL trees."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C32",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "representations",
+        "heap"
+      ],
+      "nodes": [
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.364,
+      "match_state": "suggested",
+      "stem": "Discuss various representations of heap."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C33",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "overlapping",
+        "subproblems"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly explain about overlapping subproblems."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C34",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "principle",
+        "optimality"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State the Principle of Optimality."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_C35",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "spanning",
+        "trees",
+        "minimum",
+        "example"
+      ],
+      "nodes": [
+        "n0024",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.763,
+      "match_state": "suggested",
+      "stem": "Explain spanning trees and minimum spanning trees with example. (4X5=20)"
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_D36",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "dynamic",
+        "programming",
+        "briefly",
+        "example"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is dynamic programming? Briefly explain dynamic programming with any one example."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_D37",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "detail",
+        "concept",
+        "heap",
+        "characteristics",
+        "properties",
+        "operations"
+      ],
+      "nodes": [
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.33,
+      "match_state": "suggested",
+      "stem": "Explain in detail the concept of Heap, characteristics, properties and operations on heap."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_D38",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "prim",
+        "kruskal",
+        "algorithms",
+        "example",
+        "detail"
+      ],
+      "nodes": [
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.473,
+      "match_state": "suggested",
+      "stem": "Compare and contrast Prim’s and Kruskal’s Algorithms with example in detail."
+    },
+    {
+      "id": "B24DS05DC_202602_8b6cc71f_D39",
+      "paper_id": "B24DS05DC_202602_8b6cc71f",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "stack",
+        "queue",
+        "adt",
+        "implementations",
+        "using",
+        "arrays",
+        "linked",
+        "lists"
+      ],
+      "nodes": [
+        "n0013",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "stem": "Explain stack and queue ADT. Describe their implementations using arrays and linked lists. (15X2=30)"
+    }
+  ]
+}

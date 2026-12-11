@@ -1,3 +1,4 @@
+/** Shared domain contracts for catalogue records, student preferences, reading progress, and offline downloads. */
 export type Level = 'FYUG' | 'UG' | 'PG';
 export type DocKind = 'book' | 'paper';
 export type WindowClass = 'compact' | 'medium' | 'expanded';

@@ -1,0 +1,1008 @@
+{
+  "schema": "papers/1",
+  "course": "B21CM02SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "64803e66648b418266245aa850bdd6cea11a6d5258cdcfb19bcc8bad82a004f6",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/aYqky7H78W1sErrw2kKV5WJWPenJP0cQdrXu4Cjk.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Physical Distribution",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 53,
+      "avg_marks": 53.0,
+      "mark_share_pct": 23.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Distribution Channels",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 42,
+      "avg_marks": 42.0,
+      "mark_share_pct": 18.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 36,
+      "avg_marks": 36.0,
+      "mark_share_pct": 15.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Inventory Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 30,
+      "avg_marks": 30.0,
+      "mark_share_pct": 13.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Cargo and Containerization",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 27,
+      "avg_marks": 27.0,
+      "mark_share_pct": 11.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Material Handling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Transportation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Port and Airport Management for Logistics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21CM02SE_202603_64803e66_A01",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "logistics"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.343,
+      "match_state": "suggested",
+      "stem": "Define the term logistics."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A02",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "supply",
+        "chain",
+        "management"
+      ],
+      "nodes": [
+        "n0009",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.84,
+      "match_state": "suggested",
+      "stem": "Define supply chain management?"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A03",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "major",
+        "driver",
+        "supply",
+        "chain",
+        "management"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Mention any one major driver of supply chain management."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A04",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "transportation",
+        "context",
+        "logistics"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is transportation in the context of logistics?"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A05",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "function",
+        "inventory",
+        "management"
+      ],
+      "nodes": [
+        "n0004",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "stem": "State any one function of inventory management."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A06",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "understand",
+        "material",
+        "handling"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "What do you understand by material handling?"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A07",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "advantage",
+        "automated",
+        "material",
+        "handling",
+        "systems"
+      ],
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.465,
+      "match_state": "suggested",
+      "stem": "Mention any one advantage of automated material handling systems."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A08",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "logistics",
+        "outsourcing"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "stem": "What is meant by logistics outsourcing?"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A09",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "physical",
+        "distribution"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define physical distribution."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A10",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "function",
+        "physical",
+        "distribution"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "stem": "Mention any one function of physical distribution."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A11",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "distribution",
+        "channel"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "What is a distribution channel?"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A12",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "logistics",
+        "distribution",
+        "channels"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.9,
+      "match_state": "suggested",
+      "stem": "State one role of logistics in distribution channels."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A13",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "port"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is a port?"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A14",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "air",
+        "freight"
+      ],
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "What is meant by air freight?"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_A15",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "abbreviation",
+        "fcl"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand the abbreviation FCL. (1X10=10)"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B16",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "importance",
+        "logistics",
+        "business"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "Briefly explain the importance of logistics in business."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B17",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "principles",
+        "transportation"
+      ],
+      "nodes": [
+        "n0003",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.836,
+      "match_state": "suggested",
+      "stem": "State any two principles of transportation."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B18",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "components",
+        "inventory",
+        "management"
+      ],
+      "nodes": [
+        "n0004",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.893,
+      "match_state": "suggested",
+      "stem": "List any two components of inventory management."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B19",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "functions",
+        "material",
+        "handling"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "stem": "Mention two functions of material handling."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B20",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "advantages",
+        "logistics",
+        "outsourcing"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "stem": "Write any two advantages of logistics outsourcing."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B21",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "needs",
+        "physical",
+        "distribution"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "stem": "State any two needs for physical distribution."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B22",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "distribution",
+        "channels"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.919,
+      "match_state": "suggested",
+      "stem": "List any two types of distribution channels."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B23",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "functions",
+        "performed",
+        "ports"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention any two functions performed by ports."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B24",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "air",
+        "transport"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.699,
+      "match_state": "suggested",
+      "stem": "State two features of air transport."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_B25",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "types",
+        "cargo"
+      ],
+      "nodes": [
+        "n0010",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.429,
+      "match_state": "suggested",
+      "stem": "Write any two types of cargo. (2X5=10)"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_C26",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "importance",
+        "supply",
+        "chain",
+        "management"
+      ],
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.521,
+      "match_state": "suggested",
+      "stem": "Explain the concept and importance of supply chain management."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_C27",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "functions",
+        "transportation",
+        "logistics"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.602,
+      "match_state": "suggested",
+      "stem": "Describe the role and functions of transportation in logistics."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_C28",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "functions",
+        "inventory",
+        "management"
+      ],
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.637,
+      "match_state": "suggested",
+      "stem": "Explain the major functions of inventory management."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_C29",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "material",
+        "handling",
+        "logistics",
+        "operations"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "stem": "Discuss the importance of material handling in logistics operations."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_C30",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "physical",
+        "distribution"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.908,
+      "match_state": "suggested",
+      "stem": "Explain the functions of physical distribution."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_C31",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "structure",
+        "types",
+        "distribution",
+        "channels"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.698,
+      "match_state": "suggested",
+      "stem": "Describe the structure and types of distribution channels."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_C32",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "functions",
+        "features",
+        "ports"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.528,
+      "match_state": "suggested",
+      "stem": "Explain the main functions and features of ports."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_C33",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "containerization"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Write a short note on containerization. (5X4=20)"
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_D34",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "evolution",
+        "importance",
+        "key",
+        "drivers",
+        "logistics",
+        "supply",
+        "chain",
+        "management"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "stem": "Discuss the evolution, importance, and key drivers of logistics and supply chain management."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_D35",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "inventory",
+        "management",
+        "detail",
+        "covering",
+        "its",
+        "characteristics",
+        "components",
+        "planning"
+      ],
+      "nodes": [
+        "n0004",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.296,
+      "match_state": "suggested",
+      "stem": "Explain inventory management in detail, covering its characteristics, components, and inventory planning."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_D36",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "strategy",
+        "choice",
+        "distribution",
+        "channels",
+        "role",
+        "logistics"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.62,
+      "match_state": "suggested",
+      "stem": "Explain the strategy and choice of distribution channels and discuss the role of logistics in distribution channels."
+    },
+    {
+      "id": "B21CM02SE_202603_64803e66_D37",
+      "paper_id": "B21CM02SE_202603_64803e66",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "discourse",
+        "cargo",
+        "containerization",
+        "explaining",
+        "categories",
+        "fcl",
+        "lcl",
+        "ship"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.482,
+      "match_state": "suggested",
+      "stem": "Discourse cargo and containerization, explaining categories of cargo, FCL and LCL, and ship tonnage. (15X2=30)"
+    }
+  ]
+}

@@ -2,14 +2,14 @@
   "schema": "outline/1",
   "course": "M23SN07DC",
   "title": "नाट्यशास्त्र सौन्दर्यशास्त्र च",
-  "language": "en",
+  "language": "sa",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/6o4nT4TV7U9khDJhi8CFq5UaRPrDG6HdFSUZ5mkr.pdf",
     "sha256": "53649772e528ecda386fc4994854c048b89322ee054c01fb3b81346ee01c1115",
     "pages": 201,
     "page_offset": 0,
     "method": "headings",
-    "font_legacy": false
+    "font_legacy": true
   },
   "nodes": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "n0004",
       "parent": null,
-      "title": "Unit - 1 नाᲷशाᳫᮧार᭥भः। नाᲷशाᳫम् ᮧथमा᭟यायः-ᮧथम᳣ोकात् ................................................ 41",
+      "title": "Unit - 1 नाᲷशाᳫᮧार᭥भः। नाᲷशाᳫम् ᮧथमा᭟यायः-ᮧथम᳣ोकात् 41",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -51,7 +51,7 @@
     {
       "id": "n0005",
       "parent": null,
-      "title": "Unit - 1 लो᭨लट᭭य उ᭜पिᱫवादः तथा ᮰ीश᭑कुक᭭य अनुिमितवादः ................................................. 163",
+      "title": "Unit - 1 लो᭨लट᭭य उ᭜पिᱫवादः तथा ᮰ीश᭑कुक᭭य अनुिमितवादः 163",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -77,7 +77,16 @@
     },
     {
       "id": "n0008",
-      "parent": "n0007",
+      "parent": null,
+      "title": "BLOCK 1",
+      "level": 0,
+      "role": "block",
+      "pdf": 7,
+      "printed": null
+    },
+    {
+      "id": "n0009",
+      "parent": "n0008",
       "title": "Unit - 1 भारतीयकाÓयशाľम्-काÓयभेदाः-ŀÔयम् ®Óयम्-łपकसािहÂयम्-",
       "level": 1,
       "role": "unit",
@@ -85,8 +94,8 @@
       "printed": null
     },
     {
-      "id": "n0009",
-      "parent": "n0007",
+      "id": "n0010",
+      "parent": "n0008",
       "title": "Unit - 2 भरतÖय नाट्यशाľम् - नाट्यशाľे ÿÖतुताः िवषयाः",
       "level": 1,
       "role": "unit",
@@ -94,8 +103,8 @@
       "printed": null
     },
     {
-      "id": "n0010",
-      "parent": "n0007",
+      "id": "n0011",
+      "parent": "n0008",
       "title": "Unit - 3 िवभवाः-Öथाियभावाः-अनुभावाः-Óयिभचाåरणः-सािÂवकभावाः",
       "level": 1,
       "role": "unit",
@@ -103,8 +112,8 @@
       "printed": null
     },
     {
-      "id": "n0011",
-      "parent": "n0007",
+      "id": "n0012",
+      "parent": "n0008",
       "title": "Unit - 4 रसचचाª-उÂपि°वादः लोÐलटः, अनुकरणवादः ®ीशङ्कुकः, भुिĉवादः भĘनायकः,",
       "level": 1,
       "role": "unit",
@@ -112,7 +121,7 @@
       "printed": null
     },
     {
-      "id": "n0012",
+      "id": "n0013",
       "parent": null,
       "title": "Block - 2 नाट्योÂपि°ः",
       "level": 0,
@@ -121,8 +130,17 @@
       "printed": null
     },
     {
-      "id": "n0013",
-      "parent": "n0012",
+      "id": "n0014",
+      "parent": null,
+      "title": "BLOCK - 2",
+      "level": 0,
+      "role": "block",
+      "pdf": 46,
+      "printed": null
+    },
+    {
+      "id": "n0015",
+      "parent": "n0014",
       "title": "Unit - 1 नाट्यशाľÿारÌभः। नाट्यशाľम् ÿथमाÅयायः-ÿथमĴोकात्",
       "level": 1,
       "role": "unit",
@@ -130,8 +148,8 @@
       "printed": null
     },
     {
-      "id": "n0014",
-      "parent": "n0012",
+      "id": "n0016",
+      "parent": "n0014",
       "title": "Unit - 2 नाट्यिवषये समÖयाः",
       "level": 1,
       "role": "unit",
@@ -139,8 +157,8 @@
       "printed": null
     },
     {
-      "id": "n0015",
-      "parent": "n0012",
+      "id": "n0017",
+      "parent": "n0014",
       "title": "Unit - 3 नाट्यÿयोगः",
       "level": 1,
       "role": "unit",
@@ -148,8 +166,8 @@
       "printed": null
     },
     {
-      "id": "n0016",
-      "parent": "n0012",
+      "id": "n0018",
+      "parent": "n0014",
       "title": "Unit - 4 नाट्यगृहिवशेषः",
       "level": 1,
       "role": "unit",
@@ -157,7 +175,7 @@
       "printed": null
     },
     {
-      "id": "n0017",
+      "id": "n0019",
       "parent": null,
       "title": "Block - 3 रसिवक᭨पः",
       "level": 0,
@@ -166,7 +184,7 @@
       "printed": null
     },
     {
-      "id": "n0018",
+      "id": "n0020",
       "parent": null,
       "title": "Block 3",
       "level": 0,
@@ -175,8 +193,8 @@
       "printed": null
     },
     {
-      "id": "n0019",
-      "parent": "n0018",
+      "id": "n0021",
+      "parent": "n0020",
       "title": "Unit - 1 नाट्यशाľÖय रसाÅयाये नाट्यसंúहः",
       "level": 1,
       "role": "unit",
@@ -184,8 +202,8 @@
       "printed": null
     },
     {
-      "id": "n0020",
-      "parent": "n0018",
+      "id": "n0022",
+      "parent": "n0020",
       "title": "Unit - 2 रसचचाᭅ",
       "level": 1,
       "role": "unit",
@@ -193,8 +211,8 @@
       "printed": null
     },
     {
-      "id": "n0021",
-      "parent": "n0018",
+      "id": "n0023",
+      "parent": "n0020",
       "title": "Unit - 3 शाÆतरसिनłपणम्",
       "level": 1,
       "role": "unit",
@@ -202,7 +220,7 @@
       "printed": null
     },
     {
-      "id": "n0022",
+      "id": "n0024",
       "parent": null,
       "title": "Block - 4 रसिसĦाÆतिनłपणम्",
       "level": 0,
@@ -211,8 +229,17 @@
       "printed": null
     },
     {
-      "id": "n0023",
-      "parent": "n0022",
+      "id": "n0025",
+      "parent": null,
+      "title": "BLOCK 4",
+      "level": 0,
+      "role": "block",
+      "pdf": 168,
+      "printed": null
+    },
+    {
+      "id": "n0026",
+      "parent": "n0025",
       "title": "Unit - 1 लोÐलटÖय उÂपि°वादः तथा ®ीशङ्कुकÖय अनुिमितवादः",
       "level": 1,
       "role": "unit",
@@ -220,8 +247,8 @@
       "printed": null
     },
     {
-      "id": "n0024",
-      "parent": "n0022",
+      "id": "n0027",
+      "parent": "n0025",
       "title": "Unit - 2 भĘनायकÖय भुिĉवादः खÁडनं च",
       "level": 1,
       "role": "unit",
@@ -229,8 +256,8 @@
       "printed": null
     },
     {
-      "id": "n0025",
-      "parent": "n0022",
+      "id": "n0028",
+      "parent": "n0025",
       "title": "Unit - 3 अिभनवगुĮÖय अिभÓयिĉवादः",
       "level": 1,
       "role": "unit",

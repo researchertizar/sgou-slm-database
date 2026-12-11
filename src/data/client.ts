@@ -1,3 +1,4 @@
+/** Catalogue boundary: normalize published data into domain indexes and provide safe lookup, search, and formatting helpers. */
 import type {
   CatalogueIndex,
   CatalogueManifest,
@@ -292,7 +293,7 @@ export function buildCatalogueIndex(raw: RawProgramme[], verifiedAt?: string): C
   };
 }
 
-/** Normalize natural-language SGOU academic queries (v1 parity). */
+/** Normalize common student wording and spelling before matching; keep this pure so search and suggestions agree. */
 export function parseAcademicQuery(raw: string): string {
   return (raw || '')
     .toLowerCase()
@@ -309,6 +310,7 @@ export function parseAcademicQuery(raw: string): string {
     .replace(/\b(bcom)\b/g, 'commerce');
 }
 
+/** Edit distance used only for a zero-result suggestion, not for the primary result ranking. */
 function levenshtein(a: string, b: string): number {
   const dp: number[][] = Array.from({ length: b.length + 1 }, (_, i) => [i]);
   for (let j = 0; j <= a.length; j++) dp[0]![j] = j;
@@ -346,7 +348,7 @@ export function suggestSearchTerm(index: CatalogueIndex, rawQuery: string): stri
   return best;
 }
 
-/** Rank search hits: exact code -> code prefix -> name prefix -> token contains. */
+/** All normalized tokens must match; ordering then favors exact/prefix course-code and title matches. */
 export function searchSubjects(index: CatalogueIndex, rawQuery: string): Subject[] {
   const q = parseAcademicQuery(rawQuery);
   if (!q) return [];

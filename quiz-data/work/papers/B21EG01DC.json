@@ -1,0 +1,144 @@
+{
+  "schema": "papers/1",
+  "course": "B21EG01DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 4,
+  "papers": [
+    {
+      "paper_id": "B21EG01DC_202405_e7156639",
+      "qp_code": "T6004",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e71566390aa7bf3a2f2178467612b707ae44e817659fa332004ac9945485312c",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/UrnXZZ0otoArnHbvnxlb2ttknKoFrrBqMe1Ovcv6.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 1,
+          "total": 11
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 0,
+          "total": 10
+        }
+      ]
+    },
+    {
+      "paper_id": "B21EG01DC_202308_984c9555",
+      "qp_code": "S9004",
+      "session": "August 2023",
+      "exam_date": 202308,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "984c9555b8b05f2b8d09df27dd70069bf0cfcee730bfe1185253645c32e66070",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/hD4HEk2EC3McQYOtRJNjbZx4Ogle0MIbsmB7AFYc.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 1,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 0,
+          "total": 11
+        }
+      ]
+    }
+  ],
+  "unit_weights": [],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21EG01DC_202405_e7156639_B21",
+      "paper_id": "B21EG01DC_202405_e7156639",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "genesis",
+        "poem",
+        "kubla",
+        "khan",
+        "yeoman",
+        "represented",
+        "sir",
+        "roger"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "(2x5=10) (5x6=30) (10x2=20) Write a short note on the genesis of the poem \" Kubla Khan \" . How is Yeoman represented in \" Sir Roger at the Assizes \" ? Why does Sergius challenge Bluntschli to a duel? Why does Eveline have to meet Frank in secrecy?"
+    },
+    {
+      "id": "B21EG01DC_202308_984c9555_B19",
+      "paper_id": "B21EG01DC_202308_984c9555",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "gothic",
+        "novels",
+        "comment",
+        "setting",
+        "coleridge",
+        "poem",
+        "kubla",
+        "khan"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "20. (2x5=10) (5x6=30) (10x2=20) Gothic novels Comment on the setting of Coleridge's poem \" Kubla Khan \" ? The New Drama and George Bernard Shaw The poet's lament in \" Dover Beach \" What are the salient features of Middle English?"
+    }
+  ]
+}

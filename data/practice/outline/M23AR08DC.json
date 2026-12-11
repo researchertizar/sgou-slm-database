@@ -1,6 +1,6 @@
 {
   "course": "M23AR08DC",
-  "language": "en",
+  "language": "ar",
   "nodes": [
     {
       "id": "n0001",
@@ -13,6 +13,24 @@
     },
     {
       "id": "n0002",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 6,
+      "printed": null,
+      "role": "unit",
+      "title": "UNIT 1"
+    },
+    {
+      "id": "n0003",
+      "level": 1,
+      "parent": "n0001",
+      "pdf": 6,
+      "printed": null,
+      "role": "unit",
+      "title": "UNIT 2"
+    },
+    {
+      "id": "n0004",
       "level": 0,
       "parent": null,
       "pdf": 6,
@@ -21,16 +39,7 @@
       "title": "Block 2"
     },
     {
-      "id": "n0003",
-      "level": 1,
-      "parent": "n0002",
-      "pdf": 6,
-      "printed": null,
-      "role": "unit",
-      "title": "Unit 1"
-    },
-    {
-      "id": "n0004",
+      "id": "n0005",
       "level": 0,
       "parent": null,
       "pdf": 7,
@@ -39,18 +48,9 @@
       "title": "Block 3"
     },
     {
-      "id": "n0005",
-      "level": 1,
-      "parent": "n0004",
-      "pdf": 8,
-      "printed": null,
-      "role": "unit",
-      "title": "Unit 2"
-    },
-    {
       "id": "n0006",
       "level": 1,
-      "parent": "n0004",
+      "parent": "n0005",
       "pdf": 8,
       "printed": null,
       "role": "unit",

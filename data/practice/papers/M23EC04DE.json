@@ -1,0 +1,2171 @@
+{
+  "course": "M23EC04DE",
+  "families": [
+    {
+      "avg_marks": 4.0,
+      "family": "f01",
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "outline role emission standards"
+    },
+    {
+      "avg_marks": 1.5,
+      "family": "f02",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "tradable pollution permits"
+    },
+    {
+      "avg_marks": 1.0,
+      "family": "f03",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "green gnp"
+    },
+    {
+      "avg_marks": 1.0,
+      "family": "f04",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "pigouvian fee"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "4efc9caa10b12d2aeae29161fa78e8498b068b2cd5588312b179bf233c5c2c33",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/9Nkh17ZsWbxm7Bauhtuwe5bhXA1IkVMBCfizTq8v.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "d9cc46d55838baa2de06952344a4e78fadbcee57db01e6c41ad0c9fc65135335",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/WAAj4l5zxMiReDUqAA47Tnj9R396WNROrjuWcVuG.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A01",
+      "keywords": [
+        "environmental",
+        "economics"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0021"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A02",
+      "keywords": [
+        "meant",
+        "irreversibility"
+      ],
+      "marks": 1,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A03",
+      "keywords": [
+        "spillover",
+        "costs"
+      ],
+      "marks": 1,
+      "match_score": 0.647,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A04",
+      "keywords": [
+        "externality"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0022"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "M23EC04DE_202603_4efc9caa_A05",
+      "keywords": [
+        "green",
+        "gnp"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A06",
+      "keywords": [
+        "exhaustible",
+        "resources"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A07",
+      "keywords": [
+        "does",
+        "sdg",
+        "stand"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A08",
+      "keywords": [
+        "use",
+        "value",
+        "context",
+        "environmental",
+        "valuation"
+      ],
+      "marks": 1,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A09",
+      "keywords": [
+        "limitation",
+        "cost",
+        "benefit",
+        "analysis"
+      ],
+      "marks": 1,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0020"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A10",
+      "keywords": [
+        "hedonic",
+        "property",
+        "value",
+        "method"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f04",
+      "id": "M23EC04DE_202603_4efc9caa_A11",
+      "keywords": [
+        "pigouvian",
+        "fee"
+      ],
+      "marks": 1,
+      "match_score": 0.562,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M23EC04DE_202603_4efc9caa_A12",
+      "keywords": [
+        "tradable",
+        "pollution",
+        "permits"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A13",
+      "keywords": [
+        "public",
+        "policy",
+        "measure",
+        "address",
+        "pollution"
+      ],
+      "marks": 1,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A14",
+      "keywords": [
+        "primary",
+        "cause",
+        "ozone",
+        "layer",
+        "depletion"
+      ],
+      "marks": 1,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0021"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_A15",
+      "keywords": [
+        "name",
+        "stated",
+        "preference",
+        "method"
+      ],
+      "marks": 1,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B16",
+      "keywords": [
+        "distinguish",
+        "between",
+        "environmental",
+        "economics",
+        "ecological"
+      ],
+      "marks": 2,
+      "match_score": 0.54,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B17",
+      "keywords": [
+        "components",
+        "eia",
+        "process",
+        "india"
+      ],
+      "marks": 2,
+      "match_score": 0.814,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0021"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B18",
+      "keywords": [
+        "collectively",
+        "consumed",
+        "goods"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0011"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B19",
+      "keywords": [
+        "briefly",
+        "causes",
+        "bio",
+        "diversity",
+        "loss"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B20",
+      "keywords": [
+        "meant",
+        "environmentally",
+        "adjusted",
+        "national",
+        "product",
+        "enp"
+      ],
+      "marks": 2,
+      "match_score": 0.602,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B21",
+      "keywords": [
+        "briefly",
+        "household",
+        "health",
+        "production",
+        "function"
+      ],
+      "marks": 2,
+      "match_score": 0.286,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B22",
+      "keywords": [
+        "cost",
+        "benefit",
+        "analysis",
+        "cba",
+        "environmental",
+        "economics"
+      ],
+      "marks": 2,
+      "match_score": 0.714,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0020"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B23",
+      "keywords": [
+        "purpose",
+        "emission",
+        "taxes"
+      ],
+      "marks": 2,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B24",
+      "keywords": [
+        "mention",
+        "challenges",
+        "environmental",
+        "assessment",
+        "indian",
+        "context"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_B25",
+      "keywords": [
+        "relevance",
+        "world",
+        "summit",
+        "sustainable",
+        "development"
+      ],
+      "marks": 2,
+      "match_score": 0.496,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0015"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_C26",
+      "keywords": [
+        "characteristics",
+        "property",
+        "rights"
+      ],
+      "marks": 4,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0020"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_C27",
+      "keywords": [
+        "critically",
+        "assess",
+        "environmental",
+        "regulations",
+        "india"
+      ],
+      "marks": 4,
+      "match_score": 0.349,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0021"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_C28",
+      "keywords": [
+        "significance",
+        "environmental",
+        "accounting"
+      ],
+      "marks": 4,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_C29",
+      "keywords": [
+        "write",
+        "solid",
+        "waste",
+        "management"
+      ],
+      "marks": 4,
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0012"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_C30",
+      "keywords": [
+        "different",
+        "dimensions",
+        "sustainability"
+      ],
+      "marks": 4,
+      "match_score": 0.322,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_C31",
+      "keywords": [
+        "travel",
+        "cost",
+        "method",
+        "environmental",
+        "valuation"
+      ],
+      "marks": 4,
+      "match_score": 0.655,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_C32",
+      "keywords": [
+        "write",
+        "renewable",
+        "resources"
+      ],
+      "marks": 4,
+      "match_score": 0.332,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0011"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M23EC04DE_202603_4efc9caa_C33",
+      "keywords": [
+        "outline",
+        "role",
+        "emission",
+        "standards",
+        "environmental",
+        "protection"
+      ],
+      "marks": 4,
+      "match_score": 0.418,
+      "match_state": "suggested",
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_D34",
+      "keywords": [
+        "critically",
+        "analyse",
+        "material",
+        "balance",
+        "approach",
+        "its",
+        "relevance",
+        "economy"
+      ],
+      "marks": 10,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_D35",
+      "keywords": [
+        "positive",
+        "normative",
+        "analysis",
+        "climate",
+        "change",
+        "global",
+        "environmental",
+        "issue"
+      ],
+      "marks": 10,
+      "match_score": 0.54,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_D36",
+      "keywords": [
+        "elaborate",
+        "theories",
+        "optimal",
+        "use",
+        "exhaustible",
+        "renewable",
+        "resources"
+      ],
+      "marks": 10,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_D37",
+      "keywords": [
+        "concept",
+        "total",
+        "economic",
+        "value",
+        "detailed",
+        "differences",
+        "between",
+        "use"
+      ],
+      "marks": 10,
+      "match_score": 0.473,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_D38",
+      "keywords": [
+        "contingent",
+        "valuation",
+        "method",
+        "used",
+        "value",
+        "non",
+        "market",
+        "environmental"
+      ],
+      "marks": 10,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202603_4efc9caa_D39",
+      "keywords": [
+        "evaluate",
+        "different",
+        "methods",
+        "environmental",
+        "protection",
+        "focusing",
+        "efficiency",
+        "pigouvian"
+      ],
+      "marks": 10,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0020"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202603_4efc9caa",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A01",
+      "keywords": [
+        "enp",
+        "stand"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A02",
+      "keywords": [
+        "main",
+        "cause",
+        "ozone",
+        "layer",
+        "depletion"
+      ],
+      "marks": 1,
+      "match_score": 0.477,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A03",
+      "keywords": [
+        "name",
+        "method",
+        "used",
+        "environmental",
+        "valuation"
+      ],
+      "marks": 1,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f04",
+      "id": "M23EC04DE_202507_d9cc46d5_A04",
+      "keywords": [
+        "pigouvian",
+        "fee"
+      ],
+      "marks": 1,
+      "match_score": 0.562,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A05",
+      "keywords": [
+        "sdgs",
+        "means"
+      ],
+      "marks": 1,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A06",
+      "keywords": [
+        "key",
+        "feature",
+        "collectively",
+        "consumed",
+        "goods"
+      ],
+      "marks": 1,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A07",
+      "keywords": [
+        "main",
+        "types",
+        "resources",
+        "resource",
+        "economics"
+      ],
+      "marks": 1,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A08",
+      "keywords": [
+        "gas",
+        "most",
+        "associated",
+        "global",
+        "warming"
+      ],
+      "marks": 1,
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0009"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "M23EC04DE_202507_d9cc46d5_A09",
+      "keywords": [
+        "green",
+        "gnp"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A10",
+      "keywords": [
+        "spillover",
+        "costs",
+        "also",
+        "known"
+      ],
+      "marks": 1,
+      "match_score": 0.482,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A11",
+      "keywords": [
+        "emission",
+        "taxes",
+        "aimed",
+        "reducing"
+      ],
+      "marks": 1,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A12",
+      "keywords": [
+        "name",
+        "international",
+        "environmental",
+        "summit"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A13",
+      "keywords": [
+        "property",
+        "rights"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A14",
+      "keywords": [
+        "does",
+        "material",
+        "balance",
+        "approach",
+        "relate"
+      ],
+      "marks": 1,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_A15",
+      "keywords": [
+        "intergenerational",
+        "equity"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B16",
+      "keywords": [
+        "environmental",
+        "ecological",
+        "economics"
+      ],
+      "marks": 2,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B17",
+      "keywords": [
+        "key",
+        "features",
+        "sustainable",
+        "development"
+      ],
+      "marks": 2,
+      "match_score": 0.261,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0007"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B18",
+      "keywords": [
+        "meant",
+        "option",
+        "value",
+        "environmental",
+        "valuation"
+      ],
+      "marks": 2,
+      "match_score": 0.539,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B19",
+      "keywords": [
+        "examples",
+        "renewable",
+        "resources"
+      ],
+      "marks": 2,
+      "match_score": 0.712,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M23EC04DE_202507_d9cc46d5_B20",
+      "keywords": [
+        "tradable",
+        "pollution",
+        "permits"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B21",
+      "keywords": [
+        "mention",
+        "indicators",
+        "sustainability"
+      ],
+      "marks": 2,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B22",
+      "keywords": [
+        "concept",
+        "environmental",
+        "accounting"
+      ],
+      "marks": 2,
+      "match_score": 0.821,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B23",
+      "keywords": [
+        "acid",
+        "rain",
+        "name",
+        "cause"
+      ],
+      "marks": 2,
+      "match_score": 0.302,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0006"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B24",
+      "keywords": [
+        "role",
+        "household",
+        "health",
+        "production",
+        "functions",
+        "valuation"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_B25",
+      "keywords": [
+        "property",
+        "rights",
+        "environmental",
+        "economics"
+      ],
+      "marks": 2,
+      "match_score": 0.758,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0020"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_C26",
+      "keywords": [
+        "principle",
+        "irreversibility",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.345,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_C27",
+      "keywords": [
+        "concept",
+        "intra",
+        "generational",
+        "equity"
+      ],
+      "marks": 4,
+      "match_score": 0.635,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_C28",
+      "keywords": [
+        "does",
+        "climate",
+        "change",
+        "affect",
+        "biodiversity"
+      ],
+      "marks": 4,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M23EC04DE_202507_d9cc46d5_C29",
+      "keywords": [
+        "role",
+        "emission",
+        "standards",
+        "environmental",
+        "protection"
+      ],
+      "marks": 4,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_C30",
+      "keywords": [
+        "contingent",
+        "valuation",
+        "method",
+        "cvm"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_C31",
+      "keywords": [
+        "green",
+        "gdp"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_C32",
+      "keywords": [
+        "spill",
+        "over",
+        "effects",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0017"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_C33",
+      "keywords": [
+        "relevance",
+        "sdgs",
+        "indian",
+        "context"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_D34",
+      "keywords": [
+        "interlinkages",
+        "between",
+        "economy",
+        "environment"
+      ],
+      "marks": 10,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_D35",
+      "keywords": [
+        "material",
+        "balance",
+        "approach",
+        "its",
+        "relevance"
+      ],
+      "marks": 10,
+      "match_score": 0.404,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_D36",
+      "keywords": [
+        "analyze",
+        "economics",
+        "global",
+        "warming",
+        "climate",
+        "change"
+      ],
+      "marks": 10,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0012"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_D37",
+      "keywords": [
+        "evaluate",
+        "various",
+        "environmental",
+        "valuation",
+        "techniques"
+      ],
+      "marks": 10,
+      "match_score": 0.543,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_D38",
+      "keywords": [
+        "different",
+        "methods",
+        "environmental",
+        "protection"
+      ],
+      "marks": 10,
+      "match_score": 0.604,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0018"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC04DE_202507_d9cc46d5_D39",
+      "keywords": [
+        "develop",
+        "plan",
+        "addressing",
+        "local",
+        "environmental",
+        "issue",
+        "water",
+        "pollution"
+      ],
+      "marks": 10,
+      "match_score": 0.342,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0012"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC04DE_202507_d9cc46d5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 254,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 26.5,
+      "mark_share_pct": 11.1,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Environmental Economics and Sustainability",
+      "total_marks": 53
+    },
+    {
+      "avg_marks": 26.5,
+      "mark_share_pct": 11.1,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Stated Preference Methods and Cost-Benefit Analysis",
+      "total_marks": 53
+    },
+    {
+      "avg_marks": 23.5,
+      "mark_share_pct": 9.8,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Natural Resources",
+      "total_marks": 47
+    },
+    {
+      "avg_marks": 23.5,
+      "mark_share_pct": 9.8,
+      "node_id": "n0020",
+      "repeat_count": 3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Approaches for Environmental Protection",
+      "total_marks": 47
+    },
+    {
+      "avg_marks": 22.0,
+      "mark_share_pct": 9.2,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Environment Valuation Methods",
+      "total_marks": 44
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.3,
+      "node_id": "n0018",
+      "repeat_count": 2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Block 04 Environmental Management",
+      "total_marks": 30
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 5.9,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Sustainable Development Goals: India and Kerala",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 5.9,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Global Environmental Issues",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 13.5,
+      "mark_share_pct": 5.6,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Impact of Climate Change",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 12.5,
+      "mark_share_pct": 5.2,
+      "node_id": "n0010",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Theories of Resource Use and Environmental Accounting",
+      "total_marks": 25
+    },
+    {
+      "avg_marks": 11.5,
+      "mark_share_pct": 4.8,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Block 02 Sustainable Development",
+      "total_marks": 23
+    },
+    {
+      "avg_marks": 11.0,
+      "mark_share_pct": 4.6,
+      "node_id": "n0022",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Solid Waste Management: A Case Study from Lucknow City, India",
+      "total_marks": 22
+    },
+    {
+      "avg_marks": 10.5,
+      "mark_share_pct": 4.4,
+      "node_id": "n0009",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Environmental Sustainability",
+      "total_marks": 21
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.3,
+      "node_id": "n0021",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Environmental Regulations and Assessment in India",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Economy, Ecology, and the Environment",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Unit 1 Valuation of the Environment",
+      "total_marks": 2
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+/** Student support sheet, UPI payment URI generation, and QR presentation. */
 import { escHtml, getWorkerBase } from '../data/client';
 import type { AppStore } from '../state/store';
 import { closeSheet, openSheet } from '../ui/dialog';

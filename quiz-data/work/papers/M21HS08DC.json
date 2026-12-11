@@ -1,0 +1,1158 @@
+{
+  "schema": "papers/1",
+  "course": "M21HS08DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "6f4a970eec51c73f444ecb5354208d50d8e33a8786d5b6f63dbd0693bd535a4e",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/m9Va9y6VnpebX62772XnfDrBqkLGuL2pXBNc1RtX.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0015",
+      "title": "Unit 1 Routes and Networks",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 29,
+      "avg_marks": 29.0,
+      "mark_share_pct": 14.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Chinese Legacies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 28,
+      "avg_marks": 28.0,
+      "mark_share_pct": 13.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Arab Legacies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 9.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Islam",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 9.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 European Legacies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 8.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Christianity",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 8.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Japan",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 7.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Feudal Society in Europe",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 2 Anti-Feudal Tendencies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Medievalism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Feudal Model in Asia",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 3 Abrahamic Religions Conflict and Resolution",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 5.0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A01",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "latin",
+        "term",
+        "word",
+        "medieval",
+        "derived"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "stem": "From which Latin term is the word \"medieval\" derived?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A02",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "year",
+        "was",
+        "magna",
+        "carta",
+        "signed"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.266,
+      "match_state": "suggested",
+      "stem": "In which year was the Magna Carta signed?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A03",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "religion",
+        "became",
+        "dominant",
+        "faith",
+        "europe",
+        "during",
+        "medieval",
+        "period"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "stem": "Which religion became the dominant faith in Europe during the medieval period??"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A04",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "empire",
+        "experienced",
+        "historical",
+        "shift",
+        "early",
+        "middle",
+        "ages",
+        "under"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "stem": "Which empire experienced a historical shift in the early Middle Ages under the rule of Charlemagne?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A05",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "established",
+        "kamakura",
+        "shogunate"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.568,
+      "match_state": "suggested",
+      "stem": "Who established the Kamakura Shogunate in 1185 CE?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A06",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "refers",
+        "regional",
+        "lords",
+        "feudal",
+        "japan"
+      ],
+      "nodes": [
+        "n0005",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.41,
+      "match_state": "suggested",
+      "stem": "What term refers to the regional lords in feudal Japan?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A07",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "term",
+        "sakoku",
+        "refer",
+        "japanese",
+        "history"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "What does the term \"sakoku\" refer to in Japanese history?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A08",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "developed",
+        "concept",
+        "algorithm"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.449,
+      "match_state": "suggested",
+      "stem": "Who developed the concept of algorithm?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A09",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "was",
+        "tang",
+        "dynasty",
+        "established"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.449,
+      "match_state": "suggested",
+      "stem": "When was the Tang dynasty established?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A10",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "wrote",
+        "famous",
+        "book",
+        "qanun",
+        "tibb"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "stem": "Who wrote the famous book al Qanun fi al -Tibb?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A11",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "considered",
+        "original",
+        "portrayer",
+        "smallpox"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "Who is considered the original portrayer of smallpox?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A12",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "pope",
+        "gregory",
+        "notable",
+        "works"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "stem": "What is one of Pope Gregory's notable works?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A13",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "was",
+        "first",
+        "pope",
+        "contest",
+        "practice",
+        "lay",
+        "investiture"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "stem": "Who was the first pope to contest the practice of lay investiture?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A14",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "was",
+        "first",
+        "europeans",
+        "travel",
+        "china",
+        "through",
+        "silk"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "stem": "Who was one of the first Europeans to travel to China through the Silk Road in the thirteenth century?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_A15",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "author",
+        "book",
+        "transformation",
+        "year",
+        "thousand",
+        "village",
+        "lournand"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "stem": "Who is the author of the book ‘The transformation of the year one thousand: The village of lournand from antiquity to feudalism’? (1X10=10)"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B16",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "code",
+        "bushido"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is the Code of Bushido?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B17",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "bait",
+        "hikmah"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Bait -ul- Hikmah?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B18",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "who",
+        "ibn",
+        "haytham"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "stem": "Who is Ibn al-Haytham?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B19",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "woodblock",
+        "printing"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Woodblock printing?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B20",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "who",
+        "was",
+        "kublai",
+        "khan"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.577,
+      "match_state": "suggested",
+      "stem": "Who was Kublai Khan?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B21",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "divine",
+        "right",
+        "kings"
+      ],
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.65,
+      "match_state": "suggested",
+      "stem": "What is the divine right of kings?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B22",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "who",
+        "marc",
+        "bloch"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.562,
+      "match_state": "suggested",
+      "stem": "Who is Marc Bloch?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B23",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "papacy"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Papacy?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B24",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "zaiton"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.43,
+      "match_state": "suggested",
+      "stem": "What is the significance of Zaiton?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_B25",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "craft",
+        "guilds"
+      ],
+      "nodes": [
+        "n0016",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.36,
+      "match_state": "suggested",
+      "stem": "What were Craft Guilds? (2X5=10)"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_C26",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "implications",
+        "criticisms",
+        "related",
+        "term",
+        "dark",
+        "age"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.468,
+      "match_state": "suggested",
+      "stem": "What are the implications and criticisms related to the term 'Dark Age'?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_C27",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "factors",
+        "contributed",
+        "decline",
+        "slavery",
+        "during",
+        "medieval",
+        "period"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.662,
+      "match_state": "suggested",
+      "stem": "What factors contributed to the decline of slavery during the medieval period?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_C28",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "overview",
+        "umayyad",
+        "dynasty"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "stem": "Write a brief overview of Umayyad dynasty?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_C29",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "greek",
+        "influence",
+        "islamic",
+        "civilization"
+      ],
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "stem": "Write a short note on Greek influence on Islamic civilization?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_C30",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "trade",
+        "networks",
+        "venice"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.554,
+      "match_state": "suggested",
+      "stem": "Briefly explain the trade networks of Venice?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_C31",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "india",
+        "maritime",
+        "trade",
+        "throughout",
+        "medieval",
+        "period"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.697,
+      "match_state": "suggested",
+      "stem": "Write a short note on India’s maritime trade throughout the medieval period?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_C32",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "did",
+        "portuguese",
+        "establish",
+        "manage",
+        "trade",
+        "network",
+        "indian",
+        "ocean"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.375,
+      "match_state": "suggested",
+      "stem": "How did the Portuguese establish and manage their trade network in the Indian Ocean?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_C33",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "historical",
+        "importance",
+        "silk",
+        "route"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.337,
+      "match_state": "suggested",
+      "stem": "Explain the significance and historical importance of the Silk Route. (4X5=20)"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_D34",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "did",
+        "iqta",
+        "system",
+        "contribute",
+        "expansion",
+        "administration",
+        "delhi",
+        "sultanate"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Discuss how did the Iqta system contribute to the expansion and administration of the Delhi Sultanate?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_D35",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "contributions",
+        "arabia",
+        "field",
+        "science",
+        "mathematics",
+        "medicine",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.523,
+      "match_state": "suggested",
+      "stem": "Explain the contributions of Arabia in the field of science, mathematics, medicine and philosophy."
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_D36",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "impact",
+        "development",
+        "gunpowder",
+        "printing",
+        "paper",
+        "money",
+        "medieval",
+        "china"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "Explain the impact of the development of gunpowder, printing and paper money on medieval China?"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_D37",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "features",
+        "christian",
+        "monasticism",
+        "monastic",
+        "orders",
+        "europe"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.356,
+      "match_state": "suggested",
+      "stem": "Explain the main features of Christian monasticism and monastic orders in Europe"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_D38",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "details",
+        "crusades",
+        "impact",
+        "christian",
+        "world"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.287,
+      "match_state": "suggested",
+      "stem": "Give details about the Crusades, and their impact on the Christian world"
+    },
+    {
+      "id": "M21HS08DC_202412_6f4a970e_D39",
+      "paper_id": "M21HS08DC_202412_6f4a970e",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "various",
+        "historical",
+        "theories",
+        "reasons",
+        "decline",
+        "feudalism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyze the various historical theories that explain the reasons for the decline of feudalism (10X3=30)"
+    }
+  ]
+}

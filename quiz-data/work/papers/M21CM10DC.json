@@ -1,0 +1,704 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM10DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "60570bf70289cf94829410a4ff6b794e15912ed69f0c82116ba466859499d3c2",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/CPJcOR6wxB9soKxwYuFTj3BObPLg9W8wmt2wy1iL.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Tax Planning and Management of Different Types of Assessees",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 48,
+      "avg_marks": 48.0,
+      "mark_share_pct": 30.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Concepts of Tax Planning",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 36,
+      "avg_marks": 36.0,
+      "mark_share_pct": 22.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Cooperative Society",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 15.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Trust",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 13.8,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 Taxable Income and Tax Liability",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 11.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Assessment of Individuals",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 6.2,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Assessment of Firms",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21CM10DC_202507_60570bf7_A01",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "significance",
+        "tax",
+        "management",
+        "effective",
+        "financial",
+        "planning"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "Explain the meaning and significance of tax management in effective financial planning."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_A02",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "tax",
+        "evasion",
+        "affect",
+        "government",
+        "revenue"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "stem": "How does tax evasion affect government revenue?"
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_A03",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "marginal",
+        "relief",
+        "income",
+        "tax"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "What is meant by marginal relief in income tax?"
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_A04",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "capital",
+        "gain",
+        "long",
+        "income",
+        "tax"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "stem": "Differentiate between short term capital gain and long term capital gain in income tax."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_A05",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "book",
+        "profit",
+        "under",
+        "income",
+        "tax",
+        "act"
+      ],
+      "nodes": [
+        "n0009",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.489,
+      "match_state": "suggested",
+      "stem": "Explain the concept of book profit under the Income Tax Act."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_A06",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "deductions",
+        "allowable",
+        "under",
+        "income",
+        "operative",
+        "society"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "stem": "What are the deductions allowable under income from co-operative society?"
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_A07",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "objectives",
+        "tax",
+        "avoidance"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.411,
+      "match_state": "suggested",
+      "stem": "Mention two objectives of tax avoidance."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_A08",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "clubbing",
+        "income",
+        "under",
+        "tax",
+        "act"
+      ],
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.462,
+      "match_state": "suggested",
+      "stem": "What is meant by the clubbing of income under the Income Tax Act? (2X5=10)"
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B09",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "basic",
+        "additional",
+        "conditions",
+        "prescribed",
+        "under",
+        "income",
+        "tax",
+        "act"
+      ],
+      "nodes": [
+        "n0005",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "stem": "Critically examine the basic and additional conditions prescribed under the Income Tax Act for determining the residential status of an individual."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B10",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "types",
+        "businesses",
+        "are",
+        "excluded",
+        "definition",
+        "under",
+        "income",
+        "tax"
+      ],
+      "nodes": [
+        "n0012",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "stem": "Discuss the types of businesses that are excluded from this definition under the Income Tax Act."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B11",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "sameer",
+        "has",
+        "salary",
+        "deposited",
+        "ppf",
+        "rpf",
+        "paid",
+        "tuition"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mr. Sameer has a salary of Rs. 890000. He deposited Rs.40000 in PPF, Rs.20000 in RPF and paid tuition fee of his daughter Rs. 18000. He deposited Rs.25000 in the pension fund of Central Govt. He also paid interest of Rs.15000 on a loan taken from Bank for the higher education of his daughter and Rs.40000 donated to Swatch Bharath Kosh. Compute Total Income."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B12",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "tax",
+        "planning",
+        "individuals"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.891,
+      "match_state": "suggested",
+      "stem": "Describe the Tax Planning for Individuals."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B13",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "ram",
+        "traders",
+        "limited",
+        "closes",
+        "its",
+        "accounts",
+        "march",
+        "31st"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.556,
+      "match_state": "suggested",
+      "stem": "Ram Traders Limited closes its accounts on March 31st every year. During 2023-24 it had the following income and expenses: Profit from business – Rs. 2,00,000, LTCG on transfer of building –Rs 1,00,000, LTCG on investments –Rs 1,50,000, STCL –Rs 60,000, Rent from house property –Rs 36,000, Municipal tax paid relating to house property –Rs 4,000, Dividend from a cooperative society –Rs 10,000, Income from Royalty from a foreign company – Rs 1,00, 000.Calculate Total Income."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B14",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "different",
+        "types",
+        "trusts"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.323,
+      "match_state": "suggested",
+      "stem": "Briefly explain different types of trusts."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B15",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "during",
+        "previous",
+        "year",
+        "charitable",
+        "trust",
+        "earned",
+        "income",
+        "property"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "stem": "During the previous year a Charitable Trust earned an income of Rs 4,00,000 from property held for charitable purpose and Rs 4,00,000 from voluntary contributions. The Trust utilized the amount during the previous year as under: Spent for charitable purpose outside India Rs 35,000. Spent for charitable purpose in India Rs 2,50,000. Repaid the loan for construction of building for charitable purposes Rs 3,50,000 Compute the taxable income of the trust."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B16",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "precautions",
+        "taken",
+        "while",
+        "engaging",
+        "tax",
+        "planning"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": ". What are the key precautions to be taken while engaging in tax planning?"
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B17",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "conditions",
+        "under",
+        "domestic",
+        "company",
+        "eligible",
+        "pay",
+        "tax",
+        "rate"
+      ],
+      "nodes": [
+        "n0003",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.506,
+      "match_state": "suggested",
+      "stem": "Describe the conditions under which a domestic company is eligible to pay tax at the rate of 25%."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_B18",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "incomes",
+        "shall",
+        "not",
+        "included",
+        "total",
+        "come",
+        "charitable"
+      ],
+      "nodes": [
+        "n0012",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.545,
+      "match_state": "suggested",
+      "stem": "Briefly explain the incomes shall not be included in the total in-come of charitable or religious trusts. (5X6=30)"
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_C19",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "deductions",
+        "applied",
+        "income",
+        "operative",
+        "society",
+        "accordance",
+        "section",
+        "80p"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.641,
+      "match_state": "suggested",
+      "stem": "Discuss the deductions applied to the income of a co-operative society in accordance with section 80P."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_C20",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "tax",
+        "planning",
+        "opportunities",
+        "available",
+        "relation",
+        "income",
+        "house"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.283,
+      "match_state": "suggested",
+      "stem": "Analyse the tax planning opportunities available in relation to income from house property and evaluate how they can be used to minimise tax liability legally."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_C21",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "compute",
+        "total",
+        "income",
+        "tax",
+        "liability",
+        "prakashan",
+        "aged",
+        "assessment"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Compute the total income and tax liability of Mr. Prakashan, aged 65, for the Assessment Year 2024-25. Salary@ 53000 p.m. D. A @ 30@ of basic pay 190800. Examinership remuneration 60000. Royalty from books of artistic nature 160000. Interest on S. B deposits with banks 12000. Interest on term deposits with banks 170000.Life insurance premium paid 12000. Deposits in Public provident fund 100000."
+    },
+    {
+      "id": "M21CM10DC_202507_60570bf7_C22",
+      "paper_id": "M21CM10DC_202507_60570bf7",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "following",
+        "compute",
+        "total",
+        "income",
+        "company",
+        "find",
+        "out",
+        "tax"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "From the following compute total income of the company for the AY 2024-25. Find out tax liability if the book profit of the company is Rs 7,00,000 u/s 115JB Business Profit – Rs 4,20,000. Royalty received from a foreign concern for providing technical knowledge – Rs 16,000. Fee from an Indian Company for technical advice – Rs 12,000. Dividend from a foreign company – Rs 8,000. Company has donated to National Rural Development Fund during PY –Rs 8,800. (15X2=30)"
+    }
+  ]
+}

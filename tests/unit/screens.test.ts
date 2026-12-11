@@ -1,3 +1,4 @@
+/** Checks screen rendering contracts, navigation labels, and empty/returning states. */
 import { describe, it, expect, beforeEach } from 'vitest';
 import { buildCatalogueIndex } from '../../src/data/client';
 import { createStore } from '../../src/state/store';

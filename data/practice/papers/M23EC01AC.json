@@ -1,0 +1,2979 @@
+{
+  "course": "M23EC01AC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202504,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "April 2025",
+      "sha256": "5a47e60b2225079de8a9189cd2bc33b9ab5018a0994df9396413e419dda7d488",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/neZwEfohkVgCWIm18G7KPJTSBiBio0qf3YKpmXmF.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202510,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "October 2025",
+      "sha256": "8f516b707ceff264da62013a7b3e45aecb430f550dd6dabc5acc2484972d2d0c",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/RKyitsXg0TL0gjUjHy0Gw3jtTMlsJlvyGsGPuE3B.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202405,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "May 2024",
+      "sha256": "b826686279901b4fa37aaf1437535dfd7b223be67cb6eba26e6ceed791fe1a7b",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Fa2zMdhvSWW9TUfR5lToO7KtNLtIOho7ZaU78SYw.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A01",
+      "keywords": [
+        "microsoft",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0037"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A02",
+      "keywords": [
+        "workbook"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0030"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A03",
+      "keywords": [
+        "create",
+        "new",
+        "worksheet",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.84,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0024"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A04",
+      "keywords": [
+        "font",
+        "formatting",
+        "options",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.589,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0019"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A05",
+      "keywords": [
+        "sort",
+        "data"
+      ],
+      "marks": 1,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0002"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A06",
+      "keywords": [
+        "conditional",
+        "formatting"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0011"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A07",
+      "keywords": [
+        "create",
+        "pie",
+        "chart",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.735,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0024"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A08",
+      "keywords": [
+        "pivot",
+        "tables"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A09",
+      "keywords": [
+        "find",
+        "standard",
+        "deviation",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.451,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0030"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A10",
+      "keywords": [
+        "parametric",
+        "tests"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A11",
+      "keywords": [
+        "value"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0037",
+        "n0030"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A12",
+      "keywords": [
+        "integer",
+        "programming"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0037"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A13",
+      "keywords": [
+        "write",
+        "vlookup",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A14",
+      "keywords": [
+        "uses",
+        "print",
+        "preview"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_A15",
+      "keywords": [
+        "line",
+        "charts"
+      ],
+      "marks": 1,
+      "match_score": 0.852,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0024"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B16",
+      "keywords": [
+        "enter",
+        "formula",
+        "excel"
+      ],
+      "marks": 2,
+      "match_score": 0.831,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B17",
+      "keywords": [
+        "various",
+        "cell",
+        "formats",
+        "excel"
+      ],
+      "marks": 2,
+      "match_score": 0.287,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B18",
+      "keywords": [
+        "out",
+        "steps",
+        "use",
+        "freeze",
+        "pane",
+        "option"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B19",
+      "keywords": [
+        "print",
+        "excel",
+        "worksheet"
+      ],
+      "marks": 2,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0024"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B20",
+      "keywords": [
+        "advance",
+        "filtering",
+        "options"
+      ],
+      "marks": 2,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B21",
+      "keywords": [
+        "logical",
+        "operators"
+      ],
+      "marks": 2,
+      "match_score": 0.862,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0037"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B22",
+      "keywords": [
+        "waterfall",
+        "charts"
+      ],
+      "marks": 2,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B23",
+      "keywords": [
+        "distinguish",
+        "paired",
+        "tests"
+      ],
+      "marks": 2,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B24",
+      "keywords": [
+        "anova"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_B25",
+      "keywords": [
+        "degrees",
+        "freedom"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_C26",
+      "keywords": [
+        "briefly",
+        "uses",
+        "microsoft",
+        "excel"
+      ],
+      "marks": 4,
+      "match_score": 0.51,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_C27",
+      "keywords": [
+        "key",
+        "formatting",
+        "tools",
+        "available",
+        "excel"
+      ],
+      "marks": 4,
+      "match_score": 0.39,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_C28",
+      "keywords": [
+        "main",
+        "types",
+        "sorting",
+        "available",
+        "excel"
+      ],
+      "marks": 4,
+      "match_score": 0.776,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0024"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_C29",
+      "keywords": [
+        "examine",
+        "various",
+        "methods",
+        "data",
+        "validation",
+        "available",
+        "excel"
+      ],
+      "marks": 4,
+      "match_score": 0.624,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0002"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_C30",
+      "keywords": [
+        "write",
+        "built",
+        "functions",
+        "excel"
+      ],
+      "marks": 4,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0037"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_C31",
+      "keywords": [
+        "various",
+        "measures",
+        "central",
+        "tendency"
+      ],
+      "marks": 4,
+      "match_score": 0.636,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_C32",
+      "keywords": [
+        "various",
+        "types",
+        "tests",
+        "comparing",
+        "means"
+      ],
+      "marks": 4,
+      "match_score": 0.559,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_C33",
+      "keywords": [
+        "components",
+        "optimisation",
+        "problem"
+      ],
+      "marks": 4,
+      "match_score": 0.612,
+      "match_state": "suggested",
+      "nodes": [
+        "n0037"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_D34",
+      "keywords": [
+        "filtering",
+        "data",
+        "excel",
+        "its",
+        "uses",
+        "various",
+        "types"
+      ],
+      "marks": 10,
+      "match_score": 0.451,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0002"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_D35",
+      "keywords": [
+        "various",
+        "types",
+        "charts",
+        "used",
+        "excel",
+        "data",
+        "presentation",
+        "common"
+      ],
+      "marks": 10,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0024"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_D36",
+      "keywords": [
+        "pivot",
+        "tables",
+        "create",
+        "its",
+        "major",
+        "components",
+        "benefits"
+      ],
+      "marks": 10,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0019"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_D37",
+      "keywords": [
+        "write",
+        "data",
+        "analysis",
+        "toolpak",
+        "install",
+        "various",
+        "statistical",
+        "functions"
+      ],
+      "marks": 10,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_D38",
+      "keywords": [
+        "testing",
+        "hypothesis",
+        "perform",
+        "chi",
+        "square",
+        "test",
+        "excel"
+      ],
+      "marks": 10,
+      "match_score": 0.733,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202504_5a47e60b_D39",
+      "keywords": [
+        "regression",
+        "analysis",
+        "perform",
+        "excel"
+      ],
+      "marks": 10,
+      "match_score": 0.557,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0030"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202504_5a47e60b",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A01",
+      "keywords": [
+        "relative",
+        "cell",
+        "referencing",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A02",
+      "keywords": [
+        "values",
+        "can",
+        "boolean",
+        "data",
+        "type",
+        "take"
+      ],
+      "marks": 1,
+      "match_score": 0.264,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A03",
+      "keywords": [
+        "use",
+        "ampersand",
+        "symbol",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A04",
+      "keywords": [
+        "formula",
+        "sum",
+        "return"
+      ],
+      "marks": 1,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0037"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A05",
+      "keywords": [
+        "write",
+        "output",
+        "formula",
+        "false",
+        "true"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A06",
+      "keywords": [
+        "excel",
+        "function",
+        "returns",
+        "maximum",
+        "value",
+        "given",
+        "series"
+      ],
+      "marks": 1,
+      "match_score": 0.254,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A07",
+      "keywords": [
+        "name",
+        "excel",
+        "tool",
+        "provides",
+        "descriptive",
+        "statistics",
+        "like",
+        "mean"
+      ],
+      "marks": 1,
+      "match_score": 0.37,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0030"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A08",
+      "keywords": [
+        "value",
+        "significance",
+        "level",
+        "decision",
+        "make"
+      ],
+      "marks": 1,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A09",
+      "keywords": [
+        "test",
+        "commonly",
+        "used",
+        "compare",
+        "means",
+        "groups"
+      ],
+      "marks": 1,
+      "match_score": 0.688,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A10",
+      "keywords": [
+        "does",
+        "large",
+        "chi",
+        "square",
+        "value",
+        "usually",
+        "indicate"
+      ],
+      "marks": 1,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A11",
+      "keywords": [
+        "regression",
+        "model",
+        "does",
+        "regressand",
+        "mean"
+      ],
+      "marks": 1,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A12",
+      "keywords": [
+        "interpret",
+        "value"
+      ],
+      "marks": 1,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0019"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A13",
+      "keywords": [
+        "excel",
+        "tool",
+        "commonly",
+        "used",
+        "optimization"
+      ],
+      "marks": 1,
+      "match_score": 0.266,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A14",
+      "keywords": [
+        "output",
+        "formula",
+        "true",
+        "false",
+        "return"
+      ],
+      "marks": 1,
+      "match_score": 0.348,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0030"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_A15",
+      "keywords": [
+        "12a",
+        "correct",
+        "referencing",
+        "cell",
+        "excel",
+        "worksheet",
+        "not"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B16",
+      "keywords": [
+        "cell",
+        "write",
+        "excel",
+        "formulae",
+        "find",
+        "average",
+        "maximum",
+        "minimum"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B17",
+      "keywords": [
+        "cell",
+        "receives",
+        "obtained",
+        "student",
+        "economics",
+        "write",
+        "excel",
+        "formula"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B18",
+      "keywords": [
+        "standard",
+        "error"
+      ],
+      "marks": 2,
+      "match_score": 0.647,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0011"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B19",
+      "keywords": [
+        "situation",
+        "chi",
+        "square",
+        "test",
+        "can",
+        "used"
+      ],
+      "marks": 2,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B20",
+      "keywords": [
+        "write",
+        "type",
+        "error"
+      ],
+      "marks": 2,
+      "match_score": 0.36,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B21",
+      "keywords": [
+        "vlookup",
+        "function",
+        "using",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B22",
+      "keywords": [
+        "write",
+        "output",
+        "formula",
+        "index",
+        "red",
+        "blue",
+        "green",
+        "violet"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B23",
+      "keywords": [
+        "write",
+        "excel",
+        "formula",
+        "returns",
+        "true",
+        "either",
+        "cell",
+        "else"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B24",
+      "keywords": [
+        "output",
+        "formula",
+        "distinction",
+        "pass",
+        "fail",
+        "return",
+        "given"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_B25",
+      "keywords": [
+        "using",
+        "example",
+        "match",
+        "function",
+        "used"
+      ],
+      "marks": 2,
+      "match_score": 0.312,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0011"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_C26",
+      "keywords": [
+        "cells",
+        "has",
+        "values",
+        "respectively",
+        "write",
+        "output",
+        "following",
+        "formulae"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_C27",
+      "keywords": [
+        "write",
+        "using",
+        "conditional",
+        "formatting",
+        "data",
+        "visualization"
+      ],
+      "marks": 4,
+      "match_score": 0.434,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_C28",
+      "keywords": [
+        "uses",
+        "benefits",
+        "pivot",
+        "tables",
+        "charts"
+      ],
+      "marks": 4,
+      "match_score": 0.765,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_C29",
+      "keywords": [
+        "independent",
+        "random",
+        "samples",
+        "students",
+        "size",
+        "collected",
+        "compare",
+        "average"
+      ],
+      "marks": 4,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_C30",
+      "keywords": [
+        "researcher",
+        "ran",
+        "multiple",
+        "regression",
+        "study",
+        "effect",
+        "advertising",
+        "expenditure"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_C31",
+      "keywords": [
+        "write",
+        "types",
+        "optimization",
+        "problems",
+        "can",
+        "undertaken",
+        "excel"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_C32",
+      "keywords": [
+        "based",
+        "below",
+        "given",
+        "spreadsheet",
+        "representation",
+        "write",
+        "output",
+        "formulae"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_C33",
+      "keywords": [
+        "write",
+        "scatter",
+        "plots",
+        "histograms"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_D34",
+      "keywords": [
+        "steps",
+        "involved",
+        "hypothesis",
+        "testing"
+      ],
+      "marks": 10,
+      "match_score": 0.705,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_D35",
+      "keywords": [
+        "write",
+        "mode",
+        "range",
+        "variance",
+        "skewness",
+        "kurtosis"
+      ],
+      "marks": 10,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_D36",
+      "keywords": [
+        "below",
+        "given",
+        "data",
+        "student",
+        "performance",
+        "based",
+        "answer",
+        "questions"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_D37",
+      "keywords": [
+        "write",
+        "value",
+        "level",
+        "significance",
+        "alternative",
+        "hypothesis",
+        "tailed",
+        "test"
+      ],
+      "marks": 10,
+      "match_score": 0.46,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_D38",
+      "keywords": [
+        "below",
+        "given",
+        "data",
+        "obtained",
+        "out",
+        "courses",
+        "students",
+        "based"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 4,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202510_8f516b70_D39",
+      "keywords": [
+        "multiple",
+        "linear",
+        "regression",
+        "can",
+        "done",
+        "using",
+        "excel",
+        "example"
+      ],
+      "marks": 10,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0030"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202510_8f516b70",
+      "pdf_page": 4,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A01",
+      "keywords": [
+        "workbook",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.912,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0030"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A02",
+      "keywords": [
+        "tab",
+        "excel",
+        "contains",
+        "options",
+        "cell",
+        "formatting"
+      ],
+      "marks": 1,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0002"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A03",
+      "keywords": [
+        "name",
+        "basic",
+        "operator",
+        "used",
+        "excel",
+        "formulas"
+      ],
+      "marks": 1,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0002"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A04",
+      "keywords": [
+        "relative",
+        "cell",
+        "reference",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.636,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A05",
+      "keywords": [
+        "purpose",
+        "conditional",
+        "formatting",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.634,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0011"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A06",
+      "keywords": [
+        "tab",
+        "excel",
+        "contains",
+        "option",
+        "create",
+        "chart"
+      ],
+      "marks": 1,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0024"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A07",
+      "keywords": [
+        "excel",
+        "function",
+        "used",
+        "calculate",
+        "mean",
+        "dataset"
+      ],
+      "marks": 1,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A08",
+      "keywords": [
+        "type",
+        "chart",
+        "best",
+        "showing",
+        "distribution",
+        "data"
+      ],
+      "marks": 1,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A09",
+      "keywords": [
+        "purpose",
+        "hypothesis",
+        "testing",
+        "statistics"
+      ],
+      "marks": 1,
+      "match_score": 0.452,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A10",
+      "keywords": [
+        "excel",
+        "function",
+        "used",
+        "perform",
+        "test",
+        "means",
+        "comparison"
+      ],
+      "marks": 1,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A11",
+      "keywords": [
+        "test",
+        "means",
+        "comparison",
+        "appropriate",
+        "statistical",
+        "analysis"
+      ],
+      "marks": 1,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A12",
+      "keywords": [
+        "significance",
+        "level",
+        "commonly",
+        "used",
+        "hypothesis",
+        "testing"
+      ],
+      "marks": 1,
+      "match_score": 0.7,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A13",
+      "keywords": [
+        "does",
+        "vlookup",
+        "function",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A14",
+      "keywords": [
+        "example",
+        "logical",
+        "functions",
+        "like",
+        "can",
+        "useful",
+        "economic",
+        "analysis"
+      ],
+      "marks": 1,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0037",
+        "n0011"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_A15",
+      "keywords": [
+        "solver",
+        "facilitates",
+        "goal",
+        "seeking",
+        "excel"
+      ],
+      "marks": 1,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "nodes": [
+        "n0037"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B16",
+      "keywords": [
+        "purpose",
+        "using",
+        "format",
+        "painter",
+        "tool",
+        "excel"
+      ],
+      "marks": 2,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0037"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B17",
+      "keywords": [
+        "difference",
+        "between",
+        "workbook",
+        "worksheet",
+        "excel"
+      ],
+      "marks": 2,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0030"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B18",
+      "keywords": [
+        "difference",
+        "between",
+        "sum",
+        "count",
+        "functions"
+      ],
+      "marks": 2,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0024"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B19",
+      "keywords": [
+        "use",
+        "function",
+        "excel"
+      ],
+      "marks": 2,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "nodes": [
+        "n0037",
+        "n0030"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B20",
+      "keywords": [
+        "you",
+        "apply",
+        "basic",
+        "conditional",
+        "formatting",
+        "highlight",
+        "cells",
+        "greater"
+      ],
+      "marks": 2,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0011"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B21",
+      "keywords": [
+        "process",
+        "modifying",
+        "title",
+        "chart",
+        "excel"
+      ],
+      "marks": 2,
+      "match_score": 0.434,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0024"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B22",
+      "keywords": [
+        "purpose",
+        "using",
+        "format",
+        "data",
+        "series",
+        "option",
+        "excel",
+        "charts"
+      ],
+      "marks": 2,
+      "match_score": 0.445,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0002"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B23",
+      "keywords": [
+        "use",
+        "data",
+        "analysis",
+        "toolpak",
+        "create",
+        "histogram"
+      ],
+      "marks": 2,
+      "match_score": 0.48,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0030"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B24",
+      "keywords": [
+        "process",
+        "setting",
+        "hypothesis",
+        "test",
+        "excel"
+      ],
+      "marks": 2,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_B25",
+      "keywords": [
+        "concept",
+        "array",
+        "formulas",
+        "excel"
+      ],
+      "marks": 2,
+      "match_score": 0.566,
+      "match_state": "suggested",
+      "nodes": [
+        "n0037",
+        "n0011"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_C26",
+      "keywords": [
+        "steps",
+        "enter",
+        "formula",
+        "excel",
+        "cell",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_C27",
+      "keywords": [
+        "apply",
+        "basic",
+        "formatting",
+        "options",
+        "font",
+        "alignment",
+        "borders",
+        "excel"
+      ],
+      "marks": 4,
+      "match_score": 0.466,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0019"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_C28",
+      "keywords": [
+        "you",
+        "use",
+        "absolute",
+        "relative",
+        "cell",
+        "references",
+        "formula",
+        "provide"
+      ],
+      "marks": 4,
+      "match_score": 0.566,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_C29",
+      "keywords": [
+        "use",
+        "advanced",
+        "filter",
+        "feature",
+        "excel"
+      ],
+      "marks": 4,
+      "match_score": 0.637,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_C30",
+      "keywords": [
+        "steps",
+        "create",
+        "bar",
+        "chart",
+        "excel",
+        "given",
+        "data",
+        "range"
+      ],
+      "marks": 4,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0024"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_C31",
+      "keywords": [
+        "steps",
+        "create",
+        "pie",
+        "chart",
+        "excel",
+        "customize",
+        "data",
+        "labels"
+      ],
+      "marks": 4,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_C32",
+      "keywords": [
+        "steps",
+        "involved",
+        "conducting",
+        "chi",
+        "square",
+        "test",
+        "categorical",
+        "data"
+      ],
+      "marks": 4,
+      "match_score": 0.565,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_C33",
+      "keywords": [
+        "can",
+        "logical",
+        "functions",
+        "like",
+        "combined",
+        "create",
+        "more",
+        "complex"
+      ],
+      "marks": 4,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0037"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_D34",
+      "keywords": [
+        "use",
+        "excel",
+        "built",
+        "functions",
+        "perform",
+        "basic",
+        "calculations",
+        "data"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_D35",
+      "keywords": [
+        "importance",
+        "using",
+        "data",
+        "validation",
+        "excel",
+        "steps",
+        "set",
+        "provide"
+      ],
+      "marks": 10,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0019"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_D36",
+      "keywords": [
+        "process",
+        "creating",
+        "customizing",
+        "line",
+        "chart",
+        "excel",
+        "include",
+        "steps"
+      ],
+      "marks": 10,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_D37",
+      "keywords": [
+        "various",
+        "excel",
+        "functions",
+        "used",
+        "generate",
+        "descriptive",
+        "statistics",
+        "mean"
+      ],
+      "marks": 10,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0030"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_D38",
+      "keywords": [
+        "concept",
+        "hypothesis",
+        "testing",
+        "its",
+        "importance",
+        "statistical",
+        "analysis",
+        "steps"
+      ],
+      "marks": 10,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC01AC_202405_b8266862_D39",
+      "keywords": [
+        "explore",
+        "concept",
+        "dynamic",
+        "arrays",
+        "excel",
+        "differ",
+        "traditional",
+        "array"
+      ],
+      "marks": 10,
+      "match_score": 0.256,
+      "match_state": "suggested",
+      "nodes": [
+        "n0037"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC01AC_202405_b8266862",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 381,
+  "unique_sessions": 3,
+  "unit_weights": [
+    {
+      "avg_marks": 40.0,
+      "mark_share_pct": 25.0,
+      "node_id": "n0030",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "UNIT 2 Statistical Analysis and Regression in Excel",
+      "total_marks": 120
+    },
+    {
+      "avg_marks": 35.7,
+      "mark_share_pct": 22.3,
+      "node_id": "n0024",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "UNIT 1 Data Analysis and Visualisation",
+      "total_marks": 107
+    },
+    {
+      "avg_marks": 27.0,
+      "mark_share_pct": 16.9,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "UNIT 3 Introduction to Data Visualisation and Analysis",
+      "total_marks": 81
+    },
+    {
+      "avg_marks": 24.0,
+      "mark_share_pct": 15.0,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "UNIT 2 Fundamentals of Data in Excel",
+      "total_marks": 72
+    },
+    {
+      "avg_marks": 21.3,
+      "mark_share_pct": 13.3,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "UNIT 1 Introduction to Microsoft Excel",
+      "total_marks": 64
+    },
+    {
+      "avg_marks": 12.0,
+      "mark_share_pct": 7.5,
+      "node_id": "n0037",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "UNIT 3 Excel for Advanced Problem Solving and Analysis",
+      "total_marks": 36
+    }
+  ]
+}

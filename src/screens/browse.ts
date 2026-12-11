@@ -1,3 +1,4 @@
+/** Programme discovery and programme detail rendering, including filters and navigation bindings. */
 import { escHtml, LEVEL_INFO, parseAcademicQuery } from '../data/client';
 import type { AppStore } from '../state/store';
 import type { CatalogueIndex, Level, Programme } from '../types/catalogue';

@@ -1,0 +1,615 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM01SC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "f63f0408d43f186d88861b2dac83252f0e92201fff8e8d9c13c8655c9adcd2d5",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/7b7WYbwebnqwFpfQtAt8GXi9pWVykerZA94jxaQR.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Introduction to Derivative Market",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 63,
+      "avg_marks": 63.0,
+      "mark_share_pct": 35.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Strategy for Derivative Trading",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 56,
+      "avg_marks": 56.0,
+      "mark_share_pct": 31.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Trading Mechanism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 39,
+      "avg_marks": 39.0,
+      "mark_share_pct": 22.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Fundamentals of Stock Market Investment",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 10.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21CM01SC_202507_f63f0408_A01",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "forward",
+        "contract"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a forward contract?"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_A02",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "bear",
+        "calendar",
+        "spread",
+        "become",
+        "profitable"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.371,
+      "match_state": "suggested",
+      "stem": "When does a bear calendar spread become profitable?"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_A03",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "clearing",
+        "settlement"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is clearing and settlement?"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_A04",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "resistance",
+        "stock",
+        "trading"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.736,
+      "match_state": "suggested",
+      "stem": "Define resistance in stock trading."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_A05",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "exchanged",
+        "currency",
+        "swap"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "stem": "What is exchanged in a currency swap?"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_A06",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "ipo"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the meaning of IPO."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_A07",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "bearish",
+        "candlesticks"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Describe the meaning of bearish candlesticks."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_A08",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "determines",
+        "value",
+        "derivative"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "stem": "What determines the value of a derivative? (2X5=10)"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B09",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "structure",
+        "components",
+        "candlestick",
+        "chart",
+        "used",
+        "trading"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "stem": "Explain the structure and components of a candlestick chart used in trading."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B10",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "trader",
+        "purchases",
+        "year",
+        "government",
+        "bond",
+        "face",
+        "value",
+        "pays"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "stem": "A trader purchases a 5-year government bond with a face value of ₹10,000 that pays an annual coupon rate of 7%. The bond is currently selling for ₹9,800. Calculate the yield to maturity (YTM)."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B11",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "major",
+        "advantages",
+        "trading",
+        "futures",
+        "contracts"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "What are the major advantages of trading in futures contracts?"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B12",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "futures",
+        "trading",
+        "strategies",
+        "used",
+        "traders"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.534,
+      "match_state": "suggested",
+      "stem": "What are the key futures trading strategies used by traders?"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B13",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "role",
+        "breadth",
+        "sentiment",
+        "indicators",
+        "understanding",
+        "stock",
+        "market",
+        "trends"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.501,
+      "match_state": "suggested",
+      "stem": "Discuss the role of breadth and sentiment indicators in understanding stock market trends."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B14",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "forward",
+        "contract",
+        "option"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "stem": "Distinguish between a Forward Contract and an Option Contract."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B15",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "types",
+        "swaps"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the types of Swaps."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B16",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "considerations",
+        "investment",
+        "decision",
+        "under",
+        "right",
+        "issue"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.763,
+      "match_state": "suggested",
+      "stem": "What are the considerations of investment decision under Right Issue"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B17",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "call",
+        "option",
+        "put"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Differentiate between Call Option and Put Option."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_B18",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "trading",
+        "based",
+        "time",
+        "frame"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "Explain the types of trading based on time frame. (5X6=30)"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_C19",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "long",
+        "trade",
+        "strategies",
+        "options",
+        "trading",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "Compare and contrast long trade and short trade strategies in options trading with suitable examples."
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_C20",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "forward",
+        "contracts"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.737,
+      "match_state": "suggested",
+      "stem": "Explain the advantages and disadvantages of Forward Contracts?"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_C21",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "meaning",
+        "trading",
+        "its",
+        "types"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Describe the meaning of trading and its types?"
+    },
+    {
+      "id": "M21CM01SC_202507_f63f0408_C22",
+      "paper_id": "M21CM01SC_202507_f63f0408",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "various",
+        "behavioural",
+        "biases",
+        "investment",
+        "decision",
+        "making",
+        "strategies"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.437,
+      "match_state": "suggested",
+      "stem": "Analyse various behavioural biases in investment decision-making and explain the strategies to manage them effectively (15X2=30)"
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24CA102MD",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 74,
+  "papers": [
+    {
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 45,
+      "duration_hours": 2.0,
+      "sha256": "3969aa48ce024eaf9c47f9b4180facd94cbb4d1c3b2bfbf6e419aac06d13ae3b",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/soExctKRFkioNdqW6lVymjCRLxykm5IiL2divTTg.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 6,
+          "total": 6
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 2,
+          "total": 2
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Classification",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 10.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Transformers",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 10.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Partition Clustering: K-means Clustering, K-Medoid",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 8.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Types of Machine Learning",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Introduction to Generative AI",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Hierarchical Clustering",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Machine Learning: Foundations and Concepts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 6.8,
+      "sec_types": [
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Overfitting, Underfitting and Regularization",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Dimensionality Reduction – Principal Component Analysis, Singular Value Decomposition",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Cross Validation Techniques, Bias-Variance Tradeoff",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 5.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Basics of Neural Networks",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 5.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 NLP and Computer Vision",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 5.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Introduction to Reinforcement Learning, Markov Decision Processes (MDPs)",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.7,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Performance Evaluation Metrics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.4,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Introduction to Recommender System and Time Series Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Regression",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.4,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_A01",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "machine",
+        "learning"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.353,
+      "match_state": "suggested",
+      "stem": "What do you mean by Machine Learning?"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_A02",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "neural",
+        "network"
+      ],
+      "nodes": [
+        "n0007",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.864,
+      "match_state": "suggested",
+      "stem": "Define Neural Network."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_A03",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "applications",
+        "classification"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "stem": "Identify any two applications of classification."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_A04",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "overfitting"
+      ],
+      "nodes": [
+        "n0010",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is overfitting?"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_A05",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "name",
+        "tree",
+        "like",
+        "diagram",
+        "used",
+        "hierarchical",
+        "clustering"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "stem": "Mention the name of the tree-like diagram used in hierarchical clustering."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_A06",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "primary",
+        "purpose",
+        "recommender",
+        "systems"
+      ],
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "stem": "What is the primary purpose of Recommender Systems?"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_A07",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "nlp"
+      ],
+      "nodes": [
+        "n0017",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is NLP?"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_A08",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "components",
+        "transformer",
+        "model"
+      ],
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "stem": "Give two main components of the Transformer Model. (1X5=5)"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_B09",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "validation",
+        "dataset",
+        "testing"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.593,
+      "match_state": "suggested",
+      "stem": "Differentiate between Validation Dataset and Testing Dataset."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_B10",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "parts",
+        "biological",
+        "neuron"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "What are the parts of a biological neuron?"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_B11",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "express",
+        "bayes",
+        "theorem"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.414,
+      "match_state": "suggested",
+      "stem": "State and express Bayes’ Theorem."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_B12",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "differentiate",
+        "simple",
+        "multiple",
+        "linear",
+        "regression"
+      ],
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "Differentiate Simple and Multiple Linear Regression."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_B13",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "benefits",
+        "singular",
+        "value",
+        "decomposition"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.521,
+      "match_state": "suggested",
+      "stem": "Identify the benefits of Singular Value Decomposition."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_B14",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "components",
+        "nlp"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the key components of NLP?"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_B15",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "word",
+        "tokenization",
+        "character"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "stem": "Compare Word Tokenization and Character Tokenization."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_B16",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "text",
+        "generative",
+        "model",
+        "example"
+      ],
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.393,
+      "match_state": "suggested",
+      "stem": "Define Text-to-Text generative AI model with an example. (2X5=10)"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_C17",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "17",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "performance",
+        "evaluation",
+        "metrics",
+        "accuracy",
+        "precision",
+        "recall",
+        "score"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "stem": "Discuss the Performance Evaluation Metrics: Accuracy, Precision, Recall, and F1-Score."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_C18",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "18",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "basic",
+        "structure",
+        "multi",
+        "layer",
+        "perceptron"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.621,
+      "match_state": "suggested",
+      "stem": "Explain the basic structure of a Multi-layer Perceptron."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_C19",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "decision",
+        "tree",
+        "classification",
+        "method"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "stem": "Describe the Decision Tree classification method."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_C20",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "pca",
+        "dimensionality",
+        "reduction"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.513,
+      "match_state": "suggested",
+      "stem": "Discuss the role of PCA in dimensionality reduction."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_C21",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "computer",
+        "vision",
+        "its",
+        "components"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.579,
+      "match_state": "suggested",
+      "stem": "Explain Computer Vision with its components."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_C22",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "self",
+        "attention",
+        "work",
+        "sentence",
+        "cat",
+        "sat",
+        "mat"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.705,
+      "match_state": "suggested",
+      "stem": "How does Self-Attention work on the sentence: “The cat sat on the mat because it was tired”? (5X4=20)"
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_D23",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "23",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "machine",
+        "learning"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.772,
+      "match_state": "suggested",
+      "stem": "Discuss in detail about the different types of Machine Learning."
+    },
+    {
+      "id": "SGB24CA102MD_202507_3969aa48_D24",
+      "paper_id": "SGB24CA102MD_202507_3969aa48",
+      "num": "24",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "working",
+        "means",
+        "clustering",
+        "example"
+      ],
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.568,
+      "match_state": "suggested",
+      "stem": "Explain the working of K-Means Clustering with an example. (10X1=10)"
+    }
+  ]
+}

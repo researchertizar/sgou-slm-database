@@ -1,0 +1,824 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM03DE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 186,
+  "papers": [
+    {
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "6a05aecaaf21b55ad6843d6f1d59ee8f9b174e26eb82499cb689fd44c0d32586",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/aZ3D8KvbxMRPjXUAbXC1CKPDOoOoftXE5tRbHaEE.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 8,
+          "total": 8
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0009",
+      "title": "Unit 1 Theories of capital structure",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 69,
+      "avg_marks": 69.0,
+      "mark_share_pct": 26.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 2 Leverage",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 55,
+      "avg_marks": 55.0,
+      "mark_share_pct": 20.9,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Introduction to Finance",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Investment Decision",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 2 Dividend Theories",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 7.6,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 3 Risk Analysis in Capital Budgeting",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 7.2,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 3 Cost of capital",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 6.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Scope of Financial Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 4.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 4 Components of Working Capital Decisions",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 2.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 1 Dividend Policies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 3 Concepts of Working Capital",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 1.9,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Discounting Techniques",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.5,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21CM03DE_202602_6a05aeca_A01",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "ved",
+        "analysis"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by VED analysis?"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_A02",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "financial",
+        "management"
+      ],
+      "nodes": [
+        "n0003",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define financial management."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_A03",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "reordering",
+        "level"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is reordering level?"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_A04",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "capital",
+        "budgeting"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define capital budgeting."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_A05",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "difference",
+        "between",
+        "irr",
+        "modified",
+        "mirr"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.635,
+      "match_state": "suggested",
+      "stem": "Explain the difference between IRR and modified IRR (MIRR)."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_A06",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "decision",
+        "tree",
+        "analysis"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "Explain decision tree analysis."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_A07",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "nedc",
+        "risk"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define NEDC risk."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_A08",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "assumptions",
+        "net",
+        "income",
+        "approach",
+        "capital",
+        "structure"
+      ],
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.701,
+      "match_state": "suggested",
+      "stem": "What are the assumptions of Net income approach of capital structure? (2X5=10)"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B09",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "project",
+        "cost",
+        "yield",
+        "annually",
+        "profit",
+        "after",
+        "depreciation",
+        "but"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.49,
+      "match_state": "suggested",
+      "stem": "Project cost Rs. 5,00,000 and yield annually a profit of Rs. 80,000 after depreciation at 12% p.a. but before tax of 50%. Calculate payback period."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B10",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "detailed",
+        "financial",
+        "leverage",
+        "decision"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "Write a detailed note on financial leverage and financial decision."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B11",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "project",
+        "cost",
+        "its",
+        "expected",
+        "life",
+        "years",
+        "company",
+        "expects"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.342,
+      "match_state": "suggested",
+      "stem": "A project will cost Rs. 4,00,000. Its expected life would be 5 years. The company expects earnings before depreciation and tax as follows: 1st year Rs. 1,00,000, 2nd Year Rs. 1,00,000, 3rd Year Rs. 1,50,000, 4th and 5th year Rs. 2,00,000 each. Assuming corporate tax rate is 30% and depreciation on straight line method, calculate ARR."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B12",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "objectives",
+        "financial",
+        "management"
+      ],
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the objectives of financial management?"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B13",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "inventory",
+        "management",
+        "different",
+        "tools",
+        "techniques"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "What is inventory management? What are the different tools and techniques of inventory management?"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B14",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "overall",
+        "cost",
+        "capital",
+        "calculated"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.556,
+      "match_state": "suggested",
+      "stem": "What is overall cost of capital? How is it calculated?"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B15",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "cash",
+        "management",
+        "motives",
+        "holding"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.582,
+      "match_state": "suggested",
+      "stem": "Define cash management. What are the motives of holding cash?"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B16",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "following",
+        "data",
+        "are",
+        "available",
+        "xyz",
+        "ltd",
+        "earnings",
+        "per"
+      ],
+      "nodes": [
+        "n0014",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "stem": "The following data are available for XYZ Ltd : Earnings per share Internal Rate of Return Cost of Capital Rs. 3.00 15% 12%. If Walters's valuation model holds, what will be the price per share when dividend pay- out ratio is 50%."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B17",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "ltd",
+        "has",
+        "following",
+        "capital",
+        "structure",
+        "after",
+        "tax",
+        "cost"
+      ],
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "stem": "KV ltd has the following capital structure and after-tax cost for the different source of funds used: Source of funds amount proportion After tax cost% Debt 200000 20 5 Preference shares 300000 30 10 Equity shares 400000 40 15 Retained earnings 100000 10 12 total 1000000 100 You are required to compute the weighted average cost of capital?"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_B18",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "decisions",
+        "scope",
+        "financial",
+        "management"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.835,
+      "match_state": "suggested",
+      "stem": "Write a short note on four key decisions in the scope of financial management. (5X6=30)"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_C19",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "xyz",
+        "company",
+        "has",
+        "currently",
+        "equity",
+        "share",
+        "capital",
+        "lakhs"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "XYZ company has currently an equity share capital of 40 lakhs consisting of 40,000 equity shares of ₹ 100 each. The management is planning to raise another 30 lakhs to finance a major programme of expansion through one of the four possible financing plans.The options are"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_C01",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "1",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "entirely",
+        "through",
+        "equity",
+        "shares"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.666,
+      "match_state": "suggested",
+      "stem": "Entirely through equity shares"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_C02",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "2",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "lakhs",
+        "equity",
+        "shares",
+        "balance",
+        "debentures"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "15 lakhs in equity shares of 100 each and the balance in 8% debentures"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_C03",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "3",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "lakhs",
+        "equity",
+        "shares",
+        "balance",
+        "through",
+        "long",
+        "term",
+        "borrowing"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.276,
+      "match_state": "suggested",
+      "stem": "10 lakhs in equity shares of 100 each and the balance through long term borrowing at 9% interest p.a QP CODE H2051"
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_C04",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "4",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "lakhs",
+        "equity",
+        "shares",
+        "balance",
+        "through",
+        "preference",
+        "dividend",
+        "company"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.261,
+      "match_state": "suggested",
+      "stem": "15 lakhs in equity shares of 100 each and the balance through preference shares with 5% dividend. The company’s expected earnings before interest and taxes will be 15 lakhs. Assuming corporate tax rate of 50%, you are required to determine the EPS and comment on the financial leverage that will be authorized under each of the above scheme of financing."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_C20",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "relevance",
+        "irrelevance",
+        "theory",
+        "dividend",
+        "decision"
+      ],
+      "nodes": [
+        "n0014",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.762,
+      "match_state": "suggested",
+      "stem": "Explain the relevance and irrelevance theory of dividend decision."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_C21",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "functions",
+        "financial",
+        "management",
+        "arguments",
+        "profit",
+        "maximization",
+        "goal"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.482,
+      "match_state": "suggested",
+      "stem": "Explain the functions of financial management and arguments of profit maximization goal."
+    },
+    {
+      "id": "M21CM03DE_202602_6a05aeca_C22",
+      "paper_id": "M21CM03DE_202602_6a05aeca",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "methods",
+        "risk",
+        "analysis",
+        "capital",
+        "budgeting"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.879,
+      "match_state": "suggested",
+      "stem": "Discuss the methods of risk analysis in capital budgeting. (15X2=30)"
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "course": "SGB24CA202SE",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 2.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 45,
+      "ocr_used": false,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 1,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "B",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 5,
+          "name": "C",
+          "total": 6
+        },
+        {
+          "choose": 2,
+          "marks_each": 10,
+          "name": "D",
+          "total": 2
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "bda6f554455e5a1a34b46fb1de1aa0b18be5966fed2c4be23a8685f4c1764da1",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/BlzsiqNh4f9QIuMPT7fep7040uNGqv16rFqXMqy8.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/EzQD6jACaeP7IDvZYVQ1e76kEpd37mm3RKBEzojg.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/jEDeEYvUgjtB4B3YFz6D5U3tj1hdzFADX4dFr743.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/EvY6qZPjwSBzhh3q0JapsrhRyTDUpqJNjJZwTyuo.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Qf5rLUezBYxI8tawgisGrAwaLbjahDGCGD3IBxy0.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/7JZZXvP37TpyB2127xSa2brkHTlnPJih1mDyQi3O.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_A01",
+      "keywords": [
+        "flowchart"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_A02",
+      "keywords": [
+        "write",
+        "algorithm",
+        "find",
+        "average",
+        "numbers"
+      ],
+      "marks": 1,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_A03",
+      "keywords": [
+        "variables",
+        "python"
+      ],
+      "marks": 1,
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_A04",
+      "keywords": [
+        "write",
+        "output",
+        "following",
+        "program",
+        "student_list",
+        "john",
+        "kkg",
+        "jane"
+      ],
+      "marks": 1,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_A05",
+      "keywords": [
+        "name",
+        "python",
+        "libraries"
+      ],
+      "marks": 1,
+      "match_score": 0.577,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_A06",
+      "keywords": [
+        "different",
+        "primitive",
+        "datatypes"
+      ],
+      "marks": 1,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_A07",
+      "keywords": [
+        "key",
+        "characteristics",
+        "tuples"
+      ],
+      "marks": 1,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_A08",
+      "keywords": [
+        "purpose",
+        "try",
+        "block"
+      ],
+      "marks": 1,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_B09",
+      "keywords": [
+        "differences",
+        "between",
+        "high",
+        "level",
+        "languages",
+        "low"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_B10",
+      "keywords": [
+        "logical",
+        "operators",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_B11",
+      "keywords": [
+        "class",
+        "python"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_B12",
+      "keywords": [
+        "functions",
+        "different",
+        "types"
+      ],
+      "marks": 2,
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0008"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_B13",
+      "keywords": [
+        "inheritance",
+        "python"
+      ],
+      "marks": 2,
+      "match_score": 0.659,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_B14",
+      "keywords": [
+        "different",
+        "file",
+        "open",
+        "modes"
+      ],
+      "marks": 2,
+      "match_score": 0.677,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_B15",
+      "keywords": [
+        "difference",
+        "between",
+        "read",
+        "readline"
+      ],
+      "marks": 2,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0006"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_B16",
+      "keywords": [
+        "purpose",
+        "button_clear",
+        "function",
+        "provided",
+        "tkinter",
+        "program"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_C17",
+      "keywords": [
+        "distinguish",
+        "between",
+        "top",
+        "down",
+        "bottom",
+        "approach",
+        "its",
+        "advantages"
+      ],
+      "marks": 5,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_C18",
+      "keywords": [
+        "write",
+        "algorithm",
+        "draw",
+        "flow",
+        "chart",
+        "find",
+        "factorial",
+        "number"
+      ],
+      "marks": 5,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_C19",
+      "keywords": [
+        "select",
+        "insert",
+        "queries",
+        "you",
+        "integrate",
+        "query",
+        "python"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_C20",
+      "keywords": [
+        "distinguish",
+        "between",
+        "tuples",
+        "python"
+      ],
+      "marks": 5,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_C21",
+      "keywords": [
+        "purpose",
+        "seek",
+        "tell",
+        "functions",
+        "suitable",
+        "examples"
+      ],
+      "marks": 5,
+      "match_score": 0.452,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0011"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_C22",
+      "keywords": [
+        "different",
+        "types",
+        "file",
+        "modes",
+        "python",
+        "examples"
+      ],
+      "marks": 5,
+      "match_score": 0.33,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_D23",
+      "keywords": [
+        "exceptions",
+        "are",
+        "handled",
+        "python"
+      ],
+      "marks": 10,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24CA202SE_202603_bda6f554_D24",
+      "keywords": [
+        "different",
+        "string",
+        "manipulation",
+        "methods",
+        "python"
+      ],
+      "marks": 10,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "SGB24CA202SE_202603_bda6f554",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 74,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 21.0,
+      "mark_share_pct": 18.3,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1: Database programming and Exception handling",
+      "total_marks": 21
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 13.9,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2: Fundamentals of Python",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 13.9,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2: File Handling",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 13.0,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1: Introduction to Data Structures",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 13.0,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2: Libraries",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 12.2,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1: Introduction to Computing and Concepts of Programming",
+      "total_marks": 14
+    },
+    {
+      "avg_marks": 12.0,
+      "mark_share_pct": 10.4,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2: Application Illustration",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 5.2,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1: Concepts of Object Oriented Programming (OOP)",
+      "total_marks": 6
+    }
+  ]
+}

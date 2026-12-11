@@ -2,14 +2,14 @@
   "schema": "outline/1",
   "course": "M23SN09DC",
   "title": "दर्शनम् 2 - सांख्यं योगं च",
-  "language": "en",
+  "language": "sa",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/9zxCXVPvCp0sxGbrC5bOmlDkrx5SRQwfJ9Z9fxMn.pdf",
     "sha256": "42ed25b6e07d146a14ca163db977a285a2e7a40bb858b55ea36921decf0675fd",
     "pages": 220,
     "page_offset": 0,
     "method": "headings",
-    "font_legacy": false
+    "font_legacy": true
   },
   "nodes": [
     {
@@ -69,7 +69,7 @@
     {
       "id": "n0007",
       "parent": "n0006",
-      "title": "Unit-1 ᮧकृिततᱬव᭭य िनᱨपणम् ..",
+      "title": "Unit-1 ᮧकृिततᱬव᭭य िनᱨपणम्",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -78,7 +78,7 @@
     {
       "id": "n0008",
       "parent": "n0006",
-      "title": "Unit-2 पुᱧषतᱬव᭭य िनᱨपणम् ...",
+      "title": "Unit-2 पुᱧषतᱬव᭭य िनᱨपणम्",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -96,7 +96,7 @@
     {
       "id": "n0010",
       "parent": "n0006",
-      "title": "Unit-4 इि᭠ᮤयाणां िनᱨपणम् .....",
+      "title": "Unit-4 इि᭠ᮤयाणां िनᱨपणम्",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -114,7 +114,7 @@
     {
       "id": "n0012",
       "parent": "n0011",
-      "title": "Unit-1 सां᭎यमते िल᭑गसगᭅः .....",
+      "title": "Unit-1 सां᭎यमते िल᭑गसगᭅः",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -150,7 +150,7 @@
     {
       "id": "n0016",
       "parent": null,
-      "title": "Block- 4 योगदशᭅनम् ............",
+      "title": "Block- 4 योगदशᭅनम्",
       "level": 0,
       "role": "block",
       "pdf": 6,
@@ -203,7 +203,16 @@
     },
     {
       "id": "n0022",
-      "parent": "n0021",
+      "parent": null,
+      "title": "BLOCK- 01",
+      "level": 0,
+      "role": "block",
+      "pdf": 7,
+      "printed": null
+    },
+    {
+      "id": "n0023",
+      "parent": "n0022",
       "title": "Unit-1",
       "level": 1,
       "role": "unit",
@@ -211,7 +220,7 @@
       "printed": null
     },
     {
-      "id": "n0023",
+      "id": "n0024",
       "parent": null,
       "title": "Block-2 सां᭎यमते तᱬविनᱨपणम्",
       "level": 0,
@@ -220,26 +229,17 @@
       "printed": null
     },
     {
-      "id": "n0024",
-      "parent": "n0023",
-      "title": "Unit-1 ᮧकृिततᱬव᭭य िनᱨपणम्",
-      "level": 1,
-      "role": "unit",
-      "pdf": 45,
-      "printed": null
-    },
-    {
       "id": "n0025",
-      "parent": "n0023",
-      "title": "Unit-2 पुᱧषतᱬव᭭य िनᱨपणम्",
-      "level": 1,
-      "role": "unit",
-      "pdf": 59,
+      "parent": null,
+      "title": "BLOCK- 02",
+      "level": 0,
+      "role": "block",
+      "pdf": 44,
       "printed": null
     },
     {
       "id": "n0026",
-      "parent": "n0023",
+      "parent": "n0025",
       "title": "Unit- 3",
       "level": 1,
       "role": "unit",
@@ -248,7 +248,7 @@
     },
     {
       "id": "n0027",
-      "parent": "n0023",
+      "parent": "n0025",
       "title": "Unit- 4",
       "level": 1,
       "role": "unit",
@@ -303,7 +303,7 @@
     {
       "id": "n0033",
       "parent": null,
-      "title": "Block- 4 योगदशᭅनम्",
+      "title": "BLOCK 4",
       "level": 0,
       "role": "block",
       "pdf": 115,

@@ -1,0 +1,946 @@
+{
+  "course": "SGB24ST101MI",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202504,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 10,
+          "marks_each": 1,
+          "name": "A",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "B",
+          "total": 8
+        },
+        {
+          "choose": 8,
+          "marks_each": 5,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "April 2025",
+      "sha256": "0ed4f920474f79a4d6e54a043af239de713d1bceb2788233b755cc612b315813",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/kWpccOisFxvBxraeH9IVy2cy1L0TJWQOmTBKzKZx.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A01",
+      "keywords": [
+        "are",
+        "categories",
+        "data"
+      ],
+      "marks": 1,
+      "match_score": 0.287,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0017"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A02",
+      "keywords": [
+        "simple",
+        "regression"
+      ],
+      "marks": 1,
+      "match_score": 0.857,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A03",
+      "keywords": [
+        "mode"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A04",
+      "keywords": [
+        "multiple",
+        "correlation"
+      ],
+      "marks": 1,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A05",
+      "keywords": [
+        "secular",
+        "trend"
+      ],
+      "marks": 1,
+      "match_score": 0.85,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A06",
+      "keywords": [
+        "price",
+        "index"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A07",
+      "keywords": [
+        "are",
+        "popular",
+        "methods",
+        "statistical",
+        "investigation"
+      ],
+      "marks": 1,
+      "match_score": 0.746,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A08",
+      "keywords": [
+        "irregular",
+        "component",
+        "time",
+        "series"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A09",
+      "keywords": [
+        "meaning",
+        "scatter",
+        "diagram",
+        "correlation",
+        "analysis"
+      ],
+      "marks": 1,
+      "match_score": 0.503,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_A10",
+      "keywords": [
+        "represents",
+        "index",
+        "numbers"
+      ],
+      "marks": 1,
+      "match_score": 0.499,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_B11",
+      "keywords": [
+        "quota",
+        "sampling",
+        "applied"
+      ],
+      "marks": 2,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_B12",
+      "keywords": [
+        "geometric",
+        "mean",
+        "you",
+        "compute"
+      ],
+      "marks": 2,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0018"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_B13",
+      "keywords": [
+        "difference",
+        "between",
+        "linear",
+        "non",
+        "regressions"
+      ],
+      "marks": 2,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_B14",
+      "keywords": [
+        "mention",
+        "commonly",
+        "used",
+        "measures",
+        "dispersion"
+      ],
+      "marks": 2,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_B15",
+      "keywords": [
+        "moving",
+        "average",
+        "connection",
+        "time",
+        "series",
+        "analysis"
+      ],
+      "marks": 2,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_B16",
+      "keywords": [
+        "census",
+        "method"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_B17",
+      "keywords": [
+        "chain",
+        "base",
+        "index",
+        "numbers"
+      ],
+      "marks": 2,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0017"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_B18",
+      "keywords": [
+        "difference",
+        "between",
+        "partial",
+        "total",
+        "correlation"
+      ],
+      "marks": 2,
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_C19",
+      "keywords": [
+        "major",
+        "differences",
+        "between",
+        "correlation",
+        "regression"
+      ],
+      "marks": 5,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_C20",
+      "keywords": [
+        "components",
+        "time",
+        "series"
+      ],
+      "marks": 5,
+      "match_score": 0.894,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_C21",
+      "keywords": [
+        "importance",
+        "index",
+        "numbers"
+      ],
+      "marks": 5,
+      "match_score": 0.843,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_C22",
+      "keywords": [
+        "find",
+        "out",
+        "probable",
+        "error",
+        "also",
+        "calculate",
+        "standard"
+      ],
+      "marks": 5,
+      "match_score": 0.418,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_C23",
+      "keywords": [
+        "calculate",
+        "karl",
+        "pearson",
+        "correlation",
+        "coefficient",
+        "between",
+        "following",
+        "σx2"
+      ],
+      "marks": 5,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_C24",
+      "keywords": [
+        "regression",
+        "are",
+        "properties",
+        "coefficients"
+      ],
+      "marks": 5,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_C25",
+      "keywords": [
+        "calculate",
+        "range",
+        "efficient",
+        "following",
+        "details",
+        "students"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_C26",
+      "keywords": [
+        "calculate",
+        "arithmetic",
+        "mean",
+        "following",
+        "students",
+        "code",
+        "b1027"
+      ],
+      "marks": 5,
+      "match_score": 0.294,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_D27",
+      "keywords": [
+        "elaborate",
+        "methods",
+        "statistical",
+        "investigation",
+        "its",
+        "merits",
+        "demerits"
+      ],
+      "marks": 10,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_D28",
+      "keywords": [
+        "obtain",
+        "regression",
+        "equations",
+        "using",
+        "least",
+        "square",
+        "method",
+        "data"
+      ],
+      "marks": 10,
+      "match_score": 0.398,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_D29",
+      "keywords": [
+        "calculate",
+        "rank",
+        "correlation",
+        "coefficient",
+        "students",
+        "before",
+        "after"
+      ],
+      "marks": 10,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "SGB24ST101MI_202504_0ed4f920_D30",
+      "keywords": [
+        "calculate",
+        "long",
+        "term",
+        "trend",
+        "oscillations",
+        "year",
+        "period",
+        "following"
+      ],
+      "marks": 10,
+      "match_score": 0.268,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 106,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 26.0,
+      "mark_share_pct": 15.0,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 2 Measurement of Correlation",
+      "total_marks": 26
+    },
+    {
+      "avg_marks": 22.0,
+      "mark_share_pct": 12.7,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 3 Regression Analysis",
+      "total_marks": 22
+    },
+    {
+      "avg_marks": 22.0,
+      "mark_share_pct": 12.7,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 4 Methods of Regression",
+      "total_marks": 22
+    },
+    {
+      "avg_marks": 20.0,
+      "mark_share_pct": 11.6,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 1 Index Number",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 9.8,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 1 Introduction to Time Series Analysis",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.7,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 2 Statistical Investigation",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 8.1,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 3 Data and Collection of Data",
+      "total_marks": 14
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 5.2,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 2 Measurement of Trend",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 5.2,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 2 Price Index Number",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.6,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 1 Measures of Central Tendency",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.3,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 1 Correlation Analysis",
+      "total_marks": 4
+    },
+    {
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.3,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 3 Quantity and Value Index Number",
+      "total_marks": 4
+    },
+    {
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.7,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit - 2 Measures of Dispersion",
+      "total_marks": 3
+    }
+  ]
+}

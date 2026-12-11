@@ -1,0 +1,1219 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM05DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 252,
+  "papers": [
+    {
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "72e56571be65dec2b371e221d68886b8f8a069c300a0b96be7f1f4173fd09206",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/CRGIRjk2inNaSgEzlkOrvUdMS8sdTYTJBbGJrZjz.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "qp_code": "ENROLLMENT",
+      "session": "December 2024",
+      "exam_date": 202412,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "9d861204f2709df6e0a31aae80aa8f39e49f0f0c984c0c9964b03e4249773055",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/JflPOV3DSVUZYdpb4lk7jF2STxCIikfmnnN8zxEj.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Enterprise Resource Planning (ERP)",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 61,
+      "avg_marks": 30.5,
+      "mark_share_pct": 14.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 E-business",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 58,
+      "avg_marks": 29.0,
+      "mark_share_pct": 13.6,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 1 Cyber Law",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 51,
+      "avg_marks": 25.5,
+      "mark_share_pct": 12.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 E-Retailing",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 49,
+      "avg_marks": 24.5,
+      "mark_share_pct": 11.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Cyber Securities",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 49,
+      "avg_marks": 24.5,
+      "mark_share_pct": 11.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Supply Chain Management",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 44,
+      "avg_marks": 22.0,
+      "mark_share_pct": 10.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Network and Website Security Risks Management",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 44,
+      "avg_marks": 22.0,
+      "mark_share_pct": 10.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 2 IT Act",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 38,
+      "avg_marks": 19.0,
+      "mark_share_pct": 8.9,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 E-business Design",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 4.0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Customer Relationship Management (CRM)",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 14,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.3,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 5.0,
+      "topic_hint": "commerce business",
+      "nodes": [
+        "n0002",
+        "n0010"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 5.0,
+      "topic_hint": "advantages disadvantages electronic retailing",
+      "nodes": [
+        "n0004",
+        "n0011"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M21CM05DC_202508_72e56571_A01",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "commerce"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.531,
+      "match_state": "suggested",
+      "stem": "What do you mean by e-Commerce?"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_A02",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "b2c",
+        "business",
+        "model",
+        "example"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "stem": "Define B2C business model with an example."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_A03",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "erp"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "stem": "Explain the concept of ERP."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_A04",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "procurement"
+      ],
+      "nodes": [
+        "n0014",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "stem": "What do you mean by E-procurement?"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_A05",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "cyberspace"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is cyberspace?"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_A06",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "terms",
+        "hacking",
+        "phishing"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "stem": "Explain the terms Hacking and Phishing."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_A07",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "computer",
+        "forensics"
+      ],
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "stem": "What do you mean by computer forensics?"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_A08",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "major",
+        "objectives",
+        "behind",
+        "framing",
+        "act"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State the major objectives behind framing IT Act 2000. (2X5=10)"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B09",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "commerce",
+        "business"
+      ],
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "family": "f01",
+      "match_score": 0.85,
+      "match_state": "suggested",
+      "stem": "Differentiate between E-Commerce and E-Business."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B10",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "electronic",
+        "retailing"
+      ],
+      "nodes": [
+        "n0004",
+        "n0011"
+      ],
+      "family": "f02",
+      "match_score": 0.713,
+      "match_state": "suggested",
+      "stem": "What are the advantages and disadvantages of electronic retailing?"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B11",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "advantages",
+        "epos"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "stem": "What are the advantages of EPOS?"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B12",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "benefit",
+        "adoption",
+        "scm",
+        "business"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Explain the benefit in adoption of SCM in business."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B13",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "features",
+        "erp"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.867,
+      "match_state": "suggested",
+      "stem": "Explain the features of ERP."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B14",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "benefits",
+        "cyber",
+        "security"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "stem": "Explain the benefits of cyber security?"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B15",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "comment",
+        "cybercrimes",
+        "against",
+        "government"
+      ],
+      "nodes": [
+        "n0010",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.476,
+      "match_state": "suggested",
+      "stem": "Comment on the cybercrimes against the Government."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B16",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "most",
+        "common",
+        "network",
+        "security",
+        "threats"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.725,
+      "match_state": "suggested",
+      "stem": "Explain the five most common network security threats."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B17",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "terms",
+        "governance",
+        "contract"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "stem": "Explain the two terms e-Governance and e-Contract."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_B18",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "scope",
+        "cyber",
+        "laws"
+      ],
+      "nodes": [
+        "n0013",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "Explain the scope of Cyber Laws. (5X6=30)"
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_C19",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "commerce",
+        "models"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.581,
+      "match_state": "suggested",
+      "stem": "Discuss about the different types of e-Commerce models."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_C20",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "procurement",
+        "various",
+        "steps",
+        "involved"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "stem": "Explain e-procurement and the various steps involved in it."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_C21",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "cybercrimes"
+      ],
+      "nodes": [
+        "n0010",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "stem": "Discuss about the different types of cybercrimes."
+    },
+    {
+      "id": "M21CM05DC_202508_72e56571_C22",
+      "paper_id": "M21CM05DC_202508_72e56571",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "salient",
+        "features",
+        "act"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "stem": "Explain the salient features of IT Act, 2000. (15X2=30)"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_A01",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "sentence",
+        "diksha"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write in two sentence about Diksha."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_A02",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "upi"
+      ],
+      "nodes": [
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What is UPI?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_A03",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "b2b",
+        "commerce"
+      ],
+      "nodes": [
+        "n0002",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is B2B Commerce?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_A04",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "marketing"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is e-marketing?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_A05",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "are",
+        "cyber",
+        "buyers"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "stem": "Who are Cyber buyers?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_A06",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "retail",
+        "crm"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.363,
+      "match_state": "suggested",
+      "stem": "Write about Retail CRM."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_A07",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "erp"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is ERP?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_A08",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "privacy",
+        "risk"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Privacy Risk? (2X5=10)"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B09",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "commerce",
+        "business"
+      ],
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "family": "f01",
+      "match_score": 0.85,
+      "match_state": "suggested",
+      "stem": "Differentiate between E-commerce and E-business."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B10",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "narrate",
+        "auction",
+        "model"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "Narrate Auction Model."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B11",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "briefly",
+        "factors",
+        "business",
+        "design"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.506,
+      "match_state": "suggested",
+      "stem": "Briefly explain any five Factors of E-business Design."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B12",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "mail",
+        "marketing"
+      ],
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is E-mail marketing?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B13",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "reasons",
+        "growing",
+        "importance",
+        "advertisements"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.575,
+      "match_state": "suggested",
+      "stem": "Explain the reasons for the growing importance of e-advertisements?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B14",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "disadvantages",
+        "electronic",
+        "retailing"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": "f02",
+      "match_score": 0.756,
+      "match_state": "suggested",
+      "stem": "What are the Disadvantages of Electronic Retailing?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B15",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "features",
+        "web",
+        "based",
+        "information",
+        "system"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.746,
+      "match_state": "suggested",
+      "stem": "Explain five Key features of web-based Information System."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B16",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "advantages",
+        "epos",
+        "store",
+        "owners"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "List out any five Advantages of EPOS for store owners."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B17",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "components",
+        "supply",
+        "chain"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.899,
+      "match_state": "suggested",
+      "stem": "Explain the components of the e-supply chain."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_B18",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "cyber",
+        "security",
+        "threats"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "stem": "Explain any five types of cyber security threats. (5X6=30)"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_C21",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "governance",
+        "major",
+        "initiatives",
+        "related",
+        "public",
+        "service",
+        "delivery"
+      ],
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "stem": "Explain e- governance? Explain five major initiatives related to public service delivery."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_C22",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "cyber",
+        "security",
+        "risk",
+        "management",
+        "six",
+        "major",
+        "business",
+        "issues"
+      ],
+      "nodes": [
+        "n0011",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "What is Cyber-security risk management? Explain six major E- business risk management issues."
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_C23",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "23",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "supply",
+        "chain",
+        "management",
+        "narrate",
+        "trends"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.464,
+      "match_state": "suggested",
+      "stem": "Explain Supply Chain Management. Narrate the Trends In Supply chain Management?"
+    },
+    {
+      "id": "M21CM05DC_202412_9d861204_C24",
+      "paper_id": "M21CM05DC_202412_9d861204",
+      "num": "24",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "erp",
+        "detail",
+        "process",
+        "implementation"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "What is ERP? Explain in detail the Process of ERP implementation. (15X2=30)"
+    }
+  ]
+}

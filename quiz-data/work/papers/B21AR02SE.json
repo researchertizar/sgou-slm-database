@@ -1,0 +1,1049 @@
+{
+  "schema": "papers/1",
+  "course": "B21AR02SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 8,
+  "papers": [
+    {
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "0f595093b4788c862bc3d1e00d56b3427e82d0e524000f2fdfc1a11370062741",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Zbcme2MTXxb5gKuA8YAsNlUAPR8VftTb0jZzTKoJ.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 0,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 0,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 0,
+          "choose": 12,
+          "total": 12
+        },
+        {
+          "name": "D",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0004",
+      "title": "الحاسوب-تاريخ تطوره وأجياله2 1.1.1تاريخ تطور الحاسوب3 1.1.2أجيال الحواسيب4 Unit 2",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 33.3,
+      "sec_types": [
+        "Sec B",
+        "Sec D (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 1 MS Word 2013 -تبويب \"ملف\" و\"الصفحة الرئيسية\"44 2.1.1برنامجMS Word 2013",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 33.3,
+      "sec_types": [
+        "Sec A",
+        "Sec B",
+        "Sec C",
+        "Sec D (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 1",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 16.7,
+      "sec_types": [
+        "Sec A",
+        "Sec C",
+        "Sec D (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "أنواع الحواسيب9 1.2.1أنواع الحواسيب10 Unit 3",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 16.7,
+      "sec_types": [
+        "Sec A",
+        "Sec B",
+        "Sec C",
+        "Sec D (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 5",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 0,
+      "avg_marks": 0.0,
+      "mark_share_pct": 0.0,
+      "sec_types": [
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Basics of MS Word and MS Powerpoint in Arabic",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 0,
+      "avg_marks": 0.0,
+      "mark_share_pct": 0.0,
+      "sec_types": [
+        "Sec A",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21AR02SE_202603_0f595093_A01",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "التخزين",
+        "السحاب"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هو التخزين السحاب ي ؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A02",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "إىل",
+        "جيل",
+        "أجيال",
+        "الحواسيب",
+        "نتمي",
+        "أنظمةibm",
+        "watson"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "stem": "إىل أي جيل من أجيال الحواسيب ت نتمي أنظمةIBM Watson ؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A03",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "وظيفة",
+        "عالمة",
+        "التبويب",
+        "الرئيسية",
+        "power",
+        "point"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "stem": "اذكر ي وظيفة عالمة التبويب \"الرئيسية\" ف MS Power Point"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A04",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "وظيفة",
+        "لوحة",
+        "المفاتيح؟"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.657,
+      "match_state": "suggested",
+      "stem": "ما هي وظيفة لوحة المفاتيح؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A05",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "مفتاح",
+        "االختصا",
+        "ويندوز؟",
+        "للتبديل",
+        "اللغات"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هو مفتاح االختصا ي ويندوز؟ ر للتبديل بي اللغات ف"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A06",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "ماذا",
+        "يمكن",
+        "نفعل",
+        "خالل",
+        "عالمة",
+        "التبويب",
+        "ملف"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.345,
+      "match_state": "suggested",
+      "stem": "ماذا يمكن أن نفعل من خالل عالمة التبويب \"ملف\"؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A07",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "مثاال",
+        "للب",
+        "مجيات",
+        "النظامية"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اذكر مثاال للب مجيات النظامية"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A08",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "الطريقة",
+        "إلضافة",
+        "فاصل",
+        "صفحة؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هي الطريقة إلضافة فاصل صفحة؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A09",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "األداة",
+        "المستخدمة",
+        "لتغيب",
+        "لون",
+        "النص؟"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "stem": "ما هي األداة المستخدمة لتغيب لون النص؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A10",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "وظيفة",
+        "عالمة",
+        "التبويب",
+        "االنتقاالت"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.421,
+      "match_state": "suggested",
+      "stem": "اذكر \"وظيفة عالمة التبويب \"االنتقاالت"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A11",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "االنبر",
+        "نت؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هو االنبر نت؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A12",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "االختصار",
+        "لفتح",
+        "مستند",
+        "جديد؟"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "ما هو االختصار لفتح مستند جديد؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A13",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "الذي",
+        "يعرف",
+        "بلقب",
+        "أبو",
+        "الحاسوب",
+        "الحديث"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.517,
+      "match_state": "suggested",
+      "stem": "من الذي يعرف بلقب \"أبو الحاسوب الحديث\"؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A14",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "األداة",
+        "المستخدمة",
+        "لتقسيم",
+        "النصوص",
+        "إىل",
+        "أعمدة",
+        "متعددة؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما األداة المستخدمة لتقسيم النصوص إىل أعمدة متعددة؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_A15",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [
+        "إىل",
+        "نوع",
+        "الحواسيب",
+        "ينتمfugaku",
+        "اليابان",
+        "وsummit",
+        "الواليات",
+        "المتحدة؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "إىل أي نوع من الحواسيب ينتمFugaku في اليابان وSummit في الواليات المتحدة؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B16",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "ماذا",
+        "تعرف",
+        "آلة",
+        "جدولة",
+        "لهولب",
+        "يت؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ماذا تعرف عن آلة جدولة لهولب يت؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B17",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "اذكر",
+        "أربعة",
+        "أمثلة",
+        "ألجهزة",
+        "وحدات",
+        "اإلدخال؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اذكر أربعة أمثلة ألجهزة وحدات اإلدخال؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B18",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "كيف",
+        "يمكن",
+        "تخصيص",
+        "تأثب",
+        "االنتقال",
+        "لتحديد",
+        "كيفية",
+        "ظهور"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "كيف يمكن تخصيص تأثب االنتقال لتحديد كيفية ظهور التأثب ؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B19",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "العروض",
+        "التقديمية؟",
+        "فائدة",
+        "استخدام",
+        "الرسوم",
+        "البيانية"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ي العروض التقديمية؟ ما هي فائدة استخدام الرسوم البيانية ف"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B20",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "الخطوات",
+        "لفتح",
+        "ملف",
+        "موجود؟"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "stem": "ما هي الخطوات لفتح ملف موجود؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B21",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "تبويب",
+        "الحركات",
+        "ماذا",
+        "يعن",
+        "حركة",
+        "الدخول"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ي تبويب \"الحركات\"؟ ماذا يعن ي \"حركة الدخول\" ف"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B22",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "وظيفة",
+        "مربعات",
+        "النصوص؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هي وظيفة مربعات النصوص؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B23",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "اذكر",
+        "مثالي",
+        "ألجهزة",
+        "وحدة",
+        "الجهاز"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "اذكر مثالي ألجهزة وحدة الجهاز"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B24",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "الخوادم"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "ما هي \"الخوادم\" ؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_B25",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "جامعة",
+        "صمّم",
+        "فeniac"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ي أي جامعة صمّم فENIAC ؟"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C26",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "وحدات",
+        "اإلخراج"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "وحدات اإلخراج"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C27",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "الحاسوب",
+        "أقسام",
+        "الذاكرة"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.326,
+      "match_state": "suggested",
+      "stem": "ي الحاسوب أقسام الذاكرة ف"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C28",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "مجموعة"
+      ],
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "\"مجموعة \"خط"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C29",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "مجموعة",
+        "رسومات",
+        "توضيحية",
+        "التبويب",
+        "إدراج",
+        "فms",
+        "word"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "مجموعة رسومات توضيحية \"ي التبويب \"إدراج ف ي فMS Word 2013"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C30",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "ويندوز",
+        "إعداد",
+        "اللغة",
+        "العربية"
+      ],
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.632,
+      "match_state": "suggested",
+      "stem": "ي ويندوز إعداد اللغة العربية ف"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C31",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "تبويب",
+        "الصفحة",
+        "الرئيسة",
+        "مجموعة",
+        "رسم",
+        "power",
+        "point"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ي ي تبويب \"الصفحة الرئيسة\" ف مجموعة رسم ف MS Power Point"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C32",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "مجموعة",
+        "جدول",
+        "التبويب",
+        "إدراج",
+        "فms",
+        "word"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "مجموعة جدول \"ي التبويب \"إدراج ف ي فMS Word 2013"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C33",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "التطبيقات",
+        "التعليمية",
+        "لإلنبر"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "stem": "التطبيقات التعليمية لإلنبر نت"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C34",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "التعليم",
+        "تحديات",
+        "استخدام",
+        "االنبر"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.271,
+      "match_state": "suggested",
+      "stem": "ي التعليم تحديات استخدام االنبر نت ف"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C35",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "خيارات",
+        "ويد",
+        "word",
+        "options"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.353,
+      "match_state": "suggested",
+      "stem": "خيارات ويد(MS Word Options)"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C36",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "حفظ",
+        "وحفظ",
+        "باسم",
+        "تبويب",
+        "ملف",
+        "word"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "stem": "حفظ وحفظ باسم ي ف ي تبويب \"ملف\" ف MS Word"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_C37",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "أبرز",
+        "مالمح",
+        "الجيلي",
+        "األول",
+        "والثاب",
+        "أجيال",
+        "الحواسيب؟",
+        "code"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما أبرز مالمح الجيلي األول والثاب ي من أجيال الحواسيب؟ QP CODE H1105"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_D38",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 3,
+      "keywords": [
+        "معدات",
+        "الحاسوب"
+      ],
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.576,
+      "match_state": "suggested",
+      "stem": "معدات الحاسوب"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_D39",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 3,
+      "keywords": [
+        "التبويب",
+        "تخطيط",
+        "الصفحة",
+        "فms",
+        "word"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.432,
+      "match_state": "suggested",
+      "stem": "\"التبويب \"تخطيط الصفحة ي فMS Word 2013"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_D40",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "40",
+      "section": "D",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 3,
+      "keywords": [
+        "تبويب",
+        "إدراج",
+        "power",
+        "point"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "stem": "ي تبويب \"إدراج\" ف MS Power Point"
+    },
+    {
+      "id": "B21AR02SE_202603_0f595093_D41",
+      "paper_id": "B21AR02SE_202603_0f595093",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 3,
+      "keywords": [
+        "أنواع",
+        "الحواسيب"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "أنواع الحواسيب"
+    }
+  ]
+}

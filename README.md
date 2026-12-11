@@ -19,6 +19,8 @@ Offline-first, adaptive Progressive Web App (PWA) for **Sree Narayana Guru Open 
 
 ## Development & Verification
 
+For the source map, runtime/data flows, state and privacy invariants, and per-module responsibilities, see the [Developer Guide](docs/DEVELOPER_GUIDE.md).
+
 ```bash
 # Build unified catalogue & sitemaps
 npm run data:build

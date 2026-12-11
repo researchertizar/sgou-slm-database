@@ -1,0 +1,2168 @@
+{
+  "course": "B21CA05DC",
+  "families": [
+    {
+      "avg_marks": 4.0,
+      "family": "f01",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "different types constraints"
+    },
+    {
+      "avg_marks": 2.0,
+      "family": "f02",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "levels data abstraction"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202602,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "February 2026",
+      "sha256": "a514aea631b502727afae920e7794f168eb129cf9bff79c0068a78cd1bb779a2",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/pUogDpaexaMTC2TTsvI4Hy3iFd53XMbD8x6XO2l8.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "d7b3fe1fe5bd8973ef9900209a510e6b3894dd2b03beb24e142c02ae03ac45e8",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/0VbVWilQlIgqSrqnHUQkvl0KcwYSYxwEJosTi1pq.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A01",
+      "keywords": [
+        "term",
+        "dbms"
+      ],
+      "marks": 1,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0007"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A02",
+      "keywords": [
+        "mention",
+        "objective",
+        "database",
+        "system"
+      ],
+      "marks": 1,
+      "match_score": 0.299,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0018"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A03",
+      "keywords": [
+        "functional",
+        "dependency"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A04",
+      "keywords": [
+        "condition",
+        "first",
+        "normal",
+        "form"
+      ],
+      "marks": 1,
+      "match_score": 0.552,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A05",
+      "keywords": [
+        "identify",
+        "purpose",
+        "attribute"
+      ],
+      "marks": 1,
+      "match_score": 0.331,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A06",
+      "keywords": [
+        "term",
+        "primary",
+        "key"
+      ],
+      "marks": 1,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A07",
+      "keywords": [
+        "meaning",
+        "weak",
+        "entity"
+      ],
+      "marks": 1,
+      "match_score": 0.557,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A08",
+      "keywords": [
+        "role",
+        "domain",
+        "sql"
+      ],
+      "marks": 1,
+      "match_score": 0.281,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A09",
+      "keywords": [
+        "purpose",
+        "view"
+      ],
+      "marks": 1,
+      "match_score": 0.634,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A10",
+      "keywords": [
+        "cursor",
+        "sql"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0027"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A11",
+      "keywords": [
+        "meaning",
+        "trigger"
+      ],
+      "marks": 1,
+      "match_score": 0.338,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A12",
+      "keywords": [
+        "transaction"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A13",
+      "keywords": [
+        "specify",
+        "meaning",
+        "lock"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A14",
+      "keywords": [
+        "logical",
+        "data",
+        "independence"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_A15",
+      "keywords": [
+        "mention",
+        "advantage",
+        "tier",
+        "architecture"
+      ],
+      "marks": 1,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "B21CA05DC_202602_a514aea6_B16",
+      "keywords": [
+        "levels",
+        "data",
+        "abstraction"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B17",
+      "keywords": [
+        "compare",
+        "entity",
+        "relationship"
+      ],
+      "marks": 2,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B18",
+      "keywords": [
+        "types",
+        "keys",
+        "examples"
+      ],
+      "marks": 2,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B19",
+      "keywords": [
+        "multivalued",
+        "attribute",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.549,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B20",
+      "keywords": [
+        "different",
+        "types",
+        "failures",
+        "transaction"
+      ],
+      "marks": 2,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0004"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B21",
+      "keywords": [
+        "classify",
+        "sql",
+        "data",
+        "types",
+        "examples"
+      ],
+      "marks": 2,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B22",
+      "keywords": [
+        "aggregate",
+        "functions"
+      ],
+      "marks": 2,
+      "match_score": 0.851,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0026"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B23",
+      "keywords": [
+        "use",
+        "parameter",
+        "sql"
+      ],
+      "marks": 2,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B24",
+      "keywords": [
+        "steps",
+        "create",
+        "stored",
+        "procedure"
+      ],
+      "marks": 2,
+      "match_score": 0.356,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0013"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_B25",
+      "keywords": [
+        "concept",
+        "serializability"
+      ],
+      "marks": 2,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0004"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C26",
+      "keywords": [
+        "differentiate",
+        "implicit",
+        "cursor",
+        "explicit"
+      ],
+      "marks": 4,
+      "match_score": 0.589,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C27",
+      "keywords": [
+        "diagram",
+        "symbols"
+      ],
+      "marks": 4,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C28",
+      "keywords": [
+        "briefly",
+        "conditions",
+        "deadlock"
+      ],
+      "marks": 4,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21CA05DC_202602_a514aea6_C29",
+      "keywords": [
+        "different",
+        "types",
+        "constraints"
+      ],
+      "marks": 4,
+      "match_score": 0.698,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C30",
+      "keywords": [
+        "commonly",
+        "used",
+        "sql",
+        "functions"
+      ],
+      "marks": 4,
+      "match_score": 0.636,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0027"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C31",
+      "keywords": [
+        "ddl",
+        "dml",
+        "operations",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.305,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C32",
+      "keywords": [
+        "explicit",
+        "cursor",
+        "working",
+        "steps"
+      ],
+      "marks": 4,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C33",
+      "keywords": [
+        "creation",
+        "use",
+        "stored",
+        "function"
+      ],
+      "marks": 4,
+      "match_score": 0.258,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C34",
+      "keywords": [
+        "deadlock",
+        "detection",
+        "resolution",
+        "techniques"
+      ],
+      "marks": 4,
+      "match_score": 0.555,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_C35",
+      "keywords": [
+        "locking",
+        "types",
+        "used",
+        "concurrency",
+        "control"
+      ],
+      "marks": 4,
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0019"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_D36",
+      "keywords": [
+        "advantages",
+        "dbms",
+        "over",
+        "file",
+        "systems"
+      ],
+      "marks": 15,
+      "match_score": 0.49,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_D37",
+      "keywords": [
+        "normalization",
+        "process",
+        "example"
+      ],
+      "marks": 15,
+      "match_score": 0.317,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_D38",
+      "keywords": [
+        "sql",
+        "trigger",
+        "structure",
+        "uses"
+      ],
+      "marks": 15,
+      "match_score": 0.329,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202602_a514aea6_D39",
+      "keywords": [
+        "transaction",
+        "states",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0017"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202602_a514aea6",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A01",
+      "keywords": [
+        "schema",
+        "describes",
+        "data",
+        "organized",
+        "stored",
+        "according",
+        "model",
+        "database"
+      ],
+      "marks": 1,
+      "match_score": 0.65,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A02",
+      "keywords": [
+        "who",
+        "responsible",
+        "overall",
+        "management",
+        "maintenance",
+        "database"
+      ],
+      "marks": 1,
+      "match_score": 0.515,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A03",
+      "keywords": [
+        "mechanism",
+        "used",
+        "control",
+        "simultaneous",
+        "access",
+        "data",
+        "multiple",
+        "transactions"
+      ],
+      "marks": 1,
+      "match_score": 0.614,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A04",
+      "keywords": [
+        "weak",
+        "entity"
+      ],
+      "marks": 1,
+      "match_score": 0.859,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0007"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A05",
+      "keywords": [
+        "foreign",
+        "key"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A06",
+      "keywords": [
+        "smallest",
+        "unit",
+        "data",
+        "database"
+      ],
+      "marks": 1,
+      "match_score": 0.616,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A07",
+      "keywords": [
+        "domain"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A08",
+      "keywords": [
+        "functional",
+        "dependency",
+        "occurs",
+        "there",
+        "relationship",
+        "between",
+        "non",
+        "key"
+      ],
+      "marks": 1,
+      "match_score": 0.736,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A09",
+      "keywords": [
+        "normal",
+        "form",
+        "eliminates",
+        "partial",
+        "dependency"
+      ],
+      "marks": 1,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A10",
+      "keywords": [
+        "name",
+        "sql",
+        "clause",
+        "used",
+        "filter",
+        "records"
+      ],
+      "marks": 1,
+      "match_score": 0.489,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0009"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A11",
+      "keywords": [
+        "sql",
+        "command",
+        "used",
+        "permanently",
+        "delete",
+        "table",
+        "database"
+      ],
+      "marks": 1,
+      "match_score": 0.659,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A12",
+      "keywords": [
+        "specify",
+        "command",
+        "used",
+        "undo",
+        "changes",
+        "made",
+        "dml",
+        "statements"
+      ],
+      "marks": 1,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A13",
+      "keywords": [
+        "does",
+        "length",
+        "function",
+        "return"
+      ],
+      "marks": 1,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0008"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A14",
+      "keywords": [
+        "identify",
+        "keyword",
+        "used",
+        "reverse",
+        "order",
+        "iteration",
+        "loop"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_A15",
+      "keywords": [
+        "name",
+        "types",
+        "cursors",
+        "sql"
+      ],
+      "marks": 1,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "B21CA05DC_202507_d7b3fe1f_B16",
+      "keywords": [
+        "levels",
+        "data",
+        "abstraction",
+        "dbms"
+      ],
+      "marks": 2,
+      "match_score": 0.732,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B17",
+      "keywords": [
+        "relationship",
+        "set"
+      ],
+      "marks": 2,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B18",
+      "keywords": [
+        "generalization",
+        "specialization",
+        "modeling"
+      ],
+      "marks": 2,
+      "match_score": 0.482,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B19",
+      "keywords": [
+        "delete",
+        "truncate",
+        "commands",
+        "sql"
+      ],
+      "marks": 2,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0009"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B20",
+      "keywords": [
+        "scalar",
+        "functions",
+        "sql"
+      ],
+      "marks": 2,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B21",
+      "keywords": [
+        "parameter",
+        "modes",
+        "used",
+        "procedures"
+      ],
+      "marks": 2,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B22",
+      "keywords": [
+        "conditions",
+        "deadlock"
+      ],
+      "marks": 2,
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B23",
+      "keywords": [
+        "serializability",
+        "dbms"
+      ],
+      "marks": 2,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0004"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B24",
+      "keywords": [
+        "key",
+        "properties",
+        "transaction",
+        "management"
+      ],
+      "marks": 2,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0010"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_B25",
+      "keywords": [
+        "sql",
+        "character",
+        "set"
+      ],
+      "marks": 2,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0023"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C26",
+      "keywords": [
+        "you",
+        "mean",
+        "data",
+        "independence",
+        "different",
+        "schema",
+        "levels"
+      ],
+      "marks": 4,
+      "match_score": 0.364,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C27",
+      "keywords": [
+        "different",
+        "types",
+        "database",
+        "users"
+      ],
+      "marks": 4,
+      "match_score": 0.691,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C28",
+      "keywords": [
+        "structure",
+        "sql",
+        "block",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21CA05DC_202507_d7b3fe1f_C29",
+      "keywords": [
+        "different",
+        "types",
+        "integrity",
+        "constraints"
+      ],
+      "marks": 4,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C30",
+      "keywords": [
+        "sql",
+        "conditional",
+        "statements"
+      ],
+      "marks": 4,
+      "match_score": 0.628,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C31",
+      "keywords": [
+        "database",
+        "triggers",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C32",
+      "keywords": [
+        "various",
+        "types",
+        "failures",
+        "databases"
+      ],
+      "marks": 4,
+      "match_score": 0.639,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C33",
+      "keywords": [
+        "use",
+        "group",
+        "having",
+        "clauses",
+        "sql",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C34",
+      "keywords": [
+        "undo",
+        "redo",
+        "operations",
+        "recovery"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_C35",
+      "keywords": [
+        "locks",
+        "shared",
+        "exclusive"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_D36",
+      "keywords": [
+        "different",
+        "data",
+        "models",
+        "detail"
+      ],
+      "marks": 15,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_D37",
+      "keywords": [
+        "normalization",
+        "1nf",
+        "2nf",
+        "3nf",
+        "suitable",
+        "example"
+      ],
+      "marks": 15,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_D38",
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "sql",
+        "write",
+        "program",
+        "print",
+        "fibonacci",
+        "series"
+      ],
+      "marks": 15,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA05DC_202507_d7b3fe1f_D39",
+      "keywords": [
+        "pessimistic",
+        "optimistic",
+        "concurrency",
+        "control",
+        "methods",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA05DC_202507_d7b3fe1f",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 270,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 26.5,
+      "mark_share_pct": 12.5,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 SQL Concepts",
+      "total_marks": 53
+    },
+    {
+      "avg_marks": 25.5,
+      "mark_share_pct": 12.0,
+      "node_id": "n0007",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Functional Dependency",
+      "total_marks": 51
+    },
+    {
+      "avg_marks": 24.5,
+      "mark_share_pct": 11.6,
+      "node_id": "n0003",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Database System Architecture",
+      "total_marks": 49
+    },
+    {
+      "avg_marks": 22.5,
+      "mark_share_pct": 10.6,
+      "node_id": "n0002",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Introduction to DBMS",
+      "total_marks": 45
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 7.1,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Digital Transmission Entity-Relationship Model",
+      "total_marks": 30
+    },
+    {
+      "avg_marks": 13.5,
+      "mark_share_pct": 6.4,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Introduction to PL/SQL",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.1,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Views and Transaction Control Statement",
+      "total_marks": 26
+    },
+    {
+      "avg_marks": 10.5,
+      "mark_share_pct": 5.0,
+      "node_id": "n0005",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 ER Model to Database Schema",
+      "total_marks": 21
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.7,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Cursors Unit 3 Procedures and Functions",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.7,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Introduction to Transaction Management",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 9.5,
+      "mark_share_pct": 4.5,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Serializability",
+      "total_marks": 19
+    },
+    {
+      "avg_marks": 7.5,
+      "mark_share_pct": 3.5,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Deadlocks",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.8,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Built-in Functions",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 5.5,
+      "mark_share_pct": 2.6,
+      "node_id": "n0027",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Experiment 6 SQL Concepts: Views, Triggers, Procedures, Functions, and Cursors",
+      "total_marks": 11
+    },
+    {
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.1,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Types of Failures and Recovery Outlines",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.9,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Triggers",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 1.5,
+      "mark_share_pct": 0.7,
+      "node_id": "n0022",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Experiment 2 Implementation of Basic Queries in SQL",
+      "total_marks": 3
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.5,
+      "node_id": "n0023",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Experiment 3 Using Set Operations, Joins, Nesting of Queries",
+      "total_marks": 2
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.5,
+      "node_id": "n0026",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Experiment 5 Using GROUP BY, HAVING, and SUBSTRING Functions",
+      "total_marks": 2
+    },
+    {
+      "avg_marks": 0.5,
+      "mark_share_pct": 0.2,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "PART - II Block 04 Transaction Management",
+      "total_marks": 1
+    }
+  ]
+}

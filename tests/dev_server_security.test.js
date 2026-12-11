@@ -1,3 +1,4 @@
+// Security checks for the local static development server's paths, headers, and request handling.
 const test = require('node:test');
 const assert = require('node:assert');
 const http = require('node:http');

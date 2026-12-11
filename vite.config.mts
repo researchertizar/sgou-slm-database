@@ -1,3 +1,4 @@
+// Vite config and static-bundle plugin: copies public files and injects hashed asset/version metadata into sw.js.
 import { defineConfig, type Plugin } from 'vite';
 import crypto from 'node:crypto';
 import fs from 'node:fs';

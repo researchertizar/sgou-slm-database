@@ -1,0 +1,1328 @@
+{
+  "course": "M21CM02DE",
+  "families": [
+    {
+      "avg_marks": 5.0,
+      "family": "f01",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "process standard costing"
+    },
+    {
+      "avg_marks": 5.0,
+      "family": "f02",
+      "nodes": [
+        "n0015",
+        "n0006"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "steps driver caused budgeting"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "0f64917969b42df9839c135074b776e9c8821b54dbe6bcee16f9bcf798814d9b",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/tUy7jHo5C88xVqsYetavmJhUeNPJilX6eQRDBg92.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "433ead7a16cd78c8d299bf9d8db24b699590e7d99dcc7774183ab79e7f319a6d",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/zsm9nZHiqWbvyrWmdqmZjwx1v54dCkMC2aH8eAms.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_A01",
+      "keywords": [
+        "marginal",
+        "cost"
+      ],
+      "marks": 2,
+      "match_score": 0.876,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_A02",
+      "keywords": [
+        "you",
+        "mean",
+        "enterprise",
+        "performance",
+        "management"
+      ],
+      "marks": 2,
+      "match_score": 0.522,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_A03",
+      "keywords": [
+        "standard",
+        "costing"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0005"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_A04",
+      "keywords": [
+        "overheads"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_A05",
+      "keywords": [
+        "activity",
+        "based",
+        "costing"
+      ],
+      "marks": 2,
+      "match_score": 0.919,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0016"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_A06",
+      "keywords": [
+        "does",
+        "labour",
+        "cost",
+        "variance",
+        "help",
+        "control"
+      ],
+      "marks": 2,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_A07",
+      "keywords": [
+        "business",
+        "intelligence"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_A08",
+      "keywords": [
+        "behavioural",
+        "cost",
+        "management"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0013"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_B09",
+      "keywords": [
+        "uses",
+        "marginal",
+        "costing"
+      ],
+      "marks": 5,
+      "match_score": 0.902,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_B10",
+      "keywords": [
+        "identify",
+        "stages",
+        "involved",
+        "designing",
+        "abc",
+        "systems"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_B11",
+      "keywords": [
+        "calculate",
+        "cost",
+        "plus",
+        "markup",
+        "transfer",
+        "price",
+        "wristwatch",
+        "total"
+      ],
+      "marks": 5,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0002"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_B12",
+      "keywords": [
+        "objectives",
+        "intercompany",
+        "transfer",
+        "pricing",
+        "scheme"
+      ],
+      "marks": 5,
+      "match_score": 0.715,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M21CM02DE_202603_0f649179_B13",
+      "keywords": [
+        "process",
+        "standard",
+        "costing"
+      ],
+      "marks": 5,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_B14",
+      "keywords": [
+        "calculate",
+        "labour",
+        "cost",
+        "variance",
+        "following",
+        "details",
+        "dream",
+        "ride"
+      ],
+      "marks": 5,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_B15",
+      "keywords": [
+        "bench",
+        "marking",
+        "techniques",
+        "cost",
+        "accounting"
+      ],
+      "marks": 5,
+      "match_score": 0.467,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_B16",
+      "keywords": [
+        "determine",
+        "amount",
+        "fixed",
+        "expenses",
+        "following",
+        "particulars",
+        "sales",
+        "direct"
+      ],
+      "marks": 5,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M21CM02DE_202603_0f649179_B17",
+      "keywords": [
+        "steps",
+        "driver",
+        "caused",
+        "budgeting"
+      ],
+      "marks": 5,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_B18",
+      "keywords": [
+        "you",
+        "are",
+        "required",
+        "determine",
+        "contribution",
+        "following",
+        "particulars",
+        "sales"
+      ],
+      "marks": 5,
+      "match_score": 0.518,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_C19",
+      "keywords": [
+        "managerial",
+        "application",
+        "marginal",
+        "costing"
+      ],
+      "marks": 15,
+      "match_score": 0.589,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_C20",
+      "keywords": [
+        "producing",
+        "10kg",
+        "cemex",
+        "standard",
+        "material",
+        "requirements",
+        "quantity",
+        "rate"
+      ],
+      "marks": 15,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_C21",
+      "keywords": [
+        "sigma",
+        "manufacturing",
+        "ltd",
+        "manufactures",
+        "products",
+        "product",
+        "annual",
+        "operational"
+      ],
+      "marks": 15,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202603_0f649179_C22",
+      "keywords": [
+        "cost",
+        "accounting",
+        "standards",
+        "examples",
+        "also",
+        "briefly",
+        "importance",
+        "ensuring"
+      ],
+      "marks": 15,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202603_0f649179",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_A01",
+      "keywords": [
+        "you",
+        "mean",
+        "marginal",
+        "cost"
+      ],
+      "marks": 2,
+      "match_score": 0.633,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0015"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_A02",
+      "keywords": [
+        "strategic",
+        "decision",
+        "making"
+      ],
+      "marks": 2,
+      "match_score": 0.845,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_A03",
+      "keywords": [
+        "you",
+        "mean",
+        "ratio"
+      ],
+      "marks": 2,
+      "match_score": 0.557,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0015"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_A04",
+      "keywords": [
+        "you",
+        "mean",
+        "activity",
+        "based",
+        "budgeting"
+      ],
+      "marks": 2,
+      "match_score": 0.605,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0010"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_A05",
+      "keywords": [
+        "you",
+        "mean",
+        "erp"
+      ],
+      "marks": 2,
+      "match_score": 0.563,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0003"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_A06",
+      "keywords": [
+        "you",
+        "mean",
+        "behavioural",
+        "cost",
+        "management"
+      ],
+      "marks": 2,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_A07",
+      "keywords": [
+        "you",
+        "mean",
+        "material",
+        "cost",
+        "variance"
+      ],
+      "marks": 2,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0015"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_A08",
+      "keywords": [
+        "you",
+        "mean",
+        "overheads"
+      ],
+      "marks": 2,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0015"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_B09",
+      "keywords": [
+        "out",
+        "differences",
+        "between",
+        "marginal",
+        "costing",
+        "absorption"
+      ],
+      "marks": 5,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_B10",
+      "keywords": [
+        "out",
+        "some",
+        "features",
+        "marginal",
+        "costing"
+      ],
+      "marks": 5,
+      "match_score": 0.532,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M21CM02DE_202507_433ead7a_B11",
+      "keywords": [
+        "out",
+        "process",
+        "standard",
+        "costing"
+      ],
+      "marks": 5,
+      "match_score": 0.581,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_B12",
+      "keywords": [
+        "out",
+        "some",
+        "advantages",
+        "activity",
+        "based",
+        "costing"
+      ],
+      "marks": 5,
+      "match_score": 0.499,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0016"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_B13",
+      "keywords": [
+        "importance",
+        "cost",
+        "accounting",
+        "standards"
+      ],
+      "marks": 5,
+      "match_score": 0.84,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0005"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_B14",
+      "keywords": [
+        "calculate",
+        "ratio",
+        "following",
+        "data",
+        "year",
+        "sales",
+        "profit"
+      ],
+      "marks": 5,
+      "match_score": 0.304,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_B15",
+      "keywords": [
+        "following",
+        "information",
+        "calculate",
+        "break",
+        "even",
+        "sales",
+        "variable",
+        "cost"
+      ],
+      "marks": 5,
+      "match_score": 0.596,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_B16",
+      "keywords": [
+        "given",
+        "standard",
+        "hours",
+        "per",
+        "hour",
+        "actual",
+        "calculate",
+        "labor"
+      ],
+      "marks": 5,
+      "match_score": 0.418,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0007"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_B17",
+      "keywords": [
+        "elucidate",
+        "importance",
+        "enterprise",
+        "performance",
+        "management"
+      ],
+      "marks": 5,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M21CM02DE_202507_433ead7a_B18",
+      "keywords": [
+        "steps",
+        "involved",
+        "driver",
+        "caused",
+        "budgeting"
+      ],
+      "marks": 5,
+      "match_score": 0.688,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0006"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_C19",
+      "keywords": [
+        "you",
+        "mean",
+        "transfer",
+        "pricing",
+        "methods"
+      ],
+      "marks": 15,
+      "match_score": 0.421,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_C20",
+      "keywords": [
+        "given",
+        "following",
+        "data",
+        "sales",
+        "variable",
+        "cost",
+        "fixed",
+        "calculate"
+      ],
+      "marks": 15,
+      "match_score": 0.264,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_C21",
+      "keywords": [
+        "company",
+        "manufactures",
+        "sell",
+        "items",
+        "products",
+        "are",
+        "same",
+        "set"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM02DE_202507_433ead7a_C22",
+      "keywords": [
+        "applications",
+        "marginal",
+        "costing",
+        "managerial",
+        "decision",
+        "making"
+      ],
+      "marks": 15,
+      "match_score": 0.525,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM02DE_202507_433ead7a",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 252,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 43.5,
+      "mark_share_pct": 22.4,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Introduction to Marginal Costing",
+      "total_marks": 87
+    },
+    {
+      "avg_marks": 23.5,
+      "mark_share_pct": 12.1,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Transfer Pricing Models",
+      "total_marks": 47
+    },
+    {
+      "avg_marks": 22.5,
+      "mark_share_pct": 11.6,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Marginal Costing and Decision-making",
+      "total_marks": 45
+    },
+    {
+      "avg_marks": 22.0,
+      "mark_share_pct": 11.3,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Activity-Based Coasting (ABC)",
+      "total_marks": 44
+    },
+    {
+      "avg_marks": 17.5,
+      "mark_share_pct": 9.0,
+      "node_id": "n0015",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Strategic Concepts and Applications in Cost and Management Accounting",
+      "total_marks": 35
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 8.7,
+      "node_id": "n0005",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Material Variance",
+      "total_marks": 34
+    },
+    {
+      "avg_marks": 14.5,
+      "mark_share_pct": 7.5,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Cost Accounting Standards",
+      "total_marks": 29
+    },
+    {
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.7,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Behavioural Cost Management",
+      "total_marks": 22
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 4.4,
+      "node_id": "n0006",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Labour Cost Variance",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 4.4,
+      "node_id": "n0007",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Variance Overhead Cost Variance",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 3.5,
+      "mark_share_pct": 1.8,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Enterprise Performance Management",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 2.5,
+      "mark_share_pct": 1.3,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Unit 4 Sales Value Variance",
+      "total_marks": 5
+    }
+  ]
+}

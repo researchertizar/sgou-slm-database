@@ -19,7 +19,7 @@
         "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
         "pages": { "type": "integer", "minimum": 1 },
         "page_offset": { "type": "integer" },
-        "method": { "type": "string", "enum": ["bookmarks", "contents", "headings", "manual"] },
+        "method": { "type": "string", "enum": ["bookmarks", "contents", "ocr_contents", "headings", "manual"] },
         "font_legacy": { "type": "boolean" }
       }
     },

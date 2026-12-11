@@ -1,0 +1,2306 @@
+{
+  "course": "B21EC01DE",
+  "families": [
+    {
+      "avg_marks": 4.0,
+      "family": "f01",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "scope mathematical economics"
+    },
+    {
+      "avg_marks": 2.5,
+      "family": "f02",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "meant input output analysis"
+    },
+    {
+      "avg_marks": 1.0,
+      "family": "f03",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "production function"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202602,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "February 2026",
+      "sha256": "c95d60108f0dcfef2d0d26f65a7d6c3e7a6f32c28b2a7b3336322c5b59567a12",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/afSKf7R0mvqRctl33rtuvjMkoVrmh7dVRmzjiYcE.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "a90fcac4f0129085ba42179f741ee1ae1b54c886910e9516e4b97cd13b593cb5",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Lzy7x290t268dHLYstYsXDN1PZX6AUxstSn6yORp.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A01",
+      "keywords": [
+        "economic",
+        "model"
+      ],
+      "marks": 1,
+      "match_score": 0.846,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0016"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A02",
+      "keywords": [
+        "algebraic",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A03",
+      "keywords": [
+        "marginal",
+        "rate",
+        "substitution",
+        "mrs"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0010"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A04",
+      "keywords": [
+        "income",
+        "elasticity",
+        "demand"
+      ],
+      "marks": 1,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A05",
+      "keywords": [
+        "second",
+        "order",
+        "condition",
+        "minimisation"
+      ],
+      "marks": 1,
+      "match_score": 0.596,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A06",
+      "keywords": [
+        "hessian",
+        "determinant"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0017"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A07",
+      "keywords": [
+        "lagrange",
+        "multiplier"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A08",
+      "keywords": [
+        "utility",
+        "maximisation",
+        "rule"
+      ],
+      "marks": 1,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "B21EC01DE_202602_c95d6010_A09",
+      "keywords": [
+        "production",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A10",
+      "keywords": [
+        "meant",
+        "returns",
+        "scale"
+      ],
+      "marks": 1,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A11",
+      "keywords": [
+        "slack",
+        "variable"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "B21EC01DE_202602_c95d6010_A12",
+      "keywords": [
+        "meant",
+        "input",
+        "output",
+        "analysis"
+      ],
+      "marks": 1,
+      "match_score": 0.497,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A13",
+      "keywords": [
+        "hawkins",
+        "simon",
+        "condition"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A14",
+      "keywords": [
+        "person",
+        "game"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_A15",
+      "keywords": [
+        "gross",
+        "output",
+        "industry",
+        "units",
+        "intermediate",
+        "demand",
+        "find",
+        "final"
+      ],
+      "marks": 1,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B16",
+      "keywords": [
+        "explicit",
+        "function",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B17",
+      "keywords": [
+        "parameters",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B18",
+      "keywords": [
+        "distinguish",
+        "between",
+        "variable",
+        "constant"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B19",
+      "keywords": [
+        "mention",
+        "factors",
+        "affecting",
+        "price",
+        "elasticity",
+        "demand"
+      ],
+      "marks": 2,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B20",
+      "keywords": [
+        "total",
+        "cost",
+        "producing",
+        "commodity",
+        "given",
+        "2q2",
+        "find",
+        "marginal"
+      ],
+      "marks": 2,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B21",
+      "keywords": [
+        "cross",
+        "elasticity",
+        "demand",
+        "examples"
+      ],
+      "marks": 2,
+      "match_score": 0.733,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B22",
+      "keywords": [
+        "budget",
+        "constraint"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B23",
+      "keywords": [
+        "degree",
+        "homogeneity"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B24",
+      "keywords": [
+        "applications",
+        "linear",
+        "programming",
+        "economics"
+      ],
+      "marks": 2,
+      "match_score": 0.724,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0002"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B25",
+      "keywords": [
+        "term",
+        "feasible",
+        "region"
+      ],
+      "marks": 2,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B26",
+      "keywords": [
+        "assumptions",
+        "linear",
+        "programming"
+      ],
+      "marks": 2,
+      "match_score": 0.543,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0002"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B27",
+      "keywords": [
+        "concept",
+        "game",
+        "theory",
+        "its",
+        "relevance",
+        "economics"
+      ],
+      "marks": 2,
+      "match_score": 0.285,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0017"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B28",
+      "keywords": [
+        "viability",
+        "economy"
+      ],
+      "marks": 2,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B29",
+      "keywords": [
+        "distinguish",
+        "between",
+        "technical",
+        "coefficients",
+        "matrix",
+        "transaction"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_B30",
+      "keywords": [
+        "role",
+        "constraints",
+        "lpp"
+      ],
+      "marks": 2,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21EC01DE_202602_c95d6010_C31",
+      "keywords": [
+        "scope",
+        "mathematical",
+        "economics"
+      ],
+      "marks": 4,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C32",
+      "keywords": [
+        "find",
+        "maximum",
+        "minimum",
+        "value"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0014"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C33",
+      "keywords": [
+        "economic",
+        "significance",
+        "mrs",
+        "mrts"
+      ],
+      "marks": 4,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C34",
+      "keywords": [
+        "concepts",
+        "concavity",
+        "convexity",
+        "function",
+        "suitable",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C35",
+      "keywords": [
+        "economic",
+        "significance",
+        "lagrange",
+        "multiplier"
+      ],
+      "marks": 4,
+      "match_score": 0.728,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C36",
+      "keywords": [
+        "firm",
+        "profit",
+        "function",
+        "50q",
+        "5q2",
+        "find",
+        "level",
+        "output"
+      ],
+      "marks": 4,
+      "match_score": 0.25,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C37",
+      "keywords": [
+        "returns",
+        "scale"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C38",
+      "keywords": [
+        "euler",
+        "theorem",
+        "relation",
+        "production",
+        "functions"
+      ],
+      "marks": 4,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0013"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C39",
+      "keywords": [
+        "solve",
+        "following",
+        "lpp",
+        "using",
+        "graphical",
+        "method",
+        "maximise",
+        "subject"
+      ],
+      "marks": 4,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_C40",
+      "keywords": [
+        "economy",
+        "consists",
+        "industries",
+        "following",
+        "technical",
+        "coefficients",
+        "a11",
+        "a12"
+      ],
+      "marks": 4,
+      "match_score": 0.357,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_D41",
+      "keywords": [
+        "various",
+        "cost",
+        "concepts",
+        "distinguish",
+        "between",
+        "functions"
+      ],
+      "marks": 10,
+      "match_score": 0.266,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_D42",
+      "keywords": [
+        "importance",
+        "game",
+        "theory",
+        "input",
+        "output",
+        "analysis"
+      ],
+      "marks": 10,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_D43",
+      "keywords": [
+        "cobb",
+        "douglas",
+        "production",
+        "function",
+        "its",
+        "properties"
+      ],
+      "marks": 10,
+      "match_score": 0.671,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202602_c95d6010_D44",
+      "keywords": [
+        "consumer",
+        "has",
+        "utility",
+        "function",
+        "subject",
+        "budget",
+        "constraint",
+        "find"
+      ],
+      "marks": 10,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202602_c95d6010",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A01",
+      "keywords": [
+        "point",
+        "demand",
+        "curve",
+        "value"
+      ],
+      "marks": 1,
+      "match_score": 0.525,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A02",
+      "keywords": [
+        "iso",
+        "quant"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "B21EC01DE_202507_a90fcac4_A03",
+      "keywords": [
+        "production",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A04",
+      "keywords": [
+        "mathematical",
+        "economics"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0017"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A05",
+      "keywords": [
+        "optimization"
+      ],
+      "marks": 1,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A06",
+      "keywords": [
+        "cross",
+        "price",
+        "elasticity"
+      ],
+      "marks": 1,
+      "match_score": 0.738,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A07",
+      "keywords": [
+        "mrts"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A08",
+      "keywords": [
+        "point",
+        "inflection"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A09",
+      "keywords": [
+        "general",
+        "form",
+        "linear",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0003"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A10",
+      "keywords": [
+        "find",
+        "profit"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0017"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A11",
+      "keywords": [
+        "shape",
+        "indifference",
+        "curves",
+        "take",
+        "normal",
+        "goods"
+      ],
+      "marks": 1,
+      "match_score": 0.723,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A12",
+      "keywords": [
+        "economic",
+        "models"
+      ],
+      "marks": 1,
+      "match_score": 0.845,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A13",
+      "keywords": [
+        "production",
+        "function",
+        "homogenous",
+        "degree",
+        "identify",
+        "its",
+        "returns",
+        "scale"
+      ],
+      "marks": 1,
+      "match_score": 0.724,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A14",
+      "keywords": [
+        "out",
+        "assumptions",
+        "lpp"
+      ],
+      "marks": 1,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_A15",
+      "keywords": [
+        "game",
+        "theory"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0003"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B16",
+      "keywords": [
+        "given",
+        "demand",
+        "function",
+        "write",
+        "down"
+      ],
+      "marks": 2,
+      "match_score": 0.283,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B17",
+      "keywords": [
+        "examine",
+        "superiority",
+        "lpp",
+        "constrained",
+        "optimization"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B18",
+      "keywords": [
+        "given",
+        "utility",
+        "function",
+        "find",
+        "marginal",
+        "utilities",
+        "good"
+      ],
+      "marks": 2,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B19",
+      "keywords": [
+        "technical",
+        "constraints",
+        "non",
+        "negativity",
+        "lpp"
+      ],
+      "marks": 2,
+      "match_score": 0.596,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B20",
+      "keywords": [
+        "out",
+        "various",
+        "types",
+        "economic",
+        "functions"
+      ],
+      "marks": 2,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B21",
+      "keywords": [
+        "compare",
+        "implicit",
+        "explicit",
+        "functions"
+      ],
+      "marks": 2,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B22",
+      "keywords": [
+        "feasible",
+        "optimal",
+        "solution"
+      ],
+      "marks": 2,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0014"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B23",
+      "keywords": [
+        "non",
+        "algebraic",
+        "functions"
+      ],
+      "marks": 2,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B24",
+      "keywords": [
+        "distinguish",
+        "between",
+        "endogenous",
+        "exogenous",
+        "variable"
+      ],
+      "marks": 2,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B25",
+      "keywords": [
+        "differentiate",
+        "substitute",
+        "goods",
+        "complementary"
+      ],
+      "marks": 2,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B26",
+      "keywords": [
+        "out",
+        "conditions",
+        "maximization",
+        "single",
+        "variable",
+        "function"
+      ],
+      "marks": 2,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B27",
+      "keywords": [
+        "maximise",
+        "subjected",
+        "constraint"
+      ],
+      "marks": 2,
+      "match_score": 0.716,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B28",
+      "keywords": [
+        "compare",
+        "increasing",
+        "returns",
+        "scale",
+        "decreasing"
+      ],
+      "marks": 2,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B29",
+      "keywords": [
+        "leontief",
+        "matrix"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_B30",
+      "keywords": [
+        "compare",
+        "homogeneous",
+        "non",
+        "production",
+        "functions"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_C31",
+      "keywords": [
+        "prove",
+        "euler",
+        "theorem",
+        "using",
+        "cobb",
+        "douglas",
+        "production",
+        "function"
+      ],
+      "marks": 4,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21EC01DE_202507_a90fcac4_C32",
+      "keywords": [
+        "scope",
+        "mathematical",
+        "economics"
+      ],
+      "marks": 4,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_C33",
+      "keywords": [
+        "demand",
+        "curve",
+        "under",
+        "monopoly",
+        "verify",
+        "falls",
+        "twice",
+        "fast"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_C34",
+      "keywords": [
+        "demand",
+        "function",
+        "find",
+        "price",
+        "elasticity",
+        "prices",
+        "rs4",
+        "rs10"
+      ],
+      "marks": 4,
+      "match_score": 0.273,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_C35",
+      "keywords": [
+        "various",
+        "methods",
+        "calculating",
+        "price",
+        "elasticity",
+        "demand"
+      ],
+      "marks": 4,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_C36",
+      "keywords": [
+        "find",
+        "dual",
+        "following",
+        "linear",
+        "programming",
+        "problem",
+        "max",
+        "3x1"
+      ],
+      "marks": 4,
+      "match_score": 0.255,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "B21EC01DE_202507_a90fcac4_C37",
+      "keywords": [
+        "input",
+        "output",
+        "analysis"
+      ],
+      "marks": 4,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_C38",
+      "keywords": [
+        "unique",
+        "characteristics",
+        "mathematical",
+        "economics"
+      ],
+      "marks": 4,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_C39",
+      "keywords": [
+        "demand",
+        "curve",
+        "monopolist",
+        "given",
+        "find",
+        "output",
+        "level",
+        "price"
+      ],
+      "marks": 4,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_C40",
+      "keywords": [
+        "applications",
+        "input",
+        "output",
+        "analysis"
+      ],
+      "marks": 4,
+      "match_score": 0.731,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_D41",
+      "keywords": [
+        "technological",
+        "coefficient",
+        "matrix",
+        "sectors",
+        "given",
+        "final",
+        "demand",
+        "are"
+      ],
+      "marks": 10,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_D42",
+      "keywords": [
+        "derive",
+        "consumer",
+        "equilibrium",
+        "using",
+        "indifference",
+        "curve",
+        "analysis"
+      ],
+      "marks": 10,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_D43",
+      "keywords": [
+        "solve",
+        "following",
+        "lpp",
+        "using",
+        "graphical",
+        "method",
+        "maximize",
+        "60x1"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC01DE_202507_a90fcac4_D44",
+      "keywords": [
+        "properties",
+        "cobb",
+        "douglas",
+        "production",
+        "function",
+        "proof"
+      ],
+      "marks": 10,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21EC01DE_202507_a90fcac4",
+      "pdf_page": 3,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 250,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 25.5,
+      "mark_share_pct": 13.1,
+      "node_id": "n0016",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Input-Output Analysis",
+      "total_marks": 51
+    },
+    {
+      "avg_marks": 23.5,
+      "mark_share_pct": 12.1,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Linear Programming",
+      "total_marks": 47
+    },
+    {
+      "avg_marks": 22.5,
+      "mark_share_pct": 11.5,
+      "node_id": "n0017",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Viability conditions for Input-output models",
+      "total_marks": 45
+    },
+    {
+      "avg_marks": 18.5,
+      "mark_share_pct": 9.5,
+      "node_id": "n0003",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Functions and Economic Applications",
+      "total_marks": 37
+    },
+    {
+      "avg_marks": 18.5,
+      "mark_share_pct": 9.5,
+      "node_id": "n0010",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Production function",
+      "total_marks": 37
+    },
+    {
+      "avg_marks": 18.5,
+      "mark_share_pct": 9.5,
+      "node_id": "n0011",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Types of Production Function",
+      "total_marks": 37
+    },
+    {
+      "avg_marks": 18.0,
+      "mark_share_pct": 9.2,
+      "node_id": "n0002",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Nature and Scope of Mathematical Economics",
+      "total_marks": 36
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 8.2,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Concavity and Convexity-Optimisation of Single/Multi Variable Functions",
+      "total_marks": 32
+    },
+    {
+      "avg_marks": 14.5,
+      "mark_share_pct": 7.4,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Constrained Optimisation",
+      "total_marks": 29
+    },
+    {
+      "avg_marks": 11.5,
+      "mark_share_pct": 5.9,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Elasticity: Types and Economic Significance",
+      "total_marks": 23
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.1,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Graphical Solution to Linear Programming",
+      "total_marks": 16
+    }
+  ]
+}

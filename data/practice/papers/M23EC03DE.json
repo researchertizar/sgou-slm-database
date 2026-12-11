@@ -1,0 +1,2135 @@
+{
+  "course": "M23EC03DE",
+  "families": [
+    {
+      "avg_marks": 2.5,
+      "family": "f01",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "triffin dilemma"
+    },
+    {
+      "avg_marks": 1.5,
+      "family": "f02",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "international money market"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "1119cddfb49076f7b59a9f31ae4e4f095b5f543d337bdf7df764629e1116b5de",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/dd9n8OP3STiAr4LWX3BFYLg1Jyt9paWLqmxpA41Z.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "aede99238f26c806cc353f1c0d3524c9e1c7a1f7f59f2989437b80cfe5c4636f",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/MJOQQJX4SEm1aSlT04hzfjMBFei4NTPI0qNu1ibk.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A01",
+      "keywords": [
+        "international",
+        "finance"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0001"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A02",
+      "keywords": [
+        "benefit",
+        "studying",
+        "international",
+        "finance"
+      ],
+      "marks": 1,
+      "match_score": 0.764,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A03",
+      "keywords": [
+        "exchange",
+        "rate",
+        "risk"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0004"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A04",
+      "keywords": [
+        "write",
+        "meaning",
+        "transaction",
+        "cost"
+      ],
+      "marks": 1,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A05",
+      "keywords": [
+        "foreign",
+        "exchange",
+        "market"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A06",
+      "keywords": [
+        "meaning",
+        "eurobond"
+      ],
+      "marks": 1,
+      "match_score": 0.473,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A07",
+      "keywords": [
+        "expand",
+        "term",
+        "adr"
+      ],
+      "marks": 1,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A08",
+      "keywords": [
+        "meant",
+        "international",
+        "reserves"
+      ],
+      "marks": 1,
+      "match_score": 0.523,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0008"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A09",
+      "keywords": [
+        "gold",
+        "standard"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A10",
+      "keywords": [
+        "expand",
+        "imf"
+      ],
+      "marks": 1,
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0010"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A11",
+      "keywords": [
+        "meant",
+        "currency",
+        "union"
+      ],
+      "marks": 1,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0011"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M23EC03DE_202603_1119cddf_A12",
+      "keywords": [
+        "triffin",
+        "dilemma"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A13",
+      "keywords": [
+        "expand",
+        "adb"
+      ],
+      "marks": 1,
+      "match_score": 0.429,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A14",
+      "keywords": [
+        "india",
+        "external",
+        "debt"
+      ],
+      "marks": 1,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_A15",
+      "keywords": [
+        "does",
+        "nieo",
+        "stand"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B16",
+      "keywords": [
+        "differences",
+        "between",
+        "international",
+        "trade",
+        "finance"
+      ],
+      "marks": 2,
+      "match_score": 0.654,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B17",
+      "keywords": [
+        "country",
+        "risk"
+      ],
+      "marks": 2,
+      "match_score": 0.86,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0006"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B18",
+      "keywords": [
+        "portfolio",
+        "investment"
+      ],
+      "marks": 2,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0004"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B19",
+      "keywords": [
+        "functions",
+        "adb"
+      ],
+      "marks": 2,
+      "match_score": 0.655,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B20",
+      "keywords": [
+        "gdrs"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M23EC03DE_202603_1119cddf_B21",
+      "keywords": [
+        "international",
+        "money",
+        "market"
+      ],
+      "marks": 2,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B22",
+      "keywords": [
+        "bretton",
+        "woods",
+        "system"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B23",
+      "keywords": [
+        "meant",
+        "beggar",
+        "thy",
+        "neighbour",
+        "policy"
+      ],
+      "marks": 2,
+      "match_score": 0.589,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B24",
+      "keywords": [
+        "functions",
+        "unctad"
+      ],
+      "marks": 2,
+      "match_score": 0.429,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_B25",
+      "keywords": [
+        "meaning",
+        "north",
+        "south",
+        "dialogue"
+      ],
+      "marks": 2,
+      "match_score": 0.514,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_C26",
+      "keywords": [
+        "briefly",
+        "need",
+        "importance",
+        "international",
+        "finance"
+      ],
+      "marks": 4,
+      "match_score": 0.528,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_C27",
+      "keywords": [
+        "role",
+        "exchange",
+        "rates",
+        "international",
+        "trade",
+        "capital",
+        "flows"
+      ],
+      "marks": 4,
+      "match_score": 0.522,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0006"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_C28",
+      "keywords": [
+        "briefly",
+        "nature",
+        "india",
+        "external",
+        "debt"
+      ],
+      "marks": 4,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_C29",
+      "keywords": [
+        "objectives",
+        "functions",
+        "imf"
+      ],
+      "marks": 4,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0016"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_C30",
+      "keywords": [
+        "major",
+        "segments",
+        "international",
+        "financial",
+        "market"
+      ],
+      "marks": 4,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_C31",
+      "keywords": [
+        "features",
+        "eurocurrency",
+        "markets"
+      ],
+      "marks": 4,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_C32",
+      "keywords": [
+        "concept",
+        "optimum",
+        "currency",
+        "area"
+      ],
+      "marks": 4,
+      "match_score": 0.71,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_C33",
+      "keywords": [
+        "major",
+        "causes",
+        "financial",
+        "crises",
+        "emerging",
+        "global",
+        "markets"
+      ],
+      "marks": 4,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0017"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_D34",
+      "keywords": [
+        "role",
+        "functions",
+        "international",
+        "financial",
+        "institutions"
+      ],
+      "marks": 10,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_D35",
+      "keywords": [
+        "evaluate",
+        "effectiveness",
+        "risk",
+        "management",
+        "strategies",
+        "used",
+        "multinational",
+        "firms"
+      ],
+      "marks": 10,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_D36",
+      "keywords": [
+        "investment",
+        "borrowing",
+        "decisions",
+        "change",
+        "transaction",
+        "costs",
+        "exchange",
+        "rate"
+      ],
+      "marks": 10,
+      "match_score": 0.441,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_D37",
+      "keywords": [
+        "assess",
+        "role",
+        "international",
+        "financial",
+        "market",
+        "instruments",
+        "facilitating",
+        "global"
+      ],
+      "marks": 10,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_D38",
+      "keywords": [
+        "examine",
+        "international",
+        "monetary",
+        "systems",
+        "evolved",
+        "these",
+        "changes",
+        "affected"
+      ],
+      "marks": 10,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0010"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202603_1119cddf_D39",
+      "keywords": [
+        "examine",
+        "india",
+        "engagement",
+        "international",
+        "financial",
+        "institutions",
+        "its",
+        "impact"
+      ],
+      "marks": 10,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202603_1119cddf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A01",
+      "keywords": [
+        "meant",
+        "international",
+        "trade"
+      ],
+      "marks": 1,
+      "match_score": 0.506,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A02",
+      "keywords": [
+        "foreign",
+        "direct",
+        "investment"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0017"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A03",
+      "keywords": [
+        "netting"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A04",
+      "keywords": [
+        "you",
+        "mean",
+        "floating",
+        "exchange",
+        "rate"
+      ],
+      "marks": 1,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0004"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A05",
+      "keywords": [
+        "forex",
+        "market"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0017"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A06",
+      "keywords": [
+        "external",
+        "debt",
+        "country"
+      ],
+      "marks": 1,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A07",
+      "keywords": [
+        "expansion",
+        "unctad"
+      ],
+      "marks": 1,
+      "match_score": 0.429,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A08",
+      "keywords": [
+        "you",
+        "mean",
+        "regionalisation"
+      ],
+      "marks": 1,
+      "match_score": 0.258,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A09",
+      "keywords": [
+        "import",
+        "tariff"
+      ],
+      "marks": 1,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M23EC03DE_202507_aede9923_A10",
+      "keywords": [
+        "international",
+        "money",
+        "market"
+      ],
+      "marks": 1,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A11",
+      "keywords": [
+        "you",
+        "mean",
+        "globalization",
+        "investment"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A12",
+      "keywords": [
+        "euronote"
+      ],
+      "marks": 1,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A13",
+      "keywords": [
+        "quantitative",
+        "easing"
+      ],
+      "marks": 1,
+      "match_score": 0.561,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A14",
+      "keywords": [
+        "global",
+        "depository",
+        "receipts"
+      ],
+      "marks": 1,
+      "match_score": 0.822,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_A15",
+      "keywords": [
+        "zero",
+        "coupon",
+        "bonds"
+      ],
+      "marks": 1,
+      "match_score": 0.595,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B16",
+      "keywords": [
+        "role",
+        "lead",
+        "manager",
+        "process",
+        "raising",
+        "equity",
+        "capital",
+        "international"
+      ],
+      "marks": 2,
+      "match_score": 0.576,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B17",
+      "keywords": [
+        "convertible",
+        "bonds"
+      ],
+      "marks": 2,
+      "match_score": 0.847,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B18",
+      "keywords": [
+        "does",
+        "ida",
+        "allocate",
+        "funds",
+        "eligible",
+        "countries"
+      ],
+      "marks": 2,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B19",
+      "keywords": [
+        "are",
+        "foreign",
+        "institutional",
+        "investments",
+        "fiis",
+        "sometimes",
+        "referred",
+        "fly"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B20",
+      "keywords": [
+        "logistical",
+        "supply",
+        "chain",
+        "risks",
+        "international",
+        "trade"
+      ],
+      "marks": 2,
+      "match_score": 0.644,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0015"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B21",
+      "keywords": [
+        "does",
+        "investment",
+        "criterion",
+        "transaction",
+        "costs",
+        "refer"
+      ],
+      "marks": 2,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B22",
+      "keywords": [
+        "primary",
+        "purpose",
+        "international",
+        "financial",
+        "institutions",
+        "ifis"
+      ],
+      "marks": 2,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B23",
+      "keywords": [
+        "international",
+        "reserves"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B24",
+      "keywords": [
+        "purpose",
+        "capital",
+        "budgeting",
+        "organizations"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_B25",
+      "keywords": [
+        "key",
+        "advantages",
+        "american",
+        "depository",
+        "receipts",
+        "adrs",
+        "investors",
+        "over"
+      ],
+      "marks": 2,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_C26",
+      "keywords": [
+        "price",
+        "specie",
+        "flow",
+        "mechanism"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_C27",
+      "keywords": [
+        "has",
+        "growth",
+        "multinational",
+        "corporations",
+        "impacted",
+        "cross",
+        "border",
+        "investment"
+      ],
+      "marks": 4,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0015"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M23EC03DE_202507_aede9923_C28",
+      "keywords": [
+        "triffin",
+        "dilemma"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_C29",
+      "keywords": [
+        "concept",
+        "trade",
+        "diversion",
+        "context",
+        "customs",
+        "union"
+      ],
+      "marks": 4,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_C30",
+      "keywords": [
+        "role",
+        "commercial",
+        "banks",
+        "non",
+        "bank",
+        "financial",
+        "institutions",
+        "foreign"
+      ],
+      "marks": 4,
+      "match_score": 0.545,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_C31",
+      "keywords": [
+        "international",
+        "bonds",
+        "primary",
+        "risks",
+        "associated",
+        "investing"
+      ],
+      "marks": 4,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_C32",
+      "keywords": [
+        "differentiate",
+        "greenfield",
+        "brownfield",
+        "investments"
+      ],
+      "marks": 4,
+      "match_score": 0.409,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_C33",
+      "keywords": [
+        "exchange",
+        "rates",
+        "determined",
+        "under",
+        "gold",
+        "standard"
+      ],
+      "marks": 4,
+      "match_score": 0.703,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_D34",
+      "keywords": [
+        "identify",
+        "least",
+        "distinct",
+        "types",
+        "international",
+        "financial",
+        "risks"
+      ],
+      "marks": 10,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_D35",
+      "keywords": [
+        "major",
+        "interconnected",
+        "challenges",
+        "current",
+        "exchange",
+        "rate",
+        "system"
+      ],
+      "marks": 10,
+      "match_score": 0.688,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0015"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_D36",
+      "keywords": [
+        "significant",
+        "international",
+        "economic",
+        "problems",
+        "emerged",
+        "intensified",
+        "aftermath",
+        "global"
+      ],
+      "marks": 10,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_D37",
+      "keywords": [
+        "examine",
+        "historical",
+        "context",
+        "core",
+        "objectives",
+        "new",
+        "international",
+        "economic"
+      ],
+      "marks": 10,
+      "match_score": 0.43,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_D38",
+      "keywords": [
+        "defining",
+        "characteristics",
+        "multifaceted",
+        "roles",
+        "international",
+        "financial",
+        "institutions",
+        "ifis"
+      ],
+      "marks": 10,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC03DE_202507_aede9923_D39",
+      "keywords": [
+        "analyze",
+        "key",
+        "factors",
+        "contributing",
+        "india",
+        "strong",
+        "performance",
+        "attracting"
+      ],
+      "marks": 10,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0010"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC03DE_202507_aede9923",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 254,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 35.0,
+      "mark_share_pct": 14.5,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 International Financial Institutions",
+      "total_marks": 70
+    },
+    {
+      "avg_marks": 29.0,
+      "mark_share_pct": 12.0,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 New International Economic Order and Debt Crisis",
+      "total_marks": 58
+    },
+    {
+      "avg_marks": 28.0,
+      "mark_share_pct": 11.6,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 International Macroeconomic Policy under Gold Standard - The Bretton Woods System and IMF",
+      "total_marks": 56
+    },
+    {
+      "avg_marks": 23.5,
+      "mark_share_pct": 9.7,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 India’s Global Investment, Trade, and Debt",
+      "total_marks": 47
+    },
+    {
+      "avg_marks": 20.5,
+      "mark_share_pct": 8.5,
+      "node_id": "n0011",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 The Rise of Global Trade Co-operation",
+      "total_marks": 41
+    },
+    {
+      "avg_marks": 19.5,
+      "mark_share_pct": 8.1,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 International Investment and Financing Decisions",
+      "total_marks": 39
+    },
+    {
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.5,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Global Capital Market and International Reserves",
+      "total_marks": 36
+    },
+    {
+      "avg_marks": 15.5,
+      "mark_share_pct": 6.4,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Understanding International Financial Risk: Types and Implications",
+      "total_marks": 31
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.2,
+      "node_id": "n0006",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 International Financial Markets",
+      "total_marks": 30
+    },
+    {
+      "avg_marks": 13.0,
+      "mark_share_pct": 5.4,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 The International Monetary System: Crisis and Reform",
+      "total_marks": 26
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.1,
+      "node_id": "n0007",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 International Bonds and Other Various Instruments",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.3,
+      "node_id": "n0012",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Regional Economic Integration and Currency Arrangements",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.5,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Unit 1 Overview of International Finance",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 0.5,
+      "mark_share_pct": 0.2,
+      "node_id": "n0001",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Part - I Block 01 Introduction to International Finance",
+      "total_marks": 1
+    }
+  ]
+}

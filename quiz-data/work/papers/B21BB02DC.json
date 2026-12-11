@@ -1,0 +1,2430 @@
+{
+  "schema": "papers/1",
+  "course": "B21BB02DC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 510,
+  "papers": [
+    {
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "qp_code": "ENROLLMENT",
+      "session": "October 2025",
+      "exam_date": 202510,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "c9dd1478c73bc5201b14cedccac59366869d5300f7ab7287599733f21d4898af",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/2pAmsArb7XIDDHBlqXk67ip8zFBsKInnp64CeSac.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 12,
+          "total": 12
+        }
+      ]
+    },
+    {
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "75bbdb082c017d5c35f031b794956e66f47a13ced94259affcccc147b81aee1e",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/jBKVsYCGkHYUsh4pkOtIw9FSiBJ5WktfAoUGZKuN.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 12,
+          "total": 12
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0009",
+      "title": "Unit - 3 Final Accounts With Adjustments",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 139,
+      "avg_marks": 69.5,
+      "mark_share_pct": 17.8,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 4
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit - 1 Fund Flow Statement",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 102,
+      "avg_marks": 51.0,
+      "mark_share_pct": 13.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit - 2 Balance Sheet",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 95,
+      "avg_marks": 47.5,
+      "mark_share_pct": 12.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 3
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit - 5 Solvency Ratio Or Leverage Ratios",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 73,
+      "avg_marks": 36.5,
+      "mark_share_pct": 9.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit - 2 Liquidity Ratios",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 66,
+      "avg_marks": 33.0,
+      "mark_share_pct": 8.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit - 1 Introduction to Accounting",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 62,
+      "avg_marks": 31.0,
+      "mark_share_pct": 7.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit - 1 Final Accounts of Sole Proprietors: Trading Account, Profit and Loss Account",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 50,
+      "avg_marks": 25.0,
+      "mark_share_pct": 6.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit - 2 Cash Flow Statement",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 49,
+      "avg_marks": 24.5,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0021",
+      "title": "Unit - 2 Cost Accounting",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 44,
+      "avg_marks": 22.0,
+      "mark_share_pct": 5.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit - 2 Journal",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 28,
+      "avg_marks": 14.0,
+      "mark_share_pct": 3.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit - 1 Introduction to Cost Accounting",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 24,
+      "avg_marks": 12.0,
+      "mark_share_pct": 3.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit - 1 Ratio Analysis",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 2.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit - 4 Trial Balance",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 11,
+      "avg_marks": 5.5,
+      "mark_share_pct": 1.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit - 3 Ledger",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 10,
+      "avg_marks": 5.0,
+      "mark_share_pct": 1.3,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit - 4 Turnover Ratios",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 7,
+      "avg_marks": 3.5,
+      "mark_share_pct": 0.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit - 3 Profitability Ratios",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 4,
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.5,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "following balance sheet abc",
+      "nodes": [
+        "n0011",
+        "n0008"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "current ratio",
+      "nodes": [
+        "n0018",
+        "n0015"
+      ]
+    },
+    {
+      "family": "f03",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "quick ratio",
+      "nodes": [
+        "n0015"
+      ]
+    },
+    {
+      "family": "f04",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "capital gearing ratio",
+      "nodes": []
+    },
+    {
+      "family": "f05",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "following trial balance bismi",
+      "nodes": [
+        "n0009",
+        "n0007"
+      ]
+    },
+    {
+      "family": "f06",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "stock 31st march",
+      "nodes": [
+        "n0011"
+      ]
+    },
+    {
+      "family": "f07",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "salaries outstanding",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ]
+    },
+    {
+      "family": "f08",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "insurance prepaid",
+      "nodes": [
+        "n0009"
+      ]
+    },
+    {
+      "family": "f09",
+      "sessions_count": 2,
+      "avg_marks": 15.0,
+      "topic_hint": "rent prepaid",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ]
+    },
+    {
+      "family": "f10",
+      "sessions_count": 2,
+      "avg_marks": 8.0,
+      "topic_hint": "debt equity ratio",
+      "nodes": [
+        "n0018",
+        "n0002"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A01",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "accounting",
+        "conventions"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "Define accounting conventions."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A02",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "fund",
+        "flow",
+        "statement"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.693,
+      "match_state": "suggested",
+      "stem": "What is meant by fund flow statement?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A03",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "business",
+        "transaction"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is business transaction?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A04",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "interest",
+        "coverage",
+        "ratio"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "stem": "What do you mean by interest coverage ratio?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A05",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "debtor"
+      ],
+      "nodes": [
+        "n0003",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "Who is a debtor?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A06",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "equity",
+        "share"
+      ],
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is equity share?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A07",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "current",
+        "ratio"
+      ],
+      "nodes": [
+        "n0018",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "stem": "Mention current ratio."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A08",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "sole",
+        "proprietorship"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "stem": "What is meant by sole proprietorship?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A09",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "stock",
+        "turnover",
+        "ratio"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.846,
+      "match_state": "suggested",
+      "stem": "What is stock turnover ratio?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A10",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "contribution"
+      ],
+      "nodes": [
+        "n0021",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.565,
+      "match_state": "suggested",
+      "stem": "What is meant by contribution?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A11",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "capital"
+      ],
+      "nodes": [
+        "n0018",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is capital?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A12",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "margin",
+        "safety"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "stem": "What do you mean by margin of safety?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A13",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "current",
+        "assets"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "stem": "What is meant by current assets?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A14",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "debenture"
+      ],
+      "nodes": [
+        "n0018",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "What is debenture?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_A15",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "cost",
+        "reduction"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.371,
+      "match_state": "suggested",
+      "stem": "What do you mean by cost reduction? (1X10=10)"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B16",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "error",
+        "omission"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.472,
+      "match_state": "suggested",
+      "stem": "What is meant by error of omission?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B17",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "accounting",
+        "equation"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "What do you mean by accounting equation?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B18",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "cost"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is cost?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B19",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "ledger"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.327,
+      "match_state": "suggested",
+      "stem": "What do you mean by ledger?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B20",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "operating",
+        "losses"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "What is meant by operating losses?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B21",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "objectives",
+        "ratio",
+        "analysis"
+      ],
+      "nodes": [
+        "n0014",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "stem": "Mention any two objectives of ratio analysis."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B22",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "prepaid",
+        "expense"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.437,
+      "match_state": "suggested",
+      "stem": "What is meant by prepaid expense?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B23",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "management",
+        "accounting"
+      ],
+      "nodes": [
+        "n0021",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "What is meant by management accounting?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B24",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "limitations",
+        "cash",
+        "flow",
+        "statement"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.928,
+      "match_state": "suggested",
+      "stem": "Give any two limitations of cash flow statement."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_B25",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "gross",
+        "profit",
+        "ratio",
+        "sales",
+        "cost",
+        "goods",
+        "sold"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Calculate gross profit ratio. a. Sales Rs. 500000, Cost of goods sold Rs. 400000. (2X5=10)"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_C26",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "journalise",
+        "following",
+        "started",
+        "business",
+        "cash",
+        "purchased",
+        "goods",
+        "paid"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.61,
+      "match_state": "suggested",
+      "stem": "Journalise the following 1/1/2023 Started business with cash Rs. 200000 15/2/2023 Purchased goods for cash Rs. 90000 20/3/2023 Paid rent Rs. 15000 25/5/2023 Sold goods Rs. 175000 30/5/2023 Received commission Rs. 20000"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_C27",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "following",
+        "information",
+        "prepare",
+        "trading",
+        "account",
+        "stock",
+        "purchases",
+        "wages"
+      ],
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "stem": "From the following information prepare trading account. Stock as on 1/4/2022 15000 Purchases 150000 Wages 15000 Carriage inwards 7000 Carriage outwards 12000 Salary 35000 Sales 275000 Return inwards 5000 Return outwards 10000 Stock as on 31/3/2023 30000"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_C28",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "financial",
+        "accounting",
+        "cost"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "stem": "Differentiate financial accounting from cost accounting."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_C29",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "fund",
+        "flow",
+        "statement",
+        "cash"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.657,
+      "match_state": "suggested",
+      "stem": "Differentiate fund flow statement from cash flow statement."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_C30",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "accounts"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain different types of accounts."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_C31",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "disadvantages",
+        "ratio",
+        "analysis"
+      ],
+      "nodes": [
+        "n0014",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.724,
+      "match_state": "suggested",
+      "stem": "What are the disadvantages of ratio analysis?"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_C32",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "objectives",
+        "cost",
+        "accounting"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.891,
+      "match_state": "suggested",
+      "stem": "Explain the objectives of cost accounting."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_C33",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "preparation",
+        "trial",
+        "balance"
+      ],
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.821,
+      "match_state": "suggested",
+      "stem": "What are the steps in the preparation of trial balance? (5X4=20)"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D34",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "detailed",
+        "gaap"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.274,
+      "match_state": "suggested",
+      "stem": "Write a detailed note on GAAP."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D35",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "cash",
+        "flow",
+        "statement",
+        "contents",
+        "code",
+        "m1035"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "What is cash flow statement? Explain the contents of cash flow statement. QP CODE M1035"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D36",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "following",
+        "balance",
+        "sheet",
+        "abc",
+        "ltd",
+        "liabilities",
+        "amount",
+        "assets"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": "f01",
+      "match_score": 0.315,
+      "match_state": "suggested",
+      "stem": "Following is the balance sheet of ABC Ltd. Balance Sheet as on 31.12.2023 Liabilities Amount Assets Amount Equity share 100000 Fixed asset 200000 8% preference share 50000 Stock 75000 15% debentures 50000 Debtors 25000 Reserves & surplus 50000 Cash 50000 Long term loan 25000 Creditors 50000 Bills payable 25000 350000 350000 Calculate:"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D01",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "1",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "current",
+        "ratio"
+      ],
+      "nodes": [
+        "n0018",
+        "n0015"
+      ],
+      "family": "f02",
+      "match_score": 0.857,
+      "match_state": "suggested",
+      "stem": "Current ratio"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D02",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "2",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "quick",
+        "ratio"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": "f03",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Quick ratio"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D03",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "3",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "debt",
+        "equity",
+        "ratio"
+      ],
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "family": "f10",
+      "match_score": 0.829,
+      "match_state": "suggested",
+      "stem": "Debt-equity ratio"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D04",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "4",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "capital",
+        "gearing",
+        "ratio"
+      ],
+      "nodes": [],
+      "family": "f04",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Capital gearing ratio"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D37",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "following",
+        "trial",
+        "balance",
+        "bismi",
+        "ltd",
+        "31st",
+        "march",
+        "prepare"
+      ],
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "family": "f05",
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "stem": "Following is the Trial Balance of Bismi Ltd as on 31st March 2023. Prepare Trading and Profit and Loss account and Balance Sheet. Particulars Dr. (Rs.) Cr. (Rs.) Stock on 1st April 2022 22000 Capital 50000 Purchase 120000 Salaries 15000 Wages 26000 Bills payable 4000 General expense 3200 Sundry expenses 400 Insurance 700 Bills receivable 3000 Rent 1600 Debtors 20000 Sales 188000 Cash in hand 4100 Machinery 30000 Creditors 11000 Drawings 6000 Returns 2000 1000 254000 254000 Adjustments:"
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D01_2",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "1",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 4,
+      "keywords": [
+        "stock",
+        "31st",
+        "march"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": "f06",
+      "match_score": 0.404,
+      "match_state": "suggested",
+      "stem": "Stock on 31st March 2023, Rs. 33000."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D02_2",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "2",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 4,
+      "keywords": [
+        "salaries",
+        "outstanding"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": "f07",
+      "match_score": 0.39,
+      "match_state": "suggested",
+      "stem": "Salaries outstanding Rs. 1000."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D03_2",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "3",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 4,
+      "keywords": [
+        "insurance",
+        "prepaid"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": "f08",
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "stem": "Insurance prepaid Rs. 100."
+    },
+    {
+      "id": "B21BB02DC_202510_c9dd1478_D04_2",
+      "paper_id": "B21BB02DC_202510_c9dd1478",
+      "num": "4",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 4,
+      "keywords": [
+        "rent",
+        "prepaid"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": "f09",
+      "match_score": 0.392,
+      "match_state": "suggested",
+      "stem": "Rent prepaid Rs. 200. (15X2=30)"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A01",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "accounting"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define accounting."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A02",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "debt",
+        "equity",
+        "ratio"
+      ],
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "family": "f10",
+      "match_score": 0.829,
+      "match_state": "suggested",
+      "stem": "What is debt equity ratio?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A03",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "assets"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "What is meant by assets?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A04",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "fund",
+        "operation"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.41,
+      "match_state": "suggested",
+      "stem": "What do you mean by fund from operation?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A05",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "creditor"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.407,
+      "match_state": "suggested",
+      "stem": "Who is a creditor?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A06",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "cash",
+        "flow",
+        "statement"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.603,
+      "match_state": "suggested",
+      "stem": "What is meant by cash flow statement?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A07",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "marginal",
+        "costing"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "stem": "What do you mean by marginal costing?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A08",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "financial",
+        "statement"
+      ],
+      "nodes": [
+        "n0011",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.408,
+      "match_state": "suggested",
+      "stem": "What is meant by financial statement?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A09",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dividend"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is dividend?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A10",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "break",
+        "even",
+        "point"
+      ],
+      "nodes": [
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "stem": "Mention break-even point."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A11",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "balance",
+        "sheet"
+      ],
+      "nodes": [
+        "n0008",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is balance sheet?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A12",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "debtors",
+        "turnover",
+        "ratio"
+      ],
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.513,
+      "match_state": "suggested",
+      "stem": "Mention debtors turnover ratio."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A13",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "current",
+        "liability"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.538,
+      "match_state": "suggested",
+      "stem": "What is meant by current liability?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A14",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cost",
+        "control"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.845,
+      "match_state": "suggested",
+      "stem": "What is cost control?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_A15",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "acid",
+        "test",
+        "ratio"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is acid test ratio? (1X10=10)"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B16",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "trial",
+        "balance"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.555,
+      "match_state": "suggested",
+      "stem": "What is meant by trial balance?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B17",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "cost",
+        "accounting"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is cost accounting?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B18",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "preference",
+        "shares"
+      ],
+      "nodes": [
+        "n0018",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is preference shares?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B19",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "posting"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by posting?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B20",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "current",
+        "asset",
+        "fixed"
+      ],
+      "nodes": [
+        "n0015",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.427,
+      "match_state": "suggested",
+      "stem": "Differentiate current asset from fixed asset."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B21",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "variable",
+        "cost"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.842,
+      "match_state": "suggested",
+      "stem": "What is variable cost?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B22",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "outstanding",
+        "expense"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "What is meant by outstanding expense?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B23",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "ratio",
+        "analysis"
+      ],
+      "nodes": [
+        "n0014",
+        "n0021"
+      ],
+      "family": null,
+      "match_score": 0.902,
+      "match_state": "suggested",
+      "stem": "Give any two advantages of ratio analysis."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B24",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "methods",
+        "preparing",
+        "cash",
+        "operation"
+      ],
+      "nodes": [
+        "n0012",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.456,
+      "match_state": "suggested",
+      "stem": "What are the two methods of preparing cash from operation?"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_B25",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "net",
+        "profit",
+        "ratio",
+        "sales"
+      ],
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Calculate net profit ratio. Net profit Rs.24000, Net sales Rs.200000 (2X5=10)"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_C26",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "classification",
+        "accounts",
+        "based",
+        "american",
+        "approach"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.652,
+      "match_state": "suggested",
+      "stem": "Explain classification of accounts based on American approach."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_C27",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "prepare",
+        "trading",
+        "account",
+        "following",
+        "data",
+        "opening",
+        "stock",
+        "purchases"
+      ],
+      "nodes": [
+        "n0007",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.445,
+      "match_state": "suggested",
+      "stem": "Prepare trading account from the following data Opening stock 10000 Purchases 120000 Factory expenses 10000 Sales 225000 Return inwards 7000 Return outwards 4000 Carriage on purchase 8000 Closing stock 35000"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_C28",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "management",
+        "accounting",
+        "cost"
+      ],
+      "nodes": [
+        "n0021",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.571,
+      "match_state": "suggested",
+      "stem": "Differentiate management accounting from cost accounting"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_C29",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "journalise",
+        "following",
+        "commenced",
+        "business",
+        "goods",
+        "purchased",
+        "received",
+        "interest"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.323,
+      "match_state": "suggested",
+      "stem": "Journalise the following 1/4/2023 Commenced business Rs. 500000 20/4/2023 Goods purchased Rs. 100000 15/5/2023 Received interest Rs. 25000 26/10/2023 Sold goods for cash Rs. 220000 30/10/2023 Paid salary Rs. 40000"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_C30",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "classification",
+        "solvency",
+        "ratio"
+      ],
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.511,
+      "match_state": "suggested",
+      "stem": "Write a note on classification of solvency ratio."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_C31",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "situation",
+        "marginal",
+        "cost",
+        "can",
+        "applied"
+      ],
+      "nodes": [
+        "n0021",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.563,
+      "match_state": "suggested",
+      "stem": "Explain the situation in where marginal cost can be applied."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_C32",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "cash",
+        "flow",
+        "statement"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.931,
+      "match_state": "suggested",
+      "stem": "Explain the significance of cash flow statement."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_C33",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "classification",
+        "errors"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain different classification of errors. (5X4=20)"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D34",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "write",
+        "detailed",
+        "different",
+        "types",
+        "subsidiary",
+        "books"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "stem": "Write a detailed note on different types of subsidiary books."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D35",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "fund",
+        "flow",
+        "statement",
+        "write",
+        "detailed",
+        "statements"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.432,
+      "match_state": "suggested",
+      "stem": "What is fund flow statement? Write a detailed note on statements of fund flow statement."
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D36",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "following",
+        "trial",
+        "balance",
+        "prepare",
+        "trading",
+        "profit",
+        "loss",
+        "account"
+      ],
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "family": "f05",
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "stem": "From the following Trial Balance prepare Trading and Profit and Loss account and Balance Sheet as on 31st March 2023. Particulars Dr. (Rs.) Cr. (Rs.) Stock on 1st April 2022 66000 Capital 150000 Purchase 360000 Salaries 45000 Wages 78000 Bills payable 12000 General expense 9600 Sundry expenses 1200 Insurance 2100 Bills receivable 9000 Rent 4800 Debtors 60000 Sales 564000 Cash in hand 12300 Machinery 90000 Creditors 33000 Drawings 18000 Returns 6000 3000 762000 762000 Adjustments:"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D01",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "1",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "salaries",
+        "outstanding"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": "f07",
+      "match_score": 0.39,
+      "match_state": "suggested",
+      "stem": "Salaries outstanding Rs. 3000"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D02",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "2",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "insurance",
+        "prepaid"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": "f08",
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "stem": "Insurance prepaid Rs. 300"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D03",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "3",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "rent",
+        "prepaid"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": "f09",
+      "match_score": 0.392,
+      "match_state": "suggested",
+      "stem": "Rent prepaid Rs. 600"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D04",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "4",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "stock",
+        "31st",
+        "march"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": "f06",
+      "match_score": 0.404,
+      "match_state": "suggested",
+      "stem": "Stock on 31st March 2023, Rs. 99000"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D37",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 3,
+      "keywords": [
+        "following",
+        "balance",
+        "sheet",
+        "ramu",
+        "liabilities",
+        "amount",
+        "assets",
+        "equity"
+      ],
+      "nodes": [
+        "n0011",
+        "n0008"
+      ],
+      "family": "f01",
+      "match_score": 0.314,
+      "match_state": "suggested",
+      "stem": "Following is the balance sheet of Ramu & Co. Balance Sheet as on 31.12.2023 Liabilities Amount Assets Amount Equity share 50000 Fixed asset 100000 8% preference share 25000 Stock 37500 15% debentures 25000 Debtors 12500 Reserves & surplus 25000 Cash 25000 Long term loan 12500 Creditors 25000 Bills payable 12500 175000 175000 Calculate:"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D01_2",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "1",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 4,
+      "keywords": [
+        "current",
+        "ratio"
+      ],
+      "nodes": [
+        "n0018",
+        "n0015"
+      ],
+      "family": "f02",
+      "match_score": 0.857,
+      "match_state": "suggested",
+      "stem": "Current ratio"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D02_2",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "2",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 4,
+      "keywords": [
+        "quick",
+        "ratio"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": "f03",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Quick ratio"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D03_2",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "3",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 4,
+      "keywords": [
+        "debt",
+        "equity",
+        "ratio"
+      ],
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.829,
+      "match_state": "suggested",
+      "stem": "Debt-equity ratio"
+    },
+    {
+      "id": "B21BB02DC_202405_75bbdb08_D04_2",
+      "paper_id": "B21BB02DC_202405_75bbdb08",
+      "num": "4",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 4,
+      "keywords": [
+        "capital",
+        "gearing",
+        "ratio"
+      ],
+      "nodes": [],
+      "family": "f04",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Capital gearing ratio (15X2=30)"
+    }
+  ]
+}

@@ -10,12 +10,15 @@ from typing import Any
 import pymupdf
 
 from .fetch import sha256_file
+from .ocr import detect_text_corruption, normalize_unicode, ocr_pdf_pages
 
 HEADING_RE = re.compile(
-    r"^(Block|Unit|Module|Chapter|Section)\s*[-–:]?\s*([0-9IVX]+(?:[.-][0-9]+)*)\s*[:\-–.]?\s*(.*)$"
+    r"^(Block|Unit|Module|Chapter|Section|Cycle)\s*[-–:]?\s*([0-9IVX]+(?:[.-][0-9]+)*)\s*[:\-–.]?\s*(.*)$",
+    re.IGNORECASE,
 )
 TOC_INLINE_RE = re.compile(
-    r"^\s*(.+?)[\s.\u00b7\u2026\ufffd\x08-]+(0?[1-9][0-9]{0,3})\s*$"
+    # Require >=2 spaces, tabs, or leader glyphs before page number so titles ending in "01" aren't split.
+    r"^\s*(.+?)(?:\s{2,}|\t+|[\s.\u00b7\u2026\ufffd\x08-]*[.\u00b7\u2026\ufffd\x08]{2,}[\s.\u00b7\u2026\ufffd\x08-]*)(0?[1-9][0-9]{0,3})\s*$"
 )
 STANDALONE_PAGE_RE = re.compile(r"^\s*([1-9][0-9]{0,3})\s*$")
 NUMBERED_SUBTOPIC_RE = re.compile(r"^(\d+(?:\.\d+){1,3})\b")
@@ -24,7 +27,7 @@ MALAYALAM_RANGE_RE = re.compile(r"[\u0D00-\u0D7F]")
 
 
 def _clean_text(s: str) -> str:
-    return " ".join(re.sub(r"[\x00-\x1f\x7f]+", " ", s).split())
+    return normalize_unicode(" ".join(re.sub(r"[\x00-\x1f\x7f]+", " ", s).split()))
 
 
 def _clean_contents_title(s: str) -> str:
@@ -43,11 +46,11 @@ def _clean_extracted_title(s: str) -> str:
 
 def _infer_level_and_role(title: str, default_level: int = 1) -> tuple[int, str]:
     low = title.lower()
-    if re.match(r"^block\b", low):
+    if re.match(r"^(block|cycle)\b", low):
         return 0, "block"
     if re.match(r"^(model question|tutorial|appendix|glossary|references)\b", low):
         return 0, "section"
-    if re.match(r"^(unit|module|chapter)\b", low):
+    if re.match(r"^(unit|module|chapter|experiment|program)\b", low):
         return 1, "unit"
     m = NUMBERED_SUBTOPIC_RE.match(title)
     if m:
@@ -81,15 +84,14 @@ def inspect_pdf(pdf_path: Path, language: str = "en") -> dict[str, Any]:
                 sample_text.append(txt)
 
         joined = "\n".join(sample_text)
-        font_legacy = False
-        if language == "ml" and len(joined) > 200 and not MALAYALAM_RANGE_RE.search(joined):
-            font_legacy = True
+        font_legacy, corruption_reason = detect_text_corruption(joined, language=language)
 
         return {
             "pages": len(doc),
             "bookmarks": len(toc),
             "empty_pages": empty_pages,
             "font_legacy": font_legacy,
+            "corruption_reason": corruption_reason,
         }
     finally:
         doc.close()
@@ -119,31 +121,9 @@ def _is_contents_header(line: str) -> bool:
     return collapsed == "contents" or collapsed == "tableofcontents"
 
 
-def _extract_from_contents_pages(doc: pymupdf.Document, max_scan: int = 15) -> tuple[list[dict[str, Any]], int]:
-    """Rung 2: Parse SGOU single-line or multi-line Contents pages and compute page_offset."""
-    scan_limit = min(len(doc), max_scan)
-    contents_pages: list[int] = []
-
-    for i in range(scan_limit):
-        lines = [_clean_text(ln) for ln in doc[i].get_text("text").splitlines() if _clean_text(ln)]
-        if any(_is_contents_header(ln) for ln in lines[:6]):
-            contents_pages.append(i)
-            # Include contiguous continuation pages that also contain TOC page numbers
-            for j in range(i + 1, min(len(doc), i + 5)):
-                j_lines = [_clean_text(ln) for ln in doc[j].get_text("text").splitlines() if _clean_text(ln)]
-                num_hits = sum(1 for ln in j_lines if STANDALONE_PAGE_RE.match(ln) or TOC_INLINE_RE.match(ln))
-                if num_hits >= 3:
-                    contents_pages.append(j)
-                else:
-                    break
-            break
-
-    if not contents_pages:
-        return [], 0
-
+def _parse_contents_pages_lines(pages_lines: list[list[str]], total_pages: int) -> list[tuple[str, int]]:
     candidates: list[tuple[str, int]] = []
-    for p_idx in contents_pages:
-        lines = [_clean_text(ln) for ln in doc[p_idx].get_text("text").splitlines() if _clean_text(ln)]
+    for lines in pages_lines:
         buf: list[str] = []
         for ln in lines:
             if _is_contents_header(ln):
@@ -154,23 +134,58 @@ def _extract_from_contents_pages(doc: pymupdf.Document, max_scan: int = 15) -> t
             m_standalone = STANDALONE_PAGE_RE.match(ln)
             if m_standalone:
                 printed = int(m_standalone.group(1))
-                if buf and 1 <= printed <= len(doc):
+                if buf and 1 <= printed <= total_pages:
                     title = _clean_contents_title(" ".join(buf))
                     if len(title) >= 3:
                         candidates.append((title, printed))
                 buf.clear()
                 continue
             m_inline = TOC_INLINE_RE.match(ln)
-            if m_inline:
+            is_heading_only = bool(HEADING_RE.match(ln)) and not bool(
+                re.search(r"(?:\.{2,}|\s{2,}|\t|[\u00b7\u2026\ufffd\x08]{2,})", ln)
+            )
+            if m_inline and not is_heading_only:
                 printed = int(m_inline.group(2))
                 title = _clean_contents_title(m_inline.group(1))
-                if printed <= len(doc):
+                if 1 <= printed <= total_pages:
                     full_title = _clean_contents_title(" ".join(buf + [title])) if buf else title
                     if len(full_title) >= 3:
                         candidates.append((full_title, printed))
                     buf.clear()
                     continue
             buf.append(ln)
+    return candidates
+
+
+def _find_contents_page_indices(doc: pymupdf.Document, max_scan: int = 15) -> list[int]:
+    scan_limit = min(len(doc), max_scan)
+    contents_pages: list[int] = []
+    for i in range(scan_limit):
+        lines = [_clean_text(ln) for ln in doc[i].get_text("text").splitlines() if _clean_text(ln)]
+        if any(_is_contents_header(ln) for ln in lines[:6]):
+            contents_pages.append(i)
+            for j in range(i + 1, min(len(doc), i + 5)):
+                j_lines = [_clean_text(ln) for ln in doc[j].get_text("text").splitlines() if _clean_text(ln)]
+                num_hits = sum(1 for ln in j_lines if STANDALONE_PAGE_RE.match(ln) or TOC_INLINE_RE.match(ln))
+                if num_hits >= 3:
+                    contents_pages.append(j)
+                else:
+                    break
+            break
+    return contents_pages
+
+
+def _extract_from_contents_pages(doc: pymupdf.Document, max_scan: int = 15) -> tuple[list[dict[str, Any]], int]:
+    """Rung 2: Parse SGOU single-line or multi-line Contents pages and compute page_offset."""
+    contents_pages = _find_contents_page_indices(doc, max_scan=max_scan)
+    if not contents_pages:
+        return [], 0
+
+    pages_lines = [
+        [_clean_text(ln) for ln in doc[p_idx].get_text("text").splitlines() if _clean_text(ln)]
+        for p_idx in contents_pages
+    ]
+    candidates = _parse_contents_pages_lines(pages_lines, len(doc))
 
     if len(candidates) < 2:
         return [], 0
@@ -260,17 +275,41 @@ def extract_outline(
     title: str,
     pdf_url: str,
     language: str = "en",
+    ocr_legacy: bool = False,
 ) -> dict[str, Any]:
-    """Extract outline/1 structure using 4-rung ladder."""
+    """Extract outline/1 structure using 4-rung ladder (plus focused Contents-page OCR)."""
     info = inspect_pdf(pdf_path, language=language)
     doc = pymupdf.open(str(pdf_path))
     try:
         method = "manual"
         page_offset = 0
+        font_legacy = bool(info["font_legacy"])
         raw_nodes = _extract_from_bookmarks(doc)
         if raw_nodes:
             method = "bookmarks"
-        else:
+        elif font_legacy and ocr_legacy:
+            toc_indices = _find_contents_page_indices(doc, max_scan=12)
+            if not toc_indices:
+                toc_indices = list(range(2, min(len(doc), 8)))
+            ocr_texts = ocr_pdf_pages(pdf_path, toc_indices, language=language, dpi=260, psm=6)
+            pages_lines = [
+                [_clean_text(ln) for ln in ocr_texts.get(idx, "").splitlines() if _clean_text(ln)]
+                for idx in toc_indices
+            ]
+            cands = _parse_contents_pages_lines(pages_lines, len(doc))
+            if len(cands) >= 2:
+                joined_cands = " ".join(c[0] for c in cands)
+                bad, _ = detect_text_corruption(joined_cands, language=language)
+                if not bad:
+                    method = "ocr_contents"
+                    font_legacy = False
+                    page_offset = max(0, (toc_indices[-1] + 1) if toc_indices else 0)
+                    raw_nodes = []
+                    for t, printed in cands:
+                        pdf_page = max(1, min(len(doc), printed + page_offset))
+                        lvl, role = _infer_level_and_role(t)
+                        raw_nodes.append({"title": t, "level": lvl, "role": role, "pdf": pdf_page, "printed": printed})
+        if not raw_nodes:
             raw_nodes, page_offset = _extract_from_contents_pages(doc)
             if raw_nodes:
                 method = "contents"
@@ -293,7 +332,7 @@ def extract_outline(
                 "pages": len(doc),
                 "page_offset": page_offset,
                 "method": method,
-                "font_legacy": info["font_legacy"],
+                "font_legacy": font_legacy,
             },
             "nodes": nodes,
         }

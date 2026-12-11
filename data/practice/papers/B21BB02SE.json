@@ -1,0 +1,870 @@
+{
+  "course": "B21BB02SE",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202603,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 5,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "March 2026",
+      "sha256": "4b5d23b06b77c1e49cc81d5cb032c1a46a449548fe9ac65d9b70ea97bb72f5a7",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/mUQKpjYOPKY7ZPxs3a87boBdNfwNe9wp1z5KHCu9.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A01",
+      "keywords": [
+        "ict"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A02",
+      "keywords": [
+        "expand",
+        "man"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A03",
+      "keywords": [
+        "meant",
+        "bus",
+        "topology"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A04",
+      "keywords": [
+        "expand",
+        "iaas"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A05",
+      "keywords": [
+        "write",
+        "examples",
+        "wan"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A06",
+      "keywords": [
+        "mail"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A07",
+      "keywords": [
+        "satellite",
+        "communication"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A08",
+      "keywords": [
+        "supply",
+        "chain",
+        "management"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A09",
+      "keywords": [
+        "you",
+        "mean",
+        "office",
+        "automation"
+      ],
+      "marks": 1,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A10",
+      "keywords": [
+        "hybrid",
+        "erp"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A11",
+      "keywords": [
+        "auction"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A12",
+      "keywords": [
+        "internet",
+        "protocol"
+      ],
+      "marks": 1,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A13",
+      "keywords": [
+        "ethical",
+        "issue",
+        "may",
+        "affect",
+        "cyber",
+        "world"
+      ],
+      "marks": 1,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A14",
+      "keywords": [
+        "digital",
+        "wallet"
+      ],
+      "marks": 1,
+      "match_score": 0.567,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_A15",
+      "keywords": [
+        "workflow",
+        "management",
+        "system"
+      ],
+      "marks": 1,
+      "match_score": 0.71,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B16",
+      "keywords": [
+        "you",
+        "mean",
+        "hardware"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B17",
+      "keywords": [
+        "you",
+        "mean",
+        "search",
+        "engine"
+      ],
+      "marks": 2,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B18",
+      "keywords": [],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B19",
+      "keywords": [
+        "features",
+        "wireless",
+        "technology"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B20",
+      "keywords": [
+        "cloud",
+        "computing"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B21",
+      "keywords": [
+        "commerce"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B22",
+      "keywords": [
+        "eft"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B23",
+      "keywords": [
+        "social",
+        "media",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 0.73,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B24",
+      "keywords": [
+        "instagram",
+        "marketing"
+      ],
+      "marks": 2,
+      "match_score": 0.415,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_B25",
+      "keywords": [
+        "write",
+        "importance",
+        "automation",
+        "workplace"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_C26",
+      "keywords": [
+        "importance",
+        "network",
+        "business"
+      ],
+      "marks": 5,
+      "match_score": 0.296,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_C27",
+      "keywords": [
+        "internet",
+        "protocols",
+        "work",
+        "together"
+      ],
+      "marks": 5,
+      "match_score": 0.286,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_C28",
+      "keywords": [
+        "cloud",
+        "computing",
+        "types"
+      ],
+      "marks": 5,
+      "match_score": 0.444,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_C29",
+      "keywords": [
+        "web",
+        "browser",
+        "does",
+        "work"
+      ],
+      "marks": 5,
+      "match_score": 0.283,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_C30",
+      "keywords": [
+        "emerging",
+        "trends",
+        "business"
+      ],
+      "marks": 5,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_C31",
+      "keywords": [
+        "ethical",
+        "issues",
+        "cyber",
+        "world"
+      ],
+      "marks": 5,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_C32",
+      "keywords": [
+        "does",
+        "erp",
+        "help",
+        "various",
+        "functions",
+        "business"
+      ],
+      "marks": 5,
+      "match_score": 0.297,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_C33",
+      "keywords": [
+        "functions",
+        "electronic",
+        "payment",
+        "system"
+      ],
+      "marks": 5,
+      "match_score": 0.621,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_D34",
+      "keywords": [
+        "role",
+        "internet",
+        "modern",
+        "business",
+        "world"
+      ],
+      "marks": 15,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_D35",
+      "keywords": [
+        "detail",
+        "various",
+        "commerce",
+        "models"
+      ],
+      "marks": 15,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_D36",
+      "keywords": [
+        "virtual",
+        "office",
+        "features",
+        "types",
+        "offices"
+      ],
+      "marks": 15,
+      "match_score": 0.601,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21BB02SE_202603_4b5d23b0_D37",
+      "keywords": [
+        "evaluate",
+        "impact",
+        "ict",
+        "global",
+        "business",
+        "operations"
+      ],
+      "marks": 15,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21BB02SE_202603_4b5d23b0",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 135,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 82.0,
+      "mark_share_pct": 56.6,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 02 Application of ICT in Office Administration",
+      "total_marks": 82
+    },
+    {
+      "avg_marks": 62.0,
+      "mark_share_pct": 42.8,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 01 Emerging Trends in E-Business",
+      "total_marks": 62
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.7,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 02 Internet for Business 21 BLOCK 02 Application of ICT in Business and Management",
+      "total_marks": 1
+    }
+  ]
+}

@@ -1,0 +1,1224 @@
+{
+  "schema": "papers/1",
+  "course": "B21CA03DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 95,
+  "papers": [
+    {
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "4ffbcac7453dd7c2f89cd6bda0d059517d37fb0209e0e7a9f7a7581cf37e9142",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/tLLIYIAjQDhM3HrAeFeTf8OvXmdCh2dPbPs2Mxnp.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 0,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Addressing Modes",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 21,
+      "avg_marks": 21.0,
+      "mark_share_pct": 12.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 Direct Memory Access",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 11.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Program Control",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 11.2,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Introduction to Parallel Processing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 10.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Pipelining - Introduction and Classification",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Architectural Classification",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.9,
+      "sec_types": [
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 Interprocess Communication",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.9,
+      "sec_types": [
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 Introduction to Process Synchronization",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.9,
+      "sec_types": [
+        "Sec C",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Timing and Control",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Register Transfer Languages",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 3.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 Priority Interrupts",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0029",
+      "title": "Unit 3 Virtual Memory Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.8,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Operating System Components and Design",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0028",
+      "title": "Unit 2 Paging and Segmentation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 Input-Output Organization",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Vector Processing and Array Processors",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Operating System Services",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0025",
+      "title": "Unit 4 Deadlock in Operating System",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0027",
+      "title": "Unit 1 Memory Management Strategies",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0030",
+      "title": "Unit 4 File allocation and Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Functional Units and Bus",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 0,
+      "avg_marks": 0.0,
+      "mark_share_pct": 0.0,
+      "sec_types": [
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Process Scheduling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 0,
+      "avg_marks": 0.0,
+      "mark_share_pct": 0.0,
+      "sec_types": [
+        "Sec C"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Multiple Processor Scheduling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 0,
+      "avg_marks": 0.0,
+      "mark_share_pct": 0.0,
+      "sec_types": [
+        "Sec C"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A01",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "used",
+        "synchronization",
+        "digital",
+        "devices"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "stem": "What is used for synchronization of digital devices?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A02",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "many",
+        "timing",
+        "signals",
+        "generated",
+        "bit",
+        "sequence",
+        "counter"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.67,
+      "match_state": "suggested",
+      "stem": "How many timing signals could be generated by a 4 bit sequence counter?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A03",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "rtl",
+        "stand"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.555,
+      "match_state": "suggested",
+      "stem": "What does RTL stand for?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A04",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "usual",
+        "bus",
+        "structure",
+        "used",
+        "connect",
+        "devices"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.556,
+      "match_state": "suggested",
+      "stem": "What is the usual BUS structure used to connect the I/O devices?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A05",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "vector",
+        "processing"
+      ],
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Vector processing?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A06",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "booting"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is booting?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A07",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mutual",
+        "exclusion"
+      ],
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Mutual exclusion?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A08",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "disadvantages",
+        "contiguous",
+        "memory",
+        "allocation"
+      ],
+      "nodes": [
+        "n0028",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.733,
+      "match_state": "suggested",
+      "stem": "What are the disadvantages of contiguous memory allocation?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A09",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dma",
+        "stands"
+      ],
+      "nodes": [
+        "n0010",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "stem": "DMA stands for …….."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A10",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "pipelining"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by pipelining?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A11",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "memory",
+        "units",
+        "stores"
+      ],
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.512,
+      "match_state": "suggested",
+      "stem": "Memory units stores ……. and ……."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A12",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "subroutine"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a subroutine?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A13",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "page",
+        "fault"
+      ],
+      "nodes": [
+        "n0030",
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Page fault?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A14",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expansion",
+        "ascii"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expansion of ASCII is ………."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_A15",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "swapping"
+      ],
+      "nodes": [
+        "n0029",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Swapping? (1X10=10)"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B16",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "unconditional",
+        "branch",
+        "instructions"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "Explain unconditional branch instructions."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B17",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "priority",
+        "interrupt"
+      ],
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.856,
+      "match_state": "suggested",
+      "stem": "Explain priority interrupt"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B18",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "different",
+        "types"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention different types of OS."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B19",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "bus",
+        "types"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.573,
+      "match_state": "suggested",
+      "stem": "Explain different bus types."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B20",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "use",
+        "decoder"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "What is the use of decoder?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B21",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "registers",
+        "mention",
+        "use"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is a registers and mention the use of registers?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B22",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "types",
+        "program",
+        "control",
+        "instructions"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.524,
+      "match_state": "suggested",
+      "stem": "Mention the types of program control instructions."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B23",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "polling"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is polling?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B24",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "parallel",
+        "serial",
+        "computing"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.321,
+      "match_state": "suggested",
+      "stem": "Difference between parallel and serial computing."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_B25",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "deadlock"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by deadlock? (2X5=10)"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C26",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "need",
+        "addressing",
+        "mode",
+        "computer",
+        "architecture"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.663,
+      "match_state": "suggested",
+      "stem": "What is the need for addressing mode in computer architecture?"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C27",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "compare",
+        "priority",
+        "non",
+        "scheduling"
+      ],
+      "nodes": [
+        "n0020",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.61,
+      "match_state": "suggested",
+      "stem": "Compare priority vs non-priority scheduling"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C28",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "inter",
+        "process",
+        "communications"
+      ],
+      "nodes": [
+        "n0018",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "Explain different inter process communications."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C29",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "banker",
+        "algorithm"
+      ],
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss banker's algorithm."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C30",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "layered",
+        "structure",
+        "operating",
+        "system"
+      ],
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.762,
+      "match_state": "suggested",
+      "stem": "Explain the layered structure of the operating system."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C31",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "process",
+        "program"
+      ],
+      "nodes": [
+        "n0022",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Difference between a process and a program."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C32",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "performance",
+        "measures",
+        "vector",
+        "processing"
+      ],
+      "nodes": [
+        "n0015",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.668,
+      "match_state": "suggested",
+      "stem": "Explain the Performance Measures of Vector Processing."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C33",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "functions",
+        "interface"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.284,
+      "match_state": "suggested",
+      "stem": "Mention the functions of IO interface."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C34",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "generations",
+        "computers"
+      ],
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the generations of computers."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_C35",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "interrupts"
+      ],
+      "nodes": [
+        "n0009",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.402,
+      "match_state": "suggested",
+      "stem": "Explain types of interrupts. (4X5=20)"
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_D36",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "addressing",
+        "modes",
+        "examples"
+      ],
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.725,
+      "match_state": "suggested",
+      "stem": "Explain different addressing modes with examples."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_D37",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "direct",
+        "memory",
+        "access",
+        "dma",
+        "advantages",
+        "using",
+        "computer"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "stem": "Explain the concept of Direct Memory Access (DMA). Discuss the advantages of using DMA in a computer system."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_D38",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "flynn",
+        "computer",
+        "system",
+        "classification",
+        "examples"
+      ],
+      "nodes": [
+        "n0014",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.624,
+      "match_state": "suggested",
+      "stem": "Explain Flynn’s computer system classification with examples."
+    },
+    {
+      "id": "B21CA03DC_202504_4ffbcac7_D39",
+      "paper_id": "B21CA03DC_202504_4ffbcac7",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "process",
+        "diagram"
+      ],
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "stem": "Explain the process state diagram. (15X2=30)"
+    }
+  ]
+}

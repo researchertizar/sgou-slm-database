@@ -1,3 +1,4 @@
+/** Typed persistence facade for preferences and study state; callers should use these bounded operations, not raw storage. */
 import type { AiMode, ComfortMode, DownloadRecord, ReaderHighlight, ReadingProgress, StudentProfile, StudyProgress, ThemeMode, UiLang } from '../types/catalogue';
 
 const PREFIX = 'sgou-st-';
@@ -69,6 +70,7 @@ export function createStore() {
   }
 
   function buildStudentProfile(): StudentProfile {
+    // Keep the versioned profile as a normalized snapshot of existing preference keys for backward compatibility.
     const programmeIndex = get<number | null>('mine', null);
     const semester = programmeIndex == null ? null : get<number | null>(`sem-${programmeIndex}`, null);
     const reminder = get<{ enabled?: boolean; days?: number[]; localTime?: string }>('reminderSchedule', {});
@@ -95,6 +97,7 @@ export function createStore() {
     } catch { /* keep legacy preferences usable if storage is unavailable */ }
   }
 
+  // Idempotent upgrade: a missing/older profile snapshot is rebuilt from the legacy keys without deleting them.
   if (get<number>('studyStateVersion', 0) < 1) persistStudentProfile();
 
   function canShowSupportNudge(now = Date.now()): boolean {

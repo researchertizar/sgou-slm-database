@@ -1,0 +1,901 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24BB101MI",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 106,
+  "papers": [
+    {
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "b2bc8cb3db562bfb73604ef9aea1f1b51357fd508fd0e584ecf31880d4c4d434",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/nyqI7pgnRoj5EBuFZc4zeAaHgZyNtpfm91eb2oWm.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0015",
+      "title": "Unit - 2 Motivation and Leadership",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 35,
+      "avg_marks": 35.0,
+      "mark_share_pct": 20.1,
+      "sec_types": [
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit - 3 Supervision and Communication",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 13.8,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit - 1 Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 23,
+      "avg_marks": 23.0,
+      "mark_share_pct": 13.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit - 2 Types of Plans",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 23,
+      "avg_marks": 23.0,
+      "mark_share_pct": 13.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit - 2 Organisation Structure",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 8.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit - 2 Process of Staffing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 7.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit - 2 Schools of Management Thought",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit - 1 Planning",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 6.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit - 1 Controlling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 4.0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit - 1 Directing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.9,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit - 1 Organising",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit - 1 Staffing",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit - 2 Techniques of Control",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A01",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "span",
+        "control"
+      ],
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "stem": "What do you mean by span of control?"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A02",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "considered",
+        "father",
+        "scientific",
+        "management"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.529,
+      "match_state": "suggested",
+      "stem": "Who is considered as the father of scientific management?"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A03",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "planning"
+      ],
+      "nodes": [
+        "n0005",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define planning."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A04",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "differences",
+        "between",
+        "administration",
+        "management"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "stem": "List out any two differences between Administration and Management."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A05",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "operational",
+        "planning"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is operational planning?"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A06",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "understand",
+        "scalar",
+        "principle"
+      ],
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "stem": "What do you understand by scalar principle?"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A07",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "organizing"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.45,
+      "match_state": "suggested",
+      "stem": "Define organizing."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A08",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "characteristic",
+        "directing"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "State any one characteristic of directing."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A09",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "staffing"
+      ],
+      "nodes": [
+        "n0011",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.342,
+      "match_state": "suggested",
+      "stem": "What is meant by staffing?"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_A10",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "controlling"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.283,
+      "match_state": "suggested",
+      "stem": "What is meant by controlling? (1X8=8)"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_B11",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "significance",
+        "management",
+        "organization"
+      ],
+      "nodes": [
+        "n0006",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "Explain the significance of management in an organization."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_B12",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "different",
+        "levels",
+        "management"
+      ],
+      "nodes": [
+        "n0003",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.736,
+      "match_state": "suggested",
+      "stem": "List out the different levels of management?"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_B13",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "henry",
+        "fayol",
+        "contribution",
+        "management"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "Write a short note on Henry Fayol’s contribution to management."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_B14",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "objectives",
+        "planning"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.844,
+      "match_state": "suggested",
+      "stem": "What are the objectives of planning?"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_B15",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "advantages",
+        "organizing"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention any two advantages of organizing."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_B16",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "staffing",
+        "management"
+      ],
+      "nodes": [
+        "n0011",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "stem": "Explain the importance of staffing in management."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_B17",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "formal",
+        "informal",
+        "organization"
+      ],
+      "nodes": [
+        "n0009",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.515,
+      "match_state": "suggested",
+      "stem": "Differentiate between formal and informal organization."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_B18",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "principles",
+        "direction"
+      ],
+      "nodes": [
+        "n0018",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.305,
+      "match_state": "suggested",
+      "stem": "What are the principles of direction? (2X6=12)"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_C19",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "management",
+        "examples"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "stem": "Discuss the functions of management with examples."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_C20",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "involved",
+        "planning",
+        "process"
+      ],
+      "nodes": [
+        "n0012",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.559,
+      "match_state": "suggested",
+      "stem": "Explain the steps involved in the planning process."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_C21",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "principles",
+        "organizing"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the importance of principles of organizing."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_C22",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "sources",
+        "recruitment"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "stem": "Explain the different sources of recruitment."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_C23",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "23",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "significance",
+        "leadership",
+        "management"
+      ],
+      "nodes": [
+        "n0015",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.317,
+      "match_state": "suggested",
+      "stem": "Discuss the significance of leadership in management."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_C24",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "24",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "maslow",
+        "need",
+        "hierarchy",
+        "theory",
+        "motivation"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "Write a short note on Maslow’s need hierarchy theory of motivation."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_C25",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "25",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "need",
+        "controlling",
+        "management"
+      ],
+      "nodes": [
+        "n0018",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "Discuss the need of controlling in management."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_C26",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "qualities",
+        "good",
+        "supervisor"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the qualities of a good supervisor. (5X6=30)"
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_D27",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "27",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "management",
+        "detail",
+        "functions",
+        "significance"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "Define management. Explain in detail the functions and significance of management."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_D28",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "28",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "types",
+        "planning",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0006",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.305,
+      "match_state": "suggested",
+      "stem": "Discuss in detail the various types of planning with suitable examples."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_D29",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "29",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "organizational",
+        "structure",
+        "its",
+        "different",
+        "types",
+        "advantages",
+        "disadvantages"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "Explain the concept of organizational structure and its different types with advantages and disadvantages."
+    },
+    {
+      "id": "SGB24BB101MI_202504_b2bc8cb3_D30",
+      "paper_id": "SGB24BB101MI_202504_b2bc8cb3",
+      "num": "30",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "behavioural",
+        "leadership"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "stem": "Discuss about the different types of behavioural leadership. (10X2=20)"
+    }
+  ]
+}

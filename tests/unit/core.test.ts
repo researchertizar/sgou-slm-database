@@ -1,3 +1,4 @@
+/** Unit tests for core catalogue, URL, search, and persistence helpers. */
 import { describe, it, expect, beforeEach } from 'vitest';
 import {
   buildCatalogueIndex,

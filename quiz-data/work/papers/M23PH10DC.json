@@ -1,0 +1,945 @@
+{
+  "schema": "papers/1",
+  "course": "M23PH10DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e08215fcc5cde60af58f16a9f7ca868d2e5d17b1ff949b0473da17ac69618f90",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/uIPohGVQvk9Nre2QkcUL4EWCFo08LWa40Mn2xxm6.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "961f288189bc0da1c0d059f18cbbe425c12a89484f8e2fe82b58ea9260fac2f0.pdf",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 47,
+      "avg_marks": 47.0,
+      "mark_share_pct": 100.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23PH10DC_202507_e08215fc_A01",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "did",
+        "krishnamurti",
+        "philosophy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How did J. Krishnamurti define philosophy?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A02",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "annihilation",
+        "caste",
+        "written"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Annihilation of the Caste is written by…………."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A03",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "bhattacharya",
+        "definition",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.383,
+      "match_state": "suggested",
+      "stem": "What is K.C. Bhattacharya’s definition of philosophy?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A04",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "radhakrishnan",
+        "first",
+        "final",
+        "points",
+        "human",
+        "destiny"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "How does Dr. S. Radhakrishnan describe the first and final points of human destiny?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A05",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "did",
+        "periyar",
+        "challenge",
+        "caste",
+        "system"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How did Periyar challenge the caste system?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A06",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "according",
+        "iqbal",
+        "ultimate",
+        "aim",
+        "human",
+        "being"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "According to Iqbal, what is the ultimate aim of a human being?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A07",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "gandhi",
+        "non",
+        "violence",
+        "means",
+        "truth",
+        "end"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does Gandhi explain ‘Non-violence as the means and Truth as the end’?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A08",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "experiences",
+        "influenced",
+        "gandhi",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.367,
+      "match_state": "suggested",
+      "stem": "Which experiences influenced Gandhi’s philosophy?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A09",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "social",
+        "evils",
+        "according",
+        "vivekananda"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.594,
+      "match_state": "suggested",
+      "stem": "What are the two social evils according to Vivekananda?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A10",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "core",
+        "values",
+        "shaped",
+        "tagore",
+        "philosophy",
+        "life"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "stem": "What core values shaped Tagore’s philosophy of life?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A11",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "philosopher",
+        "wrote",
+        "subject",
+        "freedom"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Which philosopher wrote The Subject as Freedom?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A12",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "religion",
+        "man",
+        "written"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "stem": "The Religion of Man is written by…………."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A13",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "did",
+        "vivekananda",
+        "brahman"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.257,
+      "match_state": "suggested",
+      "stem": "How did Vivekananda describe Brahman?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A14",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "grounds",
+        "did",
+        "roy",
+        "support",
+        "materialism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "On what grounds did M. N. Roy support materialism?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_A15",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "core",
+        "ideas",
+        "periyar",
+        "philosophy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Which core ideas define Periyar’s philosophy? (1X10=10)"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B16",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "characteristics",
+        "world",
+        "put",
+        "forth",
+        "radhakrishnan"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "What are the characteristics of the world put forth by Dr. S. Radhakrishnan?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B17",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "stages",
+        "subjectivity",
+        "according",
+        "bhattacharya"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the three stages of subjectivity according to Bhattacharya?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B18",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "according",
+        "krishnamurti",
+        "nature",
+        "religion"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.346,
+      "match_state": "suggested",
+      "stem": "According to J. Krishnamurti, what is the nature of religion?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B19",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "practical",
+        "vedanta"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is practical Vedanta?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B20",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "integral",
+        "yoga",
+        "sri",
+        "aurobindo"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "stem": "Describe integral yoga of Sri Aurobindo."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B21",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "krishnamurti",
+        "say",
+        "truth",
+        "pathless",
+        "land"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Why does J. Krishnamurti say ‘Truth is a pathless land’?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B22",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "iqbal",
+        "mean",
+        "khudi",
+        "important",
+        "human",
+        "life"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "What does Iqbal mean by Khudi and why is it important in human life?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B23",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "gandhi",
+        "focus",
+        "truth",
+        "make",
+        "his",
+        "philosophy",
+        "universal"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Why does Gandhi’s focus on Truth make his philosophy universal and inclusive?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B24",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "according",
+        "sri",
+        "aurobindo",
+        "defines",
+        "gnostic",
+        "individual"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "stem": "According to Sri Aurobindo, what defines a Gnostic individual?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_B25",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "negative",
+        "positive",
+        "aspects",
+        "ahimsa"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the negative and positive aspects of ahimsa. (2X5=10)"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_C26",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "core",
+        "ideas",
+        "sarvodaya",
+        "satyagraha",
+        "gandhi",
+        "philosophy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the core ideas of Sarvodaya and Satyagraha in Gandhi’s philosophy?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_C27",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "bring",
+        "out",
+        "essential",
+        "features",
+        "universal",
+        "religion"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "stem": "Bring out the essential features of a Universal Religion?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_C28",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "swami",
+        "vivekananda",
+        "paths",
+        "realization"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "How does Swami Vivekananda explain the three paths of realization?\""
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_C29",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "philosophical",
+        "contributions",
+        "periyar"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly explain the philosophical contributions of Periyar."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_C30",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "ambedkar",
+        "views",
+        "casteism",
+        "his",
+        "call",
+        "caste",
+        "system",
+        "abolition"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain Dr. B.R. Ambedkar’s views on casteism and his call for the caste system’s abolition."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_C31",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "krishnamurti",
+        "notion",
+        "freedom",
+        "known"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.346,
+      "match_state": "suggested",
+      "stem": "Discuss J. Krishnamurti’s notion of “freedom from the known”."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_C32",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "way",
+        "intuition",
+        "higher",
+        "form",
+        "intellect",
+        "according",
+        "iqbal"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.273,
+      "match_state": "suggested",
+      "stem": "In what way is intuition a higher form of intellect according to Iqbal?"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_C33",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "philosophical",
+        "contributions",
+        "periyar"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the key philosophical contributions of Periyar? (4X5=20)"
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_D34",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "relevance",
+        "savitribai",
+        "phule",
+        "educational",
+        "reforms",
+        "contemporary",
+        "struggles",
+        "social"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the relevance of Savitribai Phule’s educational reforms to contemporary struggles for social justice and gender equality."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_D35",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "analyse",
+        "ethical",
+        "philosophical",
+        "dimensions",
+        "tagore",
+        "universal",
+        "humanism"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically analyse the ethical and philosophical dimensions of Tagore’s Universal Humanism concerning human unity, diversity, and freedom."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_D36",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "sri",
+        "aurobindo",
+        "philosophy",
+        "evolution",
+        "its",
+        "synthesis",
+        "material"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "stem": "Examine Sri Aurobindo’s philosophy of evolution and discuss its synthesis of material and spiritual development."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_D37",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "relevance",
+        "ambedkar",
+        "vision",
+        "democracy",
+        "social",
+        "justice",
+        "contemporary"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Evaluate the relevance of Dr. B.R. Ambedkar’s vision of democracy and social justice in contemporary India."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_D38",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "impact",
+        "ambedkar",
+        "ideas",
+        "democracy",
+        "social",
+        "justice",
+        "modern"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Analyse the impact of Dr. B.R. Ambedkar’s ideas on democracy and social justice in modern Indian society."
+    },
+    {
+      "id": "M23PH10DC_202507_e08215fc_D39",
+      "paper_id": "M23PH10DC_202507_e08215fc",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "radical",
+        "humanism",
+        "differs",
+        "traditional",
+        "marxism",
+        "highlighting",
+        "key",
+        "philosophical"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss how Radical Humanism differs from Traditional Humanism and Marxism, highlighting the key philosophical distinctions. (10X3=30)"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+/** Regression checks for shared navigation, dialogs, responsive chrome, and prior UI fixes. */
 import { describe, it, expect, beforeEach } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';

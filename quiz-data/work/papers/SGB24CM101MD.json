@@ -1,0 +1,691 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24CM101MD",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 74,
+  "papers": [
+    {
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 45,
+      "duration_hours": 2.0,
+      "sha256": "90f59ea19c22bf27ea643a6c789e1fe646801039802b0a6e998e41ee59d472a5",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/2oMu93h0W8E5oIXbHSjwgrGeIMntct3w8UHWMNcf.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/j18DnxurqyVqGF1XL8LbYDiubHyyUViGT9pQHoH0.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/AXYBaX447pFQx9vCVM8SO1LpGnVCBJ3PwYO4r7MS.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/I3IhrtSU5NgG2ifstbTKIhK08uRHhaepR6qbZCBj.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/ku2DkWHPlROMFqbkUjV5iBizMqqQO1SrIB4Fd8zg.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/deZ0IfJQJEOcsYgFTS2CXKoskijuCUBiecwSs73R.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 6,
+          "total": 6
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 2,
+          "total": 2
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Insurance Claims",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 19.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Basics of Banking",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 18.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Insurance Regulations",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 16.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 Types of Insurance",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 13.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 1 Introduction to Insurance",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 10.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Banking Practice",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 9.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Account Opening Process in Banks",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Banker and Customer",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 5.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_A01",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "psb",
+        "stands"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "PSB stands for …."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_A02",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "understand",
+        "margin",
+        "requirement"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "What do you understand by margin requirement?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_A03",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "kyc"
+      ],
+      "nodes": [
+        "n0011",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is KYC?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_A04",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "moral",
+        "suasion"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is moral suasion?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_A05",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sarfaesi"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is SARFAESI?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_A06",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "credit",
+        "card"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "stem": "Describe the term ‘credit card.’"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_A07",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "utmost",
+        "good",
+        "faith"
+      ],
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is utmost good faith?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_A08",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "cash",
+        "credit"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.7,
+      "match_state": "suggested",
+      "stem": "Describe the term ‘cash credit.’ (1X5=5)"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_B09",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "credit",
+        "creation",
+        "example"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.656,
+      "match_state": "suggested",
+      "stem": "Describe the term credit creation with an example."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_B10",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "types",
+        "crossing"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "stem": "List four types of crossing."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_B11",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "insurance",
+        "claim"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.826,
+      "match_state": "suggested",
+      "stem": "Describe the term ‘insurance claim’."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_B12",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "clayton",
+        "case"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is Clayton's case?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_B13",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "banker",
+        "right",
+        "set",
+        "off"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.65,
+      "match_state": "suggested",
+      "stem": "Describe the banker’s right of set off."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_B14",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "bank"
+      ],
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.61,
+      "match_state": "suggested",
+      "stem": "List any four features of a bank."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_B15",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "credit",
+        "facilities"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.522,
+      "match_state": "suggested",
+      "stem": "What are the different types of credit facilities?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_B16",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "cheques"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "List four types of cheques. (2X5=10)"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_C17",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "17",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "account",
+        "opening"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.912,
+      "match_state": "suggested",
+      "stem": "Explain steps in account opening."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_C18",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "18",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "irdai"
+      ],
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the functions of IRDAI."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_C19",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "npa",
+        "management",
+        "strategies"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Explain any five NPA management strategies."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_C20",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "primary",
+        "functions",
+        "insurance"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.735,
+      "match_state": "suggested",
+      "stem": "What are the primary functions of insurance?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_C21",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "commercial",
+        "insurance",
+        "policies"
+      ],
+      "nodes": [
+        "n0009",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.772,
+      "match_state": "suggested",
+      "stem": "What are the types of commercial insurance policies?"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_C22",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "detail",
+        "key",
+        "objectives",
+        "drt",
+        "act"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "stem": "Explain in detail the key objectives of the DRT Act. (5X4=20)"
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_D23",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "23",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "detail",
+        "types",
+        "insurance",
+        "claims"
+      ],
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "stem": "Explain in detail the types of insurance claims."
+    },
+    {
+      "id": "SGB24CM101MD_202603_90f59ea1_D24",
+      "paper_id": "SGB24CM101MD_202603_90f59ea1",
+      "num": "24",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "principles",
+        "insurance"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "stem": "Discuss the various principles of insurance. (10X1=10)"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+/** Coordinates service-worker update discovery, prompting, activation, and safe reload timing. */
 export interface UpdateState {
   supported: boolean;
   available: boolean;

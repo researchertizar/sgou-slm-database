@@ -1,0 +1,965 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24EG101MC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 106,
+  "papers": [
+    {
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "11d81a95344282202f91135645b79a181bed9cb85f5d9d7c6ddd9ea04000e867",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Sw3lhQIfuJUZS11qLPAf6XoTJvuWxZr3r1rUToc7.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0012",
+      "title": "Unit 3 Modern Period",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 15.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 The Victorian Period",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 12.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Renaissance",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 11.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Old English and Middle English Periods",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 16,
+      "avg_marks": 16.0,
+      "mark_share_pct": 9.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Neoclassical Age",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 8.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 The Romantic Age",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 8.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0025",
+      "title": "Unit 3 George Orwell: “A Hanging”",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 7.4,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 1 Bernard Shaw: Arms and the Man",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 6.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 2 Edmund Spenser: “Epithalamion”",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 6.1,
+      "sec_types": [
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 2 Mary Shelley: Frankenstein",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 1 Joseph Addison: “Sir Roger at the Assizes”",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.1,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0021",
+      "title": "Unit 4 .Matthew Arnold: “Dover Beach”",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 3.1,
+      "sec_types": [
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 4 Postmodern Period",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 3 William Shakespeare: “To be or Not to be”, Scene I, Act III, Hamlet",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 1.2,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 What is Literature?",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 1 Geoffrey Chaucer: General Prologue, The Canterbury Tales - Introduction, Lines 1-31",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A01",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "many",
+        "pilgrims",
+        "including",
+        "narrator",
+        "are",
+        "making",
+        "journey",
+        "shrine"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "How many pilgrims, including the narrator, are making the journey to the shrine of St.Thomas Becket in Canterbury according to the General Prologue?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A02",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "lake",
+        "poets"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.555,
+      "match_state": "suggested",
+      "stem": "Name two Lake Poets."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A03",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mock",
+        "epic"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a mock epic?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A04",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "wrote",
+        "life",
+        "samuel",
+        "johnson"
+      ],
+      "nodes": [
+        "n0008",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.744,
+      "match_state": "suggested",
+      "stem": "Who wrote the Life of Samuel Johnson?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A05",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "known",
+        "kenning"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.437,
+      "match_state": "suggested",
+      "stem": "What is known as a Kenning?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A06",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "example",
+        "elegy"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.415,
+      "match_state": "suggested",
+      "stem": "Give an example of an elegy?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A07",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "wrote",
+        "pilgrim",
+        "progress"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.619,
+      "match_state": "suggested",
+      "stem": "Who wrote Pilgrim’s Progress?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A08",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "cavalier",
+        "poets"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.71,
+      "match_state": "suggested",
+      "stem": "Name two Cavalier poets."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A09",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "robert",
+        "walton",
+        "frankenstein"
+      ],
+      "nodes": [
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.515,
+      "match_state": "suggested",
+      "stem": "Who is Robert Walton in Frankenstein?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_A10",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "captain",
+        "bluntschli"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.508,
+      "match_state": "suggested",
+      "stem": "Who is Captain Bluntschli? (1X8=8)"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_B11",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "comedy",
+        "humours"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Discuss the Comedy of Humours."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_B12",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "bloomsbury",
+        "group",
+        "writers"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.717,
+      "match_state": "suggested",
+      "stem": "Explain the Bloomsbury Group of writers."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_B13",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "poem",
+        "easter",
+        "explore",
+        "idea",
+        "transformation"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How does the poem “Easter 1916” explore the idea of transformation?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_B14",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "happens",
+        "after",
+        "execution",
+        "does",
+        "reveal",
+        "officials",
+        "orwell",
+        "hanging"
+      ],
+      "nodes": [
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "stem": "What happens after the execution, and what does it reveal about the officials in Orwell’s A Hanging?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_B15",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "happens",
+        "monster",
+        "end",
+        "frankenstein"
+      ],
+      "nodes": [
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "What happens to the monster at the end of Frankenstein?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_B16",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "hamlet",
+        "mean",
+        "not",
+        "question",
+        "soliloquy"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "stem": "What does Hamlet mean by \"To be, or not to be, that is the question\" in the soliloquy?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_B17",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "qualities",
+        "pre",
+        "raphaelite",
+        "poetry"
+      ],
+      "nodes": [
+        "n0011",
+        "n0013"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "Explain the qualities of Pre Raphaelite poetry."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_B18",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "dramatic",
+        "monologue"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a Dramatic Monologue? (2X6=12)"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_C19",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "paragraph",
+        "stream",
+        "consciousness",
+        "technique"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.465,
+      "match_state": "suggested",
+      "stem": "Write a paragraph on Stream of Consciousness technique."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_C20",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "sea",
+        "faith",
+        "symbolize",
+        "dover",
+        "beach"
+      ],
+      "nodes": [
+        "n0021",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.516,
+      "match_state": "suggested",
+      "stem": "What does the ‘sea of faith’ symbolize in “Dover Beach”."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_C21",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "frankenstein",
+        "considered",
+        "gothic",
+        "novel"
+      ],
+      "nodes": [
+        "n0010",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.357,
+      "match_state": "suggested",
+      "stem": "Why is Frankenstein considered a Gothic novel?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_C22",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "comment",
+        "characterization",
+        "sir",
+        "roger",
+        "assizes",
+        "addison"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.601,
+      "match_state": "suggested",
+      "stem": "Comment on the characterization of Sir Roger in “Sir Roger at the Assizes” by Addison."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_C23",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "23",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "paragraph",
+        "restoration",
+        "drama"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "stem": "Write a paragraph on Restoration Drama."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_C24",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "24",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "university",
+        "wits"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "stem": "What do you mean by University Wits?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_C25",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "25",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "lyrical",
+        "ballads"
+      ],
+      "nodes": [
+        "n0010",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "Elaborate on Lyrical Ballads."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_C26",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "epic",
+        "theatre"
+      ],
+      "nodes": [
+        "n0012",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is epic theatre? (5X6=30)"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_D27",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "27",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "bernard",
+        "shaw",
+        "challenges",
+        "romantic",
+        "ideals",
+        "war",
+        "arms",
+        "man"
+      ],
+      "nodes": [
+        "n0023",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "Discuss how Bernard Shaw challenges romantic ideals of war in Arms and the Man."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_D28",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "28",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "epithalamion",
+        "reflect",
+        "renaissance",
+        "ideals",
+        "love",
+        "marriage"
+      ],
+      "nodes": [
+        "n0016",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "stem": "How does “Epithalamion” reflect Renaissance ideals of love and marriage?"
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_D29",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "29",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "middle",
+        "english",
+        "drama"
+      ],
+      "nodes": [
+        "n0006",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "stem": "Write an essay on Middle English Drama."
+    },
+    {
+      "id": "SGB24EG101MC_202504_11d81a95_D30",
+      "paper_id": "SGB24EG101MC_202504_11d81a95",
+      "num": "30",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "george",
+        "orwell",
+        "criticize",
+        "capital",
+        "punishment",
+        "hanging"
+      ],
+      "nodes": [
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.371,
+      "match_state": "suggested",
+      "stem": "How does George Orwell criticize capital punishment in A Hanging? (10X2=20)"
+    }
+  ]
+}

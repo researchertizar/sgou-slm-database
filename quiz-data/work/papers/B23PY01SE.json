@@ -1,0 +1,1135 @@
+{
+  "schema": "papers/1",
+  "course": "B23PY01SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 125,
+  "papers": [
+    {
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "42aa898af2ad737a5eb5261916ed6037e91f4741f336d982b53c0499ce6b158c",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/B4ueWn1LaOFRY1qRiez5dv1i8VRdBHpDXEfdK2xG.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Stress and Stressors",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 61,
+      "avg_marks": 61.0,
+      "mark_share_pct": 37.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Responding to Stress",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 55,
+      "avg_marks": 55.0,
+      "mark_share_pct": 33.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Coping with Stress",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 28,
+      "avg_marks": 28.0,
+      "mark_share_pct": 17.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Building Resilience",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 19,
+      "avg_marks": 19.0,
+      "mark_share_pct": 11.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B23PY01SE_202603_42aa898a_A01",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "known",
+        "father",
+        "stress",
+        "research"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.815,
+      "match_state": "suggested",
+      "stem": "Who is known as the father of stress research?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A02",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fear"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is fear?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A03",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "stress",
+        "arises",
+        "dynamic",
+        "person",
+        "environment",
+        "interactions"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.54,
+      "match_state": "suggested",
+      "stem": "Who proposed that stress arises from dynamic person-environment interactions?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A04",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "model",
+        "did",
+        "hans",
+        "selye",
+        "outline"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.374,
+      "match_state": "suggested",
+      "stem": "What model did Hans Selye outline in 1956?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A05",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mental",
+        "health",
+        "concern",
+        "associated",
+        "catastrophic",
+        "events"
+      ],
+      "nodes": [
+        "n0002",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.528,
+      "match_state": "suggested",
+      "stem": "What mental health concern is associated with catastrophic events?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A06",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "did",
+        "selye",
+        "initially",
+        "view",
+        "stress"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What did Selye initially view stress as?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A07",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "response",
+        "associated",
+        "walter",
+        "cannon"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "What response is associated with Walter Cannon?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A08",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cortisol",
+        "often",
+        "called"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.61,
+      "match_state": "suggested",
+      "stem": "What is cortisol often called?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A09",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mbct"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is MBCT?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A10",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "allostasis",
+        "under",
+        "stress"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.465,
+      "match_state": "suggested",
+      "stem": "What does allostasis do under stress?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A11",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "strategies",
+        "cope",
+        "stressful",
+        "experiences",
+        "called"
+      ],
+      "nodes": [
+        "n0002",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "What are strategies to cope with stressful experiences called?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A12",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "type",
+        "coping",
+        "strategy",
+        "prioritization"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.644,
+      "match_state": "suggested",
+      "stem": "What type of coping strategy is Prioritization?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A13",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "progressive",
+        "muscle",
+        "relaxation",
+        "pmr",
+        "used"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.673,
+      "match_state": "suggested",
+      "stem": "What is Progressive Muscle Relaxation (PMR) used for?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A14",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "hpa",
+        "axis",
+        "release",
+        "deal",
+        "long",
+        "term",
+        "stress"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.525,
+      "match_state": "suggested",
+      "stem": "What does the HPA axis release to deal with long-term stress?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_A15",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "another",
+        "name",
+        "forest",
+        "bathing"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "What is another name for forest bathing? (1X10=10)"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B16",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "yoga",
+        "walking",
+        "combine"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "What does yoga walking combine?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B17",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "mbsr",
+        "stand"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "What does MBSR stand for?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B18",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "self",
+        "efficacy"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is self-efficacy?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B19",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "cognitive",
+        "appraisal"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is cognitive appraisal?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B20",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "positive",
+        "reappraisal"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.557,
+      "match_state": "suggested",
+      "stem": "What is positive reappraisal?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B21",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "progressive",
+        "muscle",
+        "relaxation"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is progressive muscle relaxation?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B22",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meditation"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is meditation?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B23",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "name",
+        "main",
+        "types",
+        "coping"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.584,
+      "match_state": "suggested",
+      "stem": "Name the two main types of coping."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B24",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "who",
+        "outlined",
+        "main",
+        "types",
+        "coping"
+      ],
+      "nodes": [
+        "n0005",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "Who outlined the two main types of coping in 1984?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B25",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "problem",
+        "focused",
+        "coping"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "stem": "What is problem-focused coping?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B26",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "prolonged",
+        "stress",
+        "disrupt",
+        "depressive",
+        "disorder"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.431,
+      "match_state": "suggested",
+      "stem": "What does prolonged stress disrupt in depressive disorder?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B27",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "psychological",
+        "problems",
+        "can",
+        "long",
+        "term",
+        "stress",
+        "lead"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "What psychological problems can long-term stress lead to?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B28",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "name",
+        "stress",
+        "related",
+        "behaviors",
+        "linked",
+        "diabetes"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "stem": "Name two stress-related behaviors linked to diabetes."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B29",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "causes",
+        "acculturative",
+        "stress"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.589,
+      "match_state": "suggested",
+      "stem": "What causes acculturative stress?"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_B30",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "traits",
+        "type",
+        "behavior",
+        "pattern"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are key traits of Type B behavior pattern? (2X10=20)"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C31",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "allostasis"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain allostasis."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C32",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "catastrophes",
+        "relevant",
+        "examples"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain catastrophes with relevant examples."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C33",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "elements",
+        "eustress",
+        "distress",
+        "provide",
+        "appropriate",
+        "examples"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.362,
+      "match_state": "suggested",
+      "stem": "Enumerate the key elements of eustress and distress and provide appropriate examples."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C34",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "types",
+        "social",
+        "factors",
+        "cause",
+        "stress"
+      ],
+      "nodes": [
+        "n0002",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.444,
+      "match_state": "suggested",
+      "stem": "Explain the two main types of social factors that cause stress."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C35",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "compare",
+        "main",
+        "psychological",
+        "factors",
+        "cause",
+        "stress",
+        "response"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.304,
+      "match_state": "suggested",
+      "stem": "Analyze and compare the main psychological factors that cause a stress response."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C36",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "psychological",
+        "disorders",
+        "caused",
+        "long",
+        "term",
+        "stress"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.435,
+      "match_state": "suggested",
+      "stem": "Discuss the different psychological disorders caused from long-term stress."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C37",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "long",
+        "term",
+        "stress",
+        "affects",
+        "physical",
+        "health"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.66,
+      "match_state": "suggested",
+      "stem": "Explain how long-term stress affects one's physical health."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C38",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "emotion",
+        "focused",
+        "coping",
+        "strategies"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.821,
+      "match_state": "suggested",
+      "stem": "Enumerate and explain emotion-focused coping strategies."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C39",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "description",
+        "steps",
+        "needed",
+        "solve",
+        "problem",
+        "reduce",
+        "anxiety"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a short description of the steps needed to solve a problem to reduce anxiety."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_C40",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "time",
+        "management",
+        "problem",
+        "focused",
+        "coping",
+        "strategies"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.602,
+      "match_state": "suggested",
+      "stem": "Explain the importance of time management in problem-focused coping strategies. (4X5=20)"
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_D41",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "type",
+        "personality",
+        "qualities",
+        "opposed",
+        "traits",
+        "impact",
+        "stress",
+        "management"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.337,
+      "match_state": "suggested",
+      "stem": "Describe how Type B personality qualities, as opposed to Type A personality traits, impact stress management."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_D42",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "body",
+        "physiological",
+        "responses",
+        "prolonged",
+        "stress",
+        "integrating",
+        "cannon",
+        "selye"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.335,
+      "match_state": "suggested",
+      "stem": "Explain the body's physiological responses to prolonged stress by integrating Cannon and Selye's views."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_D43",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "hypothalamic",
+        "pituitary",
+        "adrenal",
+        "hpa",
+        "axis",
+        "general",
+        "aggression",
+        "model"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.591,
+      "match_state": "suggested",
+      "stem": "Compare and contrast the Hypothalamic-Pituitary-Adrenal (HPA) axis and General Aggression Model (GAM) to explain the role of stress and aggressive behaviour."
+    },
+    {
+      "id": "B23PY01SE_202603_42aa898a_D44",
+      "paper_id": "B23PY01SE_202603_42aa898a",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "explanation",
+        "modern",
+        "resilience",
+        "building",
+        "techniques"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a brief explanation of modern resilience-building techniques. (10X2=20)"
+    }
+  ]
+}

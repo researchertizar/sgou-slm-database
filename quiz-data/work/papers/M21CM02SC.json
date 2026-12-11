@@ -1,0 +1,602 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM02SC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "b70f7c0c5d4164dabba489a578cf15b3ebd30938ce9c168c557e7994f777b36c",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/6WWV6lOqgK2CYl6r80XT6KlJFSJyP2tebHcOSnMN.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Strategic Growth and Planning of Entrepreneurship",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 68,
+      "avg_marks": 68.0,
+      "mark_share_pct": 39.3,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Entrepreneur and Entrepreneurship",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 36,
+      "avg_marks": 36.0,
+      "mark_share_pct": 20.8,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 3 International Entrepreneurship",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 36,
+      "avg_marks": 36.0,
+      "mark_share_pct": 20.8,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Startups",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 12.7,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Introduction to Forms of Business Ownership",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 6.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_A01",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "entrepreneur"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.341,
+      "match_state": "suggested",
+      "stem": "What do you mean by an entrepreneur?"
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_A02",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "entrepreneurship"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Entrepreneurship."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_A03",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "trading",
+        "entrepreneurs"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "stem": "What do you mean by Trading Entrepreneurs?"
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_A04",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "digital",
+        "marketing"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is digital marketing?"
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_A05",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "private",
+        "limited",
+        "company"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Private limited company?"
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_A06",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "international",
+        "entrepreneurs"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "What do you mean by International Entrepreneurs?"
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_A07",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "strategic",
+        "growth"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "stem": "What do you mean by strategic growth?"
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_A08",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "sole",
+        "proprietorship"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.383,
+      "match_state": "suggested",
+      "stem": "What do you mean by sole proprietorship? (2X5=10)"
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B09",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "components",
+        "business",
+        "environment"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.357,
+      "match_state": "suggested",
+      "stem": "Explain the components of Business Environment."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B10",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "challenges",
+        "rural",
+        "entrepreneurship"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write a note on the challenges of rural entrepreneurship."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B11",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "effective",
+        "ways",
+        "marketing",
+        "startups"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "stem": "Explain the effective ways of marketing startups."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B12",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "project",
+        "management",
+        "features"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.312,
+      "match_state": "suggested",
+      "stem": "What is Project Management? Explain the Features of Project management."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B13",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "startups",
+        "key",
+        "characteristics"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.256,
+      "match_state": "suggested",
+      "stem": "What do you mean by Startups? Explain the key characteristics of Startups."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B14",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "project",
+        "appraisal",
+        "evaluation"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Differentiate between Project Appraisal and Project Evaluation."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B15",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "sources",
+        "business",
+        "idea"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.431,
+      "match_state": "suggested",
+      "stem": "Explain the sources of business idea."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B16",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "women",
+        "entrepreneurs"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.318,
+      "match_state": "suggested",
+      "stem": "Write a note on women entrepreneurs."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B17",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "government",
+        "programmes",
+        "entrepreneurial",
+        "development",
+        "among",
+        "students"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.637,
+      "match_state": "suggested",
+      "stem": "Explain the government programmes for entrepreneurial development among students."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_B18",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "importance",
+        "entrepreneurship",
+        "economic",
+        "development"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.816,
+      "match_state": "suggested",
+      "stem": "Explain the role and importance of entrepreneurship in economic development. (5X6=30)"
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_C19",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "nature",
+        "entrepreneurship"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.391,
+      "match_state": "suggested",
+      "stem": "Explain the nature of entrepreneurship."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_C20",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "successful",
+        "entrepreneur"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.728,
+      "match_state": "suggested",
+      "stem": "Explain the characteristics of a successful entrepreneur."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_C21",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "criteria",
+        "selecting",
+        "project"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Briefly explain the criteria for selecting a project."
+    },
+    {
+      "id": "M21CM02SC_202603_b70f7c0c_C22",
+      "paper_id": "M21CM02SC_202603_b70f7c0c",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "stages",
+        "economic",
+        "development",
+        "entrepreneurship"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.564,
+      "match_state": "suggested",
+      "stem": "Briefly explain the stages of economic development and entrepreneurship. (15X2=30)"
+    }
+  ]
+}

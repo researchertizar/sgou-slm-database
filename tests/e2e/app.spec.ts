@@ -1,3 +1,4 @@
+/** Browser-level user journeys and accessibility assertions across app viewports. */
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 

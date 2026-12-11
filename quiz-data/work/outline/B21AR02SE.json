@@ -2,7 +2,7 @@
   "schema": "outline/1",
   "course": "B21AR02SE",
   "title": "Application of ICT in Arabic",
-  "language": "en",
+  "language": "ar",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/kHzJ5bWESdGRFUcGtiB238abxo7po8uPwEyc4M04.pdf",
     "sha256": "4daf5f8f55881f3bee4eb3a9aa399b7a3dbdcf887842f7f7a93d41059f506cb5",
@@ -42,212 +42,23 @@
     {
       "id": "n0004",
       "parent": "n0001",
-      "title": "الحاسوب-تاريخ تطوره وأجياله",
+      "title": "الحاسوب-تاريخ تطوره وأجياله2 1.1.1تاريخ تطور الحاسوب3 1.1.2أجيال الحواسيب4 Unit 2",
       "level": 1,
       "role": "unit",
-      "pdf": 11,
-      "printed": 2
+      "pdf": 18,
+      "printed": 9
     },
     {
       "id": "n0005",
-      "parent": "n0004",
-      "title": "1.1.1تاريخ تطور الحاسوب",
-      "level": 2,
-      "role": "topic",
-      "pdf": 12,
-      "printed": 3
+      "parent": "n0001",
+      "title": "أنواع الحواسيب9 1.2.1أنواع الحواسيب10 Unit 3",
+      "level": 1,
+      "role": "unit",
+      "pdf": 24,
+      "printed": 15
     },
     {
       "id": "n0006",
-      "parent": "n0004",
-      "title": "1.1.2أجيال الحواسيب",
-      "level": 2,
-      "role": "topic",
-      "pdf": 13,
-      "printed": 4
-    },
-    {
-      "id": "n0007",
-      "parent": "n0001",
-      "title": "Unit 2",
-      "level": 1,
-      "role": "unit",
-      "pdf": 18,
-      "printed": 9
-    },
-    {
-      "id": "n0008",
-      "parent": "n0001",
-      "title": "أنواع الحواسيب",
-      "level": 1,
-      "role": "unit",
-      "pdf": 18,
-      "printed": 9
-    },
-    {
-      "id": "n0009",
-      "parent": "n0008",
-      "title": "1.2.1أنواع الحواسيب",
-      "level": 2,
-      "role": "topic",
-      "pdf": 19,
-      "printed": 10
-    },
-    {
-      "id": "n0010",
-      "parent": "n0001",
-      "title": "Unit 3",
-      "level": 1,
-      "role": "unit",
-      "pdf": 24,
-      "printed": 15
-    },
-    {
-      "id": "n0011",
-      "parent": "n0001",
-      "title": "معدات الحاسوب والبرمجية",
-      "level": 1,
-      "role": "unit",
-      "pdf": 24,
-      "printed": 15
-    },
-    {
-      "id": "n0012",
-      "parent": "n0011",
-      "title": "1.3.1معدات الحاسوب",
-      "level": 2,
-      "role": "topic",
-      "pdf": 25,
-      "printed": 16
-    },
-    {
-      "id": "n0013",
-      "parent": "n0011",
-      "title": "1.3.1.1وحدات اإلدخال",
-      "level": 2,
-      "role": "topic",
-      "pdf": 25,
-      "printed": 16
-    },
-    {
-      "id": "n0014",
-      "parent": "n0011",
-      "title": "1.3.1.2وحدات اإلخراج",
-      "level": 2,
-      "role": "topic",
-      "pdf": 26,
-      "printed": 17
-    },
-    {
-      "id": "n0015",
-      "parent": "n0011",
-      "title": "1.3.1.3وحدة الجهاز",
-      "level": 2,
-      "role": "topic",
-      "pdf": 26,
-      "printed": 17
-    },
-    {
-      "id": "n0016",
-      "parent": "n0011",
-      "title": "1.3.1.4وحدة الذاكرة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 27,
-      "printed": 18
-    },
-    {
-      "id": "n0017",
-      "parent": "n0011",
-      "title": "1.3.2البرمجيات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 28,
-      "printed": 19
-    },
-    {
-      "id": "n0018",
-      "parent": "n0011",
-      "title": "1.3.2.1البرمجيات النظامية",
-      "level": 2,
-      "role": "topic",
-      "pdf": 28,
-      "printed": 19
-    },
-    {
-      "id": "n0019",
-      "parent": "n0018",
-      "title": "1.3.2.2 .البرمجيات التطبيقية",
-      "level": 3,
-      "role": "subtopic",
-      "pdf": 29,
-      "printed": 20
-    },
-    {
-      "id": "n0020",
-      "parent": "n0001",
-      "title": "Unit 4 إعداد اللغة العربية في نظام التشغيل- ،ويندوز لينكس",
-      "level": 1,
-      "role": "unit",
-      "pdf": 32,
-      "printed": 23
-    },
-    {
-      "id": "n0021",
-      "parent": "n0020",
-      "title": "1.4.1نظام التشغيل ويندوز",
-      "level": 2,
-      "role": "topic",
-      "pdf": 33,
-      "printed": 24
-    },
-    {
-      "id": "n0022",
-      "parent": "n0020",
-      "title": "1.4.2نظام التشغيل لينكس",
-      "level": 2,
-      "role": "topic",
-      "pdf": 33,
-      "printed": 24
-    },
-    {
-      "id": "n0023",
-      "parent": "n0020",
-      "title": "1.4.3إعداد اللغة العربية في نظام التشغيل",
-      "level": 2,
-      "role": "topic",
-      "pdf": 33,
-      "printed": 24
-    },
-    {
-      "id": "n0024",
-      "parent": "n0020",
-      "title": "1.4.3.1إعداد اللغة العربية في ويندوز",
-      "level": 2,
-      "role": "topic",
-      "pdf": 33,
-      "printed": 24
-    },
-    {
-      "id": "n0025",
-      "parent": "n0020",
-      "title": "1.4.3.2إعداد اللغة العربية في لينكس",
-      "level": 2,
-      "role": "topic",
-      "pdf": 40,
-      "printed": 31
-    },
-    {
-      "id": "n0026",
-      "parent": "n0020",
-      "title": "1.4.4إدارة إعدادات اللغة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 45,
-      "printed": 36
-    },
-    {
-      "id": "n0027",
       "parent": "n0001",
       "title": "Unit 5",
       "level": 1,
@@ -256,62 +67,17 @@
       "printed": 38
     },
     {
-      "id": "n0028",
+      "id": "n0007",
       "parent": "n0001",
-      "title": "اإلنترنت وتطبيقاته في التعليم",
+      "title": "اإلنترنت وتطبيقاته في التعليم38 1.5.1اإلنترنت في التعليم39 1.5.1.1التطبيقات التعليمية لإلنترنت39 1.5.2فوائد استخدام اإلنترنت في التعليم40 1.5.3تحديات استخدام اإلنترنت في التعليم40 Block-2",
       "level": 1,
       "role": "unit",
-      "pdf": 47,
-      "printed": 38
-    },
-    {
-      "id": "n0029",
-      "parent": "n0028",
-      "title": "1.5.1اإلنترنت في التعليم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 48,
-      "printed": 39
-    },
-    {
-      "id": "n0030",
-      "parent": "n0028",
-      "title": "1.5.1.1التطبيقات التعليمية لإلنترنت",
-      "level": 2,
-      "role": "topic",
-      "pdf": 48,
-      "printed": 39
-    },
-    {
-      "id": "n0031",
-      "parent": "n0028",
-      "title": "1.5.2فوائد استخدام اإلنترنت في التعليم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 49,
-      "printed": 40
-    },
-    {
-      "id": "n0032",
-      "parent": "n0028",
-      "title": "1.5.3تحديات استخدام اإلنترنت في التعليم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 49,
-      "printed": 40
-    },
-    {
-      "id": "n0033",
-      "parent": null,
-      "title": "Block-2",
-      "level": 0,
-      "role": "block",
       "pdf": 52,
       "printed": 43
     },
     {
-      "id": "n0034",
-      "parent": "n0033",
+      "id": "n0008",
+      "parent": "n0001",
       "title": "Basics of MS Word and MS Powerpoint in Arabic",
       "level": 1,
       "role": "unit",
@@ -319,8 +85,8 @@
       "printed": 43
     },
     {
-      "id": "n0035",
-      "parent": "n0033",
+      "id": "n0009",
+      "parent": "n0001",
       "title": "Unit 1 MS Word 2013 -تبويب \"ملف\" و\"الصفحة الرئيسية\"44 2.1.1برنامجMS Word 2013",
       "level": 1,
       "role": "unit",
@@ -328,8 +94,8 @@
       "printed": 45
     },
     {
-      "id": "n0036",
-      "parent": "n0035",
+      "id": "n0010",
+      "parent": "n0009",
       "title": "2.1.2تبويب ملف- File Tab",
       "level": 2,
       "role": "topic",
@@ -337,445 +103,13 @@
       "printed": 45
     },
     {
-      "id": "n0037",
-      "parent": "n0035",
-      "title": "2.1.2.1جديد",
-      "level": 2,
-      "role": "topic",
-      "pdf": 55,
-      "printed": 46
-    },
-    {
-      "id": "n0038",
-      "parent": "n0035",
-      "title": "2.1.2.2فتح",
-      "level": 2,
-      "role": "topic",
-      "pdf": 56,
-      "printed": 47
-    },
-    {
-      "id": "n0039",
-      "parent": "n0035",
-      "title": "2.1.2.3حفظ وحفظ باسم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 57,
-      "printed": 48
-    },
-    {
-      "id": "n0040",
-      "parent": "n0035",
-      "title": "2.1.2.4طباعة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 57,
-      "printed": 48
-    },
-    {
-      "id": "n0041",
-      "parent": "n0035",
-      "title": "2.1.2.5مشاركة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 58,
-      "printed": 49
-    },
-    {
-      "id": "n0042",
-      "parent": "n0035",
-      "title": "2.1.2.6تصدير",
-      "level": 2,
-      "role": "topic",
-      "pdf": 59,
-      "printed": 50
-    },
-    {
-      "id": "n0043",
-      "parent": "n0035",
-      "title": "2.1.2.7إغالق",
-      "level": 2,
-      "role": "topic",
-      "pdf": 59,
-      "printed": 50
-    },
-    {
-      "id": "n0044",
-      "parent": "n0035",
-      "title": "2.1.2.8حساب",
-      "level": 2,
-      "role": "topic",
-      "pdf": 59,
-      "printed": 50
-    },
-    {
-      "id": "n0045",
-      "parent": "n0035",
-      "title": "2.1.2.9خيارات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 60,
-      "printed": 51
-    },
-    {
-      "id": "n0046",
-      "parent": "n0035",
-      "title": "2.1.3تبويب الصفحة الرئيسية- Home Tab",
+      "id": "n0011",
+      "parent": "n0009",
+      "title": "2.1.2.1جديد46 2.1.2.2فتح47 2.1.2.3حفظ وحفظ باسم48 2.1.2.4طباعة48 2.1.2.5مشاركة49 2.1.2.6تصدير50 2.1.2.7إغالق50 2.1.2.8حساب50 2.1.2.9خيارات51 2.1.3تبويب الصفحة الرئيسية- Home Tab",
       "level": 2,
       "role": "topic",
       "pdf": 62,
       "printed": 53
-    },
-    {
-      "id": "n0047",
-      "parent": "n0046",
-      "title": "2.1.3.1.مجموعة الحافظة",
-      "level": 3,
-      "role": "subtopic",
-      "pdf": 62,
-      "printed": 53
-    },
-    {
-      "id": "n0048",
-      "parent": "n0035",
-      "title": "2.1.3.2مجموعة \"خط\"54 2.1.3.3مجموعة الفقرة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 64,
-      "printed": 55
-    },
-    {
-      "id": "n0049",
-      "parent": "n0035",
-      "title": "2.1.3.4مجموعة األنماط",
-      "level": 2,
-      "role": "topic",
-      "pdf": 66,
-      "printed": 57
-    },
-    {
-      "id": "n0050",
-      "parent": "n0035",
-      "title": "2.1.3.5مجموعة تحرير",
-      "level": 2,
-      "role": "topic",
-      "pdf": 66,
-      "printed": 57
-    },
-    {
-      "id": "n0051",
-      "parent": "n0033",
-      "title": "Unit 2 MS Word 2013 -تبويب \"إدراج\" و\"تخطيط الصفحة\"62 2.2.1التبويب \"إدراج\" و\"تخطيط الصفحة\"63 2.2.2التبويب \"إدراج\"63 2.2.2.1مجموعة صفحات",
-      "level": 1,
-      "role": "unit",
-      "pdf": 72,
-      "printed": 63
-    },
-    {
-      "id": "n0052",
-      "parent": "n0051",
-      "title": "2.2.2.2مجموعة جدول",
-      "level": 2,
-      "role": "topic",
-      "pdf": 73,
-      "printed": 64
-    },
-    {
-      "id": "n0053",
-      "parent": "n0051",
-      "title": "2.2.2.3مجموعة رسومات توضيحية",
-      "level": 2,
-      "role": "topic",
-      "pdf": 74,
-      "printed": 65
-    },
-    {
-      "id": "n0054",
-      "parent": "n0051",
-      "title": "2.2.2.4مجموعة وسائطMedia",
-      "level": 2,
-      "role": "topic",
-      "pdf": 75,
-      "printed": 66
-    },
-    {
-      "id": "n0055",
-      "parent": "n0051",
-      "title": "2.2.2.5مجموعة ارتباطات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 75,
-      "printed": 66
-    },
-    {
-      "id": "n0056",
-      "parent": "n0051",
-      "title": "2.2.2.6مجموعة رأس وتذييل",
-      "level": 2,
-      "role": "topic",
-      "pdf": 75,
-      "printed": 66
-    },
-    {
-      "id": "n0057",
-      "parent": "n0051",
-      "title": "2.2.2.7مجموعة النص",
-      "level": 2,
-      "role": "topic",
-      "pdf": 76,
-      "printed": 67
-    },
-    {
-      "id": "n0058",
-      "parent": "n0051",
-      "title": "2.2.2.8مجموعة الرمز",
-      "level": 2,
-      "role": "topic",
-      "pdf": 77,
-      "printed": 68
-    },
-    {
-      "id": "n0059",
-      "parent": "n0051",
-      "title": "2.2.3التبويب \"تخطيط الصفحة\"69 2.2.3.1مجموعة نسق",
-      "level": 2,
-      "role": "topic",
-      "pdf": 78,
-      "printed": 69
-    },
-    {
-      "id": "n0060",
-      "parent": "n0051",
-      "title": "2.2.3.2مجموعة إعداد الصفحة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 78,
-      "printed": 69
-    },
-    {
-      "id": "n0061",
-      "parent": "n0051",
-      "title": "2.2.3.3مجموعة خلفية الصفحة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 79,
-      "printed": 70
-    },
-    {
-      "id": "n0062",
-      "parent": "n0051",
-      "title": "2.2.3.4مجموعة فقرة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 79,
-      "printed": 70
-    },
-    {
-      "id": "n0063",
-      "parent": "n0051",
-      "title": "2.2.3.5مجموعة ترتيب",
-      "level": 2,
-      "role": "topic",
-      "pdf": 80,
-      "printed": 71
-    },
-    {
-      "id": "n0064",
-      "parent": "n0033",
-      "title": "Unit 3 MS Powerpoint 2013 -تبويب \"الصفحة الرئيسية\" و\"إدراج\" و\"تصميم\"74 2.3.1برنامجMS PowerPoint 2013",
-      "level": 1,
-      "role": "unit",
-      "pdf": 84,
-      "printed": 75
-    },
-    {
-      "id": "n0065",
-      "parent": "n0064",
-      "title": "2.3.2تبويب \"الصفحة الرئيسية\"75 2.3.2.1مجموعة الشرائح",
-      "level": 2,
-      "role": "topic",
-      "pdf": 85,
-      "printed": 76
-    },
-    {
-      "id": "n0066",
-      "parent": "n0064",
-      "title": "2.3.2.2مجموعة رسم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 85,
-      "printed": 76
-    },
-    {
-      "id": "n0067",
-      "parent": "n0064",
-      "title": "2.3.3 \"تبويب\"إدراج",
-      "level": 2,
-      "role": "topic",
-      "pdf": 86,
-      "printed": 77
-    },
-    {
-      "id": "n0068",
-      "parent": "n0064",
-      "title": "2.3.3.1إدراج الجداول",
-      "level": 2,
-      "role": "topic",
-      "pdf": 86,
-      "printed": 77
-    },
-    {
-      "id": "n0069",
-      "parent": "n0064",
-      "title": "2.3.3.2مجموعة الصور",
-      "level": 2,
-      "role": "topic",
-      "pdf": 86,
-      "printed": 77
-    },
-    {
-      "id": "n0070",
-      "parent": "n0064",
-      "title": "2.3.3.3مجموعة رسومات توضيحية",
-      "level": 2,
-      "role": "topic",
-      "pdf": 87,
-      "printed": 78
-    },
-    {
-      "id": "n0071",
-      "parent": "n0064",
-      "title": "2.3.3.4مجموعة ارتباطات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 87,
-      "printed": 78
-    },
-    {
-      "id": "n0072",
-      "parent": "n0064",
-      "title": "2.3.3.5مجموعة وسائط",
-      "level": 2,
-      "role": "topic",
-      "pdf": 87,
-      "printed": 78
-    },
-    {
-      "id": "n0073",
-      "parent": "n0064",
-      "title": "2.3.4تبويب \"تصميم\"79 2.3.4.1مجموعة نسق",
-      "level": 2,
-      "role": "topic",
-      "pdf": 88,
-      "printed": 79
-    },
-    {
-      "id": "n0074",
-      "parent": "n0064",
-      "title": "2.3.4.2حجم واتجاه الشرائح",
-      "level": 2,
-      "role": "topic",
-      "pdf": 88,
-      "printed": 79
-    },
-    {
-      "id": "n0075",
-      "parent": "n0064",
-      "title": "2.3.4.3إعدادات الخلفية",
-      "level": 2,
-      "role": "topic",
-      "pdf": 89,
-      "printed": 80
-    },
-    {
-      "id": "n0076",
-      "parent": "n0033",
-      "title": "Unit 4 MS Powerpoint 2013 -تبويب \"انتق الت\" و\"حركات\" و\"عرض الشرائح\"83 2.4.1تبويب \"انتق الت\"84 2.4.1.1مجموعة معاينة",
-      "level": 1,
-      "role": "unit",
-      "pdf": 93,
-      "printed": 84
-    },
-    {
-      "id": "n0077",
-      "parent": "n0076",
-      "title": "2.4.1.2مجموعة نقل إلى هذه الشريحة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 93,
-      "printed": 84
-    },
-    {
-      "id": "n0078",
-      "parent": "n0076",
-      "title": "2.4.1.3مجموعة التوقيت",
-      "level": 2,
-      "role": "topic",
-      "pdf": 94,
-      "printed": 85
-    },
-    {
-      "id": "n0079",
-      "parent": "n0076",
-      "title": "2.4.2.1مجموعة معاينة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 95,
-      "printed": 86
-    },
-    {
-      "id": "n0080",
-      "parent": "n0076",
-      "title": "2.4.2.2مجموعة حركة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 95,
-      "printed": 86
-    },
-    {
-      "id": "n0081",
-      "parent": "n0076",
-      "title": "2.4.2.3مجموعة حركة مخصصة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 95,
-      "printed": 86
-    },
-    {
-      "id": "n0082",
-      "parent": "n0076",
-      "title": "2.4.2.4مجموعة توقيت",
-      "level": 2,
-      "role": "topic",
-      "pdf": 96,
-      "printed": 87
-    },
-    {
-      "id": "n0083",
-      "parent": "n0076",
-      "title": "2.4.3تبويب \"عرض الشرائح\"87 2.4.3.1مجموعة عرض الشرائح",
-      "level": 2,
-      "role": "topic",
-      "pdf": 97,
-      "printed": 88
-    },
-    {
-      "id": "n0084",
-      "parent": "n0076",
-      "title": "2.4.3.2مجموعة إعداد عرض الشرائح",
-      "level": 2,
-      "role": "topic",
-      "pdf": 97,
-      "printed": 88
-    },
-    {
-      "id": "n0085",
-      "parent": null,
-      "title": "Model Question Paper",
-      "level": 0,
-      "role": "section",
-      "pdf": 101,
-      "printed": 92
     }
   ]
 }

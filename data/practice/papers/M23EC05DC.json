@@ -1,0 +1,2256 @@
+{
+  "course": "M23EC05DC",
+  "families": [
+    {
+      "avg_marks": 5.5,
+      "family": "f01",
+      "nodes": [
+        "n0013"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "arrow impossibility theorem"
+    },
+    {
+      "avg_marks": 4.0,
+      "family": "f02",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "free rider problem"
+    },
+    {
+      "avg_marks": 2.5,
+      "family": "f03",
+      "nodes": [
+        "n0013"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "sen capability theory"
+    },
+    {
+      "avg_marks": 2.0,
+      "family": "f04",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "tragedy commons"
+    },
+    {
+      "avg_marks": 2.0,
+      "family": "f05",
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "walrasian system"
+    },
+    {
+      "avg_marks": 1.5,
+      "family": "f06",
+      "nodes": [
+        "n0012",
+        "n0023"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "theory second best"
+    },
+    {
+      "avg_marks": 1.5,
+      "family": "f07",
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "market failure"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202508,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "August 2025",
+      "sha256": "c0da9fdfd2a2556595f522dd925f66a76408b4bff92acbeb5ed046c419b478c3",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/n72hdxTDrPUFSo7ZCzcc4zRTHQ7FPFvZ4l8yAoWK.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202412,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 8,
+          "marks_each": 4,
+          "name": "C",
+          "total": 8
+        },
+        {
+          "choose": 6,
+          "marks_each": 10,
+          "name": "D",
+          "total": 6
+        }
+      ],
+      "session": "December 2024",
+      "sha256": "a630780654a0a40a18b6f55d7888e572816e72fac648116158ad832914f2146a",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/gQtaETwPBT6aF5PsnvY1xcexqG8W7mNa3SefCqzg.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A01",
+      "keywords": [
+        "wage",
+        "under",
+        "monopsony"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0001"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A02",
+      "keywords": [
+        "scarcity",
+        "rent"
+      ],
+      "marks": 1,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A03",
+      "keywords": [
+        "neo",
+        "classical",
+        "theory",
+        "interest"
+      ],
+      "marks": 1,
+      "match_score": 0.819,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0012"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A04",
+      "keywords": [
+        "surplus",
+        "value"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M23EC05DC_202508_c0da9fdf_A05",
+      "keywords": [
+        "arrow",
+        "impossibility",
+        "theorem"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "M23EC05DC_202508_c0da9fdf_A06",
+      "keywords": [
+        "sen",
+        "capability",
+        "theory"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A07",
+      "keywords": [
+        "welfare",
+        "maximization"
+      ],
+      "marks": 1,
+      "match_score": 0.841,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f06",
+      "id": "M23EC05DC_202508_c0da9fdf_A08",
+      "keywords": [
+        "theory",
+        "second",
+        "best"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0023"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A09",
+      "keywords": [
+        "negative",
+        "externality",
+        "production"
+      ],
+      "marks": 1,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0017"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f07",
+      "id": "M23EC05DC_202508_c0da9fdf_A10",
+      "keywords": [
+        "market",
+        "failure"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A11",
+      "keywords": [
+        "common",
+        "property",
+        "resources"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A12",
+      "keywords": [
+        "pareto",
+        "efficiency"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0011"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A13",
+      "keywords": [
+        "risk",
+        "spreading"
+      ],
+      "marks": 1,
+      "match_score": 0.847,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0019"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A14",
+      "keywords": [
+        "asymmetric",
+        "information"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_A15",
+      "keywords": [
+        "speculative",
+        "motive"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_B16",
+      "keywords": [
+        "features",
+        "imperfect",
+        "labour",
+        "markets"
+      ],
+      "marks": 2,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_B17",
+      "keywords": [
+        "key",
+        "elements",
+        "classical",
+        "interest",
+        "theory"
+      ],
+      "marks": 2,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_B18",
+      "keywords": [
+        "private",
+        "public",
+        "goods"
+      ],
+      "marks": 2,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_B19",
+      "keywords": [
+        "common",
+        "property",
+        "resources"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_B20",
+      "keywords": [
+        "major",
+        "reasons",
+        "moral",
+        "hazard",
+        "occurs"
+      ],
+      "marks": 2,
+      "match_score": 0.426,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0022"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_B21",
+      "keywords": [
+        "effects",
+        "information",
+        "asymmetry",
+        "markets"
+      ],
+      "marks": 2,
+      "match_score": 0.46,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_B22",
+      "keywords": [
+        "quasi",
+        "rent",
+        "examples"
+      ],
+      "marks": 2,
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_B23",
+      "keywords": [
+        "equity",
+        "efficiency",
+        "trade",
+        "off",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.64,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0023"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f04",
+      "id": "M23EC05DC_202508_c0da9fdf_B24",
+      "keywords": [
+        "tragedy",
+        "commons"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f05",
+      "id": "M23EC05DC_202508_c0da9fdf_B25",
+      "keywords": [
+        "walrasian",
+        "system"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_C26",
+      "keywords": [
+        "schumpeter",
+        "theory",
+        "profit"
+      ],
+      "marks": 4,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_C27",
+      "keywords": [
+        "adding",
+        "problem",
+        "marginal",
+        "productivity",
+        "theory"
+      ],
+      "marks": 4,
+      "match_score": 0.644,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0001"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_C28",
+      "keywords": [
+        "briefly",
+        "kaldor",
+        "hicks",
+        "compensation",
+        "criterion"
+      ],
+      "marks": 4,
+      "match_score": 0.557,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0009"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_C29",
+      "keywords": [
+        "role",
+        "perfect",
+        "competition",
+        "achieving",
+        "pareto",
+        "efficiency"
+      ],
+      "marks": 4,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0011"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_C30",
+      "keywords": [
+        "concept",
+        "lindahl",
+        "pricing"
+      ],
+      "marks": 4,
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M23EC05DC_202508_c0da9fdf_C31",
+      "keywords": [
+        "free",
+        "rider",
+        "problem"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_C32",
+      "keywords": [
+        "concept",
+        "risk",
+        "aversion",
+        "suitable",
+        "diagram"
+      ],
+      "marks": 4,
+      "match_score": 0.368,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0022"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_C33",
+      "keywords": [
+        "role",
+        "insurance",
+        "risk",
+        "management"
+      ],
+      "marks": 4,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0019"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_D34",
+      "keywords": [
+        "kalecki",
+        "kaldor",
+        "theory",
+        "distribution"
+      ],
+      "marks": 10,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_D35",
+      "keywords": [
+        "arrow",
+        "debreu",
+        "social",
+        "welfare",
+        "function"
+      ],
+      "marks": 10,
+      "match_score": 0.759,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_D36",
+      "keywords": [
+        "positive",
+        "negative",
+        "externalities",
+        "production",
+        "consumption"
+      ],
+      "marks": 10,
+      "match_score": 0.926,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_D37",
+      "keywords": [
+        "examine",
+        "issues",
+        "adverse",
+        "selection",
+        "moral",
+        "hazard",
+        "insurance",
+        "market"
+      ],
+      "marks": 10,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0022"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_D38",
+      "keywords": [
+        "determination",
+        "wages",
+        "under",
+        "perfectly",
+        "competitive",
+        "market",
+        "run",
+        "long"
+      ],
+      "marks": 10,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0001"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202508_c0da9fdf_D39",
+      "keywords": [
+        "principal",
+        "agent",
+        "problem",
+        "its",
+        "implications",
+        "markets"
+      ],
+      "marks": 10,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202508_c0da9fdf",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A01",
+      "keywords": [
+        "reward",
+        "risk"
+      ],
+      "marks": 1,
+      "match_score": 0.644,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A02",
+      "keywords": [
+        "who",
+        "introduced",
+        "concept",
+        "quasi",
+        "rent"
+      ],
+      "marks": 1,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A03",
+      "keywords": [
+        "unpriced",
+        "effects",
+        "actions",
+        "others"
+      ],
+      "marks": 1,
+      "match_score": 0.563,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A04",
+      "keywords": [
+        "financial",
+        "burden",
+        "can",
+        "mitigated",
+        "through"
+      ],
+      "marks": 1,
+      "match_score": 0.611,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0019"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A05",
+      "keywords": [
+        "dynamic",
+        "theory",
+        "profit",
+        "was",
+        "introduced",
+        "whom"
+      ],
+      "marks": 1,
+      "match_score": 0.334,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A06",
+      "keywords": [
+        "time",
+        "effort",
+        "resources",
+        "including",
+        "money",
+        "used",
+        "consumers",
+        "seeking"
+      ],
+      "marks": 1,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A07",
+      "keywords": [
+        "who",
+        "discussed",
+        "first",
+        "concept",
+        "information",
+        "asymmetry"
+      ],
+      "marks": 1,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0014"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A08",
+      "keywords": [
+        "who",
+        "suggested",
+        "method",
+        "screening",
+        "can",
+        "help",
+        "reduce",
+        "effect"
+      ],
+      "marks": 1,
+      "match_score": 0.565,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A09",
+      "keywords": [
+        "refers",
+        "situation",
+        "there",
+        "more",
+        "possible",
+        "outcome",
+        "decision",
+        "but"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0021",
+        "n0019"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A10",
+      "keywords": [
+        "financial",
+        "aids",
+        "given",
+        "governments",
+        "support",
+        "businesses",
+        "individuals",
+        "producing"
+      ],
+      "marks": 1,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A11",
+      "keywords": [
+        "refers",
+        "imbalance",
+        "information",
+        "between",
+        "parties",
+        "engaged",
+        "economic",
+        "activity"
+      ],
+      "marks": 1,
+      "match_score": 0.647,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0017"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A12",
+      "keywords": [
+        "concept",
+        "market",
+        "signalling",
+        "was",
+        "first",
+        "developed"
+      ],
+      "marks": 1,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A13",
+      "keywords": [
+        "who",
+        "developed",
+        "concept",
+        "pareto",
+        "optimal",
+        "risk",
+        "exchange"
+      ],
+      "marks": 1,
+      "match_score": 0.49,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0022"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A14",
+      "keywords": [
+        "gain",
+        "finding",
+        "lower",
+        "price",
+        "product",
+        "through",
+        "additional",
+        "searching"
+      ],
+      "marks": 1,
+      "match_score": 0.702,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_A15",
+      "keywords": [
+        "solution",
+        "asymmetric",
+        "information",
+        "labor",
+        "market"
+      ],
+      "marks": 1,
+      "match_score": 0.817,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_B16",
+      "keywords": [
+        "you",
+        "understand",
+        "total",
+        "revenue",
+        "product"
+      ],
+      "marks": 2,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0001"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_B17",
+      "keywords": [
+        "schumpeter",
+        "theory",
+        "profits"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f07",
+      "id": "M23EC05DC_202412_a6307806_B18",
+      "keywords": [
+        "market",
+        "failure"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_B19",
+      "keywords": [
+        "you",
+        "understand",
+        "free",
+        "rider",
+        "problem"
+      ],
+      "marks": 2,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f04",
+      "id": "M23EC05DC_202412_a6307806_B20",
+      "keywords": [
+        "tragedy",
+        "commons"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f06",
+      "id": "M23EC05DC_202412_a6307806_B21",
+      "keywords": [
+        "theory",
+        "second",
+        "best"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0023"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f05",
+      "id": "M23EC05DC_202412_a6307806_B22",
+      "keywords": [
+        "walrasian",
+        "system"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0009"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_B23",
+      "keywords": [
+        "understand",
+        "externalities"
+      ],
+      "marks": 2,
+      "match_score": 0.456,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_B24",
+      "keywords": [
+        "organic",
+        "composition",
+        "capital"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_B25",
+      "keywords": [
+        "public",
+        "goods",
+        "its",
+        "characteristics"
+      ],
+      "marks": 2,
+      "match_score": 0.625,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0014"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_C26",
+      "keywords": [
+        "adding",
+        "problem",
+        "product",
+        "exhaustion",
+        "theorem"
+      ],
+      "marks": 4,
+      "match_score": 0.754,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0001"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_C27",
+      "keywords": [
+        "lemon",
+        "problem",
+        "introduced",
+        "george",
+        "akerlof"
+      ],
+      "marks": 4,
+      "match_score": 0.709,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_C28",
+      "keywords": [
+        "ricardian",
+        "theory",
+        "rent"
+      ],
+      "marks": 4,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_C29",
+      "keywords": [
+        "you",
+        "understand",
+        "coase",
+        "theorem"
+      ],
+      "marks": 4,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0014"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "M23EC05DC_202412_a6307806_C30",
+      "keywords": [
+        "solutions",
+        "free",
+        "rider",
+        "problem"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0017"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_C31",
+      "keywords": [
+        "you",
+        "understand",
+        "moralhazard"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "M23EC05DC_202412_a6307806_C32",
+      "keywords": [
+        "sen",
+        "capability",
+        "theory"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_C33",
+      "keywords": [
+        "wage",
+        "determination",
+        "run",
+        "long",
+        "equilibrium",
+        "conditions",
+        "under",
+        "perfect"
+      ],
+      "marks": 4,
+      "match_score": 0.686,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0001"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_D34",
+      "keywords": [
+        "briefly",
+        "marxian",
+        "theory",
+        "distribution"
+      ],
+      "marks": 10,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_D35",
+      "keywords": [
+        "pareto",
+        "optimality",
+        "criterion"
+      ],
+      "marks": 10,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0009"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_D36",
+      "keywords": [
+        "principal",
+        "agent",
+        "problem",
+        "relates",
+        "asymmetric",
+        "information",
+        "impact",
+        "does"
+      ],
+      "marks": 10,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "M23EC05DC_202412_a6307806_D37",
+      "keywords": [
+        "arrow",
+        "impossibility",
+        "theorem"
+      ],
+      "marks": 10,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_D38",
+      "keywords": [
+        "critically",
+        "keynesian",
+        "liquidity",
+        "preference",
+        "theory",
+        "interest"
+      ],
+      "marks": 10,
+      "match_score": 0.574,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M23EC05DC_202412_a6307806_D39",
+      "keywords": [
+        "marginal",
+        "productivity",
+        "theory",
+        "distribution"
+      ],
+      "marks": 10,
+      "match_score": 0.821,
+      "match_state": "suggested",
+      "nodes": [
+        "n0001",
+        "n0003"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "M23EC05DC_202412_a6307806",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 254,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 18.5,
+      "mark_share_pct": 8.8,
+      "node_id": "n0023",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Asymmetric Information",
+      "total_marks": 37
+    },
+    {
+      "avg_marks": 17.5,
+      "mark_share_pct": 8.3,
+      "node_id": "n0001",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Block 1 Theories of Distribution",
+      "total_marks": 35
+    },
+    {
+      "avg_marks": 17.5,
+      "mark_share_pct": 8.3,
+      "node_id": "n0024",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Moral Hazards - The Principal - Agent Problems",
+      "total_marks": 35
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 8.1,
+      "node_id": "n0014",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Block 3 Externalities and Public Goods",
+      "total_marks": 34
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 7.6,
+      "node_id": "n0017",
+      "repeat_count": 3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Market Failure and Externalities in Resource Allocation",
+      "total_marks": 32
+    },
+    {
+      "avg_marks": 14.5,
+      "mark_share_pct": 6.9,
+      "node_id": "n0012",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Welfare Theories",
+      "total_marks": 29
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.6,
+      "node_id": "n0013",
+      "repeat_count": 2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Welfare Theories II",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 13.5,
+      "mark_share_pct": 6.4,
+      "node_id": "n0018",
+      "repeat_count": 2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Public Goods and Market Challenges",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 11.5,
+      "mark_share_pct": 5.5,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 6 Macro Theories of Distributions",
+      "total_marks": 23
+    },
+    {
+      "avg_marks": 11.5,
+      "mark_share_pct": 5.5,
+      "node_id": "n0022",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Risk and Insurance",
+      "total_marks": 23
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.7,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Micro Theories of Distributions",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 4.3,
+      "node_id": "n0009",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Block 2 General Equilibrium and Welfare Economics",
+      "total_marks": 18
+    },
+    {
+      "avg_marks": 7.5,
+      "mark_share_pct": 3.6,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Wages",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 7.5,
+      "mark_share_pct": 3.6,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Theories of Interest",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.8,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Positive and Negative Externalities",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.8,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Block 4 Economics of Uncertainty",
+      "total_marks": 12
+    },
+    {
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.1,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Rent",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.1,
+      "node_id": "n0011",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 General Equilibrium",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.9,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 5 Profit",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 0.5,
+      "mark_share_pct": 0.2,
+      "node_id": "n0021",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Unit 1 Risk and Uncertainty",
+      "total_marks": 1
+    }
+  ]
+}

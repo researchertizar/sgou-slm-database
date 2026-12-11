@@ -1,0 +1,1072 @@
+{
+  "schema": "papers/1",
+  "course": "B23CA02AC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 135,
+  "papers": [
+    {
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "7b45b02967cbdf02fa072735b25889a04007e149029172e6175b4fd2a27b4f16",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/eNWut1syUnINCJbmarphBeu623Xg3xzmi6gIgTGd.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Introduction to Writer",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 38,
+      "avg_marks": 38.0,
+      "mark_share_pct": 25.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Office Management",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 14.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Free software",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 13.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 1 Introduction",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 18,
+      "avg_marks": 18.0,
+      "mark_share_pct": 11.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 2 Apply Functions in Formulas",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 11.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 Publishing Document",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 9.9,
+      "sec_types": [
+        "Sec D (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 1 Worksheets and Work Books",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 9.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Google Forms",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 4.0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B23CA02AC_202508_7b45b029_A01",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "office",
+        "management"
+      ],
+      "nodes": [
+        "n0002",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Office Management."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A02",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "examples",
+        "cloud",
+        "storage"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "Give any two examples for Cloud Storage."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A03",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "indexing",
+        "context",
+        "filing"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by ‘indexing’ in the context of filing?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A04",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "open",
+        "source",
+        "software"
+      ],
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "stem": "What is open-source software?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A05",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "purpose",
+        "find",
+        "replace",
+        "tool"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.306,
+      "match_state": "suggested",
+      "stem": "Identify the purpose of ‘Find and Replace’ tool."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A06",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "hyphenation"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is hyphenation?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A07",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "pane",
+        "used",
+        "search",
+        "within",
+        "word",
+        "document"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.288,
+      "match_state": "suggested",
+      "stem": "Name the pane used to search within a Word Document."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A08",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "use",
+        "shortcut",
+        "key",
+        "ctrl",
+        "word",
+        "document"
+      ],
+      "nodes": [
+        "n0011",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.404,
+      "match_state": "suggested",
+      "stem": "Identify the use of the shortcut key Ctrl+b in a Word Document."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A09",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "year",
+        "did",
+        "microsoft",
+        "release",
+        "word",
+        "dos"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "stem": "In which year did Microsoft release Microsoft Word 1.0 for MS-DOS?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A10",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "abbreviation",
+        "pdf",
+        "stand"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What does the abbreviation PDF stand for?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A11",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "word",
+        "online"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.261,
+      "match_state": "suggested",
+      "stem": "What do you mean by Word Online?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A12",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "dialog",
+        "launcher",
+        "excel"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.421,
+      "match_state": "suggested",
+      "stem": "Define Dialog Launcher in MS Excel?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A13",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "fastest",
+        "way",
+        "hide",
+        "excel",
+        "ribbon"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.539,
+      "match_state": "suggested",
+      "stem": "Identify the fastest way to hide the Excel Ribbon."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A14",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "function",
+        "excel",
+        "used",
+        "calculate",
+        "total",
+        "based",
+        "multiple"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.654,
+      "match_state": "suggested",
+      "stem": "Name the function in MS Excel that is used to calculate the total based on multiple criteria."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_A15",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "shortcut",
+        "key",
+        "insert",
+        "new",
+        "worksheet",
+        "excel"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.541,
+      "match_state": "suggested",
+      "stem": "What is the shortcut key to insert a new worksheet in MS Excel? (1X10=10)"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B16",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "applications",
+        "google",
+        "forms"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.924,
+      "match_state": "suggested",
+      "stem": "What are the applications of Google Forms?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B17",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "identify",
+        "elements",
+        "office",
+        "management"
+      ],
+      "nodes": [
+        "n0002",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "Identify the elements of Office Management."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B18",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "fundamental",
+        "freedoms",
+        "offered",
+        "free",
+        "software"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "What are the four fundamental freedoms offered by Free Software?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B19",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "compare",
+        "copyleft",
+        "license",
+        "permissive"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "stem": "Compare the Copyleft License and the Permissive License."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B20",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "font",
+        "selection",
+        "options",
+        "available",
+        "word"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "stem": "What are the Font selection options available in MS Word?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B21",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "view",
+        "options",
+        "customize",
+        "word",
+        "workspace"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "stem": "List the view options to customize the MS Word workspace."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B22",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "function",
+        "quick",
+        "access",
+        "toolbar",
+        "qat"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.668,
+      "match_state": "suggested",
+      "stem": "What is the function of the Quick Access Toolbar(QAT)?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B23",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "identify",
+        "steps",
+        "install",
+        "excel"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.498,
+      "match_state": "suggested",
+      "stem": "Identify the steps to install MS Excel."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B24",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "import",
+        "data",
+        "text",
+        "file",
+        "excel"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.637,
+      "match_state": "suggested",
+      "stem": "How to import data from a Text file to an Excel file?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_B25",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "can",
+        "you",
+        "move",
+        "worksheet",
+        "excel"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "stem": "How can you move a worksheet in MS Excel? (2X5=10)"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C26",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "objectives",
+        "office",
+        "management"
+      ],
+      "nodes": [
+        "n0002",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.879,
+      "match_state": "suggested",
+      "stem": "Explain the objectives of Office Management."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C27",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "loose",
+        "leaf",
+        "index",
+        "vowel",
+        "example"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Describe the Loose-Leaf index and Vowel index with an example."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C28",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "google",
+        "forms"
+      ],
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.924,
+      "match_state": "suggested",
+      "stem": "Discuss any four features of Google Forms."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C29",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "latest",
+        "trends",
+        "free",
+        "software",
+        "potential",
+        "impacts",
+        "technology"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.708,
+      "match_state": "suggested",
+      "stem": "Explain the latest trends in free software and their potential impacts on technology."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C30",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "insert",
+        "hyperlink",
+        "another",
+        "part",
+        "same",
+        "document",
+        "using",
+        "navigator"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.709,
+      "match_state": "suggested",
+      "stem": "How to insert a hyperlink to another part of the same document by using the Navigator?"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C31",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "explore",
+        "interface",
+        "open",
+        "office",
+        "writer"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "stem": "Explore the interface of Open Office Writer."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C32",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "features",
+        "status",
+        "bar",
+        "word"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "stem": "Discuss the key features of the Status Bar in MS Word."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C33",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "lists",
+        "word"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.298,
+      "match_state": "suggested",
+      "stem": "Explain the different types of lists in MS Word."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C34",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "create",
+        "manage",
+        "charts",
+        "excel"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.295,
+      "match_state": "suggested",
+      "stem": "Discuss the steps to create and manage Charts in MS Excel."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_C35",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "formatting",
+        "themes",
+        "enhancing",
+        "presentation",
+        "excel",
+        "reports"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Discuss the role of formatting and themes in enhancing the presentation of Excel reports. (4X5=20)"
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_D36",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "document",
+        "filing",
+        "systems"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "stem": "Discuss in detail about the different types of Document Filing Systems."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_D37",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "character",
+        "formatting",
+        "paragraph",
+        "options",
+        "available",
+        "open",
+        "office",
+        "writer"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.472,
+      "match_state": "suggested",
+      "stem": "Explain the Character Formatting and Paragraph Formatting options available in Open Office Writer."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_D38",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "steps",
+        "prepare",
+        "document",
+        "publishing",
+        "example"
+      ],
+      "nodes": [
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "stem": "Discuss the steps to prepare a document for publishing with an example."
+    },
+    {
+      "id": "B23CA02AC_202508_7b45b029_D39",
+      "paper_id": "B23CA02AC_202508_7b45b029",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "excel",
+        "functions",
+        "not",
+        "countifs",
+        "suitable",
+        "examples"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.436,
+      "match_state": "suggested",
+      "stem": "Illustrate MS Excel functions AND, NOT, and COUNTIFS with suitable examples. (15X2=30)"
+    }
+  ]
+}

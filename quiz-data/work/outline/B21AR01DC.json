@@ -2,14 +2,14 @@
   "schema": "outline/1",
   "course": "B21AR01DC",
   "title": "Basic Structure of Arabic - Course 01",
-  "language": "en",
+  "language": "ar",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/xz2leHBWfRupb73kScLJiLud7QtGnJvV0LuEXtXv.pdf",
     "sha256": "d996673f3ed409bcede0ec7bf81a8792ca36653c3d3d539d6e815de01cbd2cb2",
     "pages": 128,
     "page_offset": 8,
     "method": "contents",
-    "font_legacy": false
+    "font_legacy": true
   },
   "nodes": [
     {
@@ -24,168 +24,24 @@
     {
       "id": "n0002",
       "parent": "n0001",
-      "title": "Unit 1ُ ةَلْمُالج يدَةِفُالم",
+      "title": "Unit 1ُ ةَلْمُالج يدَةِفُالم3 1.1.1ُةَمِلَالك اَهُوَاعَْأنَو4 1.1.2ُةَلْمُالج يدَةِفُالم7 1.1.3ُامَسَْأقِةَلْمُالج يدَةِفُالم8 1.1.4ُاتَيبِالتَّدْر10 Unit 2ُ ةَلْمُالج يَّةِمْالس15 1.2.1ُةَلْمُالجُيَّةِمْالس اَهُانَكْرََو16 1.2.2ُاتَيبِالتَّدْر18 Block-2 Understanding Language Structure 02",
       "level": 1,
       "role": "unit",
-      "pdf": 11,
-      "printed": 3
-    },
-    {
-      "id": "n0003",
-      "parent": "n0002",
-      "title": "1.1.1ُةَمِلَالك اَهُوَاعَْأنَو",
-      "level": 2,
-      "role": "topic",
-      "pdf": 12,
-      "printed": 4
-    },
-    {
-      "id": "n0004",
-      "parent": "n0002",
-      "title": "1.1.2ُةَلْمُالج يدَةِفُالم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 15,
-      "printed": 7
-    },
-    {
-      "id": "n0005",
-      "parent": "n0002",
-      "title": "1.1.3ُامَسَْأقِةَلْمُالج يدَةِفُالم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 16,
-      "printed": 8
-    },
-    {
-      "id": "n0006",
-      "parent": "n0002",
-      "title": "1.1.4ُاتَيبِالتَّدْر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 18,
-      "printed": 10
-    },
-    {
-      "id": "n0007",
-      "parent": "n0001",
-      "title": "Unit 2ُ ةَلْمُالج يَّةِمْالس",
-      "level": 1,
-      "role": "unit",
-      "pdf": 23,
-      "printed": 15
-    },
-    {
-      "id": "n0008",
-      "parent": "n0007",
-      "title": "1.2.1ُةَلْمُالجُيَّةِمْالس اَهُانَكْرََو",
-      "level": 2,
-      "role": "topic",
-      "pdf": 24,
-      "printed": 16
-    },
-    {
-      "id": "n0009",
-      "parent": "n0007",
-      "title": "1.2.2ُاتَيبِالتَّدْر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 26,
-      "printed": 18
-    },
-    {
-      "id": "n0010",
-      "parent": null,
-      "title": "Block-2 Understanding Language Structure 02",
-      "level": 0,
-      "role": "block",
       "pdf": 30,
       "printed": 22
     },
     {
-      "id": "n0011",
-      "parent": "n0010",
-      "title": "Unit 1َ انَك اَهُوَاتََأخَو",
-      "level": 1,
-      "role": "unit",
-      "pdf": 32,
-      "printed": 24
-    },
-    {
-      "id": "n0012",
-      "parent": "n0011",
-      "title": "2.1.1َانَك اَهُوَاتََأخَو",
+      "id": "n0003",
+      "parent": "n0002",
+      "title": "2.2.3اتَيبِالتَّدْر35 Block-3 Understanding Language Structure 03",
       "level": 2,
       "role": "topic",
-      "pdf": 32,
-      "printed": 24
-    },
-    {
-      "id": "n0013",
-      "parent": "n0011",
-      "title": "2.1.2َانَك اَهُوَاتََأخَو اَيهِانَعَمَوَعَمِةَلِثْاَأْلم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 35,
-      "printed": 27
-    },
-    {
-      "id": "n0014",
-      "parent": "n0011",
-      "title": "2.1.3ُاتَيبِالتَّدْر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 36,
-      "printed": 28
-    },
-    {
-      "id": "n0015",
-      "parent": "n0010",
-      "title": "Unit 2َّ نِاَهُوَاتََأخَو",
-      "level": 1,
-      "role": "unit",
-      "pdf": 40,
-      "printed": 32
-    },
-    {
-      "id": "n0016",
-      "parent": "n0015",
-      "title": "2.2.1َّ نِاَهُوَاتََأخَو",
-      "level": 2,
-      "role": "topic",
-      "pdf": 41,
-      "printed": 33
-    },
-    {
-      "id": "n0017",
-      "parent": "n0015",
-      "title": "2.2.2َّ نِاَهُوَاتََأخَو اَيهِانَعَمَوَعَمِةَلِثْاَألم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 42,
-      "printed": 34
-    },
-    {
-      "id": "n0018",
-      "parent": "n0015",
-      "title": "2.2.3اتَيبِالتَّدْر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 43,
-      "printed": 35
-    },
-    {
-      "id": "n0019",
-      "parent": null,
-      "title": "Block-3 Understanding Language Structure 03",
-      "level": 0,
-      "role": "block",
       "pdf": 47,
       "printed": 39
     },
     {
-      "id": "n0020",
-      "parent": "n0019",
+      "id": "n0004",
+      "parent": "n0001",
       "title": "Unit 1ُ ةَلْمُالج يَّةِلْعِالف– 01",
       "level": 1,
       "role": "unit",
@@ -193,274 +49,40 @@
       "printed": 41
     },
     {
-      "id": "n0021",
-      "parent": "n0020",
-      "title": "3.1.1ةَلْمُجْال يَّةِلْعِفْال اَهُانَكْرََو",
+      "id": "n0005",
+      "parent": "n0004",
+      "title": "3.1.1ةَلْمُجْال يَّةِلْعِفْال اَهُانَكْرََو42 3.1.2ُلِاعَالف44 3.1.3اتَيبِالتَّدْر45 Unit 2 ةَلْمُالج يَّةِلْعِالف– 02",
       "level": 2,
       "role": "topic",
-      "pdf": 50,
-      "printed": 42
-    },
-    {
-      "id": "n0022",
-      "parent": "n0020",
-      "title": "3.1.2ُلِاعَالف",
-      "level": 2,
-      "role": "topic",
-      "pdf": 52,
-      "printed": 44
-    },
-    {
-      "id": "n0023",
-      "parent": "n0020",
-      "title": "3.1.3اتَيبِالتَّدْر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 53,
-      "printed": 45
-    },
-    {
-      "id": "n0024",
-      "parent": "n0019",
-      "title": "Unit 2 ةَلْمُالج يَّةِلْعِالف– 02",
-      "level": 1,
-      "role": "unit",
       "pdf": 57,
       "printed": 49
     },
     {
-      "id": "n0025",
-      "parent": "n0024",
-      "title": "3.2.1ُاءَنِبِلْعِالفِولُهْجَمْلِل",
+      "id": "n0006",
+      "parent": "n0004",
+      "title": "3.2.1ُاءَنِبِلْعِالفِولُهْجَمْلِل50 3.2.2ُا ِئبَنِلِاعَالف52 3.2.3اتَيبِالتَّدْر52 Block-4 Understanding Language Structure 04",
       "level": 2,
       "role": "topic",
-      "pdf": 58,
-      "printed": 50
-    },
-    {
-      "id": "n0026",
-      "parent": "n0024",
-      "title": "3.2.2ُا ِئبَنِلِاعَالف",
-      "level": 2,
-      "role": "topic",
-      "pdf": 60,
-      "printed": 52
-    },
-    {
-      "id": "n0027",
-      "parent": "n0024",
-      "title": "3.2.3اتَيبِالتَّدْر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 60,
-      "printed": 52
-    },
-    {
-      "id": "n0028",
-      "parent": null,
-      "title": "Block-4 Understanding Language Structure 04",
-      "level": 0,
-      "role": "block",
       "pdf": 64,
       "printed": 56
     },
     {
-      "id": "n0029",
-      "parent": "n0028",
-      "title": "Unit 1ُ الصَّرْفْوَُامَكَْأح رَدَاتْفُالم– 01",
+      "id": "n0007",
+      "parent": "n0001",
+      "title": "Unit 1ُ الصَّرْفْوَُامَكَْأح رَدَاتْفُالم– 01",
       "level": 1,
       "role": "unit",
       "pdf": 66,
       "printed": 58
     },
     {
-      "id": "n0030",
-      "parent": "n0029",
-      "title": "4.1.1ُيفِرْصَتِلْعِالف يِاضَالم",
+      "id": "n0008",
+      "parent": "n0007",
+      "title": "4.1.1ُيفِرْصَتِلْعِالف يِاضَالم58 4.1.2ُيفِرْصَت لْعِالف ارِعَضُالم60 4.1.3ُغَيِصِلْعِفِرْاَألمِرِاضَالح62 4.1.4ُغَيِصِلْعِفِيْالنَّه رِاضَالح63 Unit 2ُ يفِرْصَت الَعْاَألف67 4.2.1تصريف الفعل الماضي المجهول67 4.2.2ُيفِرْصَتِلْعِالفِارِعَضُالم ولُهْجَالم69 Block-5 Ihrab",
       "level": 2,
       "role": "topic",
-      "pdf": 66,
-      "printed": 58
-    },
-    {
-      "id": "n0031",
-      "parent": "n0029",
-      "title": "4.1.2ُيفِرْصَت لْعِالف ارِعَضُالم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 68,
-      "printed": 60
-    },
-    {
-      "id": "n0032",
-      "parent": "n0029",
-      "title": "4.1.3ُغَيِصِلْعِفِرْاَألمِرِاضَالح",
-      "level": 2,
-      "role": "topic",
-      "pdf": 70,
-      "printed": 62
-    },
-    {
-      "id": "n0033",
-      "parent": "n0029",
-      "title": "4.1.4ُغَيِصِلْعِفِيْالنَّه رِاضَالح",
-      "level": 2,
-      "role": "topic",
-      "pdf": 71,
-      "printed": 63
-    },
-    {
-      "id": "n0034",
-      "parent": "n0028",
-      "title": "Unit 2ُ يفِرْصَت الَعْاَألف",
-      "level": 1,
-      "role": "unit",
-      "pdf": 75,
-      "printed": 67
-    },
-    {
-      "id": "n0035",
-      "parent": "n0034",
-      "title": "4.2.1تصريف الفعل الماضي المجهول",
-      "level": 2,
-      "role": "topic",
-      "pdf": 75,
-      "printed": 67
-    },
-    {
-      "id": "n0036",
-      "parent": "n0034",
-      "title": "4.2.2ُيفِرْصَتِلْعِالفِارِعَضُالم ولُهْجَالم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 77,
-      "printed": 69
-    },
-    {
-      "id": "n0037",
-      "parent": null,
-      "title": "Block-5 Ihrab",
-      "level": 0,
-      "role": "block",
       "pdf": 81,
       "printed": 73
-    },
-    {
-      "id": "n0038",
-      "parent": "n0037",
-      "title": "Unit 1ُ رَبْعُالمّيِنْبَوَالم",
-      "level": 1,
-      "role": "unit",
-      "pdf": 83,
-      "printed": 75
-    },
-    {
-      "id": "n0039",
-      "parent": "n0038",
-      "title": "5.1.1ُرَابْاِإلعّيِلْاَألص",
-      "level": 2,
-      "role": "topic",
-      "pdf": 83,
-      "printed": 75
-    },
-    {
-      "id": "n0040",
-      "parent": "n0038",
-      "title": "5.1.2ماُرَبْعُي نِم اتَمِلَالك",
-      "level": 2,
-      "role": "topic",
-      "pdf": 86,
-      "printed": 78
-    },
-    {
-      "id": "n0041",
-      "parent": "n0038",
-      "title": "5.1.3اَم ىَنْبُي نِم اتَمِلَالك",
-      "level": 2,
-      "role": "topic",
-      "pdf": 87,
-      "printed": 79
-    },
-    {
-      "id": "n0042",
-      "parent": "n0041",
-      "title": "5.1.3.1ُيَّاتِنْبَالم نِم اتَمِلَالك",
-      "level": 3,
-      "role": "subtopic",
-      "pdf": 87,
-      "printed": 79
-    },
-    {
-      "id": "n0043",
-      "parent": "n0038",
-      "title": "5.1.4اتَيبِالتَّدْر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 89,
-      "printed": 81
-    },
-    {
-      "id": "n0044",
-      "parent": "n0037",
-      "title": "Unit 2ُ رَابْاِإلعّيِعْرَالف",
-      "level": 1,
-      "role": "unit",
-      "pdf": 94,
-      "printed": 86
-    },
-    {
-      "id": "n0045",
-      "parent": "n0044",
-      "title": "5.2.1نَّىَثُالم",
-      "level": 2,
-      "role": "topic",
-      "pdf": 95,
-      "printed": 87
-    },
-    {
-      "id": "n0046",
-      "parent": "n0044",
-      "title": "5.2.2ُعْمَج كَّرَذُالم مِالسَّال",
-      "level": 2,
-      "role": "topic",
-      "pdf": 97,
-      "printed": 89
-    },
-    {
-      "id": "n0047",
-      "parent": "n0044",
-      "title": "5.2.3ُعْمَجَِؤنَّثُالمُمِالسَّال",
-      "level": 2,
-      "role": "topic",
-      "pdf": 99,
-      "printed": 91
-    },
-    {
-      "id": "n0048",
-      "parent": "n0044",
-      "title": "5.2.4اتَيبِالتَّدْر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 100,
-      "printed": 92
-    },
-    {
-      "id": "n0049",
-      "parent": null,
-      "title": "Block-6 Tutorial",
-      "level": 0,
-      "role": "block",
-      "pdf": 104,
-      "printed": 96
-    },
-    {
-      "id": "n0050",
-      "parent": null,
-      "title": "Model Question Papers",
-      "level": 0,
-      "role": "section",
-      "pdf": 118,
-      "printed": 110
     }
   ]
 }

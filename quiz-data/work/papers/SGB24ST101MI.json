@@ -1,0 +1,946 @@
+{
+  "schema": "papers/1",
+  "course": "SGB24ST101MI",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 106,
+  "papers": [
+    {
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "0ed4f920474f79a4d6e54a043af239de713d1bceb2788233b755cc612b315813",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/kWpccOisFxvBxraeH9IVy2cy1L0TJWQOmTBKzKZx.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "C",
+          "marks_each": 5,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0010",
+      "title": "Unit - 2 Measurement of Correlation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 26,
+      "avg_marks": 26.0,
+      "mark_share_pct": 15.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit - 3 Regression Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 12.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit - 4 Methods of Regression",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 12.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit - 1 Index Number",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 20,
+      "avg_marks": 20.0,
+      "mark_share_pct": 11.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit - 1 Introduction to Time Series Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 17,
+      "avg_marks": 17.0,
+      "mark_share_pct": 9.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit - 2 Statistical Investigation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 15,
+      "avg_marks": 15.0,
+      "mark_share_pct": 8.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit - 3 Data and Collection of Data",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 8.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit - 2 Measurement of Trend",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 5.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit - 2 Price Index Number",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 5.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit - 1 Measures of Central Tendency",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 4.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit - 1 Correlation Analysis",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit - 3 Quantity and Value Index Number",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit - 2 Measures of Dispersion",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A01",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "are",
+        "categories",
+        "data"
+      ],
+      "nodes": [
+        "n0004",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.287,
+      "match_state": "suggested",
+      "stem": "Which are the categories of data?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A02",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "simple",
+        "regression"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.857,
+      "match_state": "suggested",
+      "stem": "What is Simple Regression?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A03",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mode"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Mode?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A04",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "multiple",
+        "correlation"
+      ],
+      "nodes": [
+        "n0010",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "stem": "What is Multiple Correlation?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A05",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "secular",
+        "trend"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.85,
+      "match_state": "suggested",
+      "stem": "What is Secular Trend?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A06",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "price",
+        "index"
+      ],
+      "nodes": [
+        "n0018",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Price Index?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A07",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "are",
+        "popular",
+        "methods",
+        "statistical",
+        "investigation"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.746,
+      "match_state": "suggested",
+      "stem": "Which are the popular methods of Statistical investigation?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A08",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "irregular",
+        "component",
+        "time",
+        "series"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is irregular component in Time Series?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A09",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "scatter",
+        "diagram",
+        "correlation",
+        "analysis"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.503,
+      "match_state": "suggested",
+      "stem": "State the meaning of Scatter Diagram in Correlation Analysis."
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_A10",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "represents",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0019",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.499,
+      "match_state": "suggested",
+      "stem": "What is P0 represents in Index Numbers? (1X8=8)"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_B11",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "quota",
+        "sampling",
+        "applied"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "stem": "What is Quota Sampling? When it is applied?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_B12",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "geometric",
+        "mean",
+        "you",
+        "compute"
+      ],
+      "nodes": [
+        "n0006",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "stem": "What is Geometric Mean? How do you compute Geometric Mean?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_B13",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "linear",
+        "non",
+        "regressions"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "stem": "State the difference between Linear and Non Linear Regressions."
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_B14",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "commonly",
+        "used",
+        "measures",
+        "dispersion"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.454,
+      "match_state": "suggested",
+      "stem": "Mention the commonly used measures of dispersion."
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_B15",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "moving",
+        "average",
+        "connection",
+        "time",
+        "series",
+        "analysis"
+      ],
+      "nodes": [
+        "n0017",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "stem": "Explain Moving Average in connection with Time Series Analysis."
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_B16",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "census",
+        "method"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Census Method?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_B17",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "chain",
+        "base",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0019",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "stem": "What is Chain Base Index Numbers?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_B18",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "difference",
+        "between",
+        "partial",
+        "total",
+        "correlation"
+      ],
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "family": null,
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "stem": "State the difference between Partial and Total Correlation. (2X6=12)"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_C19",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "differences",
+        "between",
+        "correlation",
+        "regression"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.5,
+      "match_state": "suggested",
+      "stem": "Explain the major differences between Correlation and Regression"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_C20",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "components",
+        "time",
+        "series"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.894,
+      "match_state": "suggested",
+      "stem": "Explain the Components of Time Series"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_C21",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.843,
+      "match_state": "suggested",
+      "stem": "What are the importance of Index Numbers?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_C22",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "find",
+        "out",
+        "probable",
+        "error",
+        "also",
+        "calculate",
+        "standard"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.418,
+      "match_state": "suggested",
+      "stem": "Find out the Probable Error if r = 0.6 and n = 64. Also calculate Standard Error."
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_C23",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "23",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "karl",
+        "pearson",
+        "correlation",
+        "coefficient",
+        "between",
+        "following",
+        "σx2"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "stem": "Calculate Karl Pearson’s Correlation Coefficient between X and Y from the following : N = 10 ΣX = 35 ΣX2 = 203 ΣY = 28 ΣY2 = 140 ΣXY = 168"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_C24",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "24",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "regression",
+        "are",
+        "properties",
+        "coefficients"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "stem": "What is Regression? Which are the properties of Regression Coefficients?"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_C25",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "25",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "range",
+        "efficient",
+        "following",
+        "details",
+        "students"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Calculate Range and Co-efficient of Range from the following details : Marks 10 20 30 40 50 60 70 80 No. Of students 3 6 5 7 9 4 8 7"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_C26",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "calculate",
+        "arithmetic",
+        "mean",
+        "following",
+        "students",
+        "code",
+        "b1027"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.294,
+      "match_state": "suggested",
+      "stem": "Calculate Arithmetic Mean from the following : Marks 0-10 10-20 20-30 30-40 40-50 No of Students 5 3 7 25 20 (5X6=30) QP CODE B1027"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_D27",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "27",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "elaborate",
+        "methods",
+        "statistical",
+        "investigation",
+        "its",
+        "merits",
+        "demerits"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Elaborate on the Methods of Statistical Investigation with its Merits and Demerits"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_D28",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "28",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "obtain",
+        "regression",
+        "equations",
+        "using",
+        "least",
+        "square",
+        "method",
+        "data"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.398,
+      "match_state": "suggested",
+      "stem": "Obtain two Regression Equations using least Square Method for the data given below X 5 10 15 20 25 Y 20 40 30 60 50"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_D29",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "29",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "calculate",
+        "rank",
+        "correlation",
+        "coefficient",
+        "students",
+        "before",
+        "after"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "stem": "Calculate Rank Correlation Coefficient Students A B C D E F G H I J Rank before 1 2 4 3 10 5 6 7 8 9 Rank after 1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+      "id": "SGB24ST101MI_202504_0ed4f920_D30",
+      "paper_id": "SGB24ST101MI_202504_0ed4f920",
+      "num": "30",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 3,
+      "keywords": [
+        "calculate",
+        "long",
+        "term",
+        "trend",
+        "oscillations",
+        "year",
+        "period",
+        "following"
+      ],
+      "nodes": [
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.268,
+      "match_state": "suggested",
+      "stem": "Calculate Long term Trend and Short term Oscillations with a three year period from the following data Year 2015 2016 2017 2018 2019 2020 2021 2022 Output 1632 1557 1652 2100 2620 3120 3236 3562 (10X2=20)"
+    }
+  ]
+}

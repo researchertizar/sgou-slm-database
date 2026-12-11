@@ -1,0 +1,569 @@
+{
+  "schema": "papers/1",
+  "course": "M23AR09DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 74,
+  "papers": [
+    {
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "0cb08544d6a0c48637c0aa59e84855162c6e7889f4b6b5ca79d8bdd98c017e0c",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/flHnvjRgCvRj4o19DvPfQN5xPNj61udZRVykTFHO.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 5,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 6,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0170",
+      "title": "المصادر",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 41.7,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0172",
+      "title": "Background",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 41.7,
+      "sec_types": [
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Discussion",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 2,
+      "avg_marks": 2.0,
+      "mark_share_pct": 16.7,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M23AR09DC_202602_0cb08544_A01",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "العطف",
+        "األمثلة"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.253,
+      "match_state": "suggested",
+      "stem": "ما هو العطف ؟ بي ّن مع األمثلة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_A02",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "عرّف",
+        "الحال",
+        "األمثلة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "عرّف الحال مع األمثلة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_A03",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "اذكر",
+        "موضعي",
+        "المو",
+        "اضع",
+        "الت",
+        "يجب",
+        "فيها",
+        "تقديم"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اذكر موضعي ن من المو اضع الت ي يجب فيها تقديم المبتدأ."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_A04",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "يُنصب",
+        "الفعل",
+        "المضارع؟",
+        "وما",
+        "حروف",
+        "الن",
+        "صب؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "مت يُنصب الفعل المضارع؟ وما هي حروف الن صب؟"
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_A05",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "الفرق",
+        "النعت",
+        "الحقيق",
+        "والنعت",
+        "السبت",
+        "األمثلة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بي ّن الفرق بي ن النعت الحقيق ي والنعت السبت ي مع األمثلة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_A06",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "اسم",
+        "اآللة؟",
+        "وما",
+        "أوزانه؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هو اسم اآللة؟ وما أوزانه؟"
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_A07",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "عرّف",
+        "التوابع،",
+        "وما",
+        "أنواعها",
+        "الرئيسة؟"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "عرّف التوابع، وما أنواعها الرئيسة؟"
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_A08",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "اسم",
+        "مفعول",
+        "وكيف",
+        "يُصاغ",
+        "الفعل",
+        "الثالث"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما هو اسم ال مفعول ؟ وكيف يُصاغ من الفعل الثالث ي ؟"
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B09",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "الصفة",
+        "المشبّهة",
+        "وأشهر",
+        "أوزانها",
+        "األمثلة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بي ّن الصفة المشبّهة وأشهر أوزانها مع األمثلة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B10",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "اسم",
+        "الزمان",
+        "والمكان",
+        "وكيفية",
+        "صياغتهما",
+        "الثالث",
+        "وغي"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بي ّن اسم الزمان والمكان وكيفية صياغتهما من الثالث ي وغي الثالث ي."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B11",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "أنواع",
+        "المصادر",
+        "األمثلة"
+      ],
+      "nodes": [
+        "n0170",
+        "n0172"
+      ],
+      "family": null,
+      "match_score": 0.319,
+      "match_state": "suggested",
+      "stem": "بي ن أنواع المصادر .مع األمثلة"
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B12",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "عرّف",
+        "التميي",
+        "وبي",
+        "الفرق",
+        "تميي",
+        "الذات",
+        "وتميي",
+        "النسبة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "عرّف التميي ن وبي ّن الفرق بي ن تميي ن الذات وتميي ن النسبة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B13",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "حكم",
+        "المستثتن",
+        "سوى"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما حكم المستثتن بـ\" غي\" و\"سوى\"؟"
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B14",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "أحكام",
+        "العدد",
+        "واحد",
+        "إىل",
+        "عشر",
+        "األمثلة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بي ّن أحكام العدد من واحد إىل عشر ة مع األمثلة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B15",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "اإلضافة",
+        "اللفظية",
+        "واإلضافة",
+        "المعنوية",
+        "األمثلة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بي ّن اإلضافة اللفظية واإلضافة المعنوية مع األمثلة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B16",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "البدل",
+        "وأنواعه",
+        "األمثلة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بي ّن البدل وأنواعه مع األمثلة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B17",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "الفرق",
+        "مصدر",
+        "المرة",
+        "ومصدر",
+        "الهيئة",
+        "وكيفية",
+        "صياغتهما",
+        "الثالث"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ما الفرق بي ن مصدر المرة ومصدر الهيئة وكيفية صياغتهما من الثالث ي وغي الثالث ي ؟"
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_B18",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "اإلعالل",
+        "األمثلة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بي ّن اإلعالل مع األمثلة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_C19",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "النحو",
+        "العرث",
+        "وبي",
+        "ستةً",
+        "منها",
+        "أمثلة",
+        "توضّح",
+        "عالمة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "ي النحو العرث ي ، وبي ّن ستةً منها مع أمثلة توضّح عالمة اذكر أنواع األسماء المرفوعة فن ر فع كل اسم."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_C20",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "المفاعيل",
+        "الخمسة،",
+        "وعرّف",
+        "كًّلا",
+        "منها",
+        "ذكر",
+        "أمثلة",
+        "مناسبة"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "بي ّن المفاعيل الخمسة، وعرّف كًّلا منها مع ذكر أمثلة مناسبة."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_C21",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "قارِن",
+        "المصدر",
+        "الرصيــح",
+        "والمصدر",
+        "المؤوّل",
+        "حيث",
+        "لتعريف",
+        "واإلعراب،"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "قارِن بي ن المصدر الرصيــح والمصدر المؤوّل من حيث ا لتعريف واإلعراب، مع أمثلة توضح ا لفرق."
+    },
+    {
+      "id": "M23AR09DC_202602_0cb08544_C22",
+      "paper_id": "M23AR09DC_202602_0cb08544",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "اشر",
+        "اإلبدال،",
+        "واذكر",
+        "قواعده",
+        "وأقسامه،",
+        "أمثلة",
+        "لكل",
+        "قسم"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "اشر ح اإلبدال، واذكر قواعده وأقسامه، مع أمثلة لكل قسم."
+    }
+  ]
+}

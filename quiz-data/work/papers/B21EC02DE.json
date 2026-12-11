@@ -1,0 +1,2372 @@
+{
+  "schema": "papers/1",
+  "course": "B21EC02DE",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 250,
+  "papers": [
+    {
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "qp_code": "ENROLLMENT",
+      "session": "February 2026",
+      "exam_date": 202602,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "d03f4483bddc68061119408d6187ec7a0d7c1c229ea58d8c3104713373f818c3",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/UGnXFWRlkPkPS6HyCmI5nlVIcjDsZnLaPfxDPIli.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "qp_code": "ENROLLMENT",
+      "session": "July 2025",
+      "exam_date": 202507,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "41d6bb636424e03c22d30e1750e638a6ea35ddbdcc8682cfc1b5585be0a1c788",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/IA9MMXS8E5jfw8OURgokrxS95uzqBrQ00f8Ne4LX.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 Capital Market",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 40,
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Money and Monetary Standards",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 39,
+      "avg_marks": 19.5,
+      "mark_share_pct": 8.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 3 Structure and Functions of SEBI",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 39,
+      "avg_marks": 19.5,
+      "mark_share_pct": 8.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 3 Modern Aspects of Banking",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 34,
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 3 Banking Sector Reforms in India",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 31,
+      "avg_marks": 15.5,
+      "mark_share_pct": 6.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Theories of Demand for Money",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 30,
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.6,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 3 Money Market in India",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 28,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Functions and Role of Commercial Banks",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 27,
+      "avg_marks": 13.5,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Money Supply",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 25,
+      "avg_marks": 12.5,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 Investment Groups",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 25,
+      "avg_marks": 12.5,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Monetary Policy",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 23,
+      "avg_marks": 11.5,
+      "mark_share_pct": 5.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Types of Cards",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 19,
+      "avg_marks": 9.5,
+      "mark_share_pct": 4.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Credit Creation",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Negotiable Instruments",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 2 Financial Intermediaries",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 17,
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Modern Banking",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 16,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Reserve Bank of India",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 16,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 1 Banks and NBFIs",
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "total_marks": 9,
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21EC02DE_202602_d03f4483_A01",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "money",
+        "multiplier"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.833,
+      "match_state": "suggested",
+      "stem": "Define Money Multiplier."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A02",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "primary",
+        "deposit"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "stem": "What is meant by Primary Deposit?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A03",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "bills",
+        "exchange"
+      ],
+      "nodes": [
+        "n0008",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "What do you mean by Bills of Exchange?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A04",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0015",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Monetary Policy."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A05",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "book",
+        "building"
+      ],
+      "nodes": [
+        "n0023",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.497,
+      "match_state": "suggested",
+      "stem": "What do you mean by Book Building?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A06",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "call",
+        "money",
+        "market"
+      ],
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.896,
+      "match_state": "suggested",
+      "stem": "Define Call Money Market."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A07",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "paper",
+        "money"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "What do you mean by Paper Money?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A08",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "deferred",
+        "payments"
+      ],
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "stem": "What do you mean by Deferred Payments?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A09",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "cheque"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a Cheque?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A10",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fiat",
+        "money"
+      ],
+      "nodes": [
+        "n0002",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "stem": "What is Fiat Money?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A11",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "demand",
+        "money"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "How do you define Demand for Money?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A12",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "relation",
+        "between",
+        "money",
+        "supply",
+        "value"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.444,
+      "match_state": "suggested",
+      "stem": "What is the relation between money supply and value of money?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A13",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "kisan",
+        "credit",
+        "card"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.613,
+      "match_state": "suggested",
+      "stem": "What do you mean by Kisan credit card?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A14",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "pension",
+        "fund"
+      ],
+      "nodes": [
+        "n0020",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a pension fund?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_A15",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "capital",
+        "market"
+      ],
+      "nodes": [
+        "n0022",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "stem": "How do you define capital market? (1X10=10)"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B16",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "slr"
+      ],
+      "nodes": [
+        "n0018",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is SLR?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B17",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "supply",
+        "money"
+      ],
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "What do you mean by the supply of money?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B18",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "commercial",
+        "banks"
+      ],
+      "nodes": [
+        "n0006",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Commercial Banks."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B19",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "treasury",
+        "bills"
+      ],
+      "nodes": [
+        "n0022",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "stem": "How do you define Treasury Bills?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B20",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ifsc"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is IFSC?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B21",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "regional",
+        "rural",
+        "banks",
+        "set"
+      ],
+      "nodes": [
+        "n0019",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Why were Regional Rural Banks set up?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B22",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "insurance"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Insurance?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B23",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "money",
+        "market"
+      ],
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define Money Market."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B24",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "ipo"
+      ],
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is IPO?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B25",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "foreign",
+        "portfolio",
+        "investment"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "What do you mean by Foreign Portfolio Investment?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B26",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "smart",
+        "card"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.568,
+      "match_state": "suggested",
+      "stem": "Write about Smart Card."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B27",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "telephone",
+        "banking"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.676,
+      "match_state": "suggested",
+      "stem": "What do you mean by Telephone Banking?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B28",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "fiduciary",
+        "money"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "stem": "What is Fiduciary Money?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B29",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "special",
+        "crossing",
+        "cheque"
+      ],
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "stem": "What do you mean by Special Crossing of Cheque?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_B30",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "internet",
+        "banking"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "What do you mean by Internet Banking? (2X10=20)"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C31",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "balance",
+        "sheet",
+        "banks"
+      ],
+      "nodes": [
+        "n0008",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "stem": "Write a note on the Balance Sheet of Banks."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C32",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "banking"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "stem": "Explain the benefits of E-Banking."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C33",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "credit",
+        "cards"
+      ],
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.731,
+      "match_state": "suggested",
+      "stem": "What are the advantages of Credit Cards?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C34",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "rtgs"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "stem": "Explain the advantages of RTGS."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C35",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "objectives",
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.894,
+      "match_state": "suggested",
+      "stem": "What are the objectives of Monetary Policy?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C36",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "impacts",
+        "banking",
+        "sector",
+        "reforms"
+      ],
+      "nodes": [
+        "n0016",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.765,
+      "match_state": "suggested",
+      "stem": "What are the impacts of banking sector reforms?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C37",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "features",
+        "financial",
+        "system"
+      ],
+      "nodes": [
+        "n0019",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "stem": "What are the features of a financial system?"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C38",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "disadvantages",
+        "mutual",
+        "funds"
+      ],
+      "nodes": [
+        "n0020",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain the disadvantages of mutual funds."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C39",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "kinds",
+        "money"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "stem": "Explain different kinds of money."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_C40",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "foreign",
+        "portfolio",
+        "investment"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.515,
+      "match_state": "suggested",
+      "stem": "Describe the importance of foreign portfolio investment. (4X5=20)"
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_D41",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "stem": "Explain the quantity theory of money."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_D42",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "credit",
+        "creation",
+        "process",
+        "commercial",
+        "banks"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "stem": "Describe the credit creation process of commercial banks."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_D43",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "credit",
+        "control",
+        "measures",
+        "reserve",
+        "bank",
+        "india"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.601,
+      "match_state": "suggested",
+      "stem": "Explain the credit control measures of reserve Bank of India."
+    },
+    {
+      "id": "B21EC02DE_202602_d03f4483_D44",
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "structure",
+        "functions",
+        "sebi"
+      ],
+      "nodes": [
+        "n0024",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Explain the structure and functions of SEBI. (10X2=20)"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A01",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "restated",
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.541,
+      "match_state": "suggested",
+      "stem": "Who restated the Quantity Theory of Money?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A02",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "primary",
+        "function",
+        "commercial",
+        "bank"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "stem": "State the primary function of a commercial bank."
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A03",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "primary",
+        "function",
+        "money"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "stem": "Mention the primary function of money."
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A04",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "process",
+        "through",
+        "commercial",
+        "banks",
+        "create",
+        "credit",
+        "economy"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "stem": "Name the process through which commercial banks create credit in the economy based on their reserves."
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A05",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "limitations",
+        "gold",
+        "standard"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.522,
+      "match_state": "suggested",
+      "stem": "List any two limitations of the gold standard."
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A06",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "money",
+        "without",
+        "intrinsic",
+        "value",
+        "known"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "stem": "Money without intrinsic value is known as --------------"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A07",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "card",
+        "allows",
+        "users",
+        "access",
+        "funds",
+        "directly",
+        "bank",
+        "account"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "stem": "The card that allows users to access funds directly from their bank account."
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A08",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "service",
+        "lets",
+        "users",
+        "manage",
+        "bank",
+        "accounts",
+        "perform",
+        "transactions"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Which service lets users to manage bank accounts and perform transactions via mobile devices?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A09",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "ifsc",
+        "stand",
+        "banking"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What does IFSC stand for in banking?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A10",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "headquarters",
+        "reserve",
+        "bank",
+        "india",
+        "rbi"
+      ],
+      "nodes": [
+        "n0015",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.539,
+      "match_state": "suggested",
+      "stem": "Where is the headquarters of the Reserve Bank of India (RBI)?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A11",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "rbi",
+        "buying",
+        "selling",
+        "government",
+        "securities"
+      ],
+      "nodes": [
+        "n0016",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "stem": "What is the term for the RBI’s buying and selling of government securities?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A12",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "market",
+        "dealing",
+        "term",
+        "funds",
+        "called"
+      ],
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "stem": "What is the market dealing with short-term funds called?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A13",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "money",
+        "must",
+        "accepted",
+        "debt",
+        "payments"
+      ],
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "stem": "The term for money that must be accepted for debt payments?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A14",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "capital",
+        "market",
+        "function",
+        "raising",
+        "funds"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "stem": "What is the capital market function for raising funds?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_A15",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "loan"
+      ],
+      "nodes": [
+        "n0012",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.626,
+      "match_state": "suggested",
+      "stem": "What is a term loan? (1X10=10)"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B16",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "commodity",
+        "money"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.835,
+      "match_state": "suggested",
+      "stem": "What is commodity money?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B17",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "differences",
+        "between",
+        "metallic",
+        "paper",
+        "standards"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.258,
+      "match_state": "suggested",
+      "stem": "What are the differences between metallic and paper standards?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B18",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "term",
+        "cheque"
+      ],
+      "nodes": [
+        "n0012",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.337,
+      "match_state": "suggested",
+      "stem": "Define the term cheque."
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B19",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "negotiable",
+        "instruments"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.766,
+      "match_state": "suggested",
+      "stem": "What is the purpose of negotiable instruments?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B20",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "demand",
+        "drafts",
+        "work"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "stem": "How do demand drafts work?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B21",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "unified",
+        "payments",
+        "interface"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "stem": "Describe Unified Payments Interface?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B22",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "kisan",
+        "credit",
+        "card"
+      ],
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "stem": "Write a note about Kisan Credit Card?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B23",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.768,
+      "match_state": "suggested",
+      "stem": "What is the importance of monetary policy?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B24",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "priority",
+        "sector",
+        "lending"
+      ],
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "stem": "Explain the role of priority sector lending?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B25",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "token",
+        "money"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "stem": "Define token money?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B26",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "indigenous",
+        "bankers"
+      ],
+      "nodes": [
+        "n0022",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe about indigenous bankers?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B27",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "money",
+        "facilitate",
+        "economic",
+        "transactions"
+      ],
+      "nodes": [
+        "n0002",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "stem": "How does money facilitate economic transactions?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B28",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "term",
+        "underwriting"
+      ],
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "stem": "Define the term underwriting?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B29",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "foreign",
+        "portfolio",
+        "investment",
+        "fpi"
+      ],
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is foreign portfolio investment (FPI)?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_B30",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "investor",
+        "education",
+        "sebi"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain the importance of investor education by SEBI? (2X10=20)"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C31",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "value",
+        "money",
+        "reference",
+        "index",
+        "numbers"
+      ],
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.404,
+      "match_state": "suggested",
+      "stem": "Explain the concept of the value of money with reference to index numbers?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C32",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "main",
+        "determinants",
+        "money",
+        "supply"
+      ],
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "What are the main determinants of money supply?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C33",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "commercial",
+        "banks",
+        "origin",
+        "key",
+        "functions"
+      ],
+      "nodes": [
+        "n0006",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "stem": "What are commercial banks? Explain their origin and key functions?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C34",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "role",
+        "bill",
+        "exchange",
+        "foreign",
+        "trade",
+        "financing"
+      ],
+      "nodes": [
+        "n0006",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "stem": "Explain the role of bill of exchange in foreign trade financing?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C35",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "neft"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What are the advantages and disadvantages of NEFT?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C36",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "negotiable",
+        "instruments"
+      ],
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.923,
+      "match_state": "suggested",
+      "stem": "Describe the types of negotiable instruments."
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C37",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "objectives",
+        "banking",
+        "sector",
+        "reforms"
+      ],
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.832,
+      "match_state": "suggested",
+      "stem": "Discuss the objectives of banking sector reforms?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C38",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "features",
+        "indian",
+        "money",
+        "market"
+      ],
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "Analyse the features of the Indian money market?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C39",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "impact",
+        "mutual",
+        "funds",
+        "individual",
+        "institutional",
+        "investors"
+      ],
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "stem": "Discuss the impact of mutual funds on individual and institutional investors?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_C40",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "primary",
+        "market"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.828,
+      "match_state": "suggested",
+      "stem": "Explain the functions of the primary market? (4X5=20)"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_D41",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "primary",
+        "functions",
+        "capital",
+        "market",
+        "contribute",
+        "economic",
+        "development"
+      ],
+      "nodes": [
+        "n0022",
+        "n0024"
+      ],
+      "family": null,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "stem": "What are the primary functions of the capital market, and how do they contribute to economic development?"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_D42",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "impact",
+        "monetary",
+        "policy",
+        "instruments",
+        "used",
+        "reserve"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically evaluate the impact of the monetary policy instruments used by the Reserve Bank of India on controlling inflation and promoting growth"
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_D43",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "impact",
+        "mobile",
+        "internet",
+        "banking",
+        "customer",
+        "satisfaction"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Critically evaluate the impact of mobile and internet banking on customer satisfaction and bank profitability in the digital age."
+    },
+    {
+      "id": "B21EC02DE_202507_41d6bb63_D44",
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "components",
+        "financial",
+        "system",
+        "role",
+        "economic",
+        "development"
+      ],
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.657,
+      "match_state": "suggested",
+      "stem": "Explain the components of the financial system and their role in economic development. (10X2=20)"
+    }
+  ]
+}

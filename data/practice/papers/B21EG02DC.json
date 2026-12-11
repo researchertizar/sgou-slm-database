@@ -1,0 +1,79 @@
+{
+  "course": "B21EG02DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202308,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EG02DC_202308_3e871851",
+      "qp_code": "S9018",
+      "sections": [
+        {
+          "choose": 0,
+          "marks_each": 1,
+          "name": "A",
+          "total": 0
+        },
+        {
+          "choose": 1,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 0,
+          "marks_each": 5,
+          "name": "C",
+          "total": 0
+        },
+        {
+          "choose": 0,
+          "marks_each": 10,
+          "name": "D",
+          "total": 11
+        }
+      ],
+      "session": "August 2023",
+      "sha256": "3e871851b732aa5c1deaa975e7f487e9553144b5374d854163bd31522fe6cb08",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/CRxHvxMfGhwxzHjofmyfo80Pfvq5dckhaWggNpwG.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21EG02DC_202308_3e871851_B19",
+      "keywords": [
+        "character",
+        "nora",
+        "ibsen",
+        "doll",
+        "house",
+        "arguments",
+        "made",
+        "brecht"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EG02DC_202308_3e871851",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 2,
+  "unique_sessions": 1,
+  "unit_weights": []
+}

@@ -1,0 +1,1970 @@
+{
+  "schema": "papers/1",
+  "course": "M21SO02SC",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 254,
+  "papers": [
+    {
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2026",
+      "exam_date": 202603,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "8e1c2425e25743d07344ba124750cfae8fc86afaed1ac1d336195ef84a7934e6",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/NtajkyaOU45TXsvxiY1W5BzfLBwBJDW2BpA4DGzK.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "qp_code": "ENROLLMENT",
+      "session": "August 2025",
+      "exam_date": 202508,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "c22742cb0fee43e4d577ca27a9764627775a635db35613f617b1d498ea22b345",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/0mmK3VCsvVaSIxnvdVoByIDiljD7fByicOg1jpyy.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Counselling Issues and Outcomes",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 74,
+      "avg_marks": 37.0,
+      "mark_share_pct": 24.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Marital and Family Counselling",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 60,
+      "avg_marks": 30.0,
+      "mark_share_pct": 19.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Humanistic Perspective",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 58,
+      "avg_marks": 29.0,
+      "mark_share_pct": 19.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Career Counselling",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 49,
+      "avg_marks": 24.5,
+      "mark_share_pct": 16.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Cognitive Perspective",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 34,
+      "avg_marks": 17.0,
+      "mark_share_pct": 11.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Learning Perspective",
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "total_marks": 28,
+      "avg_marks": 14.0,
+      "mark_share_pct": 9.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 2,
+      "avg_marks": 3.0,
+      "topic_hint": "benefits group counselling",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A01",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "developed",
+        "concept",
+        "self",
+        "actualization"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.297,
+      "match_state": "suggested",
+      "stem": "Who developed the concept of self-actualization?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A02",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "idea",
+        "dollard",
+        "miller",
+        "theory"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.565,
+      "match_state": "suggested",
+      "stem": "State one key idea in Dollard & Miller’s theory."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A03",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "concept",
+        "locus",
+        "control"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.752,
+      "match_state": "suggested",
+      "stem": "Who proposed the concept of “locus of control”?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A04",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "stage",
+        "piaget",
+        "cognitive",
+        "development"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "stem": "Name one stage in Piaget’s cognitive development."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A05",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "core",
+        "principle",
+        "humanistic",
+        "approach"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "stem": "What is the core principle of the humanistic approach?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A06",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "theory",
+        "proposed",
+        "george",
+        "kelly"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "stem": "Name the theory proposed by George Kelly?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A07",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "aim",
+        "career",
+        "counselling"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "stem": "State one aim of career counselling."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A08",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "burnout",
+        "context",
+        "counselling"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by “Burnout” in the context of counselling?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A09",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "emphasized",
+        "unconditional",
+        "positive",
+        "regard",
+        "therapy"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.406,
+      "match_state": "suggested",
+      "stem": "Who emphasized “Unconditional Positive Regard” in therapy?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A10",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "group",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.844,
+      "match_state": "suggested",
+      "stem": "What is group counselling?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A11",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "reinforcement",
+        "learning",
+        "theory"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.734,
+      "match_state": "suggested",
+      "stem": "Define reinforcement in learning theory."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A12",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "schema",
+        "refer",
+        "piaget",
+        "theory"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.348,
+      "match_state": "suggested",
+      "stem": "What does “Schema” refer to in Piaget’s theory?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A13",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "outcome",
+        "effective",
+        "counselling"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention one outcome of effective counselling."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A14",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "purpose",
+        "family",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.91,
+      "match_state": "suggested",
+      "stem": "What is the purpose of family counselling?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_A15",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "common",
+        "issue",
+        "counselling",
+        "process"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.496,
+      "match_state": "suggested",
+      "stem": "State a common issue in the counselling process. (1X10=10)"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B16",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "expectancy",
+        "rotter",
+        "theory"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.404,
+      "match_state": "suggested",
+      "stem": "Explain the meaning of ‘Expectancy’ in Rotter’s theory."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B17",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "main",
+        "features",
+        "maslow",
+        "hierarchy",
+        "needs"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.41,
+      "match_state": "suggested",
+      "stem": "What are the main features of Maslow’s hierarchy of needs?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B18",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "phenomenal",
+        "field",
+        "described",
+        "rogers",
+        "approach"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "How is “phenomenal field” described in Rogers’ approach?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B19",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "purposes",
+        "career",
+        "counselling"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "stem": "List two purposes of career counselling."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B20",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "group",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": "f01",
+      "match_score": 0.732,
+      "match_state": "suggested",
+      "stem": "What are the benefits of group counselling?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B21",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "issue",
+        "related",
+        "counselling",
+        "process"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.363,
+      "match_state": "suggested",
+      "stem": "Briefly describe one issue related to the counselling process."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B22",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "internal",
+        "locus",
+        "control",
+        "mean"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "stem": "What does “Internal locus of control” mean?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B23",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "piaget",
+        "cognitive",
+        "development"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "How does Piaget define cognitive development?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B24",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "mention",
+        "characteristics",
+        "stress",
+        "career",
+        "settings"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention two characteristics of stress in career settings."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_B25",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "challenges",
+        "family",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "stem": "State two challenges in family counselling. (2X5=10)"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_C26",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "contributions",
+        "jean",
+        "piaget",
+        "personality",
+        "psychology"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.369,
+      "match_state": "suggested",
+      "stem": "Discuss the major contributions of Jean Piaget to personality psychology."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_C27",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "process",
+        "benefits",
+        "marital",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.604,
+      "match_state": "suggested",
+      "stem": "Explain the process and benefits of marital counselling."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_C28",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "carl",
+        "rogers",
+        "theory",
+        "differ",
+        "maslow",
+        "understanding",
+        "personality"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.424,
+      "match_state": "suggested",
+      "stem": "How does Carl Rogers’ theory differ from Maslow’s in understanding personality?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_C29",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "role",
+        "environment",
+        "dollard",
+        "miller",
+        "learning",
+        "perspective"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.434,
+      "match_state": "suggested",
+      "stem": "Evaluate the role of environment in Dollard & Miller’s learning perspective."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_C30",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "impact",
+        "stress",
+        "burnout",
+        "personal",
+        "growth"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "stem": "Analyze the impact of stress and burnout on personal growth."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_C31",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "group",
+        "counselling",
+        "sessions",
+        "support",
+        "family",
+        "relationships"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.661,
+      "match_state": "suggested",
+      "stem": "How do group counselling sessions support family relationships?"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_C32",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "core",
+        "ideas",
+        "george",
+        "kelly",
+        "cognitive",
+        "perspective"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.532,
+      "match_state": "suggested",
+      "stem": "Discuss the core ideas of George Kelly’s cognitive perspective."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_C33",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "examine",
+        "outcomes",
+        "effective",
+        "counselling",
+        "career",
+        "decision",
+        "making"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "stem": "Examine the outcomes of effective counselling in career decision-making. (4X5=20)"
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_D34",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "learning",
+        "cognitive",
+        "humanistic",
+        "perspectives",
+        "personality",
+        "development"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.327,
+      "match_state": "suggested",
+      "stem": "Compare and contrast the learning, cognitive, and humanistic perspectives in personality development."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_D35",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "significance",
+        "career",
+        "counselling",
+        "contemporary",
+        "society"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.3,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the significance of career counselling in contemporary society."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_D36",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "issues",
+        "ethical",
+        "considerations",
+        "counselling",
+        "process",
+        "giving",
+        "examples"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.256,
+      "match_state": "suggested",
+      "stem": "Discuss major issues and ethical considerations in the counselling process, giving examples from family and marital counselling."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_D37",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "assess",
+        "contributions",
+        "maslow",
+        "rogers",
+        "field",
+        "counselling"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.304,
+      "match_state": "suggested",
+      "stem": "Assess the contributions of Maslow and Rogers to the field of counselling."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_D38",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyze",
+        "influence",
+        "cultural",
+        "social",
+        "factors",
+        "counselling",
+        "outcomes"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.326,
+      "match_state": "suggested",
+      "stem": "Analyze the influence of cultural and social factors on counselling outcomes."
+    },
+    {
+      "id": "M21SO02SC_202603_8e1c2425_D39",
+      "paper_id": "M21SO02SC_202603_8e1c2425",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "suggest",
+        "ways",
+        "integrate",
+        "various",
+        "counselling",
+        "approaches",
+        "more",
+        "effective"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.321,
+      "match_state": "suggested",
+      "stem": "Suggest ways to integrate various counselling approaches for more effective practice. (10X3=30)"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A01",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "cue"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by Cue?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A02",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "according",
+        "dollard",
+        "miller",
+        "psychotherapy"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.637,
+      "match_state": "suggested",
+      "stem": "According to Dollard and Miller what is Psychotherapy?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A03",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "egocentrism",
+        "piaget"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "Define Egocentrism of Piaget."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A04",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "physiological",
+        "needs",
+        "individual"
+      ],
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "stem": "Write any two physiological needs of an individual."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A05",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meant",
+        "real",
+        "self",
+        "carl",
+        "rogers"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "What is meant by ‘Real Self’ of Carl Rogers?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A06",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "definition",
+        "career",
+        "counselling",
+        "given",
+        "vernon",
+        "zunker"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.283,
+      "match_state": "suggested",
+      "stem": "Write the definition of Career Counselling given by Vernon G Zunker."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A07",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "career",
+        "mismatch"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.264,
+      "match_state": "suggested",
+      "stem": "What do you mean by Career Mismatch?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A08",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "are",
+        "beneficiaries",
+        "career",
+        "counselling"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.399,
+      "match_state": "suggested",
+      "stem": "Who are the beneficiaries of Career Counselling?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A09",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "benefits",
+        "stress",
+        "burnout",
+        "counselling"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "stem": "List out any two benefits of Stress and Burnout Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A10",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "expand",
+        "cbt"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Expand CBT."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A11",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "goals",
+        "family",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.484,
+      "match_state": "suggested",
+      "stem": "Write any two goals of Family Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A12",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "mention",
+        "roles",
+        "counsellor"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mention any two roles of Counsellor."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A13",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "group",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.262,
+      "match_state": "suggested",
+      "stem": "What do you mean by Group Counselling?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A14",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "merits",
+        "counselling"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write any two merits of Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_A15",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "real",
+        "self",
+        "according",
+        "rogers"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.63,
+      "match_state": "suggested",
+      "stem": "What is ‘Real Self’ according to Rogers? (1X10=10)"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B16",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "benefits",
+        "career",
+        "counselling"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.561,
+      "match_state": "suggested",
+      "stem": "Write any two benefits of Career Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B17",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "reinforcement",
+        "theory",
+        "dollard",
+        "miller"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe the Reinforcement theory of Dollard and Miller."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B18",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "reinforcement"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.439,
+      "match_state": "suggested",
+      "stem": "How would you define Reinforcement?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B19",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "habit"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by Habit?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B20",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "stage",
+        "cognitive",
+        "development",
+        "piaget",
+        "stands",
+        "creativity",
+        "autonomy"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Which stage of cognitive development of Piaget stands for Creativity and autonomy?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B21",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meant",
+        "schema"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is meant by Schema?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B22",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "cognitive",
+        "scientific",
+        "metaphor",
+        "kelly"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "stem": "Explain the cognitive scientific metaphor of Kelly."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B23",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "safety",
+        "needs",
+        "human",
+        "beings",
+        "pointed",
+        "out",
+        "maslow"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Write any two safety needs of human beings as pointed out by Maslow."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B24",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "unconditional",
+        "positive",
+        "regard",
+        "rogers"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "stem": "Write a note on Unconditional Positive Regard of Rogers."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_B25",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "out",
+        "benefits",
+        "marital",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "stem": "List out any two benefits of Marital Counselling. (2X5=10)"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_C26",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "empathy"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by Empathy?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_C27",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "techniques",
+        "used",
+        "family",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.739,
+      "match_state": "suggested",
+      "stem": "Explain the techniques used in Family Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_C28",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "group",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": "f01",
+      "match_score": 0.732,
+      "match_state": "suggested",
+      "stem": "Discuss the benefits of Group Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_C29",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "specify",
+        "goals",
+        "marital",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "stem": "Specify the goals of Marital Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_C30",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "qualities",
+        "characterized",
+        "self",
+        "actualization"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What are the qualities characterized by Self Actualization?"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_C31",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "key",
+        "principles",
+        "career",
+        "counselling"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "stem": "Elucidate the key principles of Career Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_C32",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "paragraph",
+        "personal",
+        "constructs",
+        "proposed",
+        "george",
+        "kelly"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Write a paragraph on Personal Constructs proposed by George Kelly."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_C33",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "jonah",
+        "complex",
+        "described",
+        "maslow"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.693,
+      "match_state": "suggested",
+      "stem": "What is Jonah complex described by Maslow? (4X5=20)"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_D34",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "benefits",
+        "family",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.904,
+      "match_state": "suggested",
+      "stem": "Explain the benefits of Family Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_D35",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "issues",
+        "related",
+        "counselling",
+        "process"
+      ],
+      "nodes": [
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.555,
+      "match_state": "suggested",
+      "stem": "Write an essay on the issues related to Counselling Process."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_D36",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "common",
+        "problems",
+        "issues",
+        "can",
+        "seen",
+        "marital",
+        "counselling"
+      ],
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "stem": "Discuss the common problems and issues which can be seen in Marital Counselling."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_D37",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elaborate",
+        "hierarchy",
+        "human",
+        "needs",
+        "proposed",
+        "abraham",
+        "maslow"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "stem": "Elaborate the hierarchy of human needs as proposed by Abraham Maslow"
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_D38",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "humanistic",
+        "approach",
+        "carl",
+        "rogers"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.562,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the humanistic approach of Carl Rogers."
+    },
+    {
+      "id": "M21SO02SC_202508_c22742cb_D39",
+      "paper_id": "M21SO02SC_202508_c22742cb",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analytically",
+        "examine",
+        "components",
+        "social",
+        "learning",
+        "theory",
+        "julian",
+        "rotter"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.517,
+      "match_state": "suggested",
+      "stem": "Analytically examine the components of Social Learning Theory of Julian Rotter. (10X3=30)"
+    }
+  ]
+}

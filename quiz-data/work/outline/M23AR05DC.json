@@ -2,465 +2,132 @@
   "schema": "outline/1",
   "course": "M23AR05DC",
   "title": "Modern Arabic Poetry",
-  "language": "en",
+  "language": "ar",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/RwnYLM0hB13c77F8HykVGqzAlj5Cwr6YFRCr3MaF.pdf",
     "sha256": "4c2b742ec3c15c54fb41439c7ba860d13cf6f3db4e639f8624f9eb552fdfe7b5",
     "pages": 160,
     "page_offset": 0,
-    "method": "contents",
-    "font_legacy": false
+    "method": "headings",
+    "font_legacy": true
   },
   "nodes": [
     {
       "id": "n0001",
       "parent": null,
-      "title": "Block-1 تطوّر الشعر العربي الحديث",
+      "title": "Block-1",
       "level": 0,
       "role": "block",
-      "pdf": 1,
-      "printed": 1
+      "pdf": 6,
+      "printed": null
     },
     {
       "id": "n0002",
       "parent": "n0001",
-      "title": "Unit 1 النهضة في الشعر العربي الحديث",
+      "title": "Unit 1",
       "level": 1,
       "role": "unit",
-      "pdf": 2,
-      "printed": 2
+      "pdf": 6,
+      "printed": null
     },
     {
       "id": "n0003",
-      "parent": "n0002",
-      "title": "1.1.1فترة ما قبل النهضة الحديثة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 3,
-      "printed": 3
+      "parent": "n0001",
+      "title": "Unit 2مدرسة",
+      "level": 1,
+      "role": "unit",
+      "pdf": 6,
+      "printed": null
     },
     {
       "id": "n0004",
-      "parent": "n0002",
-      "title": "1.1.2تاريخ النهضة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 4,
-      "printed": 4
+      "parent": "n0001",
+      "title": "Unit 3",
+      "level": 1,
+      "role": "unit",
+      "pdf": 6,
+      "printed": null
     },
     {
       "id": "n0005",
-      "parent": "n0002",
-      "title": "1.1.3أسس النهضة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 5,
-      "printed": 5
+      "parent": "n0001",
+      "title": "Unit 4",
+      "level": 1,
+      "role": "unit",
+      "pdf": 6,
+      "printed": null
     },
     {
       "id": "n0006",
-      "parent": "n0002",
-      "title": "1.1.4مظاهر النهضة في الشعر العربي الحديث",
-      "level": 2,
-      "role": "topic",
-      "pdf": 5,
-      "printed": 5
+      "parent": null,
+      "title": "Block-2",
+      "level": 0,
+      "role": "block",
+      "pdf": 7,
+      "printed": null
     },
     {
       "id": "n0007",
-      "parent": "n0002",
-      "title": "1.1.5عوامل النهضة األدبية",
-      "level": 2,
-      "role": "topic",
+      "parent": "n0006",
+      "title": "Unit 2",
+      "level": 1,
+      "role": "unit",
       "pdf": 7,
-      "printed": 7
+      "printed": null
     },
     {
       "id": "n0008",
-      "parent": "n0001",
-      "title": "Unit 2مدرسة اإلحياء والبعث ومدرسة التجديد",
-      "level": 1,
-      "role": "unit",
-      "pdf": 17,
-      "printed": 17
+      "parent": null,
+      "title": "Block-3",
+      "level": 0,
+      "role": "block",
+      "pdf": 7,
+      "printed": null
     },
     {
       "id": "n0009",
-      "parent": "n0008",
-      "title": "1.2.1مدرسة اإلحياء والبعث",
-      "level": 2,
-      "role": "topic",
-      "pdf": 18,
-      "printed": 18
+      "parent": null,
+      "title": "Block-4",
+      "level": 0,
+      "role": "block",
+      "pdf": 8,
+      "printed": null
     },
     {
       "id": "n0010",
-      "parent": "n0008",
-      "title": "1.2.2مدرسة التجديد",
-      "level": 2,
-      "role": "topic",
-      "pdf": 27,
-      "printed": 27
+      "parent": null,
+      "title": "BLOCK-01",
+      "level": 0,
+      "role": "block",
+      "pdf": 9,
+      "printed": null
     },
     {
       "id": "n0011",
-      "parent": "n0001",
-      "title": "Unit 3 تأثير الحركات األدبية في الشعر العربي الحديث",
-      "level": 1,
-      "role": "unit",
-      "pdf": 31,
-      "printed": 31
+      "parent": null,
+      "title": "BLOCK-02",
+      "level": 0,
+      "role": "block",
+      "pdf": 73,
+      "printed": null
     },
     {
       "id": "n0012",
-      "parent": "n0011",
-      "title": "1.3.1مدرسة الديوان",
-      "level": 2,
-      "role": "topic",
-      "pdf": 33,
-      "printed": 33
+      "parent": null,
+      "title": "BLOCK-03",
+      "level": 0,
+      "role": "block",
+      "pdf": 104,
+      "printed": null
     },
     {
       "id": "n0013",
-      "parent": "n0011",
-      "title": "1.3.2مدرسة أبولو",
-      "level": 2,
-      "role": "topic",
-      "pdf": 40,
-      "printed": 40
-    },
-    {
-      "id": "n0014",
-      "parent": "n0011",
-      "title": "1.3.3مدرسة شعراء المهجر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 43,
-      "printed": 43
-    },
-    {
-      "id": "n0015",
-      "parent": "n0011",
-      "title": "1.3.4مدرسة الشعر الحر",
-      "level": 2,
-      "role": "topic",
-      "pdf": 47,
-      "printed": 47
-    },
-    {
-      "id": "n0016",
-      "parent": "n0001",
-      "title": "Unit 4 قضايا عصرية في الشعر العربي الحديث",
-      "level": 1,
-      "role": "unit",
-      "pdf": 52,
-      "printed": 52
-    },
-    {
-      "id": "n0017",
-      "parent": "n0016",
-      "title": "1.4.1الشعر السياسي",
-      "level": 2,
-      "role": "topic",
-      "pdf": 54,
-      "printed": 54
-    },
-    {
-      "id": "n0018",
-      "parent": "n0016",
-      "title": "1.4.2الشعر الجتماعي",
-      "level": 2,
-      "role": "topic",
-      "pdf": 57,
-      "printed": 57
-    },
-    {
-      "id": "n0019",
-      "parent": "n0016",
-      "title": "1.4.3الشعر الملحمي",
-      "level": 2,
-      "role": "topic",
-      "pdf": 59,
-      "printed": 59
-    },
-    {
-      "id": "n0020",
       "parent": null,
-      "title": "Block-2 قراءة في الشعر الكالسيكي الجديد",
+      "title": "BLOCK-04",
       "level": 0,
       "role": "block",
-      "pdf": 65,
-      "printed": 65
-    },
-    {
-      "id": "n0021",
-      "parent": "n0020",
-      "title": "Unit 1 تحية للترك-أحمد شوقي",
-      "level": 1,
-      "role": "unit",
-      "pdf": 66,
-      "printed": 66
-    },
-    {
-      "id": "n0022",
-      "parent": "n0021",
-      "title": "2.1.1تحية للترك",
-      "level": 2,
-      "role": "topic",
-      "pdf": 68,
-      "printed": 68
-    },
-    {
-      "id": "n0023",
-      "parent": "n0021",
-      "title": "2.1.2معاني المفردات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 69,
-      "printed": 69
-    },
-    {
-      "id": "n0024",
-      "parent": "n0021",
-      "title": "2.1.3خالصة مضمون القصيدة وشرح أبياتها",
-      "level": 2,
-      "role": "topic",
-      "pdf": 70,
-      "printed": 70
-    },
-    {
-      "id": "n0025",
-      "parent": "n0020",
-      "title": "Unit 2 الموت والحياة-جميل صدقي الزهاوي",
-      "level": 1,
-      "role": "unit",
-      "pdf": 78,
-      "printed": 78
-    },
-    {
-      "id": "n0026",
-      "parent": "n0025",
-      "title": "2.2.1الموت والحياة",
-      "level": 2,
-      "role": "topic",
-      "pdf": 79,
-      "printed": 79
-    },
-    {
-      "id": "n0027",
-      "parent": "n0025",
-      "title": "2.2.2معاني المفردات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 80,
-      "printed": 80
-    },
-    {
-      "id": "n0028",
-      "parent": "n0025",
-      "title": "2.2.3خالصة مضمون القصيدة وشرح أبياتها",
-      "level": 2,
-      "role": "topic",
-      "pdf": 80,
-      "printed": 80
-    },
-    {
-      "id": "n0029",
-      "parent": "n0020",
-      "title": "Unit 3 وادي العرائش-محمد مهدي الجواهري",
-      "level": 1,
-      "role": "unit",
-      "pdf": 86,
-      "printed": 86
-    },
-    {
-      "id": "n0030",
-      "parent": "n0029",
-      "title": "2.3.1وادي العرائش",
-      "level": 2,
-      "role": "topic",
-      "pdf": 87,
-      "printed": 87
-    },
-    {
-      "id": "n0031",
-      "parent": "n0029",
-      "title": "2.3.2معاني المفردات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 88,
-      "printed": 88
-    },
-    {
-      "id": "n0032",
-      "parent": "n0029",
-      "title": "2.3.3خالصة مضمون القصيدة وشرح أبياتها",
-      "level": 2,
-      "role": "topic",
-      "pdf": 89,
-      "printed": 89
-    },
-    {
-      "id": "n0033",
-      "parent": null,
-      "title": "Block-3 قراءة في الشعر الرومانطقي",
-      "level": 0,
-      "role": "block",
-      "pdf": 96,
-      "printed": 96
-    },
-    {
-      "id": "n0034",
-      "parent": "n0033",
-      "title": "Unit 1 فتّش لقلبك-ميخائيل نعيمة",
-      "level": 1,
-      "role": "unit",
-      "pdf": 97,
-      "printed": 97
-    },
-    {
-      "id": "n0035",
-      "parent": "n0034",
-      "title": "3.1.1فتّش لقلبك",
-      "level": 2,
-      "role": "topic",
-      "pdf": 98,
-      "printed": 98
-    },
-    {
-      "id": "n0036",
-      "parent": "n0034",
-      "title": "3.1.2معاني المفردات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 98,
-      "printed": 98
-    },
-    {
-      "id": "n0037",
-      "parent": "n0034",
-      "title": "3.1.3خالصة مضمون القصيدة وشرح أبياتها",
-      "level": 2,
-      "role": "topic",
-      "pdf": 100,
-      "printed": 100
-    },
-    {
-      "id": "n0038",
-      "parent": "n0033",
-      "title": "Unit 2 المالح التائه-علي محمود طه",
-      "level": 1,
-      "role": "unit",
-      "pdf": 107,
-      "printed": 107
-    },
-    {
-      "id": "n0039",
-      "parent": "n0038",
-      "title": "3.2.1المالح التائه",
-      "level": 2,
-      "role": "topic",
-      "pdf": 108,
-      "printed": 108
-    },
-    {
-      "id": "n0040",
-      "parent": "n0038",
-      "title": "3.2.2معاني المفردات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 109,
-      "printed": 109
-    },
-    {
-      "id": "n0041",
-      "parent": "n0038",
-      "title": "3.2.3خالصة مضمون القصيدة وشرح أبياتها",
-      "level": 2,
-      "role": "topic",
-      "pdf": 110,
-      "printed": 110
-    },
-    {
-      "id": "n0042",
-      "parent": null,
-      "title": "Block-4 قراءة في الشعر الرمزي والشعر الحر",
-      "level": 0,
-      "role": "block",
-      "pdf": 119,
-      "printed": 119
-    },
-    {
-      "id": "n0043",
-      "parent": "n0042",
-      "title": "Unit 1 المشردون-علي أحمد سعيد (أدونيس)120 4.1.1المشرّدون",
-      "level": 1,
-      "role": "unit",
-      "pdf": 122,
-      "printed": 122
-    },
-    {
-      "id": "n0044",
-      "parent": "n0043",
-      "title": "4.1.2معاني المفردات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 123,
-      "printed": 123
-    },
-    {
-      "id": "n0045",
-      "parent": "n0043",
-      "title": "4.1.3خالصة مضمون القصيدة وشرح أبياتها",
-      "level": 2,
-      "role": "topic",
-      "pdf": 124,
-      "printed": 124
-    },
-    {
-      "id": "n0046",
-      "parent": "n0042",
-      "title": "Unit 2 عن الصمود-محود درويش",
-      "level": 1,
-      "role": "unit",
-      "pdf": 131,
-      "printed": 131
-    },
-    {
-      "id": "n0047",
-      "parent": "n0046",
-      "title": "4.2.1عن الصمود",
-      "level": 2,
-      "role": "topic",
-      "pdf": 133,
-      "printed": 133
-    },
-    {
-      "id": "n0048",
-      "parent": "n0046",
-      "title": "4.2.2معاني المفردات",
-      "level": 2,
-      "role": "topic",
-      "pdf": 135,
-      "printed": 135
-    },
-    {
-      "id": "n0049",
-      "parent": "n0046",
-      "title": "4.2.3خالصة مضمون القصيدة وشرح أبياتها",
-      "level": 2,
-      "role": "topic",
-      "pdf": 135,
-      "printed": 135
-    },
-    {
-      "id": "n0050",
-      "parent": null,
-      "title": "Model Question Papers",
-      "level": 0,
-      "role": "section",
-      "pdf": 144,
-      "printed": 144
+      "pdf": 127,
+      "printed": null
     }
   ]
 }

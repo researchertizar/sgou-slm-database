@@ -2,24 +2,33 @@
   "schema": "outline/1",
   "course": "B21HD01SE",
   "title": "हिंदी कंप्यूटिंग",
-  "language": "en",
+  "language": "hi",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/9lk9giiGzzfgcqrKYJNwFonC0VzehiCaQzTHmNvZ.pdf",
     "sha256": "a71d40814dbe653c80139b835238943b702794bc5099b9c22430a1716c6b5fd4",
     "pages": 34,
-    "page_offset": 0,
-    "method": "manual",
+    "page_offset": 6,
+    "method": "ocr_contents",
     "font_legacy": false
   },
   "nodes": [
     {
       "id": "n0001",
       "parent": null,
-      "title": "हिंदी कंप्यूटिंग",
+      "title": "BLOCK 0I: कंप्यूटर ओर उसके विभिन्न भाग - -० इकाई |: कंप्यूटर संबंधी ब॒नियादी बातें और कंप्यूटर की विशेषताएँ 02 इकाई 2: कंप्यूटर के विभिन्न भाग, हार्ड वेयर और सॉफ्टवेयर, ऑपरेटिंग सिस्टम",
       "level": 0,
       "role": "block",
-      "pdf": 1,
-      "printed": 1
+      "pdf": 11,
+      "printed": 5
+    },
+    {
+      "id": "n0002",
+      "parent": "n0001",
+      "title": "इकाई 3: MS Office, Word, Excel, PowerPoint, Internet, Blog, E-mail",
+      "level": 1,
+      "role": "unit",
+      "pdf": 14,
+      "printed": 8
     }
   ]
 }

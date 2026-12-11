@@ -13,12 +13,21 @@
       "type": "object",
       "additionalProperties": {
         "type": "object",
-        "required": ["title", "outline_sha", "outline_nodes"],
+        "required": ["title"],
+        "anyOf": [
+          { "required": ["outline_sha", "outline_nodes"] },
+          { "required": ["papers_sha", "papers_count"] }
+        ],
         "additionalProperties": true,
         "properties": {
           "title": { "type": "string", "minLength": 1 },
           "outline_sha": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
           "outline_nodes": { "type": "integer", "minimum": 1 },
+          "papers_sha": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "papers_count": { "type": "integer", "minimum": 0 },
+          "papers_parsed": { "type": "integer", "minimum": 0 },
+          "papers_tier": { "type": "integer", "enum": [0, 1, 2, 3] },
+          "papers_status": { "type": "string", "enum": ["none", "needs_ocr", "parsed"] },
           "questions": { "type": "integer", "minimum": 0 },
           "status": { "type": "string", "enum": ["outline", "beta", "ready"] }
         }

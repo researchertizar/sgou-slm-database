@@ -1,3 +1,4 @@
+/** Resource issue reports and student feedback form; payload construction is kept separate from sheet markup. */
 import { escHtml } from '../data/client';
 import type { AppStore } from '../state/store';
 import { getRecentDiagnostics, submitFeedback, trackEvent } from '../telemetry/analytics';

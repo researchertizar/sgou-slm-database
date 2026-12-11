@@ -1,3 +1,4 @@
+/** Guards theme bootstrap and static manifest/version wiring against regressions. */
 import { describe, it, expect } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';

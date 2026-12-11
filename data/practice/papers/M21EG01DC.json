@@ -1,0 +1,154 @@
+{
+  "course": "M21EG01DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202405,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21EG01DC_202405_78324408",
+      "qp_code": "T5001",
+      "sections": [
+        {
+          "choose": 0,
+          "marks_each": 2,
+          "name": "A",
+          "total": 0
+        },
+        {
+          "choose": 1,
+          "marks_each": 5,
+          "name": "B",
+          "total": 8
+        },
+        {
+          "choose": 0,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "May 2024",
+      "sha256": "7832440832d595f0c10aef2a3c1958b6e8e4f4e98be8ce6c11830914b9b61b42",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/CXolmqDsAAKy48LBAdgpHX29aonoPdbB7jMgFrvD.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202311,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21EG01DC_202311_ff570683",
+      "qp_code": "S8001",
+      "sections": [
+        {
+          "choose": 0,
+          "marks_each": 2,
+          "name": "A",
+          "total": 0
+        },
+        {
+          "choose": 1,
+          "marks_each": 5,
+          "name": "B",
+          "total": 9
+        },
+        {
+          "choose": 1,
+          "marks_each": 15,
+          "name": "C",
+          "total": 2
+        }
+      ],
+      "session": "November 2023",
+      "sha256": "ff570683604149cf79c65ba3de09c22f6a1e603a8039422d165e081ed7722b0d",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/YtoH0y0LJgafcUfLC5Z92J2eh8h3FQz29Zq8zZst.pdf"
+      ]
+    },
+    {
+      "duration_hours": null,
+      "exam_date": 202405,
+      "flag_reason": "University portal serves M.A. Economics (M23EC01DC) paper under this M21EG01DC link.",
+      "max_marks": null,
+      "ocr_used": false,
+      "paper_id": "M21EG01DC_202405_64ab2c01",
+      "qp_code": null,
+      "sections": [],
+      "session": "May 2024",
+      "sha256": null,
+      "status": "flagged_wrong_file",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/E4vT5zofoMWZH6Ek3gStWpTKVr2WedesHiOA3kSS.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M21EG01DC_202405_78324408_B15",
+      "keywords": [
+        "significance",
+        "experience",
+        "london",
+        "narrated",
+        "hythloday",
+        "utopia",
+        "characters",
+        "everyman"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21EG01DC_202405_78324408",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG01DC_202311_ff570683_B17",
+      "keywords": [],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21EG01DC_202311_ff570683",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21EG01DC_202311_ff570683_C21",
+      "keywords": [],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21EG01DC_202311_ff570683",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 25,
+  "unique_sessions": 2,
+  "unit_weights": []
+}

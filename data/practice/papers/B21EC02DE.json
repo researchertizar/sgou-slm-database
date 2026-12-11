@@ -1,0 +1,2372 @@
+{
+  "course": "B21EC02DE",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202602,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "February 2026",
+      "sha256": "d03f4483bddc68061119408d6187ec7a0d7c1c229ea58d8c3104713373f818c3",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/UGnXFWRlkPkPS6HyCmI5nlVIcjDsZnLaPfxDPIli.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "41d6bb636424e03c22d30e1750e638a6ea35ddbdcc8682cfc1b5585be0a1c788",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/IA9MMXS8E5jfw8OURgokrxS95uzqBrQ00f8Ne4LX.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A01",
+      "keywords": [
+        "money",
+        "multiplier"
+      ],
+      "marks": 1,
+      "match_score": 0.833,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A02",
+      "keywords": [
+        "meant",
+        "primary",
+        "deposit"
+      ],
+      "marks": 1,
+      "match_score": 0.354,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A03",
+      "keywords": [
+        "you",
+        "mean",
+        "bills",
+        "exchange"
+      ],
+      "marks": 1,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0015"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A04",
+      "keywords": [
+        "monetary",
+        "policy"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0020"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A05",
+      "keywords": [
+        "you",
+        "mean",
+        "book",
+        "building"
+      ],
+      "marks": 1,
+      "match_score": 0.497,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0011"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A06",
+      "keywords": [
+        "call",
+        "money",
+        "market"
+      ],
+      "marks": 1,
+      "match_score": 0.896,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A07",
+      "keywords": [
+        "you",
+        "mean",
+        "paper",
+        "money"
+      ],
+      "marks": 1,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0002"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A08",
+      "keywords": [
+        "you",
+        "mean",
+        "deferred",
+        "payments"
+      ],
+      "marks": 1,
+      "match_score": 0.423,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A09",
+      "keywords": [
+        "cheque"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A10",
+      "keywords": [
+        "fiat",
+        "money"
+      ],
+      "marks": 1,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0018"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A11",
+      "keywords": [
+        "you",
+        "demand",
+        "money"
+      ],
+      "marks": 1,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A12",
+      "keywords": [
+        "relation",
+        "between",
+        "money",
+        "supply",
+        "value"
+      ],
+      "marks": 1,
+      "match_score": 0.444,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A13",
+      "keywords": [
+        "you",
+        "mean",
+        "kisan",
+        "credit",
+        "card"
+      ],
+      "marks": 1,
+      "match_score": 0.613,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A14",
+      "keywords": [
+        "pension",
+        "fund"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0023"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_A15",
+      "keywords": [
+        "you",
+        "capital",
+        "market"
+      ],
+      "marks": 1,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0024"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B16",
+      "keywords": [
+        "slr"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0016"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B17",
+      "keywords": [
+        "you",
+        "mean",
+        "supply",
+        "money"
+      ],
+      "marks": 2,
+      "match_score": 0.428,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0004"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B18",
+      "keywords": [
+        "commercial",
+        "banks"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0018"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B19",
+      "keywords": [
+        "you",
+        "treasury",
+        "bills"
+      ],
+      "marks": 2,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0002"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B20",
+      "keywords": [
+        "ifsc"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B21",
+      "keywords": [
+        "regional",
+        "rural",
+        "banks",
+        "set"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0016"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B22",
+      "keywords": [
+        "insurance"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B23",
+      "keywords": [
+        "money",
+        "market"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B24",
+      "keywords": [
+        "ipo"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B25",
+      "keywords": [
+        "you",
+        "mean",
+        "foreign",
+        "portfolio",
+        "investment"
+      ],
+      "marks": 2,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B26",
+      "keywords": [
+        "write",
+        "smart",
+        "card"
+      ],
+      "marks": 2,
+      "match_score": 0.568,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B27",
+      "keywords": [
+        "you",
+        "mean",
+        "telephone",
+        "banking"
+      ],
+      "marks": 2,
+      "match_score": 0.676,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B28",
+      "keywords": [
+        "fiduciary",
+        "money"
+      ],
+      "marks": 2,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B29",
+      "keywords": [
+        "you",
+        "mean",
+        "special",
+        "crossing",
+        "cheque"
+      ],
+      "marks": 2,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_B30",
+      "keywords": [
+        "you",
+        "mean",
+        "internet",
+        "banking"
+      ],
+      "marks": 2,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C31",
+      "keywords": [
+        "write",
+        "balance",
+        "sheet",
+        "banks"
+      ],
+      "marks": 4,
+      "match_score": 0.412,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0004"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C32",
+      "keywords": [
+        "benefits",
+        "banking"
+      ],
+      "marks": 4,
+      "match_score": 0.358,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C33",
+      "keywords": [
+        "advantages",
+        "credit",
+        "cards"
+      ],
+      "marks": 4,
+      "match_score": 0.731,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C34",
+      "keywords": [
+        "advantages",
+        "rtgs"
+      ],
+      "marks": 4,
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C35",
+      "keywords": [
+        "objectives",
+        "monetary",
+        "policy"
+      ],
+      "marks": 4,
+      "match_score": 0.894,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C36",
+      "keywords": [
+        "impacts",
+        "banking",
+        "sector",
+        "reforms"
+      ],
+      "marks": 4,
+      "match_score": 0.765,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0018"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C37",
+      "keywords": [
+        "features",
+        "financial",
+        "system"
+      ],
+      "marks": 4,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0022"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C38",
+      "keywords": [
+        "disadvantages",
+        "mutual",
+        "funds"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0024"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C39",
+      "keywords": [
+        "different",
+        "kinds",
+        "money"
+      ],
+      "marks": 4,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_C40",
+      "keywords": [
+        "importance",
+        "foreign",
+        "portfolio",
+        "investment"
+      ],
+      "marks": 4,
+      "match_score": 0.515,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_D41",
+      "keywords": [
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "marks": 10,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_D42",
+      "keywords": [
+        "credit",
+        "creation",
+        "process",
+        "commercial",
+        "banks"
+      ],
+      "marks": 10,
+      "match_score": 0.6,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_D43",
+      "keywords": [
+        "credit",
+        "control",
+        "measures",
+        "reserve",
+        "bank",
+        "india"
+      ],
+      "marks": 10,
+      "match_score": 0.601,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202602_d03f4483_D44",
+      "keywords": [
+        "structure",
+        "functions",
+        "sebi"
+      ],
+      "marks": 10,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0002"
+      ],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202602_d03f4483",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A01",
+      "keywords": [
+        "who",
+        "restated",
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "marks": 1,
+      "match_score": 0.541,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A02",
+      "keywords": [
+        "primary",
+        "function",
+        "commercial",
+        "bank"
+      ],
+      "marks": 1,
+      "match_score": 0.558,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A03",
+      "keywords": [
+        "mention",
+        "primary",
+        "function",
+        "money"
+      ],
+      "marks": 1,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A04",
+      "keywords": [
+        "name",
+        "process",
+        "through",
+        "commercial",
+        "banks",
+        "create",
+        "credit",
+        "economy"
+      ],
+      "marks": 1,
+      "match_score": 0.355,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0006"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A05",
+      "keywords": [
+        "limitations",
+        "gold",
+        "standard"
+      ],
+      "marks": 1,
+      "match_score": 0.522,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A06",
+      "keywords": [
+        "money",
+        "without",
+        "intrinsic",
+        "value",
+        "known"
+      ],
+      "marks": 1,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A07",
+      "keywords": [
+        "card",
+        "allows",
+        "users",
+        "access",
+        "funds",
+        "directly",
+        "bank",
+        "account"
+      ],
+      "marks": 1,
+      "match_score": 0.361,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A08",
+      "keywords": [
+        "service",
+        "lets",
+        "users",
+        "manage",
+        "bank",
+        "accounts",
+        "perform",
+        "transactions"
+      ],
+      "marks": 1,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A09",
+      "keywords": [
+        "does",
+        "ifsc",
+        "stand",
+        "banking"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A10",
+      "keywords": [
+        "headquarters",
+        "reserve",
+        "bank",
+        "india",
+        "rbi"
+      ],
+      "marks": 1,
+      "match_score": 0.539,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0012"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A11",
+      "keywords": [
+        "term",
+        "rbi",
+        "buying",
+        "selling",
+        "government",
+        "securities"
+      ],
+      "marks": 1,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0019"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A12",
+      "keywords": [
+        "market",
+        "dealing",
+        "term",
+        "funds",
+        "called"
+      ],
+      "marks": 1,
+      "match_score": 0.546,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A13",
+      "keywords": [
+        "term",
+        "money",
+        "must",
+        "accepted",
+        "debt",
+        "payments"
+      ],
+      "marks": 1,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0011"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A14",
+      "keywords": [
+        "capital",
+        "market",
+        "function",
+        "raising",
+        "funds"
+      ],
+      "marks": 1,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_A15",
+      "keywords": [
+        "term",
+        "loan"
+      ],
+      "marks": 1,
+      "match_score": 0.626,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0007"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B16",
+      "keywords": [
+        "commodity",
+        "money"
+      ],
+      "marks": 2,
+      "match_score": 0.835,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B17",
+      "keywords": [
+        "differences",
+        "between",
+        "metallic",
+        "paper",
+        "standards"
+      ],
+      "marks": 2,
+      "match_score": 0.258,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B18",
+      "keywords": [
+        "term",
+        "cheque"
+      ],
+      "marks": 2,
+      "match_score": 0.337,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0007"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B19",
+      "keywords": [
+        "purpose",
+        "negotiable",
+        "instruments"
+      ],
+      "marks": 2,
+      "match_score": 0.766,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B20",
+      "keywords": [
+        "demand",
+        "drafts",
+        "work"
+      ],
+      "marks": 2,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B21",
+      "keywords": [
+        "unified",
+        "payments",
+        "interface"
+      ],
+      "marks": 2,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B22",
+      "keywords": [
+        "write",
+        "kisan",
+        "credit",
+        "card"
+      ],
+      "marks": 2,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B23",
+      "keywords": [
+        "importance",
+        "monetary",
+        "policy"
+      ],
+      "marks": 2,
+      "match_score": 0.768,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0016"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B24",
+      "keywords": [
+        "role",
+        "priority",
+        "sector",
+        "lending"
+      ],
+      "marks": 2,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B25",
+      "keywords": [
+        "token",
+        "money"
+      ],
+      "marks": 2,
+      "match_score": 0.83,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B26",
+      "keywords": [
+        "indigenous",
+        "bankers"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0020"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B27",
+      "keywords": [
+        "does",
+        "money",
+        "facilitate",
+        "economic",
+        "transactions"
+      ],
+      "marks": 2,
+      "match_score": 0.535,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0020"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B28",
+      "keywords": [
+        "term",
+        "underwriting"
+      ],
+      "marks": 2,
+      "match_score": 0.38,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0022"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B29",
+      "keywords": [
+        "foreign",
+        "portfolio",
+        "investment",
+        "fpi"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_B30",
+      "keywords": [
+        "importance",
+        "investor",
+        "education",
+        "sebi"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C31",
+      "keywords": [
+        "concept",
+        "value",
+        "money",
+        "reference",
+        "index",
+        "numbers"
+      ],
+      "marks": 4,
+      "match_score": 0.404,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C32",
+      "keywords": [
+        "main",
+        "determinants",
+        "money",
+        "supply"
+      ],
+      "marks": 4,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0006"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C33",
+      "keywords": [
+        "commercial",
+        "banks",
+        "origin",
+        "key",
+        "functions"
+      ],
+      "marks": 4,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0014"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C34",
+      "keywords": [
+        "role",
+        "bill",
+        "exchange",
+        "foreign",
+        "trade",
+        "financing"
+      ],
+      "marks": 4,
+      "match_score": 0.372,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0022"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C35",
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "neft"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C36",
+      "keywords": [
+        "types",
+        "negotiable",
+        "instruments"
+      ],
+      "marks": 4,
+      "match_score": 0.923,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C37",
+      "keywords": [
+        "objectives",
+        "banking",
+        "sector",
+        "reforms"
+      ],
+      "marks": 4,
+      "match_score": 0.832,
+      "match_state": "suggested",
+      "nodes": [
+        "n0016",
+        "n0015"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C38",
+      "keywords": [
+        "analyse",
+        "features",
+        "indian",
+        "money",
+        "market"
+      ],
+      "marks": 4,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0022"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C39",
+      "keywords": [
+        "impact",
+        "mutual",
+        "funds",
+        "individual",
+        "institutional",
+        "investors"
+      ],
+      "marks": 4,
+      "match_score": 0.419,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0024"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_C40",
+      "keywords": [
+        "functions",
+        "primary",
+        "market"
+      ],
+      "marks": 4,
+      "match_score": 0.828,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_D41",
+      "keywords": [
+        "primary",
+        "functions",
+        "capital",
+        "market",
+        "contribute",
+        "economic",
+        "development"
+      ],
+      "marks": 10,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0024"
+      ],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_D42",
+      "keywords": [
+        "critically",
+        "evaluate",
+        "impact",
+        "monetary",
+        "policy",
+        "instruments",
+        "used",
+        "reserve"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_D43",
+      "keywords": [
+        "critically",
+        "evaluate",
+        "impact",
+        "mobile",
+        "internet",
+        "banking",
+        "customer",
+        "satisfaction"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21EC02DE_202507_41d6bb63_D44",
+      "keywords": [
+        "components",
+        "financial",
+        "system",
+        "role",
+        "economic",
+        "development"
+      ],
+      "marks": 10,
+      "match_score": 0.657,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21EC02DE_202507_41d6bb63",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 250,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.8,
+      "node_id": "n0022",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Capital Market",
+      "total_marks": 40
+    },
+    {
+      "avg_marks": 19.5,
+      "mark_share_pct": 8.6,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Money and Monetary Standards",
+      "total_marks": 39
+    },
+    {
+      "avg_marks": 19.5,
+      "mark_share_pct": 8.6,
+      "node_id": "n0024",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Structure and Functions of SEBI",
+      "total_marks": 39
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.5,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Modern Aspects of Banking",
+      "total_marks": 34
+    },
+    {
+      "avg_marks": 15.5,
+      "mark_share_pct": 6.9,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Banking Sector Reforms in India",
+      "total_marks": 31
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.6,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Theories of Demand for Money",
+      "total_marks": 30
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.2,
+      "node_id": "n0020",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Money Market in India",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 13.5,
+      "mark_share_pct": 6.0,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Functions and Role of Commercial Banks",
+      "total_marks": 27
+    },
+    {
+      "avg_marks": 12.5,
+      "mark_share_pct": 5.5,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Money Supply",
+      "total_marks": 25
+    },
+    {
+      "avg_marks": 12.5,
+      "mark_share_pct": 5.5,
+      "node_id": "n0023",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Investment Groups",
+      "total_marks": 25
+    },
+    {
+      "avg_marks": 11.5,
+      "mark_share_pct": 5.1,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Monetary Policy",
+      "total_marks": 23
+    },
+    {
+      "avg_marks": 9.5,
+      "mark_share_pct": 4.2,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Types of Cards",
+      "total_marks": 19
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.8,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Credit Creation",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.8,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Negotiable Instruments",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 8.5,
+      "mark_share_pct": 3.8,
+      "node_id": "n0019",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Financial Intermediaries",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.5,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Modern Banking",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.5,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Reserve Bank of India",
+      "total_marks": 16
+    },
+    {
+      "avg_marks": 4.5,
+      "mark_share_pct": 2.0,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Unit 1 Banks and NBFIs",
+      "total_marks": 9
+    }
+  ]
+}

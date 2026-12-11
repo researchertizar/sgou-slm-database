@@ -1,0 +1,3190 @@
+{
+  "course": "B21CA02DC",
+  "families": [
+    {
+      "avg_marks": 2.0,
+      "family": "f01",
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "command line arguments"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202504,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "April 2025",
+      "sha256": "549431f3d12d97a4c6cb82f53162b104d9dac432766f1e4638a464729b6ffc52",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/ReV33mzLUQrjLfDrAh443uhirVUwIA3MXyUfk7J0.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202510,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "October 2025",
+      "sha256": "eb1637e5f29898c590b9d87a0dc2e74408463267a89d082764b588b7624224bd",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/6i88eM1aKNrevjgeN9zSCD09tpbJRXFfdyLOBkHA.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202412,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "December 2024",
+      "sha256": "446c4e5f5e7faf5c4e31cd77a97d74f288c6aabc4f5dc72f6ebafe225db8b155",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/JgZvL9Y488x7c6EmQcGdsT56si7e5KciGqFbitfW.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A01",
+      "keywords": [
+        "computer",
+        "understands",
+        "only",
+        "language"
+      ],
+      "marks": 1,
+      "match_score": 0.563,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A02",
+      "keywords": [
+        "________________",
+        "statement",
+        "changes",
+        "control",
+        "flow",
+        "code",
+        "another",
+        "without"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A03",
+      "keywords": [
+        "down",
+        "primitive",
+        "datatypes"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A04",
+      "keywords": [
+        "value",
+        "stored",
+        "variable",
+        "int"
+      ],
+      "marks": 1,
+      "match_score": 0.655,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0008"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A05",
+      "keywords": [
+        "does",
+        "format",
+        "specifier",
+        "represent",
+        "printf"
+      ],
+      "marks": 1,
+      "match_score": 0.28,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A06",
+      "keywords": [
+        "syntax",
+        "loop"
+      ],
+      "marks": 1,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A07",
+      "keywords": [
+        "you",
+        "declare",
+        "array",
+        "integers"
+      ],
+      "marks": 1,
+      "match_score": 0.395,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A08",
+      "keywords": [
+        "function",
+        "used",
+        "find",
+        "length",
+        "string"
+      ],
+      "marks": 1,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A09",
+      "keywords": [
+        "return",
+        "type",
+        "function",
+        "does",
+        "not",
+        "value"
+      ],
+      "marks": 1,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0012"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A10",
+      "keywords": [
+        "recursion"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0029",
+        "n0026"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A11",
+      "keywords": [
+        "method",
+        "default",
+        "call",
+        "value",
+        "reference"
+      ],
+      "marks": 1,
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0029"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A12",
+      "keywords": [
+        "you",
+        "access",
+        "member",
+        "structure",
+        "using",
+        "variable"
+      ],
+      "marks": 1,
+      "match_score": 0.527,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0005"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A13",
+      "keywords": [
+        "scope",
+        "extern",
+        "class",
+        "specifier"
+      ],
+      "marks": 1,
+      "match_score": 0.631,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A14",
+      "keywords": [
+        "function",
+        "used",
+        "move",
+        "file",
+        "pointer",
+        "specific",
+        "position",
+        "within"
+      ],
+      "marks": 1,
+      "match_score": 0.594,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_A15",
+      "keywords": [
+        "output",
+        "void",
+        "main",
+        "register",
+        "printf"
+      ],
+      "marks": 1,
+      "match_score": 0.738,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0013"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B16",
+      "keywords": [
+        "write",
+        "program",
+        "print",
+        "message"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0022"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B17",
+      "keywords": [
+        "difference",
+        "between",
+        "variables",
+        "symbolic",
+        "names"
+      ],
+      "marks": 2,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B18",
+      "keywords": [
+        "purpose",
+        "putchar",
+        "puts",
+        "functions"
+      ],
+      "marks": 2,
+      "match_score": 0.425,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B19",
+      "keywords": [
+        "does",
+        "loop",
+        "differ",
+        "while"
+      ],
+      "marks": 2,
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B20",
+      "keywords": [
+        "dimensional",
+        "array",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.706,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0013"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B21",
+      "keywords": [
+        "difference",
+        "between",
+        "pointers"
+      ],
+      "marks": 2,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0010"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B22",
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "recursion"
+      ],
+      "marks": 2,
+      "match_score": 0.682,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0026"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B23",
+      "keywords": [
+        "write",
+        "program",
+        "swap",
+        "numbers",
+        "using",
+        "call",
+        "reference"
+      ],
+      "marks": 2,
+      "match_score": 0.846,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0029"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B24",
+      "keywords": [
+        "preprocessor",
+        "directive"
+      ],
+      "marks": 2,
+      "match_score": 0.867,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0003"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_B25",
+      "keywords": [
+        "significance",
+        "argc",
+        "argv",
+        "command",
+        "line",
+        "arguments"
+      ],
+      "marks": 2,
+      "match_score": 0.606,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C26",
+      "keywords": [
+        "write",
+        "algorithm",
+        "find",
+        "sum",
+        "first",
+        "natural",
+        "numbers"
+      ],
+      "marks": 4,
+      "match_score": 0.689,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0013"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C27",
+      "keywords": [
+        "down",
+        "rules",
+        "naming",
+        "identifiers"
+      ],
+      "marks": 4,
+      "match_score": 0.447,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C28",
+      "keywords": [
+        "constants"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020",
+        "n0009"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C29",
+      "keywords": [
+        "write",
+        "down",
+        "difference",
+        "between",
+        "break",
+        "continue",
+        "statement"
+      ],
+      "marks": 4,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0025"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C30",
+      "keywords": [
+        "functions",
+        "malloc",
+        "calloc",
+        "realloc",
+        "free",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.556,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C31",
+      "keywords": [
+        "write",
+        "program",
+        "find",
+        "sum",
+        "squares",
+        "natural",
+        "numbers",
+        "using"
+      ],
+      "marks": 4,
+      "match_score": 0.409,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0025"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C32",
+      "keywords": [
+        "write",
+        "down",
+        "differences",
+        "between",
+        "recursion",
+        "iteration"
+      ],
+      "marks": 4,
+      "match_score": 0.433,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C33",
+      "keywords": [
+        "compare",
+        "structure",
+        "union",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.378,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0005"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C34",
+      "keywords": [
+        "functions",
+        "are",
+        "used",
+        "reading",
+        "writing",
+        "operations",
+        "file"
+      ],
+      "marks": 4,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0012"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_C35",
+      "keywords": [
+        "draw",
+        "flow",
+        "chart",
+        "find",
+        "biggest",
+        "among",
+        "numbers"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_D36",
+      "keywords": [
+        "various",
+        "operators",
+        "used",
+        "example"
+      ],
+      "marks": 15,
+      "match_score": 0.397,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_D37",
+      "keywords": [
+        "else",
+        "ladder",
+        "switch",
+        "statement",
+        "example"
+      ],
+      "marks": 15,
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_D38",
+      "keywords": [
+        "different",
+        "types",
+        "arrays",
+        "examples",
+        "write",
+        "program",
+        "demonstrates",
+        "use"
+      ],
+      "marks": 15,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0012"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202504_549431f3_D39",
+      "keywords": [
+        "storage",
+        "classes",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.644,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202504_549431f3",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A01",
+      "keywords": [
+        "algorithm"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0026",
+        "n0020"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A02",
+      "keywords": [
+        "function",
+        "language",
+        "translator"
+      ],
+      "marks": 1,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A03",
+      "keywords": [
+        "section",
+        "are",
+        "symbolic",
+        "constants",
+        "declared"
+      ],
+      "marks": 1,
+      "match_score": 0.373,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A04",
+      "keywords": [
+        "function",
+        "used",
+        "get",
+        "formatted",
+        "input"
+      ],
+      "marks": 1,
+      "match_score": 0.708,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0018"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A05",
+      "keywords": [
+        "write",
+        "output",
+        "following",
+        "code",
+        "printf"
+      ],
+      "marks": 1,
+      "match_score": 0.624,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A06",
+      "keywords": [
+        "example",
+        "loop",
+        "tests",
+        "condition",
+        "bottom"
+      ],
+      "marks": 1,
+      "match_score": 0.329,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A07",
+      "keywords": [
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0029",
+        "n0020"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A08",
+      "keywords": [
+        "structure",
+        "data",
+        "type"
+      ],
+      "marks": 1,
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0018"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A09",
+      "keywords": [
+        "default",
+        "return",
+        "type",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0017"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A10",
+      "keywords": [
+        "function",
+        "present",
+        "programs"
+      ],
+      "marks": 1,
+      "match_score": 0.322,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A11",
+      "keywords": [
+        "meant",
+        "life",
+        "span",
+        "variable"
+      ],
+      "marks": 1,
+      "match_score": 0.263,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A12",
+      "keywords": [
+        "mode",
+        "used",
+        "append",
+        "file"
+      ],
+      "marks": 1,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A13",
+      "keywords": [
+        "function",
+        "used",
+        "read",
+        "integer",
+        "value",
+        "file"
+      ],
+      "marks": 1,
+      "match_score": 0.486,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0007"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A14",
+      "keywords": [
+        "directive",
+        "defines",
+        "macro"
+      ],
+      "marks": 1,
+      "match_score": 0.648,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_A15",
+      "keywords": [
+        "pre",
+        "processor"
+      ],
+      "marks": 1,
+      "match_score": 0.364,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B16",
+      "keywords": [
+        "steps",
+        "involved",
+        "problem",
+        "solving"
+      ],
+      "marks": 2,
+      "match_score": 0.842,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0020"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B17",
+      "keywords": [
+        "tokens"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0004"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B18",
+      "keywords": [
+        "else",
+        "ladder"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B19",
+      "keywords": [
+        "write",
+        "program",
+        "print",
+        "using",
+        "loop"
+      ],
+      "marks": 2,
+      "match_score": 0.617,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0013"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B20",
+      "keywords": [
+        "write",
+        "program",
+        "check",
+        "whether",
+        "number",
+        "odd",
+        "even",
+        "using"
+      ],
+      "marks": 2,
+      "match_score": 0.639,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0025"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B21",
+      "keywords": [
+        "compare",
+        "recursion",
+        "iteration",
+        "points"
+      ],
+      "marks": 2,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B22",
+      "keywords": [
+        "write",
+        "output",
+        "following",
+        "code",
+        "void",
+        "main",
+        "printf",
+        "hai"
+      ],
+      "marks": 2,
+      "match_score": 0.461,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0010"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B23",
+      "keywords": [
+        "mention",
+        "initial",
+        "value",
+        "following",
+        "storage",
+        "classes",
+        "extern",
+        "register"
+      ],
+      "marks": 2,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21CA02DC_202510_eb1637e5_B24",
+      "keywords": [
+        "command",
+        "line",
+        "arguments"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_B25",
+      "keywords": [
+        "use",
+        "rewind",
+        "function"
+      ],
+      "marks": 2,
+      "match_score": 0.47,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C26",
+      "keywords": [
+        "type",
+        "conversion",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.383,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0019"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C27",
+      "keywords": [
+        "write",
+        "program",
+        "find",
+        "largest",
+        "using",
+        "conditional",
+        "operator"
+      ],
+      "marks": 4,
+      "match_score": 0.562,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0009"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C28",
+      "keywords": [
+        "structure",
+        "program"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0020"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C29",
+      "keywords": [
+        "write",
+        "program",
+        "print",
+        "positive",
+        "difference",
+        "between",
+        "numbers"
+      ],
+      "marks": 4,
+      "match_score": 0.756,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0014"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C30",
+      "keywords": [
+        "switch",
+        "case",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.537,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0014"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C31",
+      "keywords": [
+        "difference",
+        "between",
+        "break",
+        "continue",
+        "examples"
+      ],
+      "marks": 4,
+      "match_score": 0.46,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0004"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C32",
+      "keywords": [
+        "advantages",
+        "functions"
+      ],
+      "marks": 4,
+      "match_score": 0.387,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C33",
+      "keywords": [
+        "call",
+        "value",
+        "reference"
+      ],
+      "marks": 4,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0029",
+        "n0014"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C34",
+      "keywords": [
+        "basic",
+        "file",
+        "operations"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0029"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_C35",
+      "keywords": [
+        "compare",
+        "macros",
+        "functions"
+      ],
+      "marks": 4,
+      "match_score": 0.482,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_D36",
+      "keywords": [
+        "operators"
+      ],
+      "marks": 15,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0005"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_D37",
+      "keywords": [
+        "control",
+        "structures",
+        "looping"
+      ],
+      "marks": 15,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0025"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_D38",
+      "keywords": [
+        "write",
+        "program",
+        "find",
+        "largest",
+        "second",
+        "element",
+        "array",
+        "using"
+      ],
+      "marks": 15,
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0009"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202510_eb1637e5_D39",
+      "keywords": [
+        "write",
+        "program",
+        "implement",
+        "file",
+        "copy",
+        "using",
+        "command",
+        "line"
+      ],
+      "marks": 15,
+      "match_score": 0.701,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202510_eb1637e5",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A01",
+      "keywords": [
+        "pictorial",
+        "representation",
+        "algorithm"
+      ],
+      "marks": 1,
+      "match_score": 0.441,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0020"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A02",
+      "keywords": [
+        "who",
+        "developed",
+        "language"
+      ],
+      "marks": 1,
+      "match_score": 0.561,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A03",
+      "keywords": [
+        "hexadecimal",
+        "integers",
+        "are",
+        "preceded"
+      ],
+      "marks": 1,
+      "match_score": 0.678,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A04",
+      "keywords": [
+        "priority",
+        "operators",
+        "language"
+      ],
+      "marks": 1,
+      "match_score": 0.649,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A05",
+      "keywords": [
+        "library",
+        "functions",
+        "printf",
+        "scanf",
+        "are",
+        "associated",
+        "header",
+        "file"
+      ],
+      "marks": 1,
+      "match_score": 0.625,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0020"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A06",
+      "keywords": [
+        "predict",
+        "output",
+        "following",
+        "program",
+        "int",
+        "main",
+        "printf",
+        "return"
+      ],
+      "marks": 1,
+      "match_score": 0.55,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0010"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A07",
+      "keywords": [
+        "end",
+        "delimiter",
+        "string",
+        "character",
+        "array"
+      ],
+      "marks": 1,
+      "match_score": 0.561,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A08",
+      "keywords": [
+        "operator",
+        "used",
+        "access",
+        "value",
+        "stored",
+        "pointer",
+        "address"
+      ],
+      "marks": 1,
+      "match_score": 0.543,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0005"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A09",
+      "keywords": [
+        "nested",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 0.637,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0015"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A10",
+      "keywords": [
+        "default",
+        "parameter",
+        "passing",
+        "technique",
+        "____"
+      ],
+      "marks": 1,
+      "match_score": 0.627,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A11",
+      "keywords": [
+        "down",
+        "type",
+        "conversion",
+        "methods"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A12",
+      "keywords": [
+        "default",
+        "storage",
+        "class"
+      ],
+      "marks": 1,
+      "match_score": 0.746,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0008"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A13",
+      "keywords": [
+        "function",
+        "used",
+        "open",
+        "file"
+      ],
+      "marks": 1,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0007"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A14",
+      "keywords": [
+        "does",
+        "argc",
+        "represent",
+        "context",
+        "command",
+        "line",
+        "arguments"
+      ],
+      "marks": 1,
+      "match_score": 0.401,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_A15",
+      "keywords": [
+        "example",
+        "formatted",
+        "file",
+        "output",
+        "function"
+      ],
+      "marks": 1,
+      "match_score": 0.594,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0007"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B16",
+      "keywords": [
+        "algorithm"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0026",
+        "n0020"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B17",
+      "keywords": [
+        "you",
+        "mean",
+        "tokens",
+        "down",
+        "various"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B18",
+      "keywords": [
+        "write",
+        "down",
+        "usage",
+        "conditional",
+        "operator"
+      ],
+      "marks": 2,
+      "match_score": 0.325,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0020"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B19",
+      "keywords": [
+        "write",
+        "printf",
+        "scanf",
+        "function"
+      ],
+      "marks": 2,
+      "match_score": 0.61,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0018"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B20",
+      "keywords": [
+        "significance",
+        "malloc",
+        "calloc",
+        "functions"
+      ],
+      "marks": 2,
+      "match_score": 0.409,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B21",
+      "keywords": [
+        "you",
+        "mean",
+        "user",
+        "defined",
+        "functions",
+        "write",
+        "down",
+        "advantages"
+      ],
+      "marks": 2,
+      "match_score": 0.344,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B22",
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "structure"
+      ],
+      "marks": 2,
+      "match_score": 0.473,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0013"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B23",
+      "keywords": [
+        "static",
+        "variable"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0004"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_B24",
+      "keywords": [
+        "compare",
+        "type",
+        "conversion",
+        "casting"
+      ],
+      "marks": 2,
+      "match_score": 0.313,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21CA02DC_202412_446c4e5f_B25",
+      "keywords": [
+        "command",
+        "line",
+        "arguments"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0019",
+        "n0020"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C26",
+      "keywords": [
+        "approaches",
+        "problem",
+        "solving"
+      ],
+      "marks": 4,
+      "match_score": 0.863,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0014"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C27",
+      "keywords": [
+        "you",
+        "understand",
+        "identifiers",
+        "keywords"
+      ],
+      "marks": 4,
+      "match_score": 0.42,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0009"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C28",
+      "keywords": [
+        "entry",
+        "controlled",
+        "loop",
+        "exit"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C29",
+      "keywords": [
+        "write",
+        "declaration",
+        "initialization",
+        "arrays"
+      ],
+      "marks": 4,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0026"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C30",
+      "keywords": [
+        "differentiate",
+        "call",
+        "value",
+        "reference",
+        "example"
+      ],
+      "marks": 4,
+      "match_score": 0.533,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0029"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C31",
+      "keywords": [
+        "various",
+        "string",
+        "manipulation",
+        "functions"
+      ],
+      "marks": 4,
+      "match_score": 0.44,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0026"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C32",
+      "keywords": [
+        "local",
+        "global",
+        "variables"
+      ],
+      "marks": 4,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0017"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C33",
+      "keywords": [
+        "compare",
+        "array",
+        "structure"
+      ],
+      "marks": 4,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0027"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C34",
+      "keywords": [
+        "write",
+        "register",
+        "variable"
+      ],
+      "marks": 4,
+      "match_score": 0.547,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0009"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_C35",
+      "keywords": [
+        "modes",
+        "opening",
+        "files"
+      ],
+      "marks": 4,
+      "match_score": 0.827,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_D36",
+      "keywords": [
+        "write",
+        "detailed",
+        "algorithm",
+        "flowchart",
+        "symbols",
+        "used",
+        "example"
+      ],
+      "marks": 15,
+      "match_score": 0.489,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_D37",
+      "keywords": [
+        "different",
+        "loop",
+        "control",
+        "structures",
+        "used",
+        "programs",
+        "examples"
+      ],
+      "marks": 15,
+      "match_score": 0.449,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0012"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_D38",
+      "keywords": [
+        "recursion",
+        "its",
+        "types",
+        "example",
+        "program"
+      ],
+      "marks": 15,
+      "match_score": 0.392,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0026"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21CA02DC_202412_446c4e5f_D39",
+      "keywords": [
+        "write",
+        "program",
+        "read",
+        "array",
+        "elements",
+        "sort",
+        "ascending",
+        "order"
+      ],
+      "marks": 15,
+      "match_score": 0.353,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0013"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21CA02DC_202412_446c4e5f",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 405,
+  "unique_sessions": 3,
+  "unit_weights": [
+    {
+      "avg_marks": 26.3,
+      "mark_share_pct": 11.3,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 3 Arrays and Strings",
+      "total_marks": 79
+    },
+    {
+      "avg_marks": 23.7,
+      "mark_share_pct": 10.1,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 2 Control Structures and Looping",
+      "total_marks": 71
+    },
+    {
+      "avg_marks": 20.3,
+      "mark_share_pct": 8.7,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 1 Functions",
+      "total_marks": 61
+    },
+    {
+      "avg_marks": 20.3,
+      "mark_share_pct": 8.7,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 2 Recursion",
+      "total_marks": 61
+    },
+    {
+      "avg_marks": 17.0,
+      "mark_share_pct": 7.3,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 4 Operators and Expressions",
+      "total_marks": 51
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.4,
+      "node_id": "n0020",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 4 Macros and Preprocessor Directives",
+      "total_marks": 45
+    },
+    {
+      "avg_marks": 13.0,
+      "mark_share_pct": 5.6,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 3 Variables and Data Types",
+      "total_marks": 39
+    },
+    {
+      "avg_marks": 10.7,
+      "mark_share_pct": 4.6,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 1 Storage Classes",
+      "total_marks": 32
+    },
+    {
+      "avg_marks": 9.7,
+      "mark_share_pct": 4.1,
+      "node_id": "n0026",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Experiment 5.5 Arrays Pointers and Recursion",
+      "total_marks": 29
+    },
+    {
+      "avg_marks": 9.3,
+      "mark_share_pct": 4.0,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 1 Problem Solving and Algorithms",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 9.3,
+      "mark_share_pct": 4.0,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 3 Call by Value and Call by Reference",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 8.7,
+      "mark_share_pct": 3.7,
+      "node_id": "n0019",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 3 Command-line Arguments",
+      "total_marks": 26
+    },
+    {
+      "avg_marks": 8.3,
+      "mark_share_pct": 3.6,
+      "node_id": "n0025",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 3,
+      "title": "Experiment 5.4 Control Structures: Familiarization of various Looping Statements",
+      "total_marks": 25
+    },
+    {
+      "avg_marks": 7.7,
+      "mark_share_pct": 3.3,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 2 Managing Files",
+      "total_marks": 23
+    },
+    {
+      "avg_marks": 5.7,
+      "mark_share_pct": 2.4,
+      "node_id": "n0029",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Experiment 6.1 Functions : Recursion, Call by Value and Call by Reference, File Management",
+      "total_marks": 17
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 4 Pointers and Dynamic Memory Allocation",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "STORAGE CLASSES, FILES, AND PREPROCESSORS",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "node_id": "n0024",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Experiment 5.3 Operators and Expressions : Age Calculator",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 4.3,
+      "mark_share_pct": 1.9,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 4 Structures and Union",
+      "total_marks": 13
+    },
+    {
+      "avg_marks": 3.7,
+      "mark_share_pct": 1.6,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 2 Introduction to C Programming",
+      "total_marks": 11
+    },
+    {
+      "avg_marks": 3.7,
+      "mark_share_pct": 1.6,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "title": "Unit 1 Input Output Statements",
+      "total_marks": 11
+    },
+    {
+      "avg_marks": 1.3,
+      "mark_share_pct": 0.6,
+      "node_id": "n0027",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Experiment 5.6 Structures and Unions",
+      "total_marks": 4
+    },
+    {
+      "avg_marks": 0.7,
+      "mark_share_pct": 0.3,
+      "node_id": "n0022",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 3,
+      "title": "Experiment 5.1 Familiarization of Input and Output Statements",
+      "total_marks": 2
+    }
+  ]
+}

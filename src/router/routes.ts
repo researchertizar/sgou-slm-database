@@ -1,3 +1,4 @@
+/** Pure URL-to-route and route-to-URL mapping; browser history effects belong to the application shell. */
 import type { Level } from '../types/catalogue';
 
 export type Route =
@@ -48,7 +49,7 @@ function normalizeLevel(raw: string | null): Level | 'star' | '' | undefined {
   return '';
 }
 
-/** Parse clean History API URLs as well as legacy query/hash deep links. */
+/** Parse clean History API URLs as well as legacy query/hash links. Legacy forms are checked first to preserve old shares. */
 export function parseUrl(url: URL, needsSetup = false): Route {
   const path = url.pathname.replace(/\/+$/, '') || '/';
   const params = url.searchParams;

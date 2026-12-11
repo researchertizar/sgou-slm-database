@@ -2,20 +2,20 @@
   "schema": "outline/1",
   "course": "B21SN03DE",
   "title": "संस्कृतसाहित्येतिहासः",
-  "language": "en",
+  "language": "sa",
   "source": {
     "pdf_url": "https://d198y4z1gpgoxg.cloudfront.net/uploads/slm/1Gn6ix7qYzUMmuBn91O5LjnTyjOiJHIw3vpHF9JP.pdf",
     "sha256": "bd78236ce954efa535428703ee5af923e91f9e3fdf475ac5eda3d435efaafccc",
     "pages": 217,
     "page_offset": 0,
     "method": "headings",
-    "font_legacy": false
+    "font_legacy": true
   },
   "nodes": [
     {
       "id": "n0001",
       "parent": null,
-      "title": "Block -1 वैᳰदकसािह᭜येितहासः .....",
+      "title": "Block -1 वैᳰदकसािह᭜येितहासः",
       "level": 0,
       "role": "block",
       "pdf": 6,
@@ -24,7 +24,7 @@
     {
       "id": "n0002",
       "parent": "n0001",
-      "title": "Unit - 1 वेदाः ..........................",
+      "title": "Unit - 1 वेदाः",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -33,7 +33,7 @@
     {
       "id": "n0003",
       "parent": "n0001",
-      "title": "Unit - 2 वेदा᭑गािन ....................",
+      "title": "Unit - 2 वेदा᭑गािन",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -51,7 +51,7 @@
     {
       "id": "n0005",
       "parent": "n0001",
-      "title": "Unit - 4 उपिनषदः .....................",
+      "title": "Unit - 4 उपिनषदः",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -69,7 +69,7 @@
     {
       "id": "n0007",
       "parent": "n0006",
-      "title": "Unit - 1 रामायणम् .....................",
+      "title": "Unit - 1 रामायणम्",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -78,7 +78,7 @@
     {
       "id": "n0008",
       "parent": "n0006",
-      "title": "Unit - 2 महाभारतम् ....................",
+      "title": "Unit - 2 महाभारतम्",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -87,7 +87,7 @@
     {
       "id": "n0009",
       "parent": "n0006",
-      "title": "Unit - 3 पुराणािन -1 ..................",
+      "title": "Unit - 3 पुराणािन -1",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -96,7 +96,7 @@
     {
       "id": "n0010",
       "parent": "n0006",
-      "title": "Unit - 4 पुराणािन -2 ..................",
+      "title": "Unit - 4 पुराणािन -2",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -195,7 +195,7 @@
     {
       "id": "n0021",
       "parent": null,
-      "title": "Block - 5 ᮧश᭭ताः ᱨपककताᭅराः ...",
+      "title": "Block - 5 ᮧश᭭ताः ᱨपककताᭅराः",
       "level": 0,
       "role": "block",
       "pdf": 6,
@@ -204,7 +204,7 @@
     {
       "id": "n0022",
       "parent": "n0021",
-      "title": "Unit - 1 शिᲦभᮤः .......................",
+      "title": "Unit - 1 शिᲦभᮤः",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -213,7 +213,7 @@
     {
       "id": "n0023",
       "parent": "n0021",
-      "title": "Unit - 2 ᮰ीहषᭅः ..........................",
+      "title": "Unit - 2 ᮰ीहषᭅः",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -222,7 +222,7 @@
     {
       "id": "n0024",
       "parent": "n0021",
-      "title": "Unit - 3 शूᮤकः, भᲵनारायण᳟ ......",
+      "title": "Unit - 3 शूᮤकः, भᲵनारायण᳟",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -231,7 +231,7 @@
     {
       "id": "n0025",
       "parent": "n0021",
-      "title": "Unit - 4 िवशाखदᱫः ...................",
+      "title": "Unit - 4 िवशाखदᱫः",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -258,7 +258,7 @@
     {
       "id": "n0028",
       "parent": "n0026",
-      "title": "Unit - 2 डा. बालराम᭡पिणᲥर्, िस.",
+      "title": "Unit - 2 डा. बालराम᭡पिणᲥर्, िस",
       "level": 1,
       "role": "unit",
       "pdf": 6,
@@ -294,15 +294,6 @@
     {
       "id": "n0032",
       "parent": "n0026",
-      "title": "Unit - 1 वेदाः",
-      "level": 1,
-      "role": "unit",
-      "pdf": 9,
-      "printed": null
-    },
-    {
-      "id": "n0033",
-      "parent": "n0026",
       "title": "Unit - 2",
       "level": 1,
       "role": "unit",
@@ -310,16 +301,7 @@
       "printed": null
     },
     {
-      "id": "n0034",
-      "parent": "n0026",
-      "title": "Unit - 2 वेदा᭑गािन",
-      "level": 1,
-      "role": "unit",
-      "pdf": 17,
-      "printed": null
-    },
-    {
-      "id": "n0035",
+      "id": "n0033",
       "parent": "n0026",
       "title": "Unit - 3",
       "level": 1,
@@ -328,7 +310,7 @@
       "printed": null
     },
     {
-      "id": "n0036",
+      "id": "n0034",
       "parent": "n0026",
       "title": "Unit - 4",
       "level": 1,
@@ -337,34 +319,7 @@
       "printed": null
     },
     {
-      "id": "n0037",
-      "parent": "n0026",
-      "title": "Unit - 4 उपिनषदः",
-      "level": 1,
-      "role": "unit",
-      "pdf": 34,
-      "printed": null
-    },
-    {
-      "id": "n0038",
-      "parent": "n0026",
-      "title": "Unit - 1 रामायणम्",
-      "level": 1,
-      "role": "unit",
-      "pdf": 42,
-      "printed": null
-    },
-    {
-      "id": "n0039",
-      "parent": "n0026",
-      "title": "Unit - 2 महाभारतम्",
-      "level": 1,
-      "role": "unit",
-      "pdf": 52,
-      "printed": null
-    },
-    {
-      "id": "n0040",
+      "id": "n0035",
       "parent": "n0026",
       "title": "Unit - 3 पुराणािन - 1",
       "level": 1,
@@ -373,7 +328,7 @@
       "printed": null
     },
     {
-      "id": "n0041",
+      "id": "n0036",
       "parent": "n0026",
       "title": "Unit - 4 पुराणािन - 2",
       "level": 1,
@@ -382,7 +337,7 @@
       "printed": null
     },
     {
-      "id": "n0042",
+      "id": "n0037",
       "parent": "n0026",
       "title": "Unit -1 ᭭",
       "level": 1,
@@ -391,43 +346,7 @@
       "printed": null
     },
     {
-      "id": "n0043",
-      "parent": "n0026",
-      "title": "Unit - 1 शिᲦभᮤः",
-      "level": 1,
-      "role": "unit",
-      "pdf": 154,
-      "printed": null
-    },
-    {
-      "id": "n0044",
-      "parent": "n0026",
-      "title": "Unit - 2 ᮰ीहषᭅः",
-      "level": 1,
-      "role": "unit",
-      "pdf": 162,
-      "printed": null
-    },
-    {
-      "id": "n0045",
-      "parent": "n0026",
-      "title": "Unit - 3 शूᮤकः, भᲵनारायण᳟",
-      "level": 1,
-      "role": "unit",
-      "pdf": 169,
-      "printed": null
-    },
-    {
-      "id": "n0046",
-      "parent": "n0026",
-      "title": "Unit - 4 िवशाखदᱫः",
-      "level": 1,
-      "role": "unit",
-      "pdf": 176,
-      "printed": null
-    },
-    {
-      "id": "n0047",
+      "id": "n0038",
       "parent": "n0026",
       "title": "Unit - 1 के.एन्. एᭀᰛᱫ᭒छन्, डा.पी.के.नारायणि᭡प᭨लै",
       "level": 1,

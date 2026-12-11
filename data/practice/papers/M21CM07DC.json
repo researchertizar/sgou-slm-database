@@ -1,0 +1,1289 @@
+{
+  "course": "M21CM07DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202508,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "August 2025",
+      "sha256": "2949eca0c38560b3601b00e070aafdcd69f5d4c1cb394773563c6c2c2f2a59e2",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/YKE5wlDbW0Wra0ntORosIug3EkPHHIo87l6icarX.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202412,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 8,
+          "marks_each": 2,
+          "name": "A",
+          "total": 8
+        },
+        {
+          "choose": 10,
+          "marks_each": 5,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "C",
+          "total": 4
+        }
+      ],
+      "session": "December 2024",
+      "sha256": "210e4b91840a325128504a63aa270a5d75bbb493af59f95e195016d198c062ae",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/AoYwKQAqvlPvanFMrlSEu3Nba33Raj9pngT5oVhc.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_A01",
+      "keywords": [
+        "statistical",
+        "quality",
+        "control",
+        "sqc"
+      ],
+      "marks": 2,
+      "match_score": 0.924,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_A02",
+      "keywords": [
+        "addition",
+        "theorem",
+        "probability"
+      ],
+      "marks": 2,
+      "match_score": 0.58,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_A03",
+      "keywords": [
+        "mention",
+        "differences",
+        "between",
+        "test"
+      ],
+      "marks": 2,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0015"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_A04",
+      "keywords": [
+        "dependent",
+        "variables",
+        "independent"
+      ],
+      "marks": 2,
+      "match_score": 0.519,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_A05",
+      "keywords": [
+        "name",
+        "type",
+        "control",
+        "chart",
+        "attributes"
+      ],
+      "marks": 2,
+      "match_score": 0.606,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_A06",
+      "keywords": [
+        "partial",
+        "correlation",
+        "multiple"
+      ],
+      "marks": 2,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_A07",
+      "keywords": [
+        "drawbacks",
+        "non",
+        "parametric",
+        "test"
+      ],
+      "marks": 2,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0007"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_A08",
+      "keywords": [
+        "assumptions",
+        "binomial",
+        "distributions"
+      ],
+      "marks": 2,
+      "match_score": 0.545,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B09",
+      "keywords": [
+        "utilities",
+        "normal",
+        "distribution",
+        "statistical",
+        "analysis",
+        "decision",
+        "making"
+      ],
+      "marks": 5,
+      "match_score": 0.652,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B10",
+      "keywords": [
+        "evaluate",
+        "different",
+        "methods",
+        "studying",
+        "correlation"
+      ],
+      "marks": 5,
+      "match_score": 0.465,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B11",
+      "keywords": [
+        "distinguish",
+        "between",
+        "correlation",
+        "regression"
+      ],
+      "marks": 5,
+      "match_score": 0.51,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B12",
+      "keywords": [
+        "does",
+        "statistical",
+        "quality",
+        "control",
+        "help",
+        "minimizing",
+        "defects",
+        "rework"
+      ],
+      "marks": 5,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B13",
+      "keywords": [
+        "bag",
+        "contains",
+        "white",
+        "balls",
+        "black",
+        "yellow",
+        "red",
+        "ball"
+      ],
+      "marks": 5,
+      "match_score": 0.379,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B14",
+      "keywords": [
+        "find",
+        "probability",
+        "most",
+        "defective",
+        "bolts",
+        "found",
+        "box",
+        "bolt"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B15",
+      "keywords": [
+        "find",
+        "whether",
+        "significant",
+        "difference",
+        "existing",
+        "between",
+        "height",
+        "weight"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B16",
+      "keywords": [
+        "mean",
+        "life",
+        "random",
+        "sample",
+        "tyres",
+        "manufacturer",
+        "claims",
+        "average"
+      ],
+      "marks": 5,
+      "match_score": 0.495,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B17",
+      "keywords": [
+        "found",
+        "out",
+        "units",
+        "product",
+        "produced",
+        "machine",
+        "are",
+        "defectives"
+      ],
+      "marks": 5,
+      "match_score": 0.487,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_B18",
+      "keywords": [
+        "scores",
+        "made",
+        "candidate",
+        "certain",
+        "test",
+        "are",
+        "normally",
+        "distributed"
+      ],
+      "marks": 5,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_C19",
+      "keywords": [
+        "binomial",
+        "poisson",
+        "normal",
+        "distributions",
+        "assumptions",
+        "constructs",
+        "uses"
+      ],
+      "marks": 15,
+      "match_score": 0.303,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_C20",
+      "keywords": [
+        "concepts",
+        "statistical",
+        "process",
+        "control",
+        "code",
+        "c2118"
+      ],
+      "marks": 15,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_C21",
+      "keywords": [
+        "obtain",
+        "regression",
+        "equation",
+        "estimate",
+        "following",
+        "data"
+      ],
+      "marks": 15,
+      "match_score": 0.591,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202508_2949eca0_C22",
+      "keywords": [
+        "test",
+        "was",
+        "given",
+        "students",
+        "class",
+        "schools",
+        "town",
+        "individual"
+      ],
+      "marks": 15,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202508_2949eca0",
+      "pdf_page": 3,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_A01",
+      "keywords": [
+        "probability",
+        "distribution"
+      ],
+      "marks": 2,
+      "match_score": 0.848,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_A02",
+      "keywords": [
+        "bernoulli",
+        "trial"
+      ],
+      "marks": 2,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_A03",
+      "keywords": [
+        "binomial",
+        "distribution"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0005"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_A04",
+      "keywords": [
+        "meant",
+        "producer",
+        "risk",
+        "sqc"
+      ],
+      "marks": 2,
+      "match_score": 0.403,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_A05",
+      "keywords": [
+        "normal",
+        "distribution"
+      ],
+      "marks": 2,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0016"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_A06",
+      "keywords": [
+        "assignable",
+        "causes"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_A07",
+      "keywords": [
+        "control",
+        "charts"
+      ],
+      "marks": 2,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_A08",
+      "keywords": [
+        "null",
+        "hypothesis"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B09",
+      "keywords": [
+        "distinguish",
+        "between",
+        "level",
+        "significance",
+        "confidence"
+      ],
+      "marks": 5,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B10",
+      "keywords": [
+        "uses",
+        "chi",
+        "square",
+        "test"
+      ],
+      "marks": 5,
+      "match_score": 0.715,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0005"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B11",
+      "keywords": [
+        "different",
+        "types",
+        "correlation"
+      ],
+      "marks": 5,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0015"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B12",
+      "keywords": [
+        "find",
+        "karl",
+        "pearsons",
+        "correlation",
+        "coefficient"
+      ],
+      "marks": 5,
+      "match_score": 0.448,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B13",
+      "keywords": [
+        "difference",
+        "between",
+        "correlation",
+        "regression"
+      ],
+      "marks": 5,
+      "match_score": 0.769,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B14",
+      "keywords": [
+        "find",
+        "out",
+        "spearman",
+        "correlation",
+        "coefficient"
+      ],
+      "marks": 5,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B15",
+      "keywords": [
+        "characteristics",
+        "poisson",
+        "distribution"
+      ],
+      "marks": 5,
+      "match_score": 0.906,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B16",
+      "keywords": [
+        "difference",
+        "between",
+        "statistic",
+        "parameter"
+      ],
+      "marks": 5,
+      "match_score": 0.542,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B17",
+      "keywords": [
+        "obtain",
+        "binomial",
+        "distribution",
+        "mean",
+        "variance"
+      ],
+      "marks": 5,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_B18",
+      "keywords": [
+        "height",
+        "school",
+        "children",
+        "institution",
+        "normally",
+        "distributed",
+        "mean",
+        "inches"
+      ],
+      "marks": 5,
+      "match_score": 0.289,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_C19",
+      "keywords": [
+        "fit",
+        "binomial",
+        "distribution",
+        "given",
+        "data",
+        "also",
+        "find",
+        "expected"
+      ],
+      "marks": 15,
+      "match_score": 0.389,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0004"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_C20",
+      "keywords": [
+        "sample",
+        "size",
+        "was",
+        "drawn",
+        "mean",
+        "found",
+        "test",
+        "whether"
+      ],
+      "marks": 15,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0009"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_C21",
+      "keywords": [
+        "statistical",
+        "process",
+        "control",
+        "spc",
+        "application",
+        "major",
+        "tools",
+        "used"
+      ],
+      "marks": 15,
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "nodes": [
+        "n0015"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "M21CM07DC_202412_210e4b91_C22",
+      "keywords": [
+        "procedure",
+        "testing",
+        "hypothesis"
+      ],
+      "marks": 15,
+      "match_score": 0.706,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0008"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "M21CM07DC_202412_210e4b91",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 252,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 26.0,
+      "mark_share_pct": 14.5,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Quality Control Techniques",
+      "total_marks": 52
+    },
+    {
+      "avg_marks": 24.5,
+      "mark_share_pct": 13.6,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Correlation",
+      "total_marks": 49
+    },
+    {
+      "avg_marks": 23.5,
+      "mark_share_pct": 13.1,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Parametric Tests",
+      "total_marks": 47
+    },
+    {
+      "avg_marks": 21.5,
+      "mark_share_pct": 12.0,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Normal Distribution",
+      "total_marks": 43
+    },
+    {
+      "avg_marks": 19.5,
+      "mark_share_pct": 10.9,
+      "node_id": "n0009",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Non-Parametric Test",
+      "total_marks": 39
+    },
+    {
+      "avg_marks": 18.5,
+      "mark_share_pct": 10.3,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Regression",
+      "total_marks": 37
+    },
+    {
+      "avg_marks": 16.0,
+      "mark_share_pct": 8.9,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Poisson Distribution",
+      "total_marks": 32
+    },
+    {
+      "avg_marks": 14.5,
+      "mark_share_pct": 8.1,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Basic Concepts",
+      "total_marks": 29
+    },
+    {
+      "avg_marks": 5.5,
+      "mark_share_pct": 3.1,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Binomial Distribution",
+      "total_marks": 11
+    },
+    {
+      "avg_marks": 5.5,
+      "mark_share_pct": 3.1,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Statistical Quality Control",
+      "total_marks": 11
+    },
+    {
+      "avg_marks": 3.5,
+      "mark_share_pct": 1.9,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Unit 1 Introduction to Quantitative Techniques",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.6,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Statistical Tables",
+      "total_marks": 2
+    }
+  ]
+}

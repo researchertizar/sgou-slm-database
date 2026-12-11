@@ -1,3 +1,4 @@
+// Checks public-page metadata and structured data that search engines consume.
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('node:fs');

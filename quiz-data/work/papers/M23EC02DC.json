@@ -1,0 +1,3256 @@
+{
+  "schema": "papers/1",
+  "course": "M23EC02DC",
+  "mode": "full",
+  "unique_sessions": 3,
+  "tier": 2,
+  "total_marks_observed": 381,
+  "papers": [
+    {
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "e643377d6b1807e038f6f03906567e6a46370325a9726f76bfa6c66ecc0f9dd4",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/UsHuC17xC1wQ43szYxitW6VfXuOxMAgRGK6am71J.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "qp_code": "ENROLLMENT",
+      "session": "October 2025",
+      "exam_date": 202510,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "1008ce94f8aefebffda2286b8fc4dc33c43483f548276e283e8bba75753f85e7",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/d1vAOjaAQKCSLRJLDHpdOsDUhForvuPSCnj8qNqT.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "7df98c2b99f87e8d398680d235a8f11074d9e2b51c56a742d4be0dc7a1c45c8c",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/CfKAN20nt0b6nxXqkANskNcvWFTgC5zwc9BIQ5Sq.pdf",
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/VuAmRJdwxIX3WgjCfFP0fux061w95NTIAwJqAyPT.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0010",
+      "title": "Unit 1 Classical Approach to Demand for Money",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 92,
+      "avg_marks": 30.7,
+      "mark_share_pct": 16.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 8
+    },
+    {
+      "node_id": "n0011",
+      "title": "Unit 2 Approaches to Demand for Money",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 78,
+      "avg_marks": 26.0,
+      "mark_share_pct": 14.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 5
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Classical and Keynesian Theories of Employment and Output",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 69,
+      "avg_marks": 23.0,
+      "mark_share_pct": 12.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 9
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 2 Role of Expectations and Theories of Inflation",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 58,
+      "avg_marks": 19.3,
+      "mark_share_pct": 10.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 4
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 2 Theories of Investment",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 53,
+      "avg_marks": 17.7,
+      "mark_share_pct": 9.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 7
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 3 Supply of Money",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 49,
+      "avg_marks": 16.3,
+      "mark_share_pct": 8.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 6
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 1 Theories of Consumption Function",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 41,
+      "avg_marks": 13.7,
+      "mark_share_pct": 7.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 7
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 IS-LM Model",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 28,
+      "avg_marks": 9.3,
+      "mark_share_pct": 5.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 3
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Case Studies on Effectiveness of IS-LM Models",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 27,
+      "avg_marks": 9.0,
+      "mark_share_pct": 4.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 3 Case Studies of Consumption and Investment Theories",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 25,
+      "avg_marks": 8.3,
+      "mark_share_pct": 4.5,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 2
+    },
+    {
+      "node_id": "n0016",
+      "title": "Unit 3 New Microeconomic Theories of Labour Market",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 21,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 1
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 1 Inflation and the Phillips Curve",
+      "sessions_hit": 3,
+      "sessions_total": 3,
+      "total_marks": 17,
+      "avg_marks": 5.7,
+      "mark_share_pct": 3.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 1
+    }
+  ],
+  "families": [
+    {
+      "family": "f01",
+      "sessions_count": 3,
+      "avg_marks": 1.0,
+      "topic_hint": "write instruments monetary policy",
+      "nodes": [
+        "n0012"
+      ]
+    },
+    {
+      "family": "f02",
+      "sessions_count": 2,
+      "avg_marks": 10.0,
+      "topic_hint": "critically evaluate accelerator theory",
+      "nodes": [
+        "n0007"
+      ]
+    },
+    {
+      "family": "f03",
+      "sessions_count": 2,
+      "avg_marks": 10.0,
+      "topic_hint": "cash transaction balance approaches",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ]
+    },
+    {
+      "family": "f04",
+      "sessions_count": 2,
+      "avg_marks": 10.0,
+      "topic_hint": "friedman restatement quantity theory",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ]
+    },
+    {
+      "family": "f05",
+      "sessions_count": 2,
+      "avg_marks": 10.0,
+      "topic_hint": "elucidate monetarist theory inflation",
+      "nodes": [
+        "n0015"
+      ]
+    },
+    {
+      "family": "f06",
+      "sessions_count": 2,
+      "avg_marks": 10.0,
+      "topic_hint": "dmp model",
+      "nodes": [
+        "n0016"
+      ]
+    },
+    {
+      "family": "f07",
+      "sessions_count": 2,
+      "avg_marks": 10.0,
+      "topic_hint": "classical model employment output",
+      "nodes": [
+        "n0002",
+        "n0010"
+      ]
+    },
+    {
+      "family": "f08",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "life cycle hypothesis",
+      "nodes": [
+        "n0008",
+        "n0006"
+      ]
+    },
+    {
+      "family": "f09",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "liquidity trap help suitable",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ]
+    },
+    {
+      "family": "f10",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "does keynes effect restoration",
+      "nodes": [
+        "n0002"
+      ]
+    },
+    {
+      "family": "f11",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "money supply constituents",
+      "nodes": []
+    },
+    {
+      "family": "f12",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "description monetary measures control",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ]
+    },
+    {
+      "family": "f13",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "briefly islm model",
+      "nodes": [
+        "n0003"
+      ]
+    },
+    {
+      "family": "f14",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "determinants investment demand",
+      "nodes": [
+        "n0007",
+        "n0002"
+      ]
+    },
+    {
+      "family": "f15",
+      "sessions_count": 2,
+      "avg_marks": 4.0,
+      "topic_hint": "differentiate run long philip",
+      "nodes": []
+    },
+    {
+      "family": "f16",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "assumptions classical theory employment",
+      "nodes": [
+        "n0002",
+        "n0010"
+      ]
+    },
+    {
+      "family": "f17",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "principle effective demand",
+      "nodes": [
+        "n0002",
+        "n0007"
+      ]
+    },
+    {
+      "family": "f18",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "marginal efficiency capital",
+      "nodes": [
+        "n0007",
+        "n0002"
+      ]
+    },
+    {
+      "family": "f19",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "money multiplier",
+      "nodes": [
+        "n0012",
+        "n0007"
+      ]
+    },
+    {
+      "family": "f20",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "repo rate",
+      "nodes": [
+        "n0012"
+      ]
+    },
+    {
+      "family": "f21",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "write subprime crisis",
+      "nodes": [
+        "n0008",
+        "n0004"
+      ]
+    },
+    {
+      "family": "f22",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "tobin ratio",
+      "nodes": [
+        "n0007",
+        "n0015"
+      ]
+    },
+    {
+      "family": "f23",
+      "sessions_count": 2,
+      "avg_marks": 2.0,
+      "topic_hint": "demonstration effect",
+      "nodes": [
+        "n0006"
+      ]
+    },
+    {
+      "family": "f24",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "transaction motive demand money",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ]
+    },
+    {
+      "family": "f25",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "monetary policy",
+      "nodes": [
+        "n0015",
+        "n0012"
+      ]
+    },
+    {
+      "family": "f26",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "fixed exchange rate system",
+      "nodes": [
+        "n0003",
+        "n0012"
+      ]
+    },
+    {
+      "family": "f27",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "marginal propensity consume",
+      "nodes": [
+        "n0006",
+        "n0002"
+      ]
+    },
+    {
+      "family": "f28",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "keynes psychological law consumption",
+      "nodes": [
+        "n0006"
+      ]
+    },
+    {
+      "family": "f29",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "you mean outside money",
+      "nodes": []
+    },
+    {
+      "family": "f30",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "fisher equation exchange",
+      "nodes": [
+        "n0010"
+      ]
+    },
+    {
+      "family": "f31",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "average propensity save",
+      "nodes": [
+        "n0006",
+        "n0003"
+      ]
+    },
+    {
+      "family": "f32",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "precautionary motive demand money",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ]
+    },
+    {
+      "family": "f33",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "marginal productivity labour",
+      "nodes": [
+        "n0002",
+        "n0007"
+      ]
+    },
+    {
+      "family": "f34",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "write measures controlling inflation",
+      "nodes": [
+        "n0012"
+      ]
+    },
+    {
+      "family": "f35",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "who proposed concept permanent",
+      "nodes": [
+        "n0006"
+      ]
+    },
+    {
+      "family": "f36",
+      "sessions_count": 2,
+      "avg_marks": 1.0,
+      "topic_hint": "say law market",
+      "nodes": [
+        "n0002",
+        "n0006"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "M23EC02DC_202504_e643377d_A01",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "transaction",
+        "motive",
+        "demand",
+        "money"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": "f24",
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "stem": "What is the transaction motive for demand for money?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A02",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0015",
+        "n0012"
+      ],
+      "family": "f25",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe monetary policy."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A03",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fixed",
+        "exchange",
+        "rate",
+        "system"
+      ],
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "family": "f26",
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "stem": "What is fixed exchange rate system?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A04",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "propensity",
+        "consume"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": "f27",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define marginal propensity to consume."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A05",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "keynes",
+        "psychological",
+        "law",
+        "consumption"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": "f28",
+      "match_score": 0.588,
+      "match_state": "suggested",
+      "stem": "Describe Keynes’ psychological law of consumption."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A06",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "inflation"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is inflation?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A07",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "outside",
+        "money"
+      ],
+      "nodes": [],
+      "family": "f29",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by outside money?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A08",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fisher",
+        "equation",
+        "exchange"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": "f30",
+      "match_score": 0.707,
+      "match_state": "suggested",
+      "stem": "Fisher’s equation of exchange."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A09",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "average",
+        "propensity",
+        "save"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": "f31",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is average propensity to save?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A10",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "precautionary",
+        "motive",
+        "demand",
+        "money"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": "f32",
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "stem": "State precautionary motive for demand for money."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A11",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "productivity",
+        "labour"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": "f33",
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "stem": "Explain marginal productivity of labour."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A12",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "measures",
+        "controlling",
+        "inflation"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": "f34",
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Write any two measures for controlling inflation."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A13",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "concept",
+        "permanent",
+        "income",
+        "hypothesis"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": "f35",
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "stem": "Who proposed the concept of permanent income hypothesis?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A14",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "instruments",
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": "f01",
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Write any two instruments of monetary policy."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_A15",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "say",
+        "law",
+        "market"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": "f36",
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "State Say’s law of market. (1X10=10)"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B16",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "stagflation"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define stagflation."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B17",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "assumptions",
+        "classical",
+        "theory",
+        "employment"
+      ],
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "family": "f16",
+      "match_score": 0.577,
+      "match_state": "suggested",
+      "stem": "What are the assumptions of classical theory of employment?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B18",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "principle",
+        "effective",
+        "demand"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": "f17",
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "stem": "State the principle of effective demand."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B19",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "efficiency",
+        "capital"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": "f18",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define marginal efficiency of capital."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B20",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "money",
+        "multiplier"
+      ],
+      "nodes": [
+        "n0012",
+        "n0007"
+      ],
+      "family": "f19",
+      "match_score": 0.832,
+      "match_state": "suggested",
+      "stem": "Define money multiplier."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B21",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "repo",
+        "rate"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": "f20",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is repo rate?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B22",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "subprime",
+        "crisis"
+      ],
+      "nodes": [
+        "n0008",
+        "n0004"
+      ],
+      "family": "f21",
+      "match_score": 0.266,
+      "match_state": "suggested",
+      "stem": "Write a note on 2008 Subprime crisis."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B23",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "nairu"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define NAIRU"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B24",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "tobin",
+        "ratio"
+      ],
+      "nodes": [
+        "n0007",
+        "n0015"
+      ],
+      "family": "f22",
+      "match_score": 0.541,
+      "match_state": "suggested",
+      "stem": "What is Tobin’s Q ratio?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_B25",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "demonstration",
+        "effect"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": "f23",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define demonstration effect. (2X5=10)"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_C26",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "life",
+        "cycle",
+        "hypothesis"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": "f08",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Critically examine the life cycle hypothesis."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_C27",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "liquidity",
+        "trap",
+        "help",
+        "suitable",
+        "diagram"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": "f09",
+      "match_score": 0.314,
+      "match_state": "suggested",
+      "stem": "Explain liquidity trap with the help of a suitable diagram."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_C28",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "keynes",
+        "effect",
+        "restoration",
+        "full",
+        "employment",
+        "economy"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": "f10",
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "How does Keynes effect describe the restoration of full employment in the economy?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_C29",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "money",
+        "supply",
+        "constituents"
+      ],
+      "nodes": [],
+      "family": "f11",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain money supply. What are the constituents of money supply?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_C30",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "description",
+        "monetary",
+        "measures",
+        "control",
+        "inflation"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": "f12",
+      "match_score": 0.322,
+      "match_state": "suggested",
+      "stem": "Give a brief description of the monetary measures to control inflation."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_C31",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "islm",
+        "model"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": "f13",
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "Briefly explain the ISLM model."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_C32",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "determinants",
+        "investment",
+        "demand"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": "f14",
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "stem": "What are the determinants of investment demand?"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_C33",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "run",
+        "long",
+        "philip",
+        "curve"
+      ],
+      "nodes": [],
+      "family": "f15",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Differentiate Short run and long run Philip's curve. (4X5=20)"
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_D34",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "accelerator",
+        "theory",
+        "investment"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": "f02",
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the accelerator theory of investment."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_D35",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "cash",
+        "transaction",
+        "balance",
+        "approaches",
+        "classical",
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": "f03",
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "stem": "Explain the cash transaction and cash balance approaches to classical quantity theory of money."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_D36",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "friedman",
+        "restatement",
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": "f04",
+      "match_score": 0.811,
+      "match_state": "suggested",
+      "stem": "Explain Friedman's restatement of the quantity theory of money."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_D37",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "monetarist",
+        "theory",
+        "inflation"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": "f05",
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "Elucidate the monetarist theory of inflation."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_D38",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "dmp",
+        "model"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": "f06",
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "Explain the DMP model."
+    },
+    {
+      "id": "M23EC02DC_202504_e643377d_D39",
+      "paper_id": "M23EC02DC_202504_e643377d",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "classical",
+        "model",
+        "employment",
+        "output",
+        "determination"
+      ],
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "family": "f07",
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "stem": "Explain the classical model of employment and output determination. (10X3=30)"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A01",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "transaction",
+        "motive",
+        "demand",
+        "money"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": "f24",
+      "match_score": 0.653,
+      "match_state": "suggested",
+      "stem": "What is the transaction motive for demand for money?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A02",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0015",
+        "n0012"
+      ],
+      "family": "f25",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe monetary policy."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A03",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fixed",
+        "exchange",
+        "rate",
+        "system"
+      ],
+      "nodes": [
+        "n0003",
+        "n0012"
+      ],
+      "family": "f26",
+      "match_score": 0.507,
+      "match_state": "suggested",
+      "stem": "What is fixed exchange rate system?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A04",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "propensity",
+        "consume"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": "f27",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define marginal propensity to consume."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A05",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "keynes",
+        "psychological",
+        "law",
+        "consumption"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": "f28",
+      "match_score": 0.588,
+      "match_state": "suggested",
+      "stem": "Describe Keynes’ psychological law of consumption."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A06",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "inflation"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is inflation?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A07",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "outside",
+        "money"
+      ],
+      "nodes": [],
+      "family": "f29",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by outside money?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A08",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fisher",
+        "equation",
+        "exchange"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": "f30",
+      "match_score": 0.707,
+      "match_state": "suggested",
+      "stem": "Fisher’s equation of exchange."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A09",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "average",
+        "propensity",
+        "save"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": "f31",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is average propensity to save?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A10",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "precautionary",
+        "motive",
+        "demand",
+        "money"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": "f32",
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "stem": "State precautionary motive for demand for money."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A11",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "productivity",
+        "labour"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": "f33",
+      "match_score": 0.711,
+      "match_state": "suggested",
+      "stem": "Explain marginal productivity of labour."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A12",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "measures",
+        "controlling",
+        "inflation"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": "f34",
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Write any two measures for controlling inflation."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A13",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "concept",
+        "permanent",
+        "income",
+        "hypothesis"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": "f35",
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "stem": "Who proposed the concept of permanent income hypothesis?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A14",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "instruments",
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": "f01",
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Write any two instruments of monetary policy."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_A15",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "say",
+        "law",
+        "market"
+      ],
+      "nodes": [
+        "n0002",
+        "n0006"
+      ],
+      "family": "f36",
+      "match_score": 0.278,
+      "match_state": "suggested",
+      "stem": "State Say’s law of market. (1X10=10)"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B16",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "stagflation"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define stagflation."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B17",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "assumptions",
+        "classical",
+        "theory",
+        "employment"
+      ],
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "family": "f16",
+      "match_score": 0.577,
+      "match_state": "suggested",
+      "stem": "What are the assumptions of classical theory of employment?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B18",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "principle",
+        "effective",
+        "demand"
+      ],
+      "nodes": [
+        "n0002",
+        "n0007"
+      ],
+      "family": "f17",
+      "match_score": 0.359,
+      "match_state": "suggested",
+      "stem": "State the principle of effective demand."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B19",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "efficiency",
+        "capital"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": "f18",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define marginal efficiency of capital."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B20",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "money",
+        "multiplier"
+      ],
+      "nodes": [
+        "n0012",
+        "n0007"
+      ],
+      "family": "f19",
+      "match_score": 0.832,
+      "match_state": "suggested",
+      "stem": "Define money multiplier."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B21",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "repo",
+        "rate"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": "f20",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is repo rate?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B22",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "subprime",
+        "crisis"
+      ],
+      "nodes": [
+        "n0008",
+        "n0004"
+      ],
+      "family": "f21",
+      "match_score": 0.266,
+      "match_state": "suggested",
+      "stem": "Write a note on 2008 Subprime crisis."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B23",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "nairu"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define NAIRU."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B24",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "tobin",
+        "ratio"
+      ],
+      "nodes": [
+        "n0007",
+        "n0015"
+      ],
+      "family": "f22",
+      "match_score": 0.541,
+      "match_state": "suggested",
+      "stem": "What is Tobin’s Q ratio?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_B25",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "demonstration",
+        "effect"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": "f23",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define demonstration effect. (2X5=10)"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_C26",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "life",
+        "cycle",
+        "hypothesis"
+      ],
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "family": "f08",
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Critically examine the life cycle hypothesis."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_C27",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "liquidity",
+        "trap",
+        "help",
+        "suitable",
+        "diagram"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": "f09",
+      "match_score": 0.314,
+      "match_state": "suggested",
+      "stem": "Explain liquidity trap with the help of a suitable diagram."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_C28",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "does",
+        "keynes",
+        "effect",
+        "restoration",
+        "full",
+        "employment",
+        "economy"
+      ],
+      "nodes": [
+        "n0002"
+      ],
+      "family": "f10",
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "How does Keynes effect describe the restoration of full employment in the economy?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_C29",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "money",
+        "supply",
+        "constituents"
+      ],
+      "nodes": [],
+      "family": "f11",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Explain money supply. What are the constituents of money supply?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_C30",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "description",
+        "monetary",
+        "measures",
+        "control",
+        "inflation"
+      ],
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "family": "f12",
+      "match_score": 0.322,
+      "match_state": "suggested",
+      "stem": "Give a brief description of the monetary measures to control inflation."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_C31",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "islm",
+        "model"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": "f13",
+      "match_score": 0.272,
+      "match_state": "suggested",
+      "stem": "Briefly explain the ISLM model."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_C32",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "determinants",
+        "investment",
+        "demand"
+      ],
+      "nodes": [
+        "n0007",
+        "n0002"
+      ],
+      "family": "f14",
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "stem": "What are the determinants of investment demand?"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_C33",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "run",
+        "long",
+        "philip",
+        "curve"
+      ],
+      "nodes": [],
+      "family": "f15",
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Differentiate Short run and long run Philip's curve. (4X5=20)"
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_D34",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "accelerator",
+        "theory",
+        "investment"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": "f02",
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the accelerator theory of investment."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_D35",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "cash",
+        "transaction",
+        "balance",
+        "approaches",
+        "classical",
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "family": "f03",
+      "match_score": 0.548,
+      "match_state": "suggested",
+      "stem": "Explain the cash transaction and cash balance approaches to classical quantity theory of money."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_D36",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "friedman",
+        "restatement",
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": "f04",
+      "match_score": 0.811,
+      "match_state": "suggested",
+      "stem": "Explain Friedman's restatement of the quantity theory of money."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_D37",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "monetarist",
+        "theory",
+        "inflation"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": "f05",
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "stem": "Elucidate the monetarist theory of inflation."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_D38",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "dmp",
+        "model"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": "f06",
+      "match_score": 0.502,
+      "match_state": "suggested",
+      "stem": "Explain the DMP model."
+    },
+    {
+      "id": "M23EC02DC_202510_1008ce94_D39",
+      "paper_id": "M23EC02DC_202510_1008ce94",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "classical",
+        "model",
+        "employment",
+        "output",
+        "determination"
+      ],
+      "nodes": [
+        "n0002",
+        "n0010"
+      ],
+      "family": "f07",
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "stem": "Explain the classical model of employment and output determination. (10X3=30)"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A01",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "investment"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define investment."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A02",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "consumption",
+        "function"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "What is Consumption function?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A03",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "fiscal",
+        "policy"
+      ],
+      "nodes": [
+        "n0012",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe fiscal policy."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A04",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "bank",
+        "rate"
+      ],
+      "nodes": [
+        "n0012",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.608,
+      "match_state": "suggested",
+      "stem": "Define bank rate."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A05",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "flexible",
+        "exchange",
+        "rate",
+        "system"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.417,
+      "match_state": "suggested",
+      "stem": "What is flexible exchange rate system?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A06",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "average",
+        "propensity",
+        "consume"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Define average propensity to consume."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A07",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "curve"
+      ],
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define IS curve."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A08",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "instruments",
+        "monetary",
+        "policy"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": "f01",
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Write any two instruments of monetary policy."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A09",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "idea",
+        "wage",
+        "cut",
+        "attain",
+        "full",
+        "employment"
+      ],
+      "nodes": [
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "stem": "Who proposed the idea of wage cut to attain full employment?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A10",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "inside",
+        "money"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by inside money?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A11",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "inflation"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define inflation."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A12",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "shape",
+        "long",
+        "run",
+        "philips",
+        "curve"
+      ],
+      "nodes": [
+        "n0015",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.512,
+      "match_state": "suggested",
+      "stem": "What is the shape of long run Philips curve?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A13",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "marginal",
+        "propensity",
+        "save"
+      ],
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is marginal propensity to save?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A14",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "leading",
+        "economists",
+        "behind",
+        "dmp",
+        "model"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Name the leading economists behind DMP model."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_A15",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "stagflation"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is stagflation? (1X10=10)"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B16",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "demonstration",
+        "effect",
+        "influence",
+        "individual",
+        "consumption",
+        "pattern"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.563,
+      "match_state": "suggested",
+      "stem": "How demonstration effect influence an individual's consumption pattern?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B17",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "distinguish",
+        "between",
+        "run",
+        "long",
+        "consumption",
+        "function"
+      ],
+      "nodes": [
+        "n0006",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "stem": "Distinguish between short run and long run consumption function."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B18",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "tobin",
+        "theory",
+        "investment"
+      ],
+      "nodes": [
+        "n0007",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.482,
+      "match_state": "suggested",
+      "stem": "What is Tobin's q theory of investment?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B19",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "you",
+        "mean",
+        "narrow",
+        "money"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.314,
+      "match_state": "suggested",
+      "stem": "What you mean by narrow money?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B20",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "high",
+        "powered",
+        "money"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.818,
+      "match_state": "suggested",
+      "stem": "Define high powered money."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B21",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "reverse",
+        "repo",
+        "rate"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.409,
+      "match_state": "suggested",
+      "stem": "What is reverse repo rate?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B22",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "natural",
+        "rate",
+        "unemployment"
+      ],
+      "nodes": [
+        "n0015",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "State natural rate of unemployment."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B23",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "keynes",
+        "effect"
+      ],
+      "nodes": [
+        "n0015",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.326,
+      "match_state": "suggested",
+      "stem": "Define Keynes effect."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B24",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "consumption",
+        "puzzle"
+      ],
+      "nodes": [
+        "n0006",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.838,
+      "match_state": "suggested",
+      "stem": "Explain consumption puzzle."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_B25",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "distinguish",
+        "between",
+        "crr",
+        "slr"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Distinguish between CRR and SLR. (2X5=10)"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_C26",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "accelerator",
+        "theory",
+        "investment"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.82,
+      "match_state": "suggested",
+      "stem": "Explain accelerator theory of investment."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_C27",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "highlight",
+        "measures",
+        "money",
+        "supply",
+        "its",
+        "components"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "stem": "Highlight the measures of money supply and its components."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_C28",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "bring",
+        "out",
+        "implications",
+        "liquidity",
+        "trap"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.258,
+      "match_state": "suggested",
+      "stem": "Bring out the implications of liquidity trap."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_C29",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "main",
+        "features",
+        "friedman",
+        "restatement",
+        "quantity",
+        "theory",
+        "money"
+      ],
+      "nodes": [
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.488,
+      "match_state": "suggested",
+      "stem": "Briefly explain main features of Friedman's restatement of the quantity theory of money."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_C30",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "can",
+        "theoretical",
+        "version",
+        "model",
+        "practically",
+        "applied",
+        "analyse",
+        "understand"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.53,
+      "match_state": "suggested",
+      "stem": "How can the theoretical version of the IS-LM model be practically applied to analyse and understand real economic situations?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_C31",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "aspects",
+        "financial",
+        "crisis",
+        "did",
+        "federal",
+        "reserve",
+        "responded"
+      ],
+      "nodes": [
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "stem": "What were the key aspects of the 2008 financial crisis and how did Federal Reserve responded to address the crisis?"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_C32",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "neo",
+        "classical",
+        "theory",
+        "investment"
+      ],
+      "nodes": [
+        "n0003",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.469,
+      "match_state": "suggested",
+      "stem": "Explain the Neo classical theory of investment."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_C33",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "diagrammatically",
+        "philips",
+        "curve"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.396,
+      "match_state": "suggested",
+      "stem": "Diagrammatically explain the Philips curve. (4X5=20)"
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_D34",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "relative",
+        "income",
+        "hypothesis",
+        "life",
+        "cycle"
+      ],
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.669,
+      "match_state": "suggested",
+      "stem": "Compare and contrast relative income hypothesis with life cycle hypothesis."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_D35",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "keynesian",
+        "liquidity",
+        "preference",
+        "theory",
+        "rate",
+        "interest"
+      ],
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.463,
+      "match_state": "suggested",
+      "stem": "Explain Keynesian liquidity preference theory of rate of interest."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_D36",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "effectiveness",
+        "monetary",
+        "fiscal",
+        "policy",
+        "context"
+      ],
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "Evaluate the effectiveness of monetary and fiscal policy in the IS-LM context."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_D37",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "quantitative",
+        "qualitative",
+        "credit",
+        "control",
+        "measures"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.26,
+      "match_state": "suggested",
+      "stem": "Explain quantitative and qualitative credit control measures."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_D38",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "money",
+        "multiplier",
+        "its",
+        "determination",
+        "process"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.452,
+      "match_state": "suggested",
+      "stem": "Discuss money multiplier and its determination process."
+    },
+    {
+      "id": "M23EC02DC_202405_7df98c2b_D39",
+      "paper_id": "M23EC02DC_202405_7df98c2b",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "classical",
+        "theory",
+        "output",
+        "employment"
+      ],
+      "nodes": [
+        "n0002",
+        "n0011"
+      ],
+      "family": null,
+      "match_score": 0.394,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the classical theory of output and employment. (10X3=30)"
+    }
+  ]
+}

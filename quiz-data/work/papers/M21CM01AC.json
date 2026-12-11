@@ -1,0 +1,631 @@
+{
+  "schema": "papers/1",
+  "course": "M21CM01AC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 126,
+  "papers": [
+    {
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "qp_code": "ENROLLMENT",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "94ae63776b4faf36710ec3895b09ce525558f4aa5c09c6abf4d00533b3845944",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/pMWlIB0pmPsek8TQbMxnRVaoBeN0858nGIfRWqVt.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 2,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 5,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 15,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0005",
+      "title": "Unit 1 Accounting for TDS and TCS",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 45,
+      "avg_marks": 45.0,
+      "mark_share_pct": 28.3,
+      "sec_types": [
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0006",
+      "title": "Unit 2 Filing of Income Tax Returns",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 42,
+      "avg_marks": 42.0,
+      "mark_share_pct": 26.4,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Accounts and Records Under GST",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 15.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "01 BLOCK Unit 1 A| Accounts and Records Under GST |",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 15.1,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)",
+        "Sec C (15m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Filing of GST Returns",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 7.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 2 F| Filing of GST Returns |",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 7.5,
+      "sec_types": [
+        "Sec A (2m)",
+        "Sec B (5m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21CM01AC_202405_94ae6377_A01",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "indirect",
+        "tax"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is Indirect Tax?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_A02",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "hsn"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by HSN?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_A03",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "mixed",
+        "supply"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.302,
+      "match_state": "suggested",
+      "stem": "What do you mean by Mixed supply?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_A04",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "zero",
+        "rate",
+        "supply"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by Zero rate supply?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_A05",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "tcs"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by TCS?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_A06",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "belated",
+        "return"
+      ],
+      "nodes": [
+        "n0006"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is a Belated return?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_A07",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "gstin"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is GSTIN?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_A08",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ecrl",
+        "gst"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What is ECRL in GST? (2X5=10)"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B09",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "9",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "situations",
+        "way",
+        "bill",
+        "not",
+        "necessary"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "List out the situations in which E way bill is not necessary."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B10",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "10",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "advance",
+        "tax",
+        "its",
+        "conditions"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.309,
+      "match_state": "suggested",
+      "stem": "What is advance tax and its conditions?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B11",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "11",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "reasons",
+        "mismatch",
+        "between",
+        "tds",
+        "statement",
+        "form",
+        "26as",
+        "income"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.304,
+      "match_state": "suggested",
+      "stem": "What are the reasons for mismatch between TDS Statement and Form 26AS in Income Tax?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B12",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "12",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "provisions",
+        "interest",
+        "belated",
+        "payment",
+        "income",
+        "tax"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "stem": "Explain the provisions of interest for belated payment of Income tax."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B13",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "13",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "tds",
+        "return"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "What do you mean by E TDS Return?"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B14",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "14",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "write",
+        "due",
+        "dates",
+        "payment",
+        "advance",
+        "tax"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.352,
+      "match_state": "suggested",
+      "stem": "Write a note on the due dates for payment of advance tax."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B15",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "15",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "out",
+        "details",
+        "furnished",
+        "form",
+        "gst",
+        "ewb"
+      ],
+      "nodes": [
+        "n0009",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.29,
+      "match_state": "suggested",
+      "stem": "List out the details to be furnished in Form GST EWB 01."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B16",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 1,
+      "keywords": [
+        "employee",
+        "receive",
+        "following",
+        "during",
+        "financial",
+        "year",
+        "salary",
+        "after"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "An employee receive the following during the financial year 2023-2024. Salary after standard deduction Rs. 9,00,000. His contribution to life insurance premium is 80,000. Compute the amount of tax to be deducted at source."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B17",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "taxes",
+        "levied",
+        "government",
+        "before",
+        "implementing",
+        "gst"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.261,
+      "match_state": "suggested",
+      "stem": "List the taxes levied by the State Government before implementing GST."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_B18",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 5,
+      "pdf_page": 2,
+      "keywords": [
+        "drawbacks",
+        "tax",
+        "system",
+        "existed",
+        "before",
+        "implementing",
+        "gst"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "List any five drawbacks of the tax system that existed before implementing GST. (5X6=30)"
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_C19",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "19",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "forms",
+        "used",
+        "tds",
+        "income",
+        "tax"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.382,
+      "match_state": "suggested",
+      "stem": "Explain the different forms used for TDS in Income Tax."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_C20",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "20",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "procedure",
+        "filing",
+        "itr",
+        "income",
+        "tax"
+      ],
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.814,
+      "match_state": "suggested",
+      "stem": "Explain the procedure for filing ITR 1 in Income tax."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_C21",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "21",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "gst",
+        "india"
+      ],
+      "nodes": [
+        "n0008",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.833,
+      "match_state": "suggested",
+      "stem": "Explain the Types of GST in India."
+    },
+    {
+      "id": "M21CM01AC_202405_94ae6377_C22",
+      "paper_id": "M21CM01AC_202405_94ae6377",
+      "num": "22",
+      "section": "C",
+      "or_group": null,
+      "marks": 15,
+      "pdf_page": 2,
+      "keywords": [
+        "ranga",
+        "estimates",
+        "his",
+        "income",
+        "follows",
+        "business",
+        "interest",
+        "tax"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "Mr. Ranga estimates his income for 2023-2024 as follows. Income from HP 94,000 Income from Business 5,00,000. Interest 18,000 Tax deducted at source 1,360 He donated 4500 to Political party Calculate advance tax and find out the amount of each instalment for the financial year 23-24. (15X2=30)"
+    }
+  ]
+}

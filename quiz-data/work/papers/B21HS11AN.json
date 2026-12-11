@@ -1,0 +1,149 @@
+{
+  "schema": "papers/1",
+  "course": "B21HS11AN",
+  "mode": "full",
+  "unique_sessions": 2,
+  "tier": 2,
+  "total_marks_observed": 2,
+  "papers": [
+    {
+      "paper_id": "B21HS11AN_202405_6702aba2",
+      "qp_code": "T6015",
+      "session": "May 2024",
+      "exam_date": 202405,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "6702aba2fba7fe1c421e3ad2f22dbae80b2bf3b0a2fdef34289a24197a529ba6",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/8z19StAB7V43SdySu5XS2YrE2ONKOAPuSYzlzdjo.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 0,
+          "choose": 1,
+          "total": 8
+        },
+        {
+          "name": "B",
+          "marks_each": 0,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "C",
+          "marks_each": 0,
+          "choose": 1,
+          "total": 11
+        },
+        {
+          "name": "D",
+          "marks_each": 0,
+          "choose": 0,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "paper_id": "B21HS11AN_202308_732a1af9",
+      "qp_code": "S9008",
+      "session": "August 2023",
+      "exam_date": 202308,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "732a1af96e91f89a1c300aff876e7a537a1f9964399e69ed0b35524db528f25b",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/Frn0s86cm58x5ntPTOOQSwVI4W8ZIFZGmTPpiHpa.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 0,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 5,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 0,
+          "choose": 0,
+          "total": 0
+        },
+        {
+          "name": "D",
+          "marks_each": 0,
+          "choose": 0,
+          "total": 11
+        }
+      ]
+    }
+  ],
+  "unit_weights": [],
+  "families": [],
+  "questions": [
+    {
+      "id": "B21HS11AN_202405_6702aba2_A15",
+      "paper_id": "B21HS11AN_202405_6702aba2",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 1,
+      "keywords": [],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "(2x5=10) (5x6=30)"
+    },
+    {
+      "id": "B21HS11AN_202405_6702aba2_C36",
+      "paper_id": "B21HS11AN_202405_6702aba2",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 0,
+      "pdf_page": 2,
+      "keywords": [],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "37. (10x2=20)"
+    },
+    {
+      "id": "B21HS11AN_202308_732a1af9_B19",
+      "paper_id": "B21HS11AN_202308_732a1af9",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "ശ്രീ",
+        "ീമൂലവാസം",
+        "ശങ്കരാചാര്യർ",
+        "മൂഴിക്കുുളം",
+        "കച്ചംം",
+        "സ്മാർത്തവിചാരം",
+        "കൂടിയാട്ടംം"
+      ],
+      "nodes": [],
+      "family": null,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "stem": "20. (2x5=10) (5x6=30) (10x2=20) ശ്രീ ീമൂലവാസം ശങ്കരാചാര്യർ മൂഴിക്കുുളം കച്ചംം സ്മാർത്തവിചാരം കൂടിയാട്ടംം"
+    }
+  ]
+}

@@ -1,0 +1,1383 @@
+{
+  "schema": "papers/1",
+  "course": "B23PS01DC",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 125,
+  "papers": [
+    {
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "qp_code": "ENROLLMENT",
+      "session": "April 2025",
+      "exam_date": 202504,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "f4603a054f2721be6d894e9189661e7c3f16228f0aff4ac366290a8d11439165",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/v25u00tpvIzaKHdWbKFJWIMkrGJjgLDT0HO4FVfg.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 4,
+          "total": 4
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0003",
+      "title": "Unit 2 Interdisciplinary Study in Political Science",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 24,
+      "avg_marks": 24.0,
+      "mark_share_pct": 11.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Unit 1 Behavioural Approach and Post – Behavioural Approach",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 10.1,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0017",
+      "title": "Unit 1 Liberalism – Classical, Modern and Neo - Classical",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0028",
+      "title": "Unit 2 Human Rights – Issues of Marginalised Sections",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 14,
+      "avg_marks": 14.0,
+      "mark_share_pct": 6.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0019",
+      "title": "Unit 3 Gandhism – Relevance of Gandhism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0022",
+      "title": "Unit 1 State – Elements, Civil Society",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 13,
+      "avg_marks": 13.0,
+      "mark_share_pct": 6.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit 4 Rights and Duties – Meaning and Importance",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 12,
+      "avg_marks": 12.0,
+      "mark_share_pct": 5.5,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0008",
+      "title": "Unit 2 System Theory",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0025",
+      "title": "Unit 4 Role of the State in the Era of Globalisation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 11,
+      "avg_marks": 11.0,
+      "mark_share_pct": 5.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0013",
+      "title": "Unit 2 Equality – Meaning and Significance – Types of Equality",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 10,
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.6,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0002",
+      "title": "Unit 1 Political Science: Meaning, Nature and Scope",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0018",
+      "title": "Unit 2 Marxism – Classical and Neo-Marxism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 9,
+      "avg_marks": 9.0,
+      "mark_share_pct": 4.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Unit 4 Political Culture and Political Socialisation",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0023",
+      "title": "Unit 2 Theories of State: Liberal and Marxian",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 8,
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.7,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0027",
+      "title": "Unit 1 Globalisation, Identity Politics, Populism, Terrorism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 7,
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "Unit 1 Liberty – Meaning and Significance – Types of Liberty",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 6,
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.8,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Unit 4 The Feminist Approach",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 5,
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "Unit 3 Justice – Meaning and Significance – Types of Justice",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0020",
+      "title": "Unit 4 Democracy and Multiculturalism",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0024",
+      "title": "Unit 3 Organs of Government",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.8,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0030",
+      "title": "Unit 4 Role of New Social Media in Politics",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.8,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0009",
+      "title": "Unit 3 The Marxian Approach",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 3,
+      "avg_marks": 3.0,
+      "mark_share_pct": 1.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0004",
+      "title": "Unit 3 Relevance of Political Science as a Social Science",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.5,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0029",
+      "title": "Unit 3 Environmental Politics and Issues of Policy Making",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 1,
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.5,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "B23PS01DC_202504_f4603a05_A01",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "political",
+        "science"
+      ],
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define political science."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A02",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "meaning",
+        "political",
+        "culture"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.747,
+      "match_state": "suggested",
+      "stem": "What is the meaning of political culture?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A03",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "theory",
+        "class",
+        "struggle"
+      ],
+      "nodes": [
+        "n0009",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe the theory of class struggle."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A04",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "geopolitics"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is geopolitics?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A05",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "political",
+        "system"
+      ],
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.854,
+      "match_state": "suggested",
+      "stem": "Define political system."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A06",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "wrote",
+        "book",
+        "liberty"
+      ],
+      "nodes": [
+        "n0023",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.366,
+      "match_state": "suggested",
+      "stem": "Who wrote the book “On liberty”?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A07",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "first",
+        "wave",
+        "feminism"
+      ],
+      "nodes": [
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is First Wave Feminism?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A08",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "concept",
+        "swaraj"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe the concept of Swaraj."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A09",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "introduced",
+        "concept",
+        "veil",
+        "ignorance"
+      ],
+      "nodes": [
+        "n0014",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.41,
+      "match_state": "suggested",
+      "stem": "Who introduced the concept “veil of ignorance”?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A10",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "democracy"
+      ],
+      "nodes": [
+        "n0020",
+        "n0030"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define democracy."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A11",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "referendum"
+      ],
+      "nodes": [
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is referendum?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A12",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "civil",
+        "society"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define civil society."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A13",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "sovereignty"
+      ],
+      "nodes": [
+        "n0027",
+        "n0025"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe sovereignty."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A14",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "you",
+        "mean",
+        "global",
+        "warming"
+      ],
+      "nodes": [
+        "n0029"
+      ],
+      "family": null,
+      "match_score": 0.34,
+      "match_state": "suggested",
+      "stem": "What do you mean by Global warming?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_A15",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "political",
+        "communication"
+      ],
+      "nodes": [
+        "n0030",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "What is political communication? (1X10=10)"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B16",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "different",
+        "types",
+        "political",
+        "culture"
+      ],
+      "nodes": [
+        "n0005",
+        "n0008"
+      ],
+      "family": null,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "stem": "Write a short note on different types of political culture."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B17",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "history",
+        "without",
+        "political",
+        "science",
+        "has",
+        "fruit",
+        "root",
+        "comment"
+      ],
+      "nodes": [
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.452,
+      "match_state": "suggested",
+      "stem": "“History without political science has no fruit. Political science without history has no root”. Comment."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B18",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "characteristics",
+        "post",
+        "behavioural",
+        "approach"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.876,
+      "match_state": "suggested",
+      "stem": "Explain the characteristics of post behavioural approach."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B19",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "functions",
+        "political",
+        "system"
+      ],
+      "nodes": [
+        "n0008",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.825,
+      "match_state": "suggested",
+      "stem": "What are the functions of a political system?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B20",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "theory",
+        "surplus",
+        "value"
+      ],
+      "nodes": [
+        "n0009",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Write a short note on the Theory of surplus value."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B21",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "key",
+        "characteristics",
+        "feminist",
+        "approach"
+      ],
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.477,
+      "match_state": "suggested",
+      "stem": "Describe the key characteristics of the feminist approach."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B22",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "negative",
+        "positive",
+        "liberty"
+      ],
+      "nodes": [
+        "n0012",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.504,
+      "match_state": "suggested",
+      "stem": "Differentiate negative and positive liberty."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B23",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "equality"
+      ],
+      "nodes": [
+        "n0013",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define equality."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B24",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "concept",
+        "distributive",
+        "justice"
+      ],
+      "nodes": [
+        "n0014",
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.824,
+      "match_state": "suggested",
+      "stem": "Explain the concept of distributive justice."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B25",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "legal",
+        "theory",
+        "rights"
+      ],
+      "nodes": [
+        "n0015",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.713,
+      "match_state": "suggested",
+      "stem": "Explain the legal theory of rights."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B26",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "26",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "direct",
+        "democracy",
+        "devices"
+      ],
+      "nodes": [
+        "n0020"
+      ],
+      "family": null,
+      "match_score": 0.578,
+      "match_state": "suggested",
+      "stem": "Describe the direct democracy devices."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B27",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "27",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "elements"
+      ],
+      "nodes": [
+        "n0022",
+        "n0027"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Write a short note on elements of the state."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B28",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "28",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "impact",
+        "social",
+        "media",
+        "politics"
+      ],
+      "nodes": [
+        "n0030",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.938,
+      "match_state": "suggested",
+      "stem": "Explain the impact of social media on politics."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B29",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "29",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "characteristics",
+        "neo",
+        "classical",
+        "liberalism"
+      ],
+      "nodes": [
+        "n0017",
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.702,
+      "match_state": "suggested",
+      "stem": "What are the characteristics neo classical liberalism?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_B30",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "30",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "differentiate",
+        "civil",
+        "society"
+      ],
+      "nodes": [
+        "n0022",
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.879,
+      "match_state": "suggested",
+      "stem": "Differentiate state and civil society. (2X10=20)"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C31",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "political",
+        "socialisation",
+        "agents"
+      ],
+      "nodes": [
+        "n0005",
+        "n0002"
+      ],
+      "family": null,
+      "match_score": 0.503,
+      "match_state": "suggested",
+      "stem": "Explain political socialisation. Discuss the agents of political socialisation."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C32",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "functions",
+        "legislature",
+        "parliamentary",
+        "form",
+        "government"
+      ],
+      "nodes": [
+        "n0024",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.662,
+      "match_state": "suggested",
+      "stem": "Describe the functions of the legislature in the parliamentary form of government."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C33",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "nature",
+        "scope",
+        "political",
+        "science"
+      ],
+      "nodes": [
+        "n0002",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.951,
+      "match_state": "suggested",
+      "stem": "Explain the nature and scope of political science."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C34",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "34",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "input",
+        "output",
+        "analysis",
+        "david",
+        "easton"
+      ],
+      "nodes": [
+        "n0008",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.509,
+      "match_state": "suggested",
+      "stem": "Write a short essay on the input-output analysis of David Easton."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C35",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "35",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "salient",
+        "features",
+        "relevance",
+        "behaviouralism",
+        "political",
+        "science"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.556,
+      "match_state": "suggested",
+      "stem": "Explain the salient features and relevance of behaviouralism in political science."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C36",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "36",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "basic",
+        "principles",
+        "marxism"
+      ],
+      "nodes": [
+        "n0018"
+      ],
+      "family": null,
+      "match_score": 0.266,
+      "match_state": "suggested",
+      "stem": "Write a short essay on the basic principles of Marxism."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C37",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "37",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "dimensions",
+        "equality"
+      ],
+      "nodes": [
+        "n0013",
+        "n0022"
+      ],
+      "family": null,
+      "match_score": 0.733,
+      "match_state": "suggested",
+      "stem": "What are the different dimensions of equality?"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C38",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "38",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "different",
+        "types",
+        "liberalism"
+      ],
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.524,
+      "match_state": "suggested",
+      "stem": "Explain the different types of liberalism."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C39",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "39",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "liberal",
+        "theory"
+      ],
+      "nodes": [
+        "n0023"
+      ],
+      "family": null,
+      "match_score": 0.26,
+      "match_state": "suggested",
+      "stem": "Write a short essay on the liberal theory of state."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_C40",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "40",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "causes",
+        "consequences",
+        "terrorism"
+      ],
+      "nodes": [
+        "n0027",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.609,
+      "match_state": "suggested",
+      "stem": "Explain the causes and consequences of Terrorism. (4X5=20)"
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_D41",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "41",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "interdisciplinary",
+        "approach",
+        "social",
+        "science",
+        "relationship",
+        "between",
+        "political",
+        "other"
+      ],
+      "nodes": [
+        "n0003",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.639,
+      "match_state": "suggested",
+      "stem": "Explain the interdisciplinary approach in Social Science. Discuss the relationship between Political Science and other Social Sciences."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_D42",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "42",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "analyze",
+        "philosophical",
+        "foundations",
+        "gandhism",
+        "assess",
+        "its",
+        "relevance"
+      ],
+      "nodes": [
+        "n0019"
+      ],
+      "family": null,
+      "match_score": 0.293,
+      "match_state": "suggested",
+      "stem": "Critically analyze the philosophical foundations of Gandhism and assess its relevance in the modern world."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_D43",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "43",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "write",
+        "essay",
+        "significance",
+        "human",
+        "rights",
+        "outlined",
+        "universal",
+        "declaration"
+      ],
+      "nodes": [
+        "n0015",
+        "n0028"
+      ],
+      "family": null,
+      "match_score": 0.282,
+      "match_state": "suggested",
+      "stem": "Write an essay on the significance of human rights outlined in the Universal Declaration of Human Rights."
+    },
+    {
+      "id": "B23PS01DC_202504_f4603a05_D44",
+      "paper_id": "B23PS01DC_202504_f4603a05",
+      "num": "44",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "critically",
+        "evaluate",
+        "role",
+        "era",
+        "globalization"
+      ],
+      "nodes": [
+        "n0025",
+        "n0017"
+      ],
+      "family": null,
+      "match_score": 0.413,
+      "match_state": "suggested",
+      "stem": "Critically evaluate the role of the state in the era of globalization. (10X2=20)"
+    }
+  ]
+}

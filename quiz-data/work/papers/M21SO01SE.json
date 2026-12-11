@@ -1,0 +1,1083 @@
+{
+  "schema": "papers/1",
+  "course": "M21SO01SE",
+  "mode": "full",
+  "unique_sessions": 1,
+  "tier": 1,
+  "total_marks_observed": 127,
+  "papers": [
+    {
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "qp_code": "ENROLLMENT",
+      "session": "March 2025",
+      "exam_date": 202503,
+      "max_marks": 70,
+      "duration_hours": 3.0,
+      "sha256": "7290a5f55d0f61eae289267e762290799437d9b791464c826f976127c64b7a8d",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/tGWFVdX8iwnc7wdoMJ77Zxb4EdMEpm7i85DoP4hC.pdf"
+      ],
+      "status": "parsed",
+      "flag_reason": null,
+      "ocr_used": false,
+      "sections": [
+        {
+          "name": "A",
+          "marks_each": 1,
+          "choose": 15,
+          "total": 15
+        },
+        {
+          "name": "B",
+          "marks_each": 2,
+          "choose": 10,
+          "total": 10
+        },
+        {
+          "name": "C",
+          "marks_each": 4,
+          "choose": 8,
+          "total": 8
+        },
+        {
+          "name": "D",
+          "marks_each": 10,
+          "choose": 6,
+          "total": 6
+        }
+      ]
+    }
+  ],
+  "unit_weights": [
+    {
+      "node_id": "n0016",
+      "title": "Assessment in Counselling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 37,
+      "avg_marks": 37.0,
+      "mark_share_pct": 19.1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0005",
+      "title": "Personality Development: Stages and Domains",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 33,
+      "avg_marks": 33.0,
+      "mark_share_pct": 17.0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0007",
+      "title": "Psychoanalytic Approaches to Personality",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 28,
+      "avg_marks": 28.0,
+      "mark_share_pct": 14.4,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0015",
+      "title": "Unit",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 25,
+      "avg_marks": 25.0,
+      "mark_share_pct": 12.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0012",
+      "title": "The Counsellor",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 23,
+      "avg_marks": 23.0,
+      "mark_share_pct": 11.9,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0010",
+      "title": "Introduction to Counselling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 11.3,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0014",
+      "title": "The Practice of Counselling",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 22,
+      "avg_marks": 22.0,
+      "mark_share_pct": 11.3,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "repeat_count": 0
+    },
+    {
+      "node_id": "n0003",
+      "title": "Essentials of Personality",
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "total_marks": 4,
+      "avg_marks": 4.0,
+      "mark_share_pct": 2.1,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "repeat_count": 0
+    }
+  ],
+  "families": [],
+  "questions": [
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A01",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "1",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "language",
+        "term",
+        "personality",
+        "has",
+        "derived"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.31,
+      "match_state": "suggested",
+      "stem": "From which language the term ‘personality’ has derived?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A02",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "2",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "pioneer",
+        "psychoanalytic",
+        "theory"
+      ],
+      "nodes": [
+        "n0010",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.275,
+      "match_state": "suggested",
+      "stem": "Name the pioneer of Psychoanalytic theory."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A03",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "3",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "stage",
+        "infants",
+        "learn",
+        "world",
+        "through",
+        "senses",
+        "actions"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.438,
+      "match_state": "suggested",
+      "stem": "Name the stage, infants learn about the world through their senses and actions."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A04",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "4",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "according",
+        "whom",
+        "personality",
+        "composed",
+        "set",
+        "traits",
+        "are",
+        "consistent"
+      ],
+      "nodes": [
+        "n0015",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.494,
+      "match_state": "suggested",
+      "stem": "According to whom personality is composed of a set of traits that are consistent across different situations?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A05",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "5",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "tool",
+        "used",
+        "measure",
+        "social",
+        "relationships",
+        "dynamics",
+        "within",
+        "group"
+      ],
+      "nodes": [
+        "n0016",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Which tool is used to measure social relationships and dynamics within a group?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A06",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "6",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "type",
+        "counselling",
+        "allow",
+        "clients",
+        "share",
+        "experiences",
+        "support",
+        "other"
+      ],
+      "nodes": [
+        "n0012",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.493,
+      "match_state": "suggested",
+      "stem": "The type of counselling, which allow clients to share experiences and support each other?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A07",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "7",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "process",
+        "thinking",
+        "own",
+        "thoughts",
+        "feelings",
+        "behaviours"
+      ],
+      "nodes": [
+        "n0005",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "stem": "Name the process of thinking about one’s own thoughts, feelings and behaviours."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A08",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "8",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "nativist",
+        "theory",
+        "language",
+        "development"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "stem": "Who proposed nativist theory of Language Development?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A09",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "9",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "stage",
+        "counsellor",
+        "client",
+        "counselling",
+        "process",
+        "moves",
+        "deeper",
+        "level"
+      ],
+      "nodes": [
+        "n0010",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.544,
+      "match_state": "suggested",
+      "stem": "In Which stage where the counsellor and client the counselling process moves to a deeper level of exploration?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A10",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "10",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "name",
+        "technique",
+        "counselling"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.386,
+      "match_state": "suggested",
+      "stem": "Name one technique of counselling."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A11",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "11",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "component",
+        "emotional",
+        "development"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.562,
+      "match_state": "suggested",
+      "stem": "Give one component of Emotional Development."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A12",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "12",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "stated",
+        "personality",
+        "dynamic",
+        "organisation",
+        "within",
+        "individual",
+        "those"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.491,
+      "match_state": "suggested",
+      "stem": "Who stated “Personality is the dynamic organisation within the individual of those psychophysical systems that determine his unique adjustments to the environment.”?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A13",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "13",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "does",
+        "iacp",
+        "stands"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.251,
+      "match_state": "suggested",
+      "stem": "What does IACP stands for?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A14",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "14",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "who",
+        "proposed",
+        "theory",
+        "cognitive",
+        "development"
+      ],
+      "nodes": [
+        "n0005",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.545,
+      "match_state": "suggested",
+      "stem": "Who proposed Theory of Cognitive Development?"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_A15",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "15",
+      "section": "A",
+      "or_group": null,
+      "marks": 1,
+      "pdf_page": 1,
+      "keywords": [
+        "theory",
+        "emotional",
+        "development"
+      ],
+      "nodes": [
+        "n0005",
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.587,
+      "match_state": "suggested",
+      "stem": "Give one theory of Emotional Development. (1X10=10)"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B16",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "16",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "personality"
+      ],
+      "nodes": [
+        "n0007",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "stem": "Define personality."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B17",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "17",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 1,
+      "keywords": [
+        "self",
+        "concept"
+      ],
+      "nodes": [
+        "n0015",
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Explain self-concept."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B18",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "18",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meaning",
+        "psychomotor",
+        "development"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.473,
+      "match_state": "suggested",
+      "stem": "Meaning of Psychomotor Development."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B19",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "19",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "role",
+        "language",
+        "shaping",
+        "personality"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.489,
+      "match_state": "suggested",
+      "stem": "Analyse the role of language in shaping the personality."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B20",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "20",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "briefly",
+        "solution",
+        "focused",
+        "therapy",
+        "sfbt",
+        "counselling"
+      ],
+      "nodes": [
+        "n0014",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.526,
+      "match_state": "suggested",
+      "stem": "Briefly explain Solution-Focused Brief Therapy (SFBT) of counselling"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B21",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "21",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "purpose",
+        "anecdotal",
+        "records"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.59,
+      "match_state": "suggested",
+      "stem": "Purpose of Anecdotal Records."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B22",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "22",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "key",
+        "components",
+        "sociometric",
+        "tests"
+      ],
+      "nodes": [
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "stem": "Describe the key components of Sociometric tests."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B23",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "23",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "meaning",
+        "psychodynamic",
+        "therapy"
+      ],
+      "nodes": [
+        "n0014",
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.444,
+      "match_state": "suggested",
+      "stem": "Meaning of Psychodynamic Therapy."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B24",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "24",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "importance",
+        "active",
+        "listening",
+        "counselling"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.671,
+      "match_state": "suggested",
+      "stem": "Describe the importance of Active listening in counselling."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_B25",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "25",
+      "section": "B",
+      "or_group": null,
+      "marks": 2,
+      "pdf_page": 2,
+      "keywords": [
+        "various",
+        "activities",
+        "counsellor"
+      ],
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.744,
+      "match_state": "suggested",
+      "stem": "Brief the various activities of a counsellor. (2X5=10)"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_C26",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "26",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "nature",
+        "personality"
+      ],
+      "nodes": [
+        "n0015",
+        "n0003"
+      ],
+      "family": null,
+      "match_score": 0.57,
+      "match_state": "suggested",
+      "stem": "Evaluate the nature of personality."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_C27",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "27",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "environmental",
+        "factors",
+        "affecting",
+        "personality"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "stem": "Explain the environmental factors affecting personality."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_C28",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "28",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "stages",
+        "language",
+        "development"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.598,
+      "match_state": "suggested",
+      "stem": "Evaluate the stages of Language development."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_C29",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "29",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "major",
+        "components",
+        "emotional",
+        "development"
+      ],
+      "nodes": [
+        "n0005",
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.748,
+      "match_state": "suggested",
+      "stem": "Illustrate the major components of Emotional development."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_C30",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "30",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "major",
+        "themes",
+        "psychoanalytic",
+        "social",
+        "theory"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.643,
+      "match_state": "suggested",
+      "stem": "Analyse the major themes of Psychoanalytic social theory."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_C31",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "31",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "qualities",
+        "skills",
+        "effective",
+        "counsellor"
+      ],
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.826,
+      "match_state": "suggested",
+      "stem": "Explain the qualities and skills of an effective Counsellor."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_C32",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "32",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "techniques",
+        "counselling"
+      ],
+      "nodes": [
+        "n0016",
+        "n0014"
+      ],
+      "family": null,
+      "match_score": 0.839,
+      "match_state": "suggested",
+      "stem": "Explain any four techniques of Counselling."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_C33",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "33",
+      "section": "C",
+      "or_group": null,
+      "marks": 4,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "assessment",
+        "techniques",
+        "counselling",
+        "process"
+      ],
+      "nodes": [
+        "n0016",
+        "n0010"
+      ],
+      "family": null,
+      "match_score": 0.832,
+      "match_state": "suggested",
+      "stem": "Describe the types of Assessment techniques in Counselling Process. (4X5=20)"
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_D34",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "34",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "elucidate",
+        "different",
+        "theories",
+        "elements",
+        "personality"
+      ],
+      "nodes": [
+        "n0015"
+      ],
+      "family": null,
+      "match_score": 0.443,
+      "match_state": "suggested",
+      "stem": "Elucidate the different theories and elements of Personality."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_D35",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "35",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "piaget",
+        "vygotsky",
+        "theories",
+        "cognitive",
+        "development"
+      ],
+      "nodes": [
+        "n0005"
+      ],
+      "family": null,
+      "match_score": 0.596,
+      "match_state": "suggested",
+      "stem": "Compare and contrast Piaget’s and Vygotsky’s theories of Cognitive development."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_D36",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "36",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "freudian",
+        "classical",
+        "psychoanalytic",
+        "approach",
+        "personality"
+      ],
+      "nodes": [
+        "n0007"
+      ],
+      "family": null,
+      "match_score": 0.781,
+      "match_state": "suggested",
+      "stem": "Explain the Freudian (Classical Psychoanalytic) approach to Personality."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_D37",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "37",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "types",
+        "counselling"
+      ],
+      "nodes": [
+        "n0010",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.84,
+      "match_state": "suggested",
+      "stem": "Describe the Types of counselling."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_D38",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "38",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "evaluate",
+        "ethical",
+        "principles",
+        "counselling"
+      ],
+      "nodes": [
+        "n0012"
+      ],
+      "family": null,
+      "match_score": 0.549,
+      "match_state": "suggested",
+      "stem": "Evaluate the Ethical Principles of Counselling."
+    },
+    {
+      "id": "M21SO01SE_202503_7290a5f5_D39",
+      "paper_id": "M21SO01SE_202503_7290a5f5",
+      "num": "39",
+      "section": "D",
+      "or_group": null,
+      "marks": 10,
+      "pdf_page": 2,
+      "keywords": [
+        "analyse",
+        "methods",
+        "counselling"
+      ],
+      "nodes": [
+        "n0014",
+        "n0016"
+      ],
+      "family": null,
+      "match_score": 0.446,
+      "match_state": "suggested",
+      "stem": "Analyse the Methods of Counselling. (10X3=30)"
+    }
+  ]
+}

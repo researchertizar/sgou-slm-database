@@ -1,0 +1,2267 @@
+{
+  "course": "B21HS01SE",
+  "families": [
+    {
+      "avg_marks": 2.0,
+      "family": "f01",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "sewagram ashram"
+    },
+    {
+      "avg_marks": 1.5,
+      "family": "f02",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "religious significance amritsar"
+    },
+    {
+      "avg_marks": 1.0,
+      "family": "f03",
+      "nodes": [
+        "n0008"
+      ],
+      "sessions_count": 2,
+      "topic_hint": "name currency used exchange"
+    }
+  ],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202507,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "July 2025",
+      "sha256": "7fad54c4798147558599bf8f5d07bce7b19fdbcb9187675ff624bbe6f9dada33",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/358YanBNl6mDQRDkq4sFeUmFIlxesykhrob8LcZx.pdf"
+      ]
+    },
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202412,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 15,
+          "marks_each": 2,
+          "name": "B",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 10,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "December 2024",
+      "sha256": "17f971ce8a34b938886d5bc1d7f5f3530cd9037964851b9f76df2ec99f50a237",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/KnvrCzmDVHWJolBKoKCMTSkePTIsjRJhpeRWNAfc.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A01",
+      "keywords": [
+        "meaning",
+        "word",
+        "travelogue"
+      ],
+      "marks": 1,
+      "match_score": 0.316,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A02",
+      "keywords": [
+        "name",
+        "famous",
+        "travel",
+        "writers",
+        "malayalam"
+      ],
+      "marks": 1,
+      "match_score": 0.729,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0010"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A03",
+      "keywords": [
+        "was",
+        "narrative",
+        "hiuen",
+        "tsang"
+      ],
+      "marks": 1,
+      "match_score": 0.741,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A04",
+      "keywords": [
+        "who",
+        "wrote",
+        "travels",
+        "mogul",
+        "india"
+      ],
+      "marks": 1,
+      "match_score": 0.492,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0003"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "B21HS01SE_202507_7fad54c4_A05",
+      "keywords": [
+        "name",
+        "currency",
+        "used",
+        "exchange",
+        "india"
+      ],
+      "marks": 1,
+      "match_score": 0.71,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "B21HS01SE_202507_7fad54c4_A06",
+      "keywords": [
+        "religious",
+        "significance",
+        "amritsar"
+      ],
+      "marks": 1,
+      "match_score": 0.637,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A07",
+      "keywords": [
+        "was",
+        "tagore",
+        "philosophy",
+        "santiniketan"
+      ],
+      "marks": 1,
+      "match_score": 0.676,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A08",
+      "keywords": [
+        "significance",
+        "rock",
+        "paintings",
+        "bhimbetka",
+        "caves"
+      ],
+      "marks": 1,
+      "match_score": 0.592,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A09",
+      "keywords": [
+        "fort",
+        "kerala",
+        "called",
+        "tippu"
+      ],
+      "marks": 1,
+      "match_score": 0.301,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A10",
+      "keywords": [
+        "temple",
+        "associated",
+        "religious",
+        "ritual",
+        "called",
+        "kavu",
+        "theendal"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A11",
+      "keywords": [
+        "style",
+        "used",
+        "construct",
+        "malayattoor",
+        "church"
+      ],
+      "marks": 1,
+      "match_score": 0.549,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A12",
+      "keywords": [
+        "name",
+        "capital",
+        "city",
+        "vijayanagara",
+        "empire",
+        "14th",
+        "century"
+      ],
+      "marks": 1,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A13",
+      "keywords": [
+        "aim",
+        "establishment",
+        "rashtrabhasha",
+        "prachar",
+        "samiti"
+      ],
+      "marks": 1,
+      "match_score": 0.299,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A14",
+      "keywords": [
+        "name",
+        "mela",
+        "occurs",
+        "once",
+        "years"
+      ],
+      "marks": 1,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_A15",
+      "keywords": [
+        "name",
+        "traveler",
+        "who",
+        "narrated",
+        "diamond",
+        "mines",
+        "golconda"
+      ],
+      "marks": 1,
+      "match_score": 0.384,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B16",
+      "keywords": [
+        "write",
+        "varthamana",
+        "pustakam"
+      ],
+      "marks": 2,
+      "match_score": 0.547,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B17",
+      "keywords": [
+        "kitab",
+        "rehla"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B18",
+      "keywords": [
+        "account",
+        "marco",
+        "polo",
+        "travels"
+      ],
+      "marks": 2,
+      "match_score": 0.475,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0005"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B19",
+      "keywords": [
+        "six",
+        "voyages"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B20",
+      "keywords": [
+        "write",
+        "edward",
+        "terry"
+      ],
+      "marks": 2,
+      "match_score": 0.522,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B21",
+      "keywords": [
+        "who",
+        "alexander",
+        "cunningham"
+      ],
+      "marks": 2,
+      "match_score": 0.4,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0010"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21HS01SE_202507_7fad54c4_B22",
+      "keywords": [
+        "sewagram",
+        "ashram"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B23",
+      "keywords": [
+        "indo",
+        "saracenic",
+        "art"
+      ],
+      "marks": 2,
+      "match_score": 0.375,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B24",
+      "keywords": [
+        "write",
+        "fawcett"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B25",
+      "keywords": [
+        "prepare",
+        "concise",
+        "scholarly",
+        "kailasa",
+        "temple"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B26",
+      "keywords": [
+        "provide",
+        "account",
+        "significance",
+        "hyder",
+        "ali"
+      ],
+      "marks": 2,
+      "match_score": 0.333,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B27",
+      "keywords": [
+        "nalukettu"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B28",
+      "keywords": [
+        "hat",
+        "stones"
+      ],
+      "marks": 2,
+      "match_score": 0.554,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B29",
+      "keywords": [
+        "compose",
+        "sivappa",
+        "nayaka",
+        "bednore"
+      ],
+      "marks": 2,
+      "match_score": 0.503,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_B30",
+      "keywords": [
+        "provide",
+        "account",
+        "significance",
+        "masulipatanam"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C31",
+      "keywords": [
+        "archaeological",
+        "significance",
+        "ajanta",
+        "ellora",
+        "caves"
+      ],
+      "marks": 4,
+      "match_score": 0.629,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C32",
+      "keywords": [
+        "limitation",
+        "relying",
+        "ancient",
+        "indian",
+        "travelogues",
+        "historical",
+        "understanding",
+        "period"
+      ],
+      "marks": 4,
+      "match_score": 0.252,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C33",
+      "keywords": [
+        "examine",
+        "contribution",
+        "amir",
+        "khusru"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C34",
+      "keywords": [
+        "peculiar",
+        "features",
+        "edakkal",
+        "cave"
+      ],
+      "marks": 4,
+      "match_score": 0.517,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0011"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C35",
+      "keywords": [
+        "bring",
+        "out",
+        "criticism",
+        "regarding",
+        "accuracy",
+        "megasthenes",
+        "observation"
+      ],
+      "marks": 4,
+      "match_score": 0.265,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C36",
+      "keywords": [
+        "compare",
+        "works",
+        "hein",
+        "hiuen",
+        "tsang"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C37",
+      "keywords": [
+        "examine",
+        "criticism",
+        "levelled",
+        "against",
+        "english",
+        "travelogues",
+        "regarding",
+        "depiction"
+      ],
+      "marks": 4,
+      "match_score": 0.385,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C38",
+      "keywords": [
+        "significance",
+        "religious",
+        "tourism",
+        "india"
+      ],
+      "marks": 4,
+      "match_score": 0.698,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C39",
+      "keywords": [
+        "architectural",
+        "style",
+        "padmanabhapuram",
+        "palace"
+      ],
+      "marks": 4,
+      "match_score": 0.617,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_C40",
+      "keywords": [
+        "examine",
+        "significance",
+        "khajuraho",
+        "madhya",
+        "pradesh"
+      ],
+      "marks": 4,
+      "match_score": 0.381,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_D41",
+      "keywords": [
+        "critically",
+        "evaluate",
+        "significance",
+        "ancient",
+        "indian",
+        "travelogue"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_D42",
+      "keywords": [
+        "far",
+        "cultural",
+        "destinations",
+        "help",
+        "growth",
+        "tourism"
+      ],
+      "marks": 10,
+      "match_score": 0.538,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010"
+      ],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_D43",
+      "keywords": [
+        "accounts",
+        "foreign",
+        "travelers",
+        "are",
+        "valuable",
+        "sources",
+        "history",
+        "comment"
+      ],
+      "marks": 10,
+      "match_score": 0.35,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202507_7fad54c4_D44",
+      "keywords": [
+        "analyse",
+        "significance",
+        "sacred",
+        "spaces",
+        "creating",
+        "rich",
+        "cultural",
+        "tradition"
+      ],
+      "marks": 10,
+      "match_score": 0.398,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0010"
+      ],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202507_7fad54c4",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A01",
+      "keywords": [
+        "who",
+        "wrote",
+        "indica"
+      ],
+      "marks": 1,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A02",
+      "keywords": [
+        "who",
+        "was",
+        "founder",
+        "maurya",
+        "dynasty"
+      ],
+      "marks": 1,
+      "match_score": 0.336,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0004"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A03",
+      "keywords": [
+        "name",
+        "work",
+        "hien"
+      ],
+      "marks": 1,
+      "match_score": 0.624,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0003"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A04",
+      "keywords": [
+        "who",
+        "first",
+        "discovered",
+        "bhimbetka"
+      ],
+      "marks": 1,
+      "match_score": 0.67,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A05",
+      "keywords": [
+        "name",
+        "work",
+        "marco",
+        "polo"
+      ],
+      "marks": 1,
+      "match_score": 0.569,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A06",
+      "keywords": [
+        "who",
+        "built",
+        "bekal",
+        "fort"
+      ],
+      "marks": 1,
+      "match_score": 0.671,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A07",
+      "keywords": [
+        "who",
+        "attacked",
+        "cheraman",
+        "mosque"
+      ],
+      "marks": 1,
+      "match_score": 0.459,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A08",
+      "keywords": [
+        "who",
+        "conceptualised",
+        "constructed",
+        "golden",
+        "temple"
+      ],
+      "marks": 1,
+      "match_score": 0.697,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A09",
+      "keywords": [
+        "who",
+        "constructed",
+        "shrine",
+        "bodh",
+        "gaya"
+      ],
+      "marks": 1,
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": "f03",
+      "id": "B21HS01SE_202412_17f971ce_A10",
+      "keywords": [
+        "was",
+        "name",
+        "currency",
+        "used",
+        "exchange",
+        "india"
+      ],
+      "marks": 1,
+      "match_score": 0.687,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A11",
+      "keywords": [
+        "who",
+        "called",
+        "hawkins",
+        "english",
+        "khan"
+      ],
+      "marks": 1,
+      "match_score": 0.753,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0006"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A12",
+      "keywords": [
+        "who",
+        "published",
+        "travelogues",
+        "peter",
+        "mundy"
+      ],
+      "marks": 1,
+      "match_score": 0.651,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A13",
+      "keywords": [
+        "who",
+        "was",
+        "instrumental",
+        "founding",
+        "french",
+        "east",
+        "india",
+        "company"
+      ],
+      "marks": 1,
+      "match_score": 0.65,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0005"
+      ],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A14",
+      "keywords": [
+        "city",
+        "known",
+        "diamonds",
+        "golconda"
+      ],
+      "marks": 1,
+      "match_score": 0.658,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_A15",
+      "keywords": [
+        "who",
+        "was",
+        "ruling",
+        "india",
+        "batutta",
+        "visited"
+      ],
+      "marks": 1,
+      "match_score": 0.573,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B16",
+      "keywords": [
+        "contributions",
+        "hiuentsang"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B17",
+      "keywords": [
+        "major",
+        "challenges",
+        "faced",
+        "medieval",
+        "travellers",
+        "india"
+      ],
+      "marks": 2,
+      "match_score": 0.618,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B18",
+      "keywords": [
+        "does",
+        "malayattoor",
+        "church",
+        "influence",
+        "religious",
+        "realm",
+        "kerala"
+      ],
+      "marks": 2,
+      "match_score": 0.251,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B19",
+      "keywords": [
+        "importance",
+        "thiruchirappalli",
+        "heritage",
+        "centre"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f01",
+      "id": "B21HS01SE_202412_17f971ce_B20",
+      "keywords": [
+        "sewagram",
+        "ashram"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0009"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": "f02",
+      "id": "B21HS01SE_202412_17f971ce_B21",
+      "keywords": [
+        "religious",
+        "significance",
+        "amritsar"
+      ],
+      "marks": 2,
+      "match_score": 0.637,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B22",
+      "keywords": [
+        "sir",
+        "thomas",
+        "roe",
+        "influenced",
+        "mughal",
+        "court",
+        "establishing",
+        "british"
+      ],
+      "marks": 2,
+      "match_score": 0.342,
+      "match_state": "suggested",
+      "nodes": [
+        "n0006",
+        "n0008"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B23",
+      "keywords": [
+        "write",
+        "francois",
+        "bernier"
+      ],
+      "marks": 2,
+      "match_score": 0.579,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0006"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B24",
+      "keywords": [
+        "amir",
+        "khusaru"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B25",
+      "keywords": [
+        "prepare",
+        "travelogues",
+        "kerala",
+        "historical",
+        "significance"
+      ],
+      "marks": 2,
+      "match_score": 0.307,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0002"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B26",
+      "keywords": [
+        "importance",
+        "palakkad",
+        "fort",
+        "kerala",
+        "history"
+      ],
+      "marks": 2,
+      "match_score": 0.457,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0012"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B27",
+      "keywords": [
+        "briefly",
+        "cultural",
+        "siginificance",
+        "padmanaphapuram",
+        "palace"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B28",
+      "keywords": [
+        "briefly",
+        "describes",
+        "importance",
+        "hampi"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B29",
+      "keywords": [
+        "does",
+        "thunjan",
+        "parambu",
+        "influence",
+        "malayalam",
+        "literature"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_B30",
+      "keywords": [
+        "analyse",
+        "historical",
+        "significance",
+        "indica"
+      ],
+      "marks": 2,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C31",
+      "keywords": [
+        "briefly",
+        "importance",
+        "bhimbethka"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C32",
+      "keywords": [
+        "make",
+        "khajuraho"
+      ],
+      "marks": 4,
+      "match_score": 0.351,
+      "match_state": "suggested",
+      "nodes": [
+        "n0011",
+        "n0010"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C33",
+      "keywords": [
+        "briefly",
+        "mention",
+        "cultural",
+        "significance",
+        "thanjavoor"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C34",
+      "keywords": [
+        "assess",
+        "significance",
+        "bodhgaya"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C35",
+      "keywords": [
+        "briefly",
+        "travalogues",
+        "marco",
+        "polo"
+      ],
+      "marks": 4,
+      "match_score": 0.269,
+      "match_state": "suggested",
+      "nodes": [
+        "n0005",
+        "n0004"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C36",
+      "keywords": [
+        "briefly",
+        "prepare",
+        "malayalam",
+        "travelogues"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C37",
+      "keywords": [
+        "educational",
+        "aspects",
+        "santinikethan"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C38",
+      "keywords": [
+        "prepare",
+        "edakkal",
+        "caves"
+      ],
+      "marks": 4,
+      "match_score": 0.376,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C39",
+      "keywords": [
+        "assess",
+        "cultural",
+        "significance",
+        "pazhassinikadavu",
+        "temple"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_C40",
+      "keywords": [
+        "briefly",
+        "narrate",
+        "cultural",
+        "significance",
+        "sabarimala"
+      ],
+      "marks": 4,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "40",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_D41",
+      "keywords": [
+        "briefly",
+        "archaeological",
+        "sites",
+        "palakkad"
+      ],
+      "marks": 10,
+      "match_score": 0.479,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0011"
+      ],
+      "num": "41",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_D42",
+      "keywords": [
+        "evaluate",
+        "historical",
+        "destinations",
+        "india",
+        "importance"
+      ],
+      "marks": 10,
+      "match_score": 0.453,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0008"
+      ],
+      "num": "42",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_D43",
+      "keywords": [
+        "examine",
+        "various",
+        "religious",
+        "sites",
+        "india",
+        "emphasise",
+        "significance"
+      ],
+      "marks": 10,
+      "match_score": 0.607,
+      "match_state": "suggested",
+      "nodes": [
+        "n0009",
+        "n0008"
+      ],
+      "num": "43",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B21HS01SE_202412_17f971ce_D44",
+      "keywords": [
+        "narrate",
+        "contributions",
+        "made",
+        "medieval",
+        "travellers",
+        "indian",
+        "history"
+      ],
+      "marks": 10,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "44",
+      "or_group": null,
+      "paper_id": "B21HS01SE_202412_17f971ce",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 2,
+  "total_marks_observed": 250,
+  "unique_sessions": 2,
+  "unit_weights": [
+    {
+      "avg_marks": 29.5,
+      "mark_share_pct": 20.0,
+      "node_id": "n0010",
+      "repeat_count": 1,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Historical Destinations in India and Their Significance",
+      "total_marks": 59
+    },
+    {
+      "avg_marks": 22.0,
+      "mark_share_pct": 14.9,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 5 Sacred Geography",
+      "total_marks": 44
+    },
+    {
+      "avg_marks": 21.5,
+      "mark_share_pct": 14.6,
+      "node_id": "n0011",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Historical Destinations of Kerala",
+      "total_marks": 43
+    },
+    {
+      "avg_marks": 20.5,
+      "mark_share_pct": 13.9,
+      "node_id": "n0008",
+      "repeat_count": 2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 1 Religious Destinations in India and Their Significance",
+      "total_marks": 41
+    },
+    {
+      "avg_marks": 14.0,
+      "mark_share_pct": 9.5,
+      "node_id": "n0009",
+      "repeat_count": 2,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Cultural Destinations in India and Their Significance",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 12.5,
+      "mark_share_pct": 8.5,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (10m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 2 Foreign Travellers in Ancient India and Their Accounts",
+      "total_marks": 25
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 6.8,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 3 Foreign Travellers in Early Medieval India and Their Accounts",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 6.8,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 4 Foreign Travellers in Mughal India and Their Accounts",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 6.5,
+      "mark_share_pct": 4.4,
+      "node_id": "n0006",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 2,
+      "sessions_total": 2,
+      "title": "Unit 5 Foreign Travellers in Modern India and Their Accounts",
+      "total_marks": 13
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.7,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 2,
+      "title": "Unit 1 Significance of Travelogues in the Reconstruction of History",
+      "total_marks": 2
+    }
+  ]
+}

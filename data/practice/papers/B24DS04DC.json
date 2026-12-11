@@ -1,0 +1,1242 @@
+{
+  "course": "B24DS04DC",
+  "families": [],
+  "mode": "reference",
+  "papers": [
+    {
+      "duration_hours": 3.0,
+      "exam_date": 202508,
+      "flag_reason": null,
+      "max_marks": 70,
+      "ocr_used": false,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "qp_code": "ENROLLMENT",
+      "sections": [
+        {
+          "choose": 15,
+          "marks_each": 1,
+          "name": "A",
+          "total": 15
+        },
+        {
+          "choose": 10,
+          "marks_each": 2,
+          "name": "B",
+          "total": 10
+        },
+        {
+          "choose": 10,
+          "marks_each": 4,
+          "name": "C",
+          "total": 10
+        },
+        {
+          "choose": 4,
+          "marks_each": 15,
+          "name": "D",
+          "total": 4
+        }
+      ],
+      "session": "August 2025",
+      "sha256": "c4093b9536c34968107a07e72927ed58c19741d3aac38e7a6188f75200d8b31b",
+      "status": "parsed",
+      "urls": [
+        "https://d198y4z1gpgoxg.cloudfront.net/uploads/expreviousquestion/5eZlFrIkwnb8W9iT6LrZw6G2QwPpz4JBpPI25sMq.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A01",
+      "keywords": [
+        "data",
+        "independence"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0002",
+        "n0027"
+      ],
+      "num": "1",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A02",
+      "keywords": [
+        "database"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0024"
+      ],
+      "num": "2",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A03",
+      "keywords": [
+        "concurrency",
+        "control"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0028"
+      ],
+      "num": "3",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A04",
+      "keywords": [
+        "mention",
+        "characteristics",
+        "application",
+        "programmers"
+      ],
+      "marks": 1,
+      "match_score": 0.377,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003"
+      ],
+      "num": "4",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A05",
+      "keywords": [
+        "ddl",
+        "stands"
+      ],
+      "marks": 1,
+      "match_score": 0.267,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022"
+      ],
+      "num": "5",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A06",
+      "keywords": [
+        "sql",
+        "clause",
+        "used",
+        "order",
+        "tuples",
+        "result",
+        "query"
+      ],
+      "marks": 1,
+      "match_score": 0.808,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "6",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A07",
+      "keywords": [
+        "view"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0010"
+      ],
+      "num": "7",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A08",
+      "keywords": [
+        "datatypes",
+        "sql"
+      ],
+      "marks": 1,
+      "match_score": 0.311,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "num": "8",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A09",
+      "keywords": [
+        "cursor",
+        "sql"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013",
+        "n0012"
+      ],
+      "num": "9",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A10",
+      "keywords": [
+        "transaction"
+      ],
+      "marks": 1,
+      "match_score": 1.0,
+      "match_state": "suggested",
+      "nodes": [
+        "n0017",
+        "n0016"
+      ],
+      "num": "10",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A11",
+      "keywords": [
+        "does",
+        "nosql",
+        "stand"
+      ],
+      "marks": 1,
+      "match_score": 0.623,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030",
+        "n0022"
+      ],
+      "num": "11",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A12",
+      "keywords": [
+        "document",
+        "mongodb"
+      ],
+      "marks": 1,
+      "match_score": 0.646,
+      "match_state": "suggested",
+      "nodes": [
+        "n0023",
+        "n0029"
+      ],
+      "num": "12",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A13",
+      "keywords": [
+        "does",
+        "cql",
+        "provide"
+      ],
+      "marks": 1,
+      "match_score": 0.0,
+      "match_state": "unmatched",
+      "nodes": [],
+      "num": "13",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A14",
+      "keywords": [
+        "main",
+        "storage",
+        "system",
+        "used",
+        "hadoop"
+      ],
+      "marks": 1,
+      "match_score": 0.619,
+      "match_state": "suggested",
+      "nodes": [
+        "n0029",
+        "n0027"
+      ],
+      "num": "14",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_A15",
+      "keywords": [
+        "dbaas"
+      ],
+      "marks": 1,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0030"
+      ],
+      "num": "15",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "A",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B16",
+      "keywords": [
+        "name",
+        "data",
+        "models"
+      ],
+      "marks": 2,
+      "match_score": 0.483,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "num": "16",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B17",
+      "keywords": [
+        "tier",
+        "architecture"
+      ],
+      "marks": 2,
+      "match_score": 0.849,
+      "match_state": "suggested",
+      "nodes": [
+        "n0003",
+        "n0030"
+      ],
+      "num": "17",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B18",
+      "keywords": [
+        "functional",
+        "dependency",
+        "example"
+      ],
+      "marks": 2,
+      "match_score": 0.69,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0030"
+      ],
+      "num": "18",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B19",
+      "keywords": [
+        "command",
+        "used",
+        "permanently",
+        "delete",
+        "entire",
+        "database",
+        "write",
+        "its"
+      ],
+      "marks": 2,
+      "match_score": 0.464,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0010"
+      ],
+      "num": "19",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B20",
+      "keywords": [
+        "write",
+        "sql",
+        "block",
+        "print",
+        "hello",
+        "world"
+      ],
+      "marks": 2,
+      "match_score": 0.766,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0014"
+      ],
+      "num": "20",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B21",
+      "keywords": [
+        "implicit",
+        "cursor",
+        "its",
+        "attributes"
+      ],
+      "marks": 2,
+      "match_score": 0.505,
+      "match_state": "suggested",
+      "nodes": [
+        "n0013"
+      ],
+      "num": "21",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 1,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B22",
+      "keywords": [
+        "conditions",
+        "deadlock"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0020"
+      ],
+      "num": "22",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B23",
+      "keywords": [
+        "characteristics",
+        "sql"
+      ],
+      "marks": 2,
+      "match_score": 0.347,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0003"
+      ],
+      "num": "23",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B24",
+      "keywords": [
+        "cap",
+        "theorem"
+      ],
+      "marks": 2,
+      "match_score": 0.8,
+      "match_state": "suggested",
+      "nodes": [
+        "n0022",
+        "n0025"
+      ],
+      "num": "24",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_B25",
+      "keywords": [
+        "data",
+        "replication",
+        "its",
+        "use"
+      ],
+      "marks": 2,
+      "match_score": 0.422,
+      "match_state": "suggested",
+      "nodes": [
+        "n0028",
+        "n0030"
+      ],
+      "num": "25",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "B",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C26",
+      "keywords": [
+        "database",
+        "anomalies"
+      ],
+      "marks": 4,
+      "match_score": 0.638,
+      "match_state": "suggested",
+      "nodes": [
+        "n0007",
+        "n0025"
+      ],
+      "num": "26",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C27",
+      "keywords": [
+        "constraints",
+        "types"
+      ],
+      "marks": 4,
+      "match_score": 0.474,
+      "match_state": "suggested",
+      "nodes": [
+        "n0008",
+        "n0005"
+      ],
+      "num": "27",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C28",
+      "keywords": [
+        "given",
+        "table",
+        "emp",
+        "empno",
+        "empname",
+        "designation",
+        "write",
+        "sql"
+      ],
+      "marks": 4,
+      "match_score": 0.324,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "28",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C29",
+      "keywords": [
+        "advantages",
+        "disadvantages",
+        "views"
+      ],
+      "marks": 4,
+      "match_score": 0.834,
+      "match_state": "suggested",
+      "nodes": [
+        "n0010",
+        "n0002"
+      ],
+      "num": "29",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C30",
+      "keywords": [
+        "special",
+        "operators",
+        "sql"
+      ],
+      "marks": 4,
+      "match_score": 0.633,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012"
+      ],
+      "num": "30",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C31",
+      "keywords": [
+        "sql",
+        "procedures",
+        "its",
+        "parts"
+      ],
+      "marks": 4,
+      "match_score": 0.458,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014",
+        "n0015"
+      ],
+      "num": "31",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C32",
+      "keywords": [
+        "sql",
+        "conditional",
+        "statements"
+      ],
+      "marks": 4,
+      "match_score": 0.722,
+      "match_state": "suggested",
+      "nodes": [
+        "n0012",
+        "n0013"
+      ],
+      "num": "32",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C33",
+      "keywords": [
+        "parameter",
+        "modes",
+        "procedures"
+      ],
+      "marks": 4,
+      "match_score": 0.755,
+      "match_state": "suggested",
+      "nodes": [
+        "n0014"
+      ],
+      "num": "33",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C34",
+      "keywords": [
+        "types",
+        "schedules",
+        "dbms"
+      ],
+      "marks": 4,
+      "match_score": 0.699,
+      "match_state": "suggested",
+      "nodes": [
+        "n0018",
+        "n0002"
+      ],
+      "num": "34",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_C35",
+      "keywords": [
+        "key",
+        "features",
+        "distributed",
+        "databases"
+      ],
+      "marks": 4,
+      "match_score": 0.683,
+      "match_state": "suggested",
+      "nodes": [
+        "n0027",
+        "n0030"
+      ],
+      "num": "35",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "C",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_D36",
+      "keywords": [
+        "model",
+        "its",
+        "various",
+        "components",
+        "draw",
+        "hospital",
+        "management",
+        "system"
+      ],
+      "marks": 15,
+      "match_score": 0.319,
+      "match_state": "suggested",
+      "nodes": [
+        "n0004",
+        "n0030"
+      ],
+      "num": "36",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_D37",
+      "keywords": [
+        "concurrency",
+        "control",
+        "implemented",
+        "dbms"
+      ],
+      "marks": 15,
+      "match_score": 0.388,
+      "match_state": "suggested",
+      "nodes": [
+        "n0028",
+        "n0003"
+      ],
+      "num": "37",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_D38",
+      "keywords": [
+        "key",
+        "features",
+        "working",
+        "mongo"
+      ],
+      "marks": 15,
+      "match_score": 0.442,
+      "match_state": "suggested",
+      "nodes": [
+        "n0024",
+        "n0023"
+      ],
+      "num": "38",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    },
+    {
+      "family": null,
+      "id": "B24DS04DC_202508_c4093b95_D39",
+      "keywords": [
+        "data",
+        "fragmentation",
+        "types",
+        "advantages",
+        "disadvantages",
+        "6marks"
+      ],
+      "marks": 15,
+      "match_score": 0.365,
+      "match_state": "suggested",
+      "nodes": [
+        "n0028"
+      ],
+      "num": "39",
+      "or_group": null,
+      "paper_id": "B24DS04DC_202508_c4093b95",
+      "pdf_page": 2,
+      "section": "D",
+      "stem": null
+    }
+  ],
+  "schema": "papers/1",
+  "tier": 1,
+  "total_marks_observed": 135,
+  "unique_sessions": 1,
+  "unit_weights": [
+    {
+      "avg_marks": 33.0,
+      "mark_share_pct": 14.1,
+      "node_id": "n0028",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Data Fragmentation and Replication",
+      "total_marks": 33
+    },
+    {
+      "avg_marks": 28.0,
+      "mark_share_pct": 12.0,
+      "node_id": "n0030",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Future Trends in Databases",
+      "total_marks": 28
+    },
+    {
+      "avg_marks": 20.0,
+      "mark_share_pct": 8.5,
+      "node_id": "n0003",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Database System Architecture",
+      "total_marks": 20
+    },
+    {
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.7,
+      "node_id": "n0023",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Types of NoSQL Databases",
+      "total_marks": 18
+    },
+    {
+      "avg_marks": 18.0,
+      "mark_share_pct": 7.7,
+      "node_id": "n0024",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 NoSQL Database Examples",
+      "total_marks": 18
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.4,
+      "node_id": "n0004",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec D (15m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 ER Model",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 15.0,
+      "mark_share_pct": 6.4,
+      "node_id": "n0012",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Introduction to PL/SQL",
+      "total_marks": 15
+    },
+    {
+      "avg_marks": 10.0,
+      "mark_share_pct": 4.3,
+      "node_id": "n0014",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Procedures and Functions",
+      "total_marks": 10
+    },
+    {
+      "avg_marks": 9.0,
+      "mark_share_pct": 3.8,
+      "node_id": "n0002",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Introduction to DBMS",
+      "total_marks": 9
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.4,
+      "node_id": "n0008",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 SQL Concepts",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 8.0,
+      "mark_share_pct": 3.4,
+      "node_id": "n0010",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Views and Transaction Control Commands",
+      "total_marks": 8
+    },
+    {
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.0,
+      "node_id": "n0013",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Cursors",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 7.0,
+      "mark_share_pct": 3.0,
+      "node_id": "n0027",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Distributed Database Concepts",
+      "total_marks": 7
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.6,
+      "node_id": "n0007",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Functional Dependency",
+      "total_marks": 6
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.6,
+      "node_id": "n0022",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Introduction to NoSQL",
+      "total_marks": 6
+    },
+    {
+      "avg_marks": 6.0,
+      "mark_share_pct": 2.6,
+      "node_id": "n0025",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 NoSQL in Practice",
+      "total_marks": 6
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "node_id": "n0005",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 ER Model to Database Schema",
+      "total_marks": 5
+    },
+    {
+      "avg_marks": 5.0,
+      "mark_share_pct": 2.1,
+      "node_id": "n0018",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)",
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 2 Serializability",
+      "total_marks": 5
+    },
+    {
+      "avg_marks": 4.0,
+      "mark_share_pct": 1.7,
+      "node_id": "n0015",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec C (4m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Triggers",
+      "total_marks": 4
+    },
+    {
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.9,
+      "node_id": "n0020",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec B (2m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 4 Deadlocks",
+      "total_marks": 2
+    },
+    {
+      "avg_marks": 2.0,
+      "mark_share_pct": 0.9,
+      "node_id": "n0029",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 3 Big data and Data bases",
+      "total_marks": 2
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "node_id": "n0016",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Part - 2 Block 04 Transaction Management",
+      "total_marks": 1
+    },
+    {
+      "avg_marks": 1.0,
+      "mark_share_pct": 0.4,
+      "node_id": "n0017",
+      "repeat_count": 0,
+      "sec_types": [
+        "Sec A (1m)"
+      ],
+      "sessions_hit": 1,
+      "sessions_total": 1,
+      "title": "Unit 1 Introduction to Transaction Management",
+      "total_marks": 1
+    }
+  ]
+}

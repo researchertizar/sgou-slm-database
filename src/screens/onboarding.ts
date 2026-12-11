@@ -1,3 +1,4 @@
+/** Optional first-use programme and semester selection; the app remains navigable when onboarding is skipped. */
 import { escHtml, LEVEL_INFO } from '../data/client';
 import type { CatalogueIndex, Level } from '../types/catalogue';
 import { brandMarkSvg, icon } from '../ui/icons';
