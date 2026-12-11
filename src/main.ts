@@ -25,7 +25,7 @@ import { ICON_SPRITE, brandMarkSvg, icon } from './ui/icons';
 import { applyTheme, computeWindowClass, copyToClipboard, dismissUpdateToast, renderNavItems, showSnack, showUpdateToast } from './ui/shell';
 
 declare const __APP_VERSION__: string;
-const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.0.2';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v2.1.0';
 
 const loadReaderMod = () => import('./reader/reader-view');
 const loadSupportMod = () => import('./sheets/support');
