@@ -1,6 +1,7 @@
 /** PDF.js adapter: resolves sources and schedules bounded page rendering, text search, and outline extraction. */
 import { getWorkerBase } from '../data/client';
 import { isPdfMagicHeader, OFFLINE_CACHE_NAME } from '../offline/downloads';
+import { normalizeLegacyTextContent } from './legacy-fonts';
 
 export const MIN_SCALE = 0.35;
 export const MAX_SCALE = 3.5;
@@ -414,7 +415,7 @@ export async function mountPdfDocument(params: {
       textLayer.style.setProperty('--scale-factor', String(textViewport.scale));
 
       try {
-        const textContent = await page.getTextContent();
+        const textContent = normalizeLegacyTextContent(await page.getTextContent());
         if (destroyed) return;
         const plain = textContent.items.map((it) => it.str || '').join(' ').replace(/\s+/g, ' ').trim();
         pageTextCache.set(pageNum, plain);
@@ -575,7 +576,7 @@ export async function mountPdfDocument(params: {
     if (cached !== undefined) return cached;
     if (!pdfDoc) return '';
     const page = await pdfDoc.getPage(p);
-    const content = await page.getTextContent();
+    const content = normalizeLegacyTextContent(await page.getTextContent());
     const text = content.items.map((it) => it.str || '').join(' ').replace(/\s+/g, ' ').trim();
     pageTextCache.set(p, text);
     return text;
