@@ -1,16 +1,7 @@
-/** Backward-compatible importer for legacy local state; migration should be safe to retry and preserve recoverable data. */
-import { safeFilename } from '../data/client';
-import type { AppStore } from '../state/store';
-import type { CatalogueIndex, ComfortMode, Doc, DownloadRecord } from '../types/catalogue';
-
-interface LegacyDownloadEntry {
-  code?: string;
-  name?: string;
-  prog?: string;
-  filename?: string;
-  url?: string;
-  timestamp?: number;
-}
+/** Idempotent migration from legacy v1/v2 localStorage keys into v3 store without losing offline PDFs. */
+import { safeFilename } from '../core/security';
+import type { CatalogueIndex, ComfortMode, Doc, DownloadRecord } from '../core/types';
+import type { V3Store } from './store';
 
 const VALID_COMFORT: ReadonlySet<ComfortMode> = new Set(['normal', 'sepia', 'dark', 'contrast']);
 
@@ -38,89 +29,81 @@ function findMatchingDoc(index: CatalogueIndex, url: string, code: string): Doc 
   return null;
 }
 
-/**
- * One-time idempotent migration from `legacy/v1` localStorage keys to v2 `sgou-st-*` state,
- * freeing obsolete multi-hundred-KB v1 catalogue JSON blobs from synchronous localStorage.
- */
-export function migrateLegacyV1State(store: AppStore, index: CatalogueIndex): void {
+export function migrateLegacyState(store: V3Store, index: CatalogueIndex): void {
   if (typeof localStorage === 'undefined' || store.get('v1mig', false)) return;
 
   try {
     const legacyTheme = localStorage.getItem('sgou-theme-v2');
-    if ((legacyTheme === 'light' || legacyTheme === 'dark') && store.getTheme() === 'system') {
+    if ((legacyTheme === 'light' || legacyTheme === 'dark') && store.theme.value === 'system') {
       store.setTheme(legacyTheme);
     }
 
     const legacyFilter = localStorage.getItem('sgou-pdf-filter') as ComfortMode | null;
-    if (legacyFilter && VALID_COMFORT.has(legacyFilter) && store.getComfort() === 'normal') {
+    if (legacyFilter && VALID_COMFORT.has(legacyFilter) && store.comfort.value === 'normal') {
       store.setComfort(legacyFilter);
     }
 
     const pinnedNames = safeJson<unknown>(localStorage.getItem('sgou-pinned-progs'));
     if (Array.isArray(pinnedNames) && pinnedNames.length > 0) {
-      const byNormName = new Map<string, number>();
+      const byNorm = new Map<string, number>();
       for (const p of index.programmes) {
-        byNormName.set(p.s.trim().toLowerCase(), p.index);
-        byNormName.set(p.n.trim().toLowerCase(), p.index);
-        byNormName.set(p.id.trim().toLowerCase(), p.index);
+        byNorm.set(p.s.trim().toLowerCase(), p.index);
+        byNorm.set(p.n.trim().toLowerCase(), p.index);
+        byNorm.set(p.id.trim().toLowerCase(), p.index);
       }
-
-      const stars = new Set(store.getStars());
+      const nextStars = new Set(store.stars.value);
       let firstMatch: number | null = null;
       for (const item of pinnedNames) {
         if (typeof item !== 'string') continue;
-        const pi = byNormName.get(item.trim().toLowerCase());
+        const pi = byNorm.get(item.trim().toLowerCase());
         if (pi != null) {
-          stars.add(pi);
+          nextStars.add(pi);
           if (firstMatch === null) firstMatch = pi;
         }
       }
-      if (stars.size > 0) store.setStars(Array.from(stars));
-      if (store.getMine() === null && firstMatch !== null) store.setMine(firstMatch);
+      if (nextStars.size > 0) store.setStars(Array.from(nextStars));
+      if (store.mine.value === null && firstMatch !== null) store.setMine(firstMatch);
     }
 
     if (localStorage.getItem('sgou-onboarded') === 'true') {
-      store.set('skip', true);
+      store.setSkipOnboarding(true);
     }
 
     const legacyRecent = safeJson<unknown>(localStorage.getItem('sgou-recent'));
-    if (Array.isArray(legacyRecent) && store.getRecentSearches().length === 0) {
+    if (Array.isArray(legacyRecent) && store.recentSearches.value.length === 0) {
       const cleaned = legacyRecent.filter((q): q is string => typeof q === 'string' && q.trim().length > 0).slice(0, 5);
       if (cleaned.length > 0) store.setRecentSearches(cleaned);
     }
 
     const legacyDl = safeJson<unknown>(localStorage.getItem('sgou-dl-history'));
-    if (Array.isArray(legacyDl) && store.getDownloads().length === 0) {
+    if (Array.isArray(legacyDl) && store.downloads.value.length === 0) {
       const migrated: DownloadRecord[] = [];
       for (const rawEntry of legacyDl) {
         if (!rawEntry || typeof rawEntry !== 'object') continue;
-        const entry = rawEntry as LegacyDownloadEntry;
-        const url = typeof entry.url === 'string' ? entry.url.trim() : '';
+        const e = rawEntry as { code?: string; name?: string; prog?: string; filename?: string; url?: string; timestamp?: number };
+        const url = typeof e.url === 'string' ? e.url.trim() : '';
         if (!url) continue;
-        const matched = findMatchingDoc(index, url, entry.code ?? '');
-        const rawName = (entry.filename || entry.name || matched?.fname || 'Document').replace(/\.pdf$/i, '');
+        const matched = findMatchingDoc(index, url, e.code ?? '');
+        const rawName = (e.filename || e.name || matched?.fname || 'Document').replace(/\.pdf$/i, '');
         migrated.push({
           url: matched?.url || url,
           fname: safeFilename(rawName) || 'Document',
           sizeBytes: 0,
-          prog: entry.prog || matched?.prog || 'SGOU',
+          prog: e.prog || matched?.prog || 'SGOU',
           kind: matched?.kind ?? (/expreviousquestion|question/i.test(url) ? 'paper' : 'book'),
           spec: matched?.spec ?? '',
-          t: typeof entry.timestamp === 'number' && entry.timestamp > 0 ? entry.timestamp : Date.now()
+          t: typeof e.timestamp === 'number' && e.timestamp > 0 ? e.timestamp : Date.now()
         });
       }
       if (migrated.length > 0) store.setDownloads(migrated.slice(0, 25));
     }
 
-    // Reclaim synchronous localStorage quota previously consumed by v1 JSON catalogue mirrors
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const key = localStorage.key(i);
-      if (key && key.startsWith('sgou_cache_')) {
-        localStorage.removeItem(key);
-      }
+      if (key && key.startsWith('sgou_cache_')) localStorage.removeItem(key);
     }
   } catch {
-    // Ignore storage access or malformed data errors in restricted environments
+    // ignore restricted storage errors
   }
 
   store.set('v1mig', true);

@@ -1,79 +1,30 @@
-# ============================================================================
-#  SGOU Academic Database — robots.txt
-#  https://sgou-slm-database.vercel.app/
-# ============================================================================
-
-# General Search Engines (Google, Bing, Yahoo, DuckDuckGo, Yandex, Baidu)
+# SGOU Scholar — Search & AI Crawler Policy
 User-agent: *
 Allow: /
-Crawl-delay: 1
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /api
+Disallow: /desk/assignments
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: YandexBot
-Allow: /
-
-User-agent: Baiduspider
-Allow: /
-
-# ============================================================================
-# AI Assistants, Search LLMs & Retrieval Engines (Explicitly Welcomed)
-# ============================================================================
-
-# OpenAI (ChatGPT Search, GPT-4o, Operator)
+# Explicitly welcome AI search / citation engines on public academic pages
 User-agent: GPTBot
 Allow: /
+Disallow: /admin
+Disallow: /api
 
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-# Perplexity AI Search Engine
-User-agent: PerplexityBot
-Allow: /
-
-# Anthropic Claude
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin
+Disallow: /api
 
-User-agent: Claude-Web
+User-agent: PerplexityBot
 Allow: /
+Disallow: /admin
+Disallow: /api
 
-# Google Gemini & AI Overviews
 User-agent: Google-Extended
 Allow: /
+Disallow: /admin
+Disallow: /api
 
-User-agent: GoogleOther
-Allow: /
-
-# Apple Intelligence & Siri Search
-User-agent: Applebot
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-# Cohere AI
-User-agent: cohere-ai
-Allow: /
-
-# ============================================================================
-# Sitemaps & Machine-Readable AI Indices
-# ============================================================================
 Sitemap: https://sgou-slm-database.vercel.app/sitemap.xml
-Sitemap: https://sgou-slm-database.vercel.app/sitemaps/sitemap-main.xml
-Sitemap: https://sgou-slm-database.vercel.app/sitemaps/sitemap-programmes.xml
-Sitemap: https://sgou-slm-database.vercel.app/sitemaps/sitemap-courses.xml
-
-# LLM Context Specification (llms.txt standard)
-# https://sgou-slm-database.vercel.app/llms.txt
-# https://sgou-slm-database.vercel.app/llms-full.txt

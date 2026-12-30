@@ -2203,9 +2203,10 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
       });
       return;
     } catch (err) {
-      res.writeHead(400, { 'Content-Type': 'application/json' });
-      if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
-        return res.end(JSON.stringify({ error: 'Invalid URL' }));
+      if (!res.headersSent) {
+        res.writeHead(400, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+      }
+      return res.end(JSON.stringify({ error: 'Invalid URL' }));
     }
   }
 
@@ -2232,9 +2233,16 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
     return res.end('Forbidden');
   }
 
-  // Handle static files
+  // Handle static files — prefer built dist/ bundle for v3 Preact SPA while keeping /admin, /data, /pdfjs accessible
+  const distDir = path.join(__dirname, 'dist');
+  const hasDist = fs.existsSync(path.join(distDir, 'index.html'));
+  const serveBase = hasDist ? distDir : __dirname;
   const safeRoot = path.resolve(__dirname) + path.sep;
-  let filePath = path.resolve(__dirname, reqUrl.pathname === '/' ? 'index.html' : '.' + reqUrl.pathname);
+  const reqPath = reqUrl.pathname === '/' ? 'index.html' : '.' + reqUrl.pathname;
+  let filePath = path.resolve(serveBase, reqPath);
+  if (!fs.existsSync(filePath)) {
+    filePath = path.resolve(__dirname, reqPath);
+  }
 
   // Security: prevent directory traversal by anchoring to root with directory separator
   if (!filePath.startsWith(safeRoot)) {
@@ -2248,15 +2256,18 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
   } else if (
     reqUrl.pathname === '/view' || reqUrl.pathname.startsWith('/view/') ||
     reqUrl.pathname === '/course' || reqUrl.pathname.startsWith('/course/') ||
+    reqUrl.pathname === '/subject' || reqUrl.pathname.startsWith('/subject/') ||
     reqUrl.pathname === '/programme' || reqUrl.pathname.startsWith('/programme/') ||
     reqUrl.pathname === '/view.html' || reqUrl.pathname === '/reader.html' ||
     reqUrl.pathname === '/reader' || reqUrl.pathname.startsWith('/reader/') ||
-    reqUrl.pathname === '/programme' || reqUrl.pathname.startsWith('/programme/') ||
-    reqUrl.pathname === '/browse' || reqUrl.pathname === '/search' || reqUrl.pathname.startsWith('/search/') ||
-    reqUrl.pathname === '/library' || reqUrl.pathname === '/me' || reqUrl.pathname.startsWith('/me/') ||
+    reqUrl.pathname === '/browse' || reqUrl.pathname === '/explore' || reqUrl.pathname === '/search' || reqUrl.pathname.startsWith('/search/') ||
+    reqUrl.pathname === '/library' || reqUrl.pathname === '/desk' || reqUrl.pathname.startsWith('/desk/') ||
+    reqUrl.pathname === '/assignments' || reqUrl.pathname.startsWith('/assignments/') ||
+    reqUrl.pathname === '/me' || reqUrl.pathname.startsWith('/me/') ||
+    reqUrl.pathname === '/settings' || reqUrl.pathname.startsWith('/settings/') ||
     reqUrl.pathname === '/setup'
   ) {
-    filePath = path.join(__dirname, 'index.html');
+    filePath = path.join(serveBase, 'index.html');
   }
 
   // Support clean URLs (e.g. /reader -> reader.html, /view -> view.html)

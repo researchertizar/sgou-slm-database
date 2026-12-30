@@ -16,16 +16,15 @@ process.env.SGOU_TELEMETRY_DB = path.join(os.tmpdir(), `sgou_test_telemetry_${pr
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
-test('Client Sensor: src/telemetry/analytics.ts integrity & capabilities', () => {
-  const sensorPath = path.join(REPO_ROOT, 'src', 'telemetry', 'analytics.ts');
-  assert.ok(fs.existsSync(sensorPath), 'src/telemetry/analytics.ts must exist on disk');
+test('Client Sensor: src/platform/telemetry.ts integrity & capabilities', () => {
+  const sensorPath = path.join(REPO_ROOT, 'src', 'platform', 'telemetry.ts');
+  assert.ok(fs.existsSync(sensorPath), 'src/platform/telemetry.ts must exist on disk');
 
   const content = fs.readFileSync(sensorPath, 'utf8');
   assert.ok(content.includes('trackEvent'), 'Must expose trackEvent API');
-  assert.ok(content.includes('recordZeroSearch'), 'Must expose recordZeroSearch API');
-  assert.ok(content.includes('sendBeacon'), 'Must use navigator.sendBeacon for zero-bloat delivery');
+  assert.ok(content.includes('submitFeedback'), 'Must expose submitFeedback API');
   assert.ok(!content.includes('getOrCreateUid'), 'Must not create a persistent telemetry user ID');
-  assert.ok(content.includes('sanitizeTelemetryEvent'), 'Must bound event metadata and omit raw searches');
+  assert.ok(content.includes('SAFE_EVENTS'), 'Must allowlist event metadata and omit raw searches');
   assert.ok(content.includes('aggregate_only'), 'Must retain unlinked aggregate counts after opt-out');
   assert.ok(content.includes('/api/telemetry'), 'Must post telemetry batches to /api/telemetry');
 });

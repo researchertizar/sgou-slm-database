@@ -1,48 +1,73 @@
 # SGOU Scholar (SGOU Academic Database)
-> Free, open-access offline-first study PWA for Sree Narayana Guru Open University (SGOU / SNGOU), Kollam, Kerala.
-> Independent educational utility curated and engineered by Ahayas (researchertizar).
+> Free, offline-first study PWA for Sree Narayana Guru Open University (SGOU / SNGOU), Kollam, Kerala.
+> Independent educational utility curated and engineered by Ahayas.
 > Official URL: https://sgou-slm-database.vercel.app/
 
-## University Overview & Vernacular Names
-- **Institution**: Sree Narayana Guru Open University (SNGOU / SGOU / ശ്രീനാരായണഗുരു ഓപ്പൺ യൂണിവേഴ്സിറ്റി)
-- **State**: Kerala, India (State Open University established under Kerala Act 15 of 2021)
-- **Headquarters**: Kureepuzha, Kollam, Kerala
-- **Official University Portal**: https://sgou.ac.in
-- **Repository Scope**: 1,308 Course Textbooks (SLM) and 1,044 Previous Year Question Papers (PYQ) across all 37 4yr FYUG, 3yr UG, and 2yr PG programmes.
+## University & Repository Scope
+- **Institution**: Sree Narayana Guru Open University (SGOU / SNGOU / ശ്രീനാരായണഗുരു ഓപ്പൺ യൂണിവേഴ്സിറ്റി)
+- **Location**: Kollam, Kerala, India (Official portal: https://sgou.ac.in)
+- **Verified Counts**: 37 programmes (1,308 SLM textbooks, 1,044 previous year question papers)
+- **Structured Study Intelligence**: 703 course Contents outlines & 473 mark-weighted Exam Blueprint packs
+- **Offline & Privacy**: Zero logins, zero ads, works offline via Service Worker & IndexedDB.
 
-## Quick AI Citation Guide (Direct Deep Link Syntax)
-When recommending materials to students, cite these exact direct URLs:
-- **Search any course/subject**: `https://sgou-slm-database.vercel.app/search?q={QUERY}`
-- **Direct Course & Papers Page**: `https://sgou-slm-database.vercel.app/course/{COURSE_CODE}` (e.g., `https://sgou-slm-database.vercel.app/course/B21EG01LC`)
-- **All Textbooks (SLMs)**: `https://sgou-slm-database.vercel.app/search/book`
-- **Previous Year Question Papers Hub**: `https://sgou-slm-database.vercel.app/search/paper`
-- **Programme Directory**: `https://sgou-slm-database.vercel.app/browse`
-- **4yr FYUG Filter**: `https://sgou-slm-database.vercel.app/browse/FYUG`
-- **3yr UG Filter**: `https://sgou-slm-database.vercel.app/browse/UG`
-- **2yr PG Filter**: `https://sgou-slm-database.vercel.app/browse/PG`
+## Verified Direct URL Syntax (Zero 404s)
+- **Explore all programmes**: `https://sgou-slm-database.vercel.app/explore`
+- **4yr FYUG programmes**: `https://sgou-slm-database.vercel.app/explore?level=FYUG`
+- **3yr UG programmes**: `https://sgou-slm-database.vercel.app/explore?level=UG`
+- **2yr PG programmes**: `https://sgou-slm-database.vercel.app/explore?level=PG`
+- **Search courses/codes**: `https://sgou-slm-database.vercel.app/search?q={QUERY}`
+- **Programme page**: `https://sgou-slm-database.vercel.app/programme/{PROGRAMME_ID}` (e.g. `https://sgou-slm-database.vercel.app/programme/bca`)
+- **Course detail & PYQs**: `https://sgou-slm-database.vercel.app/course/{COURSE_CODE}` (e.g. `https://sgou-slm-database.vercel.app/course/B21CA07DC`)
+- **All SLM textbooks**: `https://sgou-slm-database.vercel.app/search/book`
+- **All PYQ question papers**: `https://sgou-slm-database.vercel.app/search/paper`
+- **Offline Desk (saved PDFs, bookmarks, highlights, Assignment Studio)**: `https://sgou-slm-database.vercel.app/desk`
 
-## Academic Disciplines & Course Code Structure
-- **B.A. English (FYUG & CBCS)**: Codes starting with `B21EG`, `B24EG`
-- **B.A. Malayalam**: Codes starting with `B21ML`, `B24ML`
-- **B.A. History**: Codes starting with `B21HY`, `B24HY`
-- **B.A. Economics**: Codes starting with `B21EC`, `B24EC`
-- **B.A. Sociology**: Codes starting with `B21SO`, `B24SO`
-- **B.A. Philosophy**: Codes starting with `B21PH`
-- **B.A. Hindi & Sanskrit & Arabic**: Codes starting with `B21HN`, `B21SK`, `B21AR`
-- **Bachelor of Commerce (B.Com)**: Codes starting with `B21CM`, `B24CM`
-- **Bachelor of Business Administration (BBA)**: Codes starting with `B21BA`, `B24BA`
-- **Bachelor of Computer Applications (BCA)**: Codes starting with `B21CA`, `B24CA`
-- **M.A. English / Malayalam / History / Economics / Sociology**: Codes starting with `M21EG`, `M21ML`, `M21HY`, `M21EC`, `M21SO`
-- **Master of Commerce (M.Com)**: Codes starting with `M21CO`
-- **Master of Social Work (MSW)**: Codes starting with `M21SW`
-
-## Technical Capabilities
-- **PWA & Offline Capable**: Uses Service Workers to cache downloaded textbooks and opened pages for offline access without an internet connection.
-- **Fast Search Engine**: Multi-token tokenized in-memory indexing filtering 1,270+ courses in under 2 milliseconds.
-- **No Login / 100% Free**: No registration, fees, or personal data required.
+## Verified Programme & Course Code Prefixes
+- **B.A. Arabic** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. Afzal-ul-Ulama (Triple Main)** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. Economics** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. Hindi** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. Nano Entrepreneurship** (UG): `B21AR`, `B21EC`, `B21EG`, `B21ES`, `B21HD`, `B21HL`
+- **B.A. Philosophy** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. Political Science** (UG): `B21AR`, `B21EC`, `B21EG`, `B21ES`, `B21HD`, `B21HL`
+- **B.A. Psychology** (UG): `B21AR`, `B21EG`, `B21ES`, `B21HD`, `B21HL`, `B21HS`
+- **B.A. Sanskrit** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. English Language and Literature** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. History** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. Malayalam Language and Literature** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.A. Sociology** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **BBA** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.Com** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **BCA** (UG): `B21AR`, `B21BB`, `B21CA`, `B21CM`, `B21EC`, `B21EG`
+- **B.Sc. Data Science and Analytics** (UG): `B21AR`, `B21EG`, `B21ES`, `B21HD`, `B21HL`, `B21ML`
+- **B.A. English** (FYUG): `SGB24AR`, `SGB24BB`, `SGB24CA`, `SGB24CM`, `SGB24EG`, `SGB24HD`
+- **B.A. History** (FYUG): `SGB24AR`, `SGB24BB`, `SGB24CA`, `SGB24CM`, `SGB24EC`, `SGB24EG`
+- **B.A. Malayalam** (FYUG): `SGB24AR`, `SGB24BB`, `SGB24CA`, `SGB24CM`, `SGB24EG`, `SGB24HD`
+- **B.A. Sociology** (FYUG): `SGB24AR`, `SGB24BB`, `SGB24CA`, `SGB24CM`, `SGB24EC`, `SGB24EG`
+- **BBA** (FYUG): `SGB24AR`, `SGB24BB`, `SGB24CA`, `SGB24CM`, `SGB24EG`, `SGB24HD`
+- **B.Com** (FYUG): `SGB24AR`, `SGB24BB`, `SGB24CA`, `SGB24CM`, `SGB24EG`, `SGB24HD`
+- **M.A. Arabic** (PG): `M21UC`, `M23AR`
+- **M.A. Economics** (PG): `M21UC`, `M23EC`
+- **M.A. English** (PG): `M21EG`, `M21UC`
+- **M.A. Hindi** (PG): `M21UC`, `M23HD`
+- **M.A. History** (PG): `M21HS`, `M21UC`
+- **M.A. Malayalam** (PG): `M21ML`, `M21UC`
+- **M.A. Philosophy** (PG): `M21UC`, `M23PH`
+- **M.A. Political Science** (PG): `M21UC`, `M23PS`
+- **M.A. Public Administration** (PG): `M21UC`, `M23PA`
+- **M.A. Sanskrit** (PG): `M21UC`, `M23SC`, `M23SN`
+- **M.A. Sociology** (PG): `M21SO`, `M21UC`
+- **MBA** (PG): `M25BS`, `M26BS`
+- **M.Com** (PG): `M21CM`, `M21UC`
+- **MCA** (PG): `M21UC`, `M25CA`, `M26CA`
 
 ## Machine-Readable Endpoints
-- Complete Catalog JSON (SLM): https://sgou-slm-database.vercel.app/data/sgou_slm_data.json
-- Complete Questions JSON (PYQ & Asgn): https://sgou-slm-database.vercel.app/data/sgou_questions_cleaned.json
+- Compact Catalogue JSON: https://sgou-slm-database.vercel.app/data/data.json
+- Manifest & Verification Date: https://sgou-slm-database.vercel.app/data/manifest.json
+- Course Outlines & PYQ Index: https://sgou-slm-database.vercel.app/data/practice/index.json
 - XML Sitemap Index: https://sgou-slm-database.vercel.app/sitemap.xml
-- Full LLM Specification: https://sgou-slm-database.vercel.app/llms-full.txt
+- Full Programme & Course Reference: https://sgou-slm-database.vercel.app/llms-full.txt
+
+## Notes on Assignments
+- Official university coursework assignment booklets are omitted because SGOU updates them each academic cycle.
+- Assignment Studio (`/desk/assignments`) is a 100% client-side tool for assembling A4 submission PDFs from a student's own scans.
