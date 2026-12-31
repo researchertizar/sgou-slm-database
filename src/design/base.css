@@ -186,20 +186,32 @@ html.sg-scroll-locked body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Shared SVG Icons (24px grid, crisp filled active variants, zero glow in dark mode) */
+/* Shared Aricons Animated SVG Icons (24px grid, unified rounded strokes, subtle duotone active fills) */
 .ic {
   width: 22px;
   height: 22px;
   flex: none;
+  display: inline-block;
+  vertical-align: middle;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.85;
   stroke-linecap: round;
   stroke-linejoin: round;
+  transition: color 200ms ease, transform 240ms cubic-bezier(0.22, 1.24, 0.36, 1);
 }
 .ic.filled {
+  stroke: currentColor;
+  stroke-width: 2.15;
+}
+.ic.filled g path {
+  fill: color-mix(in srgb, currentColor 20%, transparent);
+}
+.ic.solid-fill g path {
   fill: currentColor;
-  stroke: none;
+  fill-opacity: 0.92;
+  stroke: currentColor;
+  stroke-width: 1.5;
 }
 .ic.xs { width: 16px; height: 16px; }
 .ic.sm { width: 20px; height: 20px; }

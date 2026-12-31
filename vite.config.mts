@@ -29,7 +29,7 @@ function readBuildVersion(rootDir: string): string {
   } catch {
     // fallback below
   }
-  return 'v3.2.5';
+  return 'v3.2.6';
 }
 
 function copyDirRecursive(src: string, dest: string): void {
@@ -136,6 +136,14 @@ export default defineConfig(({ command }) => {
   return {
     root: rootDir,
     publicDir: false,
+    resolve: {
+      alias: {
+        react: 'preact/compat',
+        'react-dom': 'preact/compat',
+        'react/jsx-runtime': 'preact/compat/jsx-runtime',
+        'react/jsx-dev-runtime': 'preact/compat/jsx-dev-runtime'
+      }
+    },
     esbuild: {
       jsx: 'automatic',
       jsxImportSource: 'preact'

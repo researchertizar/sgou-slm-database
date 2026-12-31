@@ -99,9 +99,7 @@ export function Shell({
           <Icon name="heart" size="sm" filled />
         </button>
         <button type="button" class="icon-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
-          <span key={themeKey} class="theme-spin" style={{ display: 'inline-flex' }}>
-            <Icon name="moon" size="sm" />
-          </span>
+          <Icon name="moon" morphTo="sun" morphState={themeKey === 'light' ? 'active' : null} size="sm" />
         </button>
       </aside>
 
@@ -109,9 +107,7 @@ export function Shell({
       {minimalChrome ? (
         <div class="onb-theme-float">
           <button type="button" class="circle-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
-            <span key={themeKey} class="theme-spin" style={{ display: 'inline-flex' }}>
-              <Icon name="moon" size="sm" />
-            </span>
+            <Icon name="moon" morphTo="sun" morphState={themeKey === 'light' ? 'active' : null} size="sm" />
           </button>
         </div>
       ) : (
@@ -166,9 +162,7 @@ export function Shell({
               <span>{t('Support', lang)}</span>
             </button>
             <button type="button" class="icon-btn header-act-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
-              <span key={themeKey} class="theme-spin" style={{ display: 'inline-flex' }}>
-                <Icon name="moon" size="sm" />
-              </span>
+              <Icon name="moon" morphTo="sun" morphState={themeKey === 'light' ? 'active' : null} size="sm" />
             </button>
           </div>
           </div>
@@ -194,9 +188,7 @@ export function Shell({
                 <Icon name="heart" size="xs" filled />
               </button>
               <button type="button" class="circle-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
-                <span key={themeKey} class="theme-spin" style={{ display: 'inline-flex' }}>
-                  <Icon name="moon" size="xs" />
-                </span>
+                <Icon name="moon" morphTo="sun" morphState={themeKey === 'light' ? 'active' : null} size="xs" />
               </button>
             </div>
           </div>
