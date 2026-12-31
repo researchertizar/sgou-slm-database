@@ -40,7 +40,7 @@ import { navTabForRoute, parseRoute, routeToPath } from './router';
 import { Shell } from './Shell';
 
 declare const __APP_VERSION__: string;
-const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v3.2.2';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v3.2.3';
 
 function applyTheme(mode: ThemeMode, animate = false): void {
   applyThemeMode(mode, animate);
@@ -477,6 +477,11 @@ function App() {
             semParam={route.sem}
             onNavigate={navigate}
             onOpenReader={(spec) => openReaderBySpec(index, spec)}
+            onOpenDoc={(doc) => {
+              if (!isSafePdfUrl(doc.url)) { showToast('Blocked unsafe PDF URL'); return; }
+              setReader({ docs: [doc], initialIndex: 0, initialPage: 1 });
+            }}
+            onDownload={triggerDownload}
             onDownloadSemPack={(p, s) => void downloadSemPack(p, s)}
           />
         ) : (
@@ -548,6 +553,11 @@ function App() {
             onTabChange={(tab) => navigate(tab === 'notes' ? '/desk' : `/desk?tab=${tab}`, true)}
             onNavigate={navigate}
             onOpenReader={(spec, pg) => openReaderBySpec(index, spec, pg)}
+            onOpenDoc={(doc) => {
+              if (!isSafePdfUrl(doc.url)) { showToast('Blocked unsafe PDF URL'); return; }
+              setReader({ docs: [doc], initialIndex: 0, initialPage: 1 });
+            }}
+            onDownload={triggerDownload}
             onOpenSupport={() => setSheet({ kind: 'support', context: 'desk' })}
             onToggleTheme={toggleTheme}
             onFreeSpace={() => setSheet({ kind: 'freespace' })}
@@ -566,6 +576,11 @@ function App() {
             prefill={studioPrefill}
             onClearPrefill={() => setStudioPrefill(null)}
             onNavigate={navigate}
+            onOpenDoc={(doc) => {
+              if (!isSafePdfUrl(doc.url)) { showToast('Blocked unsafe PDF URL'); return; }
+              setReader({ docs: [doc], initialIndex: 0, initialPage: 1 });
+            }}
+            onDownload={triggerDownload}
             onPreviewPdf={({ bytes, filename }) => {
               const previewDoc: Doc = {
                 spec: `preview|${Date.now()}`,

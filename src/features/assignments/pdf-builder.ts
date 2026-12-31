@@ -148,6 +148,7 @@ export async function buildAssignmentPdf(
   const pdf = await PDFDocument.create();
   const helv = await pdf.embedFont(StandardFonts.Helvetica);
   const helvBold = await pdf.embedFont(StandardFonts.HelveticaBold);
+  const times = await pdf.embedFont(StandardFonts.TimesRoman);
   const timesBold = await pdf.embedFont(StandardFonts.TimesRomanBold);
 
   // Page 1: Facing Sheet (uses official PDF bytes when enabled in registry, otherwise clean vector preview template)
@@ -272,14 +273,16 @@ export async function buildAssignmentPdf(
     if (val.trim()) drawFittedText(p1, val, ef.placement, helv);
   }
 
-  // Submission Date
+  // Submission Date — crisp serif typography matching official SGOU form,
+  // cleanly placed on the line directly beneath "Signature of the Candidate with date".
   if (draft.submissionDate.trim()) {
-    p1.drawText(sanitizeAscii(draft.submissionDate), {
+    const cleanDate = sanitizeAscii(draft.submissionDate);
+    p1.drawText(`Date: ${cleanDate}`, {
       x: tpl.dateOrigin.x,
       y: tpl.dateOrigin.y,
       size: tpl.dateOrigin.fontSize,
-      font: helvBold,
-      color: rgb(0.08, 0.08, 0.08)
+      font: times,
+      color: rgb(0.10, 0.10, 0.10)
     });
   }
 

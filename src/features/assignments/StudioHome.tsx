@@ -11,7 +11,7 @@ import { Icon } from '../../components/Icon';
 import { SlidingTabs } from '../../components/SlidingTabs';
 import { Stamp } from '../../components/Stamp';
 import { showToast } from '../../components/Toast';
-import type { CatalogueIndex } from '../../core/types';
+import type { CatalogueIndex, Doc } from '../../core/types';
 import { t } from '../../platform/i18n';
 import type { V3Store } from '../../state/store';
 import { CameraModal, type CameraCaptureMeta } from './CameraModal';
@@ -246,6 +246,8 @@ export function StudioHome({
   prefill,
   onClearPrefill,
   onNavigate,
+  onOpenDoc,
+  onDownload,
   onPreviewPdf
 }: {
   index: CatalogueIndex;
@@ -254,6 +256,8 @@ export function StudioHome({
   prefill?: StudioPrefill | null;
   onClearPrefill?: () => void;
   onNavigate: (href: string, replace?: boolean) => void;
+  onOpenDoc?: (doc: Doc) => void;
+  onDownload?: (doc: Doc) => void;
   onPreviewPdf?: (info: { bytes: Uint8Array; filename: string }) => void;
 }) {
   const lang = store.lang.value;
@@ -395,7 +399,7 @@ export function StudioHome({
     templateId: 'form-1-15m',
     courseCode: (pf?.courseCode ?? '').toUpperCase(),
     courseTitle: pf?.courseTitle ?? '',
-    setLabel: 'Form I – 15 Marks',
+    setLabel: 'Set - 1 Descriptive (15m · 6 Credit)',
     submissionDate: profile.defaultSubmissionDate || todayDisplayDate(),
     includeTopicCover: true,
     topicPrompt: '',
@@ -471,7 +475,7 @@ export function StudioHome({
       templateId: 'form-1-15m',
       courseCode: 'B21CA22DE',
       courseTitle: 'DIGITAL MARKETING',
-      setLabel: 'Form I – 15 Marks',
+      setLabel: 'Set - 1 Descriptive (15m · 6 Credit)',
       submissionDate: todayDisplayDate(),
       includeTopicCover: true,
       topicPrompt: '1. Define Digital Marketing and explain its core channels with examples.\n2. Discuss key performance metrics used to evaluate an online campaign.',
@@ -978,9 +982,9 @@ export function StudioHome({
 
     return (
       <div class="studio-wrap panel-swap">
-        {/* Compact Header */}
+        {/* Compact Header with contextual primary action on TOP */}
         <div class="studio-bar">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0, flex: 1 }}>
             <button
               type="button"
               class="circle-btn"
@@ -990,13 +994,28 @@ export function StudioHome({
               <Icon name="back" size="sm" />
             </button>
             <div style={{ minWidth: 0 }}>
-              <p class="t-kicker">{activeDraft.courseCode || 'Draft'}</p>
+              <p class="t-kicker">{activeDraft.courseCode || 'Draft'} · {saveState === 'saving' ? t('Saving…', lang) : t('Saved', lang)}</p>
               <h1 class="t-head trunc-1">{activeDraft.courseTitle || 'Untitled Assignment'}</h1>
             </div>
           </div>
-          <span class={`studio-status-pill${saveState === 'saved' ? ' ok' : ''}`}>
-            {saveState === 'saving' ? t('Saving…', lang) : t('Saved', lang)}
-          </span>
+          {step === 'details' && (
+            <button type="button" class="btn primary sm" style={{ flex: 'none' }} onClick={() => setStep('pages')}>
+              <span>Next</span>
+              <Icon name="arrow" size="xs" />
+            </button>
+          )}
+          {step === 'pages' && (
+            <button type="button" class="btn primary sm" style={{ flex: 'none' }} onClick={() => setStep('export')}>
+              <span>Export</span>
+              <Icon name="arrow" size="xs" />
+            </button>
+          )}
+          {step === 'export' && (
+            <button type="button" class="btn primary sm" style={{ flex: 'none' }} disabled={building} onClick={() => void runExport('download')}>
+              <Icon name="dl" size="xs" />
+              <span>{building ? 'Building…' : 'Download'}</span>
+            </button>
+          )}
         </div>
 
         {/* Tappable 3-Step Stepper (non-blocking) */}
@@ -1058,14 +1077,14 @@ export function StudioHome({
                 <Stamp variant="ok">Official SGOU</Stamp>
               </div>
               <div class="studio-field">
-                <span class="studio-label">Marks</span>
+                <span class="studio-label">Marks · Credits</span>
                 <SegmentedControl<'15' | '10' | '5'>
-                  ariaLabel="Assignment marks variation"
+                  ariaLabel="Assignment marks and credits"
                   value={String(tpl.marks) as '15' | '10' | '5'}
                   options={[
-                    { value: '15', label: '15 Marks' },
-                    { value: '10', label: '10 Marks' },
-                    { value: '5', label: '5 Marks' }
+                    { value: '15', label: '15m · 6 Cr' },
+                    { value: '10', label: '10m · 4 Cr' },
+                    { value: '5', label: '5m · 2 Cr' }
                   ]}
                   onChange={(m) => {
                     const nextTpl = findTemplateByMarksForm(Number(m) as FacingMarks, tpl.form);
@@ -1074,13 +1093,13 @@ export function StudioHome({
                 />
               </div>
               <div class="studio-field">
-                <span class="studio-label">Form</span>
+                <span class="studio-label">Assignment Set</span>
                 <SegmentedControl<FacingFormNo>
-                  ariaLabel="Submission form"
+                  ariaLabel="Assignment set"
                   value={tpl.form}
                   options={[
-                    { value: 'I', label: 'Form I' },
-                    { value: 'II', label: 'Form II' }
+                    { value: 'I', label: 'Set 1 · Desc.' },
+                    { value: 'II', label: 'Set 2 · Analytics' }
                   ]}
                   onChange={(f) => {
                     const nextTpl = findTemplateByMarksForm(tpl.marks, f);
@@ -1088,16 +1107,34 @@ export function StudioHome({
                   }}
                 />
               </div>
-              <div class="row-between" style={{ paddingTop: '2px' }}>
-                <span class="t-sub" style={{ fontSize: '0.78rem' }}>{tpl.subtitle}</span>
-                <a
-                  href={tpl.pdfAssetPath}
-                  download
-                  class="text-link"
-                  style={{ fontSize: '0.76rem' }}
-                >
-                  Blank PDF <Icon name="dl" size="xs" />
-                </a>
+              <div class="row-between" style={{ paddingTop: '2px', gap: '8px' }}>
+                <span class="t-sub trunc-1" style={{ fontSize: '0.78rem' }}>{tpl.subtitle}</span>
+                {onOpenDoc && (
+                  <button
+                    type="button"
+                    class="text-link"
+                    style={{ fontSize: '0.76rem', flex: 'none' }}
+                    onClick={() =>
+                      onOpenDoc({
+                        spec: `f|tpl-${tpl.id}`,
+                        kind: 'book',
+                        title: tpl.label,
+                        name: `${tpl.label} (Official SGOU)`,
+                        sub: `${tpl.marks} Marks · ${tpl.credits} Credit`,
+                        session: '',
+                        bad: '',
+                        url: tpl.pdfAssetPath,
+                        fname: tpl.pdfAssetPath.split('/').pop() || 'facing-sheet.pdf',
+                        prog: 'SGOU Official Forms',
+                        code: `${tpl.marks}M-${tpl.credits}CR`,
+                        lv: 'UG',
+                        sem: 0
+                      })
+                    }
+                  >
+                    Preview blank <Icon name="book" size="xs" />
+                  </button>
+                )}
               </div>
             </section>
 
@@ -1272,15 +1309,6 @@ export function StudioHome({
                 </label>
               </div>
             </ExpandableSection>
-
-            <div class="studio-sticky-bar">
-              <div class="studio-sticky-inner">
-                <button type="button" class="btn primary block" onClick={() => setStep('pages')}>
-                  <span>{t('Next: Add Pages', lang)}</span>
-                  <Icon name="arrow" size="sm" />
-                </button>
-              </div>
-            </div>
           </div>
         )}
 
@@ -1454,18 +1482,6 @@ export function StudioHome({
                 })}
               </div>
             )}
-
-            <div class="studio-sticky-bar">
-              <div class="studio-sticky-inner">
-                <button type="button" class="btn secondary" onClick={() => setStep('details')}>
-                  <Icon name="back" size="xs" />
-                </button>
-                <button type="button" class="btn primary" style={{ flex: 1 }} onClick={() => setStep('export')}>
-                  <span>{t('Next: Export', lang)}</span>
-                  <Icon name="arrow" size="sm" />
-                </button>
-              </div>
-            </div>
           </div>
         )}
 
@@ -1608,18 +1624,6 @@ export function StudioHome({
                 )}
               </div>
             </section>
-
-            <div class="studio-sticky-bar">
-              <div class="studio-sticky-inner">
-                <button type="button" class="btn secondary" onClick={() => setStep('pages')}>
-                  <Icon name="back" size="xs" />
-                </button>
-                <button type="button" class="btn primary" style={{ flex: 1 }} disabled={building} onClick={() => void runExport('download')}>
-                  <Icon name="dl" size="sm" />
-                  <span>{building ? (buildMsg || 'Building…') : t('Download PDF', lang)}</span>
-                </button>
-              </div>
-            </div>
           </div>
         )}
 
@@ -1687,6 +1691,10 @@ export function StudioHome({
           <p class="t-kicker">{t('Offline & Private', lang)}</p>
           <h1 class="t-title">{t('Assignment Studio', lang)}</h1>
         </div>
+        <button type="button" class="btn primary sm" style={{ flex: 'none' }} onClick={() => void createNewDraft()}>
+          <Icon name="plus" size="xs" />
+          <span>New</span>
+        </button>
       </div>
 
       {/* Profile status card */}
@@ -1759,20 +1767,11 @@ export function StudioHome({
         )}
       </section>
 
-      <FacingSheetsCard />
+      <FacingSheetsCard onViewDoc={onOpenDoc} onDownloadDoc={onDownload} />
 
       <p class="t-sub" style={{ textAlign: 'center', fontSize: '0.74rem' }}>
         {t('Offline & private — stays on your device.', lang)}
       </p>
-
-      <div class="studio-sticky-bar">
-        <div class="studio-sticky-inner">
-          <button type="button" class="btn primary block" onClick={() => void createNewDraft()}>
-            <Icon name="plus" size="sm" />
-            <span>{t('New Assignment', lang)}</span>
-          </button>
-        </div>
-      </div>
 
       {showProfile && (
         <ProfileSheet

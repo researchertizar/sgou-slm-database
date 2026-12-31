@@ -5,7 +5,7 @@ import { Icon } from '../../components/Icon';
 import { PageHead } from '../../components/PageHead';
 import { Stamp } from '../../components/Stamp';
 import { showToast } from '../../components/Toast';
-import type { CatalogueIndex, DeskTab, ReaderHighlight } from '../../core/types';
+import type { CatalogueIndex, DeskTab, Doc, ReaderHighlight } from '../../core/types';
 import { t } from '../../platform/i18n';
 import { isDarkResolved } from '../../platform/theme';
 import { removeOfflineDownload } from '../../state/offline';
@@ -26,6 +26,8 @@ export function DeskScreen({
   onTabChange,
   onNavigate,
   onOpenReader,
+  onOpenDoc,
+  onDownload,
   onOpenSupport,
   onToggleTheme,
   onFreeSpace,
@@ -39,6 +41,8 @@ export function DeskScreen({
   onTabChange: (tab: DeskTab) => void;
   onNavigate: (href: string) => void;
   onOpenReader: (spec: string, page?: number) => void;
+  onOpenDoc?: (doc: Doc) => void;
+  onDownload?: (doc: Doc) => void;
   onOpenSupport: () => void;
   onToggleTheme?: () => void;
   onFreeSpace: () => void;
@@ -349,7 +353,7 @@ export function DeskScreen({
               </div>
             </section>
 
-            <FacingSheetsCard />
+            <FacingSheetsCard onViewDoc={onOpenDoc} onDownloadDoc={onDownload} />
           </div>
         )}
       </div>

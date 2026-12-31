@@ -1221,26 +1221,33 @@ dialog.sg-dialog[data-closing="1"] {
   display: flex;
   align-items: center;
   gap: 4px;
-  width: min(760px, calc(100vw - 20px));
-  height: 48px;
-  padding: 0 6px;
+  width: min(780px, calc(100vw - 20px));
+  height: 50px;
+  padding: 0 7px;
   border-radius: var(--r-pill);
-  background: var(--reader-chrome-pill);
-  border: 1px solid var(--reader-chrome-line);
+  background: linear-gradient(155deg, rgb(28 34 31 / 0.88) 0%, rgb(16 20 18 / 0.80) 100%);
+  border: 1px solid rgb(255 255 255 / 0.14);
   color: var(--reader-chrome-ink);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  box-shadow: var(--shadow-float);
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), inset 0 -1px 0 rgb(0 0 0 / 0.25), 0 12px 32px rgb(0 0 0 / 0.42);
+  transition: transform 280ms var(--spring-soft), opacity 220ms var(--ease-out);
 }
 .reader-top-pill .icon-btn,
 .reader-bottom-pill .icon-btn {
   color: var(--reader-chrome-ink);
   width: 38px;
   height: 38px;
+  border-radius: 50%;
+  transition: background-color 150ms var(--ease-out), transform 180ms var(--spring-elastic);
 }
 .reader-top-pill .icon-btn:hover,
 .reader-bottom-pill .icon-btn:hover {
-  background: rgb(255 255 255 / 0.12);
+  background: rgb(255 255 255 / 0.14);
+}
+.reader-top-pill .icon-btn:active,
+.reader-bottom-pill .icon-btn:active {
+  transform: scale(0.88);
 }
 .reader-title {
   flex: 1;
@@ -1248,8 +1255,9 @@ dialog.sg-dialog[data-closing="1"] {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   font-weight: 600;
+  letter-spacing: -0.01em;
   padding: 0 6px;
 }
 .reader-file-pill {
@@ -1257,19 +1265,23 @@ dialog.sg-dialog[data-closing="1"] {
   align-items: center;
   gap: 4px;
   height: 32px;
-  padding: 0 11px;
+  padding: 0 12px;
   border-radius: var(--r-pill);
-  background: rgb(232 139 110 / 0.18);
-  color: #F0A68F;
+  background: color-mix(in srgb, var(--accent-fill) 22%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent-fill) 36%, transparent);
+  color: var(--accent-text);
   font-size: 0.76rem;
   font-weight: 700;
   white-space: nowrap;
   flex: none;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14);
+  transition: transform 180ms var(--spring-elastic), background-color 150ms var(--ease-out);
 }
+.reader-file-pill:active { transform: scale(0.94); }
 
 .reader-find-bar {
   position: fixed;
-  top: calc(var(--safe-t) + 66px);
+  top: calc(var(--safe-t) + 68px);
   left: 50%;
   transform: translateX(-50%);
   z-index: calc(var(--z-reader) + 5);
@@ -1277,12 +1289,14 @@ dialog.sg-dialog[data-closing="1"] {
   align-items: center;
   gap: 6px;
   width: min(520px, calc(100vw - 20px));
-  height: 44px;
+  height: 46px;
   padding: 0 8px 0 14px;
   border-radius: var(--r-pill);
-  background: var(--reader-chrome-pill);
-  border: 1px solid var(--reader-chrome-line);
-  box-shadow: var(--shadow-float);
+  background: linear-gradient(155deg, rgb(28 34 31 / 0.90) 0%, rgb(16 20 18 / 0.84) 100%);
+  border: 1px solid rgb(255 255 255 / 0.14);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 10px 28px rgb(0 0 0 / 0.38);
 }
 .reader-find-bar input {
   flex: 1;
@@ -1303,7 +1317,7 @@ dialog.sg-dialog[data-closing="1"] {
 
 .reader-bottom-pill {
   position: fixed;
-  bottom: calc(var(--safe-b) + 12px);
+  bottom: calc(var(--safe-b) + 14px);
   left: 50%;
   transform: translateX(-50%);
   z-index: calc(var(--z-reader) + 5);
@@ -1311,22 +1325,24 @@ dialog.sg-dialog[data-closing="1"] {
   align-items: center;
   gap: 2px;
   max-width: calc(100vw - 20px);
-  height: 48px;
+  height: 50px;
   padding: 0 8px;
   border-radius: var(--r-pill);
-  background: var(--reader-chrome-pill);
-  border: 1px solid var(--reader-chrome-line);
+  background: linear-gradient(155deg, rgb(28 34 31 / 0.88) 0%, rgb(16 20 18 / 0.80) 100%);
+  border: 1px solid rgb(255 255 255 / 0.14);
   color: var(--reader-chrome-ink);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  box-shadow: var(--shadow-float);
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), inset 0 -1px 0 rgb(0 0 0 / 0.25), 0 14px 36px rgb(0 0 0 / 0.45);
   white-space: nowrap;
+  transition: transform 280ms var(--spring-soft), opacity 220ms var(--ease-out);
 }
 .reader-pg-pill {
   height: 32px;
-  padding: 0 10px;
+  padding: 0 11px;
   border-radius: var(--r-pill);
   background: rgb(255 255 255 / 0.10);
+  border: 1px solid rgb(255 255 255 / 0.10);
   color: var(--reader-chrome-ink);
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
@@ -1334,7 +1350,11 @@ dialog.sg-dialog[data-closing="1"] {
   font-weight: 600;
   white-space: nowrap;
   flex: none;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14);
+  transition: background-color 150ms var(--ease-out), transform 180ms var(--spring-elastic);
 }
+.reader-pg-pill:hover { background: rgb(255 255 255 / 0.16); }
+.reader-pg-pill:active { transform: scale(0.94); }
 .reader-zoom-grp {
   display: none;
   align-items: center;
@@ -1436,7 +1456,7 @@ dialog.sg-dialog[data-closing="1"] {
 
 .reader-selpill {
   position: fixed;
-  bottom: calc(var(--safe-b) + 68px);
+  bottom: calc(var(--safe-b) + 74px);
   left: 50%;
   transform: translateX(-50%);
   z-index: calc(var(--z-reader) + 6);
@@ -1446,9 +1466,11 @@ dialog.sg-dialog[data-closing="1"] {
   max-width: calc(100vw - 20px);
   padding: 4px 6px;
   border-radius: var(--r-pill);
-  background: var(--reader-chrome-pill);
-  border: 1px solid var(--reader-chrome-line);
-  box-shadow: var(--shadow-float);
+  background: linear-gradient(155deg, rgb(28 34 31 / 0.92) 0%, rgb(16 20 18 / 0.86) 100%);
+  border: 1px solid rgb(255 255 255 / 0.16);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.20), 0 12px 28px rgb(0 0 0 / 0.42);
   white-space: nowrap;
 }
 .reader-selpill button {

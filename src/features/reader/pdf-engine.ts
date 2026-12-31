@@ -31,6 +31,8 @@ export function isUnmeteredConnection(): boolean {
 
 export function buildSourceCandidates(rawUrl: string): string[] {
   if (rawUrl.startsWith('blob:') || rawUrl.startsWith('data:')) return [rawUrl];
+  // Same-origin bundled assets (e.g. /assets/Facing_Sheets/*.pdf) never need the remote proxy!
+  if (rawUrl.startsWith('/') && !rawUrl.startsWith('//')) return [rawUrl];
   const base = getWorkerBase();
   const list: string[] = [];
   if (base) list.push(`${base}?url=${encodeURIComponent(rawUrl)}&inline=1`);
