@@ -129,26 +129,26 @@ export function ProgrammeScreen({
               const d = makeSylDoc('syllabus', sDoc.scheme || 'Syllabus PDF', sDoc.url, i);
               const offline = store.isDownloaded(sDoc.url);
               return (
-                <div key={`syl-${i}`} class="list-row" style={{ gap: '10px', paddingLeft: 0, paddingRight: 0 }}>
-                  <span class={`stat-ic ${offline ? 'tone-ok' : 'tone-slm'}`}>
-                    <Icon name={offline ? 'ok' : 'book'} size="xs" filled />
-                  </span>
-                  <div class="list-row-main">
-                    <span class="list-row-title trunc-1">Syllabus PDF</span>
-                    <span class="list-row-meta trunc-1">{sDoc.scheme || sylEntry.scheme || 'Official scheme'}</span>
-                  </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '4px', flex: 'none' }}>
-                    {onOpenDoc && (
-                      <button type="button" class="btn secondary sm" onClick={() => onOpenDoc(d)}>
-                        {t('Read', lang)}
-                      </button>
-                    )}
-                    {onDownload && (
-                      <button type="button" class={`icon-btn sm-ic bordered${offline ? ' accent' : ''}`} aria-label={`Save ${prog.s} syllabus offline`} onClick={() => onDownload(d)}>
-                        <Icon name={offline ? 'ok' : 'dl'} size="xs" />
-                      </button>
-                    )}
-                  </div>
+                <div key={`syl-${i}`} class="list-row" style={{ gap: '8px', paddingLeft: 0, paddingRight: 0 }}>
+                  <button
+                    type="button"
+                    class="list-row-hit"
+                    aria-label={`Open ${prog.s} syllabus in viewer`}
+                    onClick={() => onOpenDoc?.(d)}
+                  >
+                    <span class={`stat-ic ${offline ? 'tone-ok' : 'tone-slm'}`}>
+                      <Icon name={offline ? 'ok' : 'book'} size="xs" filled />
+                    </span>
+                    <span class="list-row-main">
+                      <span class="list-row-title trunc-1">Syllabus PDF</span>
+                      <span class="list-row-meta trunc-1">{sDoc.scheme || sylEntry.scheme || 'Official scheme'}</span>
+                    </span>
+                  </button>
+                  {onDownload && (
+                    <button type="button" class={`icon-btn sm-ic bordered${offline ? ' accent' : ''}`} aria-label={`Save ${prog.s} syllabus offline`} onClick={() => onDownload(d)}>
+                      <Icon name={offline ? 'ok' : 'dl'} size="xs" />
+                    </button>
+                  )}
                 </div>
               );
             })}
@@ -156,26 +156,26 @@ export function ProgrammeScreen({
               const d = makeSylDoc('guideline', 'Digital Guidelines', gDoc.url, i);
               const offline = store.isDownloaded(gDoc.url);
               return (
-                <div key={`gui-${i}`} class="list-row" style={{ gap: '10px', paddingLeft: 0, paddingRight: 0 }}>
-                  <span class={`stat-ic ${offline ? 'tone-ok' : 'tone-studio'}`}>
-                    <Icon name={offline ? 'ok' : 'info'} size="xs" />
-                  </span>
-                  <div class="list-row-main">
-                    <span class="list-row-title trunc-1">Digital Guidelines</span>
-                    <span class="list-row-meta trunc-1">Official study guidelines</span>
-                  </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '4px', flex: 'none' }}>
-                    {onOpenDoc && (
-                      <button type="button" class="btn secondary sm" onClick={() => onOpenDoc(d)}>
-                        {t('Read', lang)}
-                      </button>
-                    )}
-                    {onDownload && (
-                      <button type="button" class={`icon-btn sm-ic bordered${offline ? ' accent' : ''}`} aria-label={`Save ${prog.s} guidelines offline`} onClick={() => onDownload(d)}>
-                        <Icon name={offline ? 'ok' : 'dl'} size="xs" />
-                      </button>
-                    )}
-                  </div>
+                <div key={`gui-${i}`} class="list-row" style={{ gap: '8px', paddingLeft: 0, paddingRight: 0 }}>
+                  <button
+                    type="button"
+                    class="list-row-hit"
+                    aria-label={`Open ${prog.s} digital guidelines in viewer`}
+                    onClick={() => onOpenDoc?.(d)}
+                  >
+                    <span class={`stat-ic ${offline ? 'tone-ok' : 'tone-studio'}`}>
+                      <Icon name={offline ? 'ok' : 'info'} size="xs" />
+                    </span>
+                    <span class="list-row-main">
+                      <span class="list-row-title trunc-1">Digital Guidelines</span>
+                      <span class="list-row-meta trunc-1">Official study guidelines</span>
+                    </span>
+                  </button>
+                  {onDownload && (
+                    <button type="button" class={`icon-btn sm-ic bordered${offline ? ' accent' : ''}`} aria-label={`Save ${prog.s} guidelines offline`} onClick={() => onDownload(d)}>
+                      <Icon name={offline ? 'ok' : 'dl'} size="xs" />
+                    </button>
+                  )}
                 </div>
               );
             })}
@@ -247,19 +247,21 @@ export function ProgrammeScreen({
               const bookSpec = matchSubj ? `c|${matchSubj.key}|0` : undefined;
               return (
                 <div key={`${p.pi}-${p.xi}`} class="list-row">
-                  <span class="stat-ic tone-pyq"><Icon name="paper" size="xs" filled /></span>
-                  <div class="list-row-main">
-                    <span class="list-row-title trunc-1" dir="auto">{p.title || p.code || 'Question paper'}</span>
-                    <span class="list-row-meta trunc-1">{p.session || 'Undated'} · {normalizeBatch(p.batch)}</span>
-                  </div>
-                  <div class="row-actions">
-                    {bookSpec && (
-                      <button type="button" class="pill-toggle" style={{ height: '32px', padding: '0 10px' }} onClick={() => onOpenReader(bookSpec)}>SLM</button>
-                    )}
-                    <button type="button" class="btn secondary sm" style={{ minHeight: '32px', padding: '0 12px' }} onClick={() => onOpenReader(`x|${p.pi}|${p.xi}`)}>
-                      {t('Read', lang)}
-                    </button>
-                  </div>
+                  <button
+                    type="button"
+                    class="list-row-hit"
+                    onClick={() => onOpenReader(`x|${p.pi}|${p.xi}`)}
+                  >
+                    <span class="stat-ic tone-pyq"><Icon name="paper" size="xs" filled /></span>
+                    <span class="list-row-main">
+                      <span class="list-row-title trunc-1" dir="auto">{p.title || p.code || 'Question paper'}</span>
+                      <span class="list-row-meta trunc-1">{p.session || 'Undated'} · {normalizeBatch(p.batch)}</span>
+                    </span>
+                  </button>
+                  {bookSpec && (
+                    <button type="button" class="pill-toggle" style={{ height: '30px', padding: '0 10px', flex: 'none' }} onClick={() => onOpenReader(bookSpec)}>SLM</button>
+                  )}
+                  <span class="row-chev" aria-hidden="true"><Icon name="chev" size="sm" /></span>
                 </div>
               );
             })}

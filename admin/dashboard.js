@@ -1664,6 +1664,142 @@
       }
     });
 
+    // === Catalogue, Syllabi, Facing Sheets & Live Asset Health Probe ===
+    let lastCatalogueSnapshot = null;
+    const PROBE_TARGETS = [
+      { path: '/data/manifest.json', label: 'manifest.json', cat: 'Catalogue', kind: 'json' },
+      { path: '/data/data.json', label: 'data.json', cat: 'Catalogue', kind: 'json' },
+      { path: '/data/syllabi.json', label: 'syllabi.json', cat: 'Syllabi', kind: 'json' },
+      { path: '/data/practice/index.json', label: 'practice/index.json', cat: 'Outlines', kind: 'head' },
+      { path: '/assets/Facing_Sheets/SGOU-Facing-Sheet-15-Marks.pdf', label: 'Facing 15m (6Cr)', cat: 'Facing Sheet', kind: 'pdf' },
+      { path: '/assets/Facing_Sheets/SGOU-Facing-Sheet-10-Marks.pdf', label: 'Facing 10m (4Cr)', cat: 'Facing Sheet', kind: 'pdf' },
+      { path: '/assets/Facing_Sheets/SGOU-Facing-Sheet-5-Marks.pdf', label: 'Facing 5m (2Cr)', cat: 'Facing Sheet', kind: 'pdf' },
+      { path: '/assets/images/og-image.png', label: 'og-image.png', cat: 'Brand / SEO', kind: 'head' },
+      { path: '/assets/images/og-image-dark.png', label: 'og-image-dark.png', cat: 'Brand / SEO', kind: 'head' },
+      { path: '/sw.js', label: 'sw.js', cat: 'PWA', kind: 'head' },
+      { path: '/llms.txt', label: 'llms.txt', cat: 'GEO / SEO', kind: 'head' },
+      { path: '/sitemap.xml', label: 'sitemap.xml', cat: 'SEO', kind: 'head' }
+    ];
+
+    function fmtBytes(n) {
+      if (!n || isNaN(n)) return '—';
+      if (n < 1024) return n + ' B';
+      if (n < 1024 * 1024) return (n / 1024).toFixed(1) + ' KB';
+      return (n / (1024 * 1024)).toFixed(2) + ' MB';
+    }
+
+    async function runCatalogueHealthAudit() {
+      const tbody = document.getElementById('catHealthTableBody');
+      const badge = document.getElementById('catAuditSummaryBadge');
+      if (badge) badge.textContent = 'Auditing…';
+      if (tbody) tbody.innerHTML = '<tr><td colspan="5" class="panel-sub">Running live probes across catalogue &amp; assets…</td></tr>';
+
+      const results = [];
+      let manifest = null;
+      let syllabi = null;
+      let dataLen = null;
+      let pdfOk = 0;
+
+      for (const t of PROBE_TARGETS) {
+        const t0 = performance.now();
+        try {
+          const res = await fetch(t.path, { method: t.kind === 'head' ? 'HEAD' : 'GET', cache: 'no-store' });
+          const ms = Math.round(performance.now() - t0);
+          let size = Number(res.headers.get('content-length') || 0);
+          let ok = res.ok;
+          let note = res.status + (res.ok ? ' OK' : '');
+          if (res.ok && t.kind === 'json') {
+            const txt = await res.text();
+            size = txt.length;
+            const parsed = JSON.parse(txt);
+            if (t.label === 'manifest.json') manifest = parsed;
+            if (t.label === 'syllabi.json') syllabi = parsed;
+            if (t.label === 'data.json') {
+              dataLen = Array.isArray(parsed) ? parsed : (parsed.programmes || []);
+            }
+          } else if (res.ok && t.kind === 'pdf') {
+            const buf = await res.arrayBuffer();
+            size = buf.byteLength;
+            const h = new Uint8Array(buf, 0, 5);
+            const isPdf = h[0] === 0x25 && h[1] === 0x50 && h[2] === 0x44 && h[3] === 0x46 && h[4] === 0x2d;
+            ok = isPdf;
+            note = isPdf ? '200 %PDF-' : 'Bad PDF';
+            if (isPdf) pdfOk++;
+          }
+          results.push({ ...t, ok, note, size, ms });
+        } catch (err) {
+          results.push({ ...t, ok: false, note: 'ERR', size: 0, ms: Math.round(performance.now() - t0) });
+        }
+      }
+
+      if (manifest) {
+        setElText('catAppVersion', manifest.version || '—');
+        const dt = manifest.generatedAt ? new Date(manifest.generatedAt) : null;
+        setElText('catVerifiedDate', dt && !isNaN(dt) ? dt.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '—');
+        if (manifest.counts) {
+          setElText('catProgCount', manifest.counts.programmes ?? '—');
+          setElText('catBookCount', (manifest.counts.books ?? 0).toLocaleString());
+          setElText('catPaperCount', (manifest.counts.papers ?? 0).toLocaleString());
+        }
+        const st = document.getElementById('catManifestStatus');
+        if (st) { st.textContent = 'Live'; st.className = 'kpi-delta delta-pos'; }
+      }
+      if (dataLen && (!manifest || !manifest.counts)) {
+        const books = dataLen.reduce((s, p) => s + (Array.isArray(p.sem) ? p.sem.reduce((a, sem) => a + (Array.isArray(sem?.[1]) ? sem[1].length : 0), 0) : 0), 0);
+        const papers = dataLen.reduce((s, p) => s + (Array.isArray(p.p) ? p.p.length : 0), 0);
+        setElText('catProgCount', dataLen.length);
+        setElText('catBookCount', books.toLocaleString());
+        setElText('catPaperCount', papers.toLocaleString());
+      }
+      if (syllabi) {
+        setElText('catSylCount', `${syllabi.count || 0} (${syllabi.totalPdfs || 0} PDFs)`);
+      }
+      setElText('catFacingReady', `${pdfOk}/3 OK`);
+      const passed = results.filter(r => r.ok).length;
+      if (badge) {
+        badge.textContent = `${passed}/${results.length} Passed`;
+        badge.className = passed === results.length ? 'badge badge-success' : 'badge badge-warning';
+      }
+      if (tbody) {
+        tbody.innerHTML = results.map(r => (
+          `<tr>` +
+          `<td><a href="${escapeHtml(r.path)}" target="_blank" rel="noopener" style="color:var(--accent-ink);text-decoration:none;font-weight:600;">${escapeHtml(r.label)}</a></td>` +
+          `<td><span class="badge">${escapeHtml(r.cat)}</span></td>` +
+          `<td><span class="badge ${r.ok ? 'badge-success' : 'badge-danger'}">${escapeHtml(r.note)}</span></td>` +
+          `<td class="mono">${escapeHtml(fmtBytes(r.size))}</td>` +
+          `<td class="mono">${r.ms} ms</td>` +
+          `</tr>`
+        )).join('');
+      }
+      lastCatalogueSnapshot = {
+        auditedAt: new Date().toISOString(),
+        version: manifest?.version || null,
+        programmes: dataLen ? dataLen.length : null,
+        syllabiCount: syllabi?.count || null,
+        facingSheetsOk: pdfOk,
+        probes: results
+      };
+    }
+
+    document.getElementById('btnRunCatalogueAudit')?.addEventListener('click', () => {
+      runCatalogueHealthAudit();
+      showToast('Live catalogue audit complete');
+    });
+    document.getElementById('btnExportCatalogueSnapshot')?.addEventListener('click', () => {
+      if (!lastCatalogueSnapshot) { showToast('Run audit first'); return; }
+      const blob = new Blob([JSON.stringify(lastCatalogueSnapshot, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `sgou-health-snapshot-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      showToast('Snapshot JSON exported');
+    });
+    document.querySelectorAll('.p-tab[data-tab="tabCatalogue"]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (!lastCatalogueSnapshot) runCatalogueHealthAudit();
+      });
+    });
+
     renderDataSourceToggle();
     updateHealthDiagnostics();
     startPolling();

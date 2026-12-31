@@ -98,19 +98,23 @@ export function CourseScreen({
                   const dl = store.isDownloaded(doc.url);
                   return (
                     <div key={doc.spec} style={{ display: 'flex', flexDirection: 'column' }}>
-                      <div class="list-row">
-                        <span class="stat-ic tone-pyq"><Icon name="paper" size="xs" filled /></span>
-                        <div class="list-row-main">
-                          <span class="list-row-title trunc-1">{normalizeBatch(doc.sub)}</span>
-                          <span class="list-row-meta">
-                            <span>{dl ? 'Offline' : 'Paper'}</span>
-                            {bad && <Stamp variant="err">Wrong file</Stamp>}
+                      <div class="list-row" style={{ gap: '8px' }}>
+                        <button
+                          type="button"
+                          class="list-row-hit"
+                          aria-label={`Open ${doc.title} (${normalizeBatch(doc.sub)})`}
+                          onClick={() => onOpenReader(doc.spec)}
+                        >
+                          <span class="stat-ic tone-pyq"><Icon name="paper" size="xs" filled /></span>
+                          <span class="list-row-main">
+                            <span class="list-row-title trunc-1">{normalizeBatch(doc.sub)}</span>
+                            <span class="list-row-meta">
+                              <span>{dl ? 'Offline' : 'Question paper'}</span>
+                              {bad && <Stamp variant="err">Wrong file</Stamp>}
+                            </span>
                           </span>
-                        </div>
+                        </button>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '4px', flex: 'none' }}>
-                          <button type="button" class="btn secondary sm" onClick={() => onOpenReader(doc.spec)}>
-                            {t('Read', lang)}
-                          </button>
                           <button type="button" class={`icon-btn sm-ic${dl ? ' accent' : ''}`} onClick={() => onDownload(doc)} aria-label={`Download ${doc.title}`}>
                             <span key={dl ? 'dl1' : 'dl0'} class="icon-pop" style={{ display: 'inline-flex' }}>
                               <Icon name={dl ? 'ok' : 'dl'} size="xs" />

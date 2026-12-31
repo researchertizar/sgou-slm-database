@@ -43,53 +43,44 @@ export function FacingSheetsCard({
         {FACING_SHEET_PACKS.map((pack) => {
           const doc = toDoc(pack);
           return (
-            <div key={pack.id} class="list-row" style={{ gap: '10px', paddingLeft: 0, paddingRight: 0 }}>
-              <span class={`stat-ic ${pack.isStandard ? 'tone-ok' : 'tone-asg'}`}>
-                <Icon name="paper" size="xs" filled />
-              </span>
-              <div class="list-row-main">
-                <span class="list-row-title trunc-1">{pack.title}</span>
-                <span class="list-row-meta trunc-1">
-                  {pack.formsLabel} · {pack.sizeLabel}
+            <div key={pack.id} class="list-row" style={{ gap: '8px', paddingLeft: 0, paddingRight: 0 }}>
+              <button
+                type="button"
+                class="list-row-hit"
+                aria-label={`Open ${pack.title} in viewer`}
+                onClick={() => (onViewDoc ? onViewDoc(doc) : window.open(pack.url, '_self'))}
+              >
+                <span class={`stat-ic ${pack.isStandard ? 'tone-ok' : 'tone-asg'}`}>
+                  <Icon name="paper" size="xs" filled />
                 </span>
-              </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '4px', flex: 'none' }}>
-                {onViewDoc ? (
-                  <button
-                    type="button"
-                    class="btn secondary sm"
-                    aria-label={`View ${pack.title}`}
-                    onClick={() => onViewDoc(doc)}
-                  >
-                    View
-                  </button>
-                ) : (
-                  <a href={pack.url} class="btn secondary sm" aria-label={`View ${pack.title}`}>
-                    View
-                  </a>
-                )}
-                {onDownloadDoc ? (
-                  <button
-                    type="button"
-                    class="icon-btn sm-ic bordered"
-                    aria-label={`Save ${pack.title} offline`}
-                    title={`Save ${pack.filename} offline`}
-                    onClick={() => onDownloadDoc(doc)}
-                  >
-                    <Icon name="dl" size="xs" />
-                  </button>
-                ) : (
-                  <a
-                    href={pack.url}
-                    download={pack.filename}
-                    class="icon-btn sm-ic bordered"
-                    aria-label={`Download ${pack.title}`}
-                    onClick={() => showToast(`Downloading ${pack.marks} Marks sheet`)}
-                  >
-                    <Icon name="dl" size="xs" />
-                  </a>
-                )}
-              </div>
+                <span class="list-row-main">
+                  <span class="list-row-title trunc-1">{pack.title}</span>
+                  <span class="list-row-meta trunc-1">
+                    {pack.formsLabel} · {pack.sizeLabel}
+                  </span>
+                </span>
+              </button>
+              {onDownloadDoc ? (
+                <button
+                  type="button"
+                  class="icon-btn sm-ic bordered"
+                  aria-label={`Save ${pack.title} offline`}
+                  title={`Save ${pack.filename} offline`}
+                  onClick={() => onDownloadDoc(doc)}
+                >
+                  <Icon name="dl" size="xs" />
+                </button>
+              ) : (
+                <a
+                  href={pack.url}
+                  download={pack.filename}
+                  class="icon-btn sm-ic bordered"
+                  aria-label={`Download ${pack.title}`}
+                  onClick={() => showToast(`Downloading ${pack.marks} Marks sheet`)}
+                >
+                  <Icon name="dl" size="xs" />
+                </a>
+              )}
             </div>
           );
         })}

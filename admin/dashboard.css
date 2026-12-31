@@ -1,20 +1,20 @@
 /* Dashboard-only styling; this surface is separate from the student app token and navigation system. */
 :root,
 [data-theme="dark"] {
-  --bg: #101211;
-  --surface: #181B19;
-  --surface-elevated: #222624;
-  --surface-hover: #2C312E;
-  --border: #353B37;
-  --border-accent: #525B55;
-  --ink: #F5F2EB;
-  --ink-muted: #B2AFA6;
-  --accent: #0E5648;
-  --accent-ink: #6DD3B2;
-  --accent-soft: rgba(14, 86, 72, 0.22);
-  --accent-hover: #146E5D;
-  --brass: #DFAC52;
-  --brass-soft: rgba(223, 172, 82, 0.16);
+  --bg: #0C0F0D;
+  --surface: #141916;
+  --surface-elevated: #1C231F;
+  --surface-hover: #252E29;
+  --border: #2D3631;
+  --border-accent: #47584F;
+  --ink: #F5F3EC;
+  --ink-muted: #A7B5AE;
+  --accent: #134438;
+  --accent-ink: #71B8A4;
+  --accent-soft: rgba(113, 184, 164, 0.16);
+  --accent-hover: #19594A;
+  --brass: #E9BD68;
+  --brass-soft: rgba(233, 189, 104, 0.16);
   --success: #2EA87A;
   --success-soft: rgba(46, 168, 122, 0.15);
   --warning: #DFAC52;

@@ -32,7 +32,7 @@ test('SEO SERP Audit: Meta description length <= 160 chars & UTF-8 clean', () =>
   assert.ok(desc.length <= 160, `meta description too long (${desc.length})`);
   assert.ok(desc.length >= 50, `meta description too short (${desc.length})`);
   assert.ok(!indexHtml.includes('â€”') && !indexHtml.includes('â€¢'), 'index.html must not contain mojibake');
-  assert.ok(!/assignment/i.test(indexHtml), 'index.html metadata must not advertise removed assignments');
+  assert.ok(!/\bassignments\b|\bassignment\s+(?:booklets?|questions?|answers?|pdf)\b/i.test(indexHtml), 'index.html metadata must not advertise removed assignment booklets (Assignment Studio is allowed)');
 });
 
 test('SEO Entity Graph: Schema.org Organization and WebSite nodes present', () => {
