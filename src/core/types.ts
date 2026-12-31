@@ -20,6 +20,7 @@ export type Route =
   | { name: 'assignments' }
   | { name: 'assignmentEditor'; id: string }
   | { name: 'settings' }
+  | { name: 'profile' }
   | { name: 'reader'; spec?: string; url?: string; title?: string; page?: number }
   | { name: 'notFound'; path: string };
 

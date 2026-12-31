@@ -106,7 +106,7 @@ export function StudyScreen({
             <span class="qa-lbl">SLMs</span>
           </a>
           <button type="button" class="qa-flat" onClick={() => onNavigate('/desk/assignments')}>
-            <span class="qa-circle tone-asg"><Icon name="studio" size="sm" filled /></span>
+            <span class="qa-circle tone-studio"><Icon name="studio" size="sm" filled /></span>
             <span class="qa-lbl">Studio</span>
           </button>
           <a href="/desk?tab=offline" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/desk?tab=offline'); }}>
@@ -283,7 +283,7 @@ export function StudyScreen({
             <span class="qa-lbl">{t('SLMs', lang)}</span>
           </a>
           <button type="button" class="qa-flat" onClick={() => onNavigate('/desk/assignments')}>
-            <span class="qa-circle tone-asg"><Icon name="studio" size="sm" filled /></span>
+            <span class="qa-circle tone-studio"><Icon name="studio" size="sm" filled /></span>
             <span class="qa-lbl">{t('Studio', lang)}</span>
           </button>
           <a href="/desk?tab=offline" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/desk?tab=offline'); }}>

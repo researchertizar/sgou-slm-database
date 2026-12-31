@@ -65,7 +65,8 @@ export function SettingsScreen({
   onSetTheme,
   onInstall,
   onCheckUpdates,
-  onOpenGuide
+  onOpenGuide,
+  onNavigate
 }: {
   index: CatalogueIndex;
   store: V3Store;
@@ -81,6 +82,7 @@ export function SettingsScreen({
   onInstall: () => void;
   onCheckUpdates: () => void;
   onOpenGuide: () => void;
+  onNavigate?: (href: string) => void;
 }) {
   const lang = store.lang.value;
   const mine = store.mine.value;
@@ -117,19 +119,9 @@ export function SettingsScreen({
               icon="user"
               tone="asg"
               filled={Boolean(store.studentName.value.trim())}
-              title={t('Your Name', lang)}
-              sub={t('Shown in Study greeting', lang)}
-              right={
-                <input
-                  type="text"
-                  class="studio-input"
-                  style={{ width: '146px', padding: '7px 10px', fontSize: '0.84rem', borderRadius: '10px', background: 'var(--surface-recessed)', border: '1px solid var(--og-border)' }}
-                  placeholder="First name…"
-                  aria-label="Your name"
-                  value={store.studentName.value}
-                  onInput={(e) => store.setStudentName((e.target as HTMLInputElement).value)}
-                />
-              }
+              title="Student Profile"
+              sub={store.studentName.value.trim() ? `${store.studentName.value.trim()} · Edit details & signature` : 'Name, enrollment, LSC & signature'}
+              onClick={() => onNavigate?.('/profile')}
             />
             <Row
               icon="pin"

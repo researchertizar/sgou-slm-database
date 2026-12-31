@@ -119,7 +119,7 @@ export function DeskScreen({
             class="ov-slide-thumb"
             aria-hidden="true"
             style={{
-              width: 'calc((100% - 8px) / 3)',
+              width: 'calc((100% - 16px) / 3)',
               transform: `translateX(calc(${activeIdx * 100}% + ${activeIdx * 4}px))`
             }}
           />

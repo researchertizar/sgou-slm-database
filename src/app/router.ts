@@ -28,6 +28,7 @@ export function navTabForRoute(route: Route, fallback: NavTab = 'study'): NavTab
     case 'assignmentEditor':
       return 'desk';
     case 'settings':
+    case 'profile':
       return 'settings';
     case 'course':
       return fallback;
@@ -90,6 +91,7 @@ export function parseRoute(url: URL, needsSetup = false): Route {
   const asgMatch = path.match(/^\/(?:desk\/)?assignments\/([^/]+)$/);
   if (asgMatch?.[1]) return { name: 'assignmentEditor', id: decodeURIComponent(asgMatch[1]) };
   if (path === '/settings' || path === '/me') return { name: 'settings' };
+  if (path === '/profile' || path === '/settings/profile') return { name: 'profile' };
 
   if (path === '/view' || path === '/view.html') {
     const hashCode = decodeURIComponent(url.hash.replace(/^#\/?/, '')).trim();
@@ -154,6 +156,7 @@ export function routeToPath(route: Route): string {
     case 'assignments': return '/desk/assignments';
     case 'assignmentEditor': return `/desk/assignments/${encodeURIComponent(route.id)}`;
     case 'settings': return '/settings';
+    case 'profile': return '/profile';
     case 'reader': {
       const qs = new URLSearchParams();
       if (route.spec) qs.set('spec', route.spec);

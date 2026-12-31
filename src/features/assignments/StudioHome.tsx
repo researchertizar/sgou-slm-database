@@ -103,6 +103,140 @@ function ThumbImage({
   );
 }
 
+function SwipeDraftCard({
+  draft,
+  subtitle,
+  statusLabel,
+  statusVariant,
+  meta,
+  openLabel,
+  dupLabel,
+  delLabel,
+  isOpen,
+  onToggleOpen,
+  onOpen,
+  onDuplicate,
+  onDelete
+}: {
+  draft: AssignmentDraft;
+  subtitle: string;
+  statusLabel: string;
+  statusVariant: 'ok' | 'warn';
+  meta: string;
+  openLabel: string;
+  dupLabel: string;
+  delLabel: string;
+  isOpen: boolean;
+  onToggleOpen: (open: boolean) => void;
+  onOpen: () => void;
+  onDuplicate: () => void;
+  onDelete: () => void;
+}) {
+  const [dragX, setDragX] = useState(0);
+  const [swiping, setSwiping] = useState(false);
+  const dragXRef = useRef(0);
+  const startRef = useRef<{ x: number; y: number; base: number; id: number; moved: boolean } | null>(null);
+  const suppressClickRef = useRef(false);
+  const TRAY = 140;
+
+  const currentX = swiping ? dragX : (isOpen ? -TRAY : 0);
+
+  const onDown = (e: PointerEvent) => {
+    if ((e.target as HTMLElement).closest('button.swipe-act-btn, .swipe-desk-acts button')) return;
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    suppressClickRef.current = false;
+    const base = isOpen ? -TRAY : 0;
+    dragXRef.current = base;
+    startRef.current = { x: e.clientX, y: e.clientY, base, id: e.pointerId, moved: false };
+    setDragX(base);
+  };
+
+  const onMove = (e: PointerEvent) => {
+    const s = startRef.current;
+    if (!s || e.pointerId !== s.id) return;
+    const dx = e.clientX - s.x;
+    const dy = e.clientY - s.y;
+    if (!s.moved) {
+      if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) {
+        startRef.current = null;
+        return;
+      }
+      if (Math.abs(dx) < 8) return;
+      s.moved = true;
+      suppressClickRef.current = true;
+      setSwiping(true);
+      try { (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId); } catch {}
+    }
+    const next = Math.max(-TRAY - 16, Math.min(12, s.base + dx));
+    dragXRef.current = next;
+    setDragX(next);
+  };
+
+  const onUp = () => {
+    const s = startRef.current;
+    if (!s) return;
+    startRef.current = null;
+    if (!s.moved) return;
+    setSwiping(false);
+    const openNext = dragXRef.current < -TRAY * 0.35;
+    onToggleOpen(openNext);
+    const target = openNext ? -TRAY : 0;
+    dragXRef.current = target;
+    setDragX(target);
+  };
+
+  return (
+    <div class="swipe-card-wrap">
+      <div class="swipe-actions-tray" aria-hidden={!isOpen}>
+        <button type="button" class="swipe-act-btn dup" onClick={onDuplicate} aria-label={`${dupLabel} ${draft.courseTitle || 'assignment'}`}>
+          <Icon name="copy" size="xs" />
+          <span>{dupLabel}</span>
+        </button>
+        <button type="button" class="swipe-act-btn del" onClick={onDelete} aria-label={`${delLabel} ${draft.courseTitle || 'assignment'}`}>
+          <Icon name="trash" size="xs" />
+          <span>{delLabel}</span>
+        </button>
+      </div>
+      <div
+        class={`swipe-front${swiping ? ' is-swiping' : ''}`}
+        style={{ transform: `translate3d(${currentX}px, 0, 0)` }}
+        onPointerDown={onDown}
+        onPointerMove={onMove}
+        onPointerUp={onUp}
+        onPointerCancel={onUp}
+      >
+        <button
+          type="button"
+          class="studio-draft-hit"
+          aria-label={`${openLabel} ${draft.courseTitle || 'Untitled Assignment'}`}
+          onClick={(e) => {
+            e.stopPropagation();
+            if (suppressClickRef.current) { suppressClickRef.current = false; return; }
+            if (isOpen) { onToggleOpen(false); return; }
+            onOpen();
+          }}
+        >
+          <span class="studio-draft-title trunc-1">{draft.courseTitle || 'Untitled Assignment'}</span>
+          <span class="studio-draft-sub trunc-1">{subtitle}</span>
+          <div class="studio-draft-foot">
+            <Stamp variant={statusVariant}>{statusLabel}</Stamp>
+            <span class="t-sub" style={{ fontSize: '0.72rem' }}>{meta}</span>
+          </div>
+        </button>
+        <div class="swipe-desk-acts">
+          <button type="button" class="icon-btn sm-ic" aria-label={`${dupLabel} ${draft.courseTitle || 'assignment'}`} onClick={(e) => { e.stopPropagation(); onDuplicate(); }}>
+            <Icon name="copy" size="xs" />
+          </button>
+          <button type="button" class="icon-btn sm-ic" aria-label={`${delLabel} ${draft.courseTitle || 'assignment'}`} onClick={(e) => { e.stopPropagation(); onDelete(); }}>
+            <Icon name="trash" size="xs" />
+          </button>
+        </div>
+        <span class="swipe-hint-chev" aria-hidden="true"><Icon name="chev" size="sm" /></span>
+      </div>
+    </div>
+  );
+}
+
 export function StudioHome({
   index,
   store,
@@ -635,23 +769,14 @@ export function StudioHome({
       const dist = Math.hypot(dx, dy);
 
       if (!ds.active) {
-        if (e.pointerType === 'touch') {
-          // On touch cards (touch-action: none), moving > 10px smoothly promotes into drag immediately
-          if (dist < 10) return;
-          if (ds.timer) { window.clearTimeout(ds.timer); ds.timer = null; }
-        } else if (dist < 6) {
-          return;
+        // LONG-PRESS ONLY: moving > 8px in ANY direction before the hold timer fires
+        // cancels drag cleanly so vertical, horizontal, and diagonal scrolling ALWAYS win!
+        if (dist > 8 && ds.timer) {
+          window.clearTimeout(ds.timer);
+          ds.timer = null;
+          dragStateRef.current = null;
         }
-        ds.active = true;
-        ds.didMove = true;
-        if (gridRef.current) {
-          dragSlotRectsRef.current = Array.from(
-            gridRef.current.querySelectorAll<HTMLElement>('[data-page-idx]')
-          ).map((c) => c.getBoundingClientRect());
-        }
-        setDragIdx(ds.from);
-        setDropIdx(ds.from);
-        navigator.vibrate?.(10);
+        return;
       }
 
       e.preventDefault();
@@ -745,21 +870,20 @@ export function StudioHome({
       didMove: false,
       timer: null as number | null
     };
-    if (e.pointerType === 'touch') {
-      state.timer = window.setTimeout(() => {
-        if (dragStateRef.current !== state) return;
-        state.active = true;
-        state.didMove = true;
-        if (gridRef.current) {
-          dragSlotRectsRef.current = Array.from(
-            gridRef.current.querySelectorAll<HTMLElement>('[data-page-idx]')
-          ).map((c) => c.getBoundingClientRect());
-        }
-        setDragIdx(idx);
-        setDropIdx(idx);
-        navigator.vibrate?.(12);
-      }, 160);
-    }
+    // Unified 320ms long-press activation for BOTH touch and mouse
+    state.timer = window.setTimeout(() => {
+      if (dragStateRef.current !== state) return;
+      state.active = true;
+      state.didMove = true;
+      if (gridRef.current) {
+        dragSlotRectsRef.current = Array.from(
+          gridRef.current.querySelectorAll<HTMLElement>('[data-page-idx]')
+        ).map((c) => c.getBoundingClientRect());
+      }
+      setDragIdx(idx);
+      setDropIdx(idx);
+      navigator.vibrate?.(18);
+    }, 320);
     dragStateRef.current = state;
   };
 
@@ -1561,7 +1685,7 @@ export function StudioHome({
             {profileOk ? `${profile.enrollmentNo} · ${t('Signature saved', lang)}` : t('Name, enrollment & signature (saved once)', lang)}
           </span>
         </div>
-        <button type="button" class="btn secondary sm" onClick={() => setShowProfile(true)}>
+        <button type="button" class="btn secondary sm" onClick={() => onNavigate('/profile')}>
           {profileOk ? t('Edit', lang) : t('Setup', lang)}
         </button>
       </section>
@@ -1590,65 +1714,30 @@ export function StudioHome({
           <div class="studio-drafts-grid list-stagger">
             {drafts.map((d) => {
               const tpl = getFacingTemplate(d.templateId);
-              const menuOpen = openMenuId === d.id;
               const pageCount = d.pageOrder.length;
               const status = !d.courseCode.trim() ? 'Needs details' : pageCount === 0 ? 'No pages' : 'Ready';
               return (
-                <div key={d.id} class="studio-draft-card">
-                  <button
-                    type="button"
-                    class="studio-draft-hit"
-                    onClick={() => {
-                      setStep('details');
-                      setActiveId(d.id);
-                      onNavigate(`/desk/assignments/${encodeURIComponent(d.id)}`);
-                    }}
-                  >
-                    <span class="studio-draft-title trunc-1">{d.courseTitle || 'Untitled Assignment'}</span>
-                    <span class="studio-draft-sub trunc-1">
-                      {d.courseCode || 'No code'} · {tpl.shortLabel}
-                    </span>
-                    <div class="studio-draft-foot">
-                      <Stamp variant={status === 'Ready' ? 'ok' : 'warn'}>{t(status, lang)}</Stamp>
-                      <span class="t-sub" style={{ fontSize: '0.72rem' }}>
-                        {pageCount} page{pageCount === 1 ? '' : 's'} · {formatRelativeTime(d.updatedAt)}
-                      </span>
-                    </div>
-                  </button>
-                  <button
-                    type="button"
-                    class="icon-btn sm-ic studio-draft-menu-btn"
-                    aria-label="Draft options"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setOpenMenuId(menuOpen ? null : d.id);
-                    }}
-                  >
-                    <Icon name="dots" size="xs" />
-                  </button>
-                  {menuOpen && (
-                    <div class="studio-menu" role="menu" onClick={(e) => e.stopPropagation()}>
-                      <button
-                        type="button"
-                        class="studio-menu-item"
-                        onClick={() => {
-                          setOpenMenuId(null);
-                          setActiveId(d.id);
-                          setStep('details');
-                          onNavigate(`/desk/assignments/${encodeURIComponent(d.id)}`);
-                        }}
-                      >
-                        <Icon name="edit" size="xs" /> {t('Open', lang)}
-                      </button>
-                      <button type="button" class="studio-menu-item" onClick={() => { setOpenMenuId(null); void duplicateDraft(d); }}>
-                        <Icon name="copy" size="xs" /> {t('Duplicate', lang)}
-                      </button>
-                      <button type="button" class="studio-menu-item danger" onClick={() => { setOpenMenuId(null); void deleteDraft(d); }}>
-                        <Icon name="trash" size="xs" /> {t('Delete', lang)}
-                      </button>
-                    </div>
-                  )}
-                </div>
+                <SwipeDraftCard
+                  key={d.id}
+                  draft={d}
+                  subtitle={`${d.courseCode || 'No code'} · ${tpl.shortLabel}`}
+                  statusLabel={t(status, lang)}
+                  statusVariant={status === 'Ready' ? 'ok' : 'warn'}
+                  meta={`${pageCount} page${pageCount === 1 ? '' : 's'} · ${formatRelativeTime(d.updatedAt)}`}
+                  openLabel={t('Open', lang)}
+                  dupLabel={t('Duplicate', lang)}
+                  delLabel={t('Delete', lang)}
+                  isOpen={openMenuId === d.id}
+                  onToggleOpen={(open) => setOpenMenuId(open ? d.id : null)}
+                  onOpen={() => {
+                    setOpenMenuId(null);
+                    setStep('details');
+                    setActiveId(d.id);
+                    onNavigate(`/desk/assignments/${encodeURIComponent(d.id)}`);
+                  }}
+                  onDuplicate={() => { setOpenMenuId(null); void duplicateDraft(d); }}
+                  onDelete={() => { setOpenMenuId(null); void deleteDraft(d); }}
+                />
               );
             })}
           </div>

@@ -40,7 +40,7 @@ import { navTabForRoute, parseRoute, routeToPath } from './router';
 import { Shell } from './Shell';
 
 declare const __APP_VERSION__: string;
-const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v3.2.0';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v3.2.1';
 
 function applyTheme(mode: ThemeMode, animate = false): void {
   applyThemeMode(mode, animate);
@@ -67,6 +67,7 @@ type ReaderState = null | { docs: Doc[]; initialIndex: number; initialPage: numb
 type ReaderMod = typeof import('../features/reader/ReaderView');
 type StudioMod = typeof import('../features/assignments/StudioHome');
 type SettingsMod = typeof import('../features/settings/SettingsScreen');
+type ProfileMod = typeof import('../features/settings/ProfileScreen');
 type OnboardingMod = typeof import('../features/onboarding/OnboardingScreen');
 type SupportSheetMod = typeof import('../features/sheets/SupportSheet');
 type FeedbackSheetMod = typeof import('../features/sheets/FeedbackSheet');
@@ -157,6 +158,7 @@ function App() {
   const readerMod = useLazy<ReaderMod>(Boolean(reader), () => import('../features/reader/ReaderView'));
   const studioMod = useLazy<StudioMod>(route.name === 'assignments' || route.name === 'assignmentEditor', () => import('../features/assignments/StudioHome'));
   const settingsMod = useLazy<SettingsMod>(route.name === 'settings', () => import('../features/settings/SettingsScreen'));
+  const profileMod = useLazy<ProfileMod>(route.name === 'profile', () => import('../features/settings/ProfileScreen'));
   const onboardingMod = useLazy<OnboardingMod>(route.name === 'setup', () => import('../features/onboarding/OnboardingScreen'));
   const supportMod = useLazy<SupportSheetMod>(sheet?.kind === 'support', () => import('../features/sheets/SupportSheet'));
   const feedbackMod = useLazy<FeedbackSheetMod>(sheet?.kind === 'feedback', () => import('../features/sheets/FeedbackSheet'));
@@ -613,8 +615,18 @@ function App() {
               });
             }}
             onOpenGuide={() => setSheet({ kind: 'guide' })}
+            onNavigate={navigate}
           />
         ) : <p class="t-sub">Loading settings…</p>;
+        break;
+      case 'profile':
+        body = profileMod ? (
+          <profileMod.ProfileScreen
+            index={index}
+            store={store}
+            onNavigate={navigate}
+          />
+        ) : <p class="t-sub">Loading profile…</p>;
         break;
       case 'notFound':
         body = (
@@ -662,7 +674,9 @@ function App() {
                 ? '/explore'
                 : route.name === 'assignments'
                   ? '/desk?tab=assignments'
-                  : undefined
+                  : route.name === 'profile'
+                    ? '/settings'
+                    : undefined
         }
         backLabel={
           route.name === 'programme'
@@ -673,7 +687,9 @@ function App() {
                 ? 'Explore'
                 : route.name === 'assignments'
                   ? 'Desk'
-                  : undefined
+                  : route.name === 'profile'
+                    ? 'Settings'
+                    : undefined
         }
         isStudioActive={route.name === 'assignments' || route.name === 'assignmentEditor'}
         overlayOpen={Boolean(reader || sheet)}

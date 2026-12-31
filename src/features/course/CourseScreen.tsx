@@ -1,4 +1,5 @@
-/** Course detail (/course/:code): icon-only actions, ShareSheet, Contents above empty PYQs, 'i' button. */
+/** Course detail (/course/:code): unified optical-glass hero & cards, button breadcrumbs,
+ *  alive micro-interactions, Contents promoted above empty PYQs. */
 import { useEffect, useState } from 'preact/hooks';
 import { Icon } from '../../components/Icon';
 import { Stamp } from '../../components/Stamp';
@@ -81,66 +82,69 @@ export function CourseScreen({
   const roots = nodes.filter((n) => n.level === 0 || !n.parent);
 
   const papersSection = (
-    <section>
-      <div class="sec-head" style={{ marginTop: 0 }}>
-        <h2 class="t-head">{t('Question papers', lang)} ({subject.papers.length})</h2>
+    <section class="course-glass-card panel-swap">
+      <div class="sec-head" style={{ marginTop: 0, marginBottom: '8px' }}>
+        <h2 class="t-head">{t('Question papers', lang)} · {subject.papers.length}</h2>
       </div>
       {subject.papers.length === 0 ? (
         <p class="t-sub">No past papers listed yet for Semester {subject.sem}.</p>
       ) : (
-        Array.from(groupedSessions.entries()).map(([sess, items]) => (
-          <div key={sess} style={{ marginBottom: '12px' }}>
-            <p class="t-kicker" style={{ marginTop: '6px' }}>{sess}</p>
-            <div class="hairline-list">
-              {items.map(({ doc, bad }) => {
-                const dl = store.isDownloaded(doc.url);
-                return (
-                  <div key={doc.spec} style={{ display: 'flex', flexDirection: 'column' }}>
-                    <div class="list-row">
-                      <Stamp variant="pyq">PYQ</Stamp>
-                      <div class="list-row-main">
-                        <span class="list-row-title">{normalizeBatch(doc.sub)}</span>
-                        <span class="list-row-meta">
-                          <span>Question paper{dl ? ' · Offline' : ''}</span>
-                          {bad && <Stamp variant="err">Wrong file</Stamp>}
-                        </span>
+        <div class="stack-sm">
+          {Array.from(groupedSessions.entries()).map(([sess, items]) => (
+            <div key={sess}>
+              <p class="t-kicker" style={{ marginTop: '4px', marginBottom: '4px' }}>{sess}</p>
+              <div class="hairline-list list-stagger">
+                {items.map(({ doc, bad }) => {
+                  const dl = store.isDownloaded(doc.url);
+                  return (
+                    <div key={doc.spec} style={{ display: 'flex', flexDirection: 'column' }}>
+                      <div class="list-row">
+                        <span class="stat-ic tone-pyq"><Icon name="paper" size="xs" filled /></span>
+                        <div class="list-row-main">
+                          <span class="list-row-title trunc-1">{normalizeBatch(doc.sub)}</span>
+                          <span class="list-row-meta">
+                            <span>{dl ? 'Offline' : 'Paper'}</span>
+                            {bad && <Stamp variant="err">Wrong file</Stamp>}
+                          </span>
+                        </div>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '4px', flex: 'none' }}>
+                          <button type="button" class="btn secondary sm" onClick={() => onOpenReader(doc.spec)}>
+                            {t('Read', lang)}
+                          </button>
+                          <button type="button" class={`icon-btn sm-ic${dl ? ' accent' : ''}`} onClick={() => onDownload(doc)} aria-label={`Download ${doc.title}`}>
+                            <span key={dl ? 'dl1' : 'dl0'} class="icon-pop" style={{ display: 'inline-flex' }}>
+                              <Icon name={dl ? 'ok' : 'dl'} size="xs" />
+                            </span>
+                          </button>
+                          <button type="button" class="icon-btn sm-ic" onClick={() => onReportDoc(doc)} aria-label={`Report ${doc.title}`}>
+                            <Icon name="flag" size="xs" />
+                          </button>
+                        </div>
                       </div>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '4px', flex: 'none' }}>
-                        <button type="button" class="btn secondary sm" onClick={() => onOpenReader(doc.spec)}>
-                          {t('Read', lang)}
-                        </button>
-                        <button type="button" class="icon-btn" onClick={() => onDownload(doc)} aria-label={`Download ${doc.title}`}>
-                          <Icon name={dl ? 'ok' : 'dl'} size="sm" />
-                        </button>
-                        <button type="button" class="icon-btn" onClick={() => onReportDoc(doc)} aria-label={`Report ${doc.title}`}>
-                          <Icon name="flag" size="sm" />
-                        </button>
-                      </div>
+                      {bad && (
+                        <div class="notice warn" style={{ margin: '6px 0 8px' }}>
+                          <Icon name="warn" size="xs" />
+                          <span>{bad}</span>
+                        </div>
+                      )}
                     </div>
-                    {bad && (
-                      <div class="notice warn" style={{ margin: '6px 0 8px' }}>
-                        <Icon name="warn" size="xs" />
-                        <span>{bad}</span>
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
+                  );
+                })}
+              </div>
             </div>
-          </div>
-        ))
+          ))}
+        </div>
       )}
     </section>
   );
 
   const contentsSection = nodes.length > 0 ? (
-    <section>
-      <div class="sec-head" style={{ marginTop: 0 }}>
-        <h2 class="t-head">{t('Contents', lang)} ({nodes.length})</h2>
+    <section class="course-glass-card panel-swap">
+      <div class="sec-head" style={{ marginTop: 0, marginBottom: '6px' }}>
+        <h2 class="t-head">{t('Contents', lang)} · {nodes.length}</h2>
         <button
           type="button"
-          class="icon-btn"
-          style={{ width: '32px', height: '32px' }}
+          class={`icon-btn sm-ic${showTocInfo ? ' accent' : ''}`}
           aria-expanded={showTocInfo}
           aria-label="Contents info"
           onClick={() => setShowTocInfo((v) => !v)}
@@ -149,14 +153,14 @@ export function CourseScreen({
         </button>
       </div>
       {showTocInfo && (
-        <div class="info-tip view-enter">
+        <div class="info-tip panel-swap" style={{ marginBottom: '8px' }}>
           <span>Tap any unit to jump straight to that textbook page.</span>
-          <button type="button" class="icon-btn" style={{ width: '24px', height: '24px' }} onClick={() => setShowTocInfo(false)} aria-label="Close tip">
+          <button type="button" class="icon-btn sm-ic" onClick={() => setShowTocInfo(false)} aria-label="Close tip">
             <Icon name="x" size="xs" />
           </button>
         </div>
       )}
-      <div style={{ borderTop: '1px solid var(--border-subtle)' }}>
+      <div class="hairline-list">
         {(roots.length ? roots : nodes.filter((n) => n.level <= 1)).map((node) => {
           const children = roots.length ? nodes.filter((c) => c.parent === node.id) : [];
           if (!children.length) {
@@ -184,7 +188,7 @@ export function CourseScreen({
                 aria-expanded={expanded}
                 onClick={() => setOpenBlocks((prev) => ({ ...prev, [node.id]: !prev[node.id] }))}
               >
-                <span style={{ minWidth: 0 }}>
+                <span style={{ minWidth: 0, textAlign: 'left' }}>
                   <b style={{ display: 'block', fontSize: '0.92rem' }} dir="auto">{node.title}</b>
                   <small class="t-sub">{children.length} {children.length === 1 ? 'unit' : 'units'} · p. {node.pdf}</small>
                 </span>
@@ -216,29 +220,29 @@ export function CourseScreen({
   return (
     <div class="stack-md">
       <nav class="crumb" aria-label="Breadcrumb" style={{ marginBottom: 0 }}>
-        <a href="/explore" onClick={(e) => { e.preventDefault(); onNavigate('/explore'); }}>{t('Explore', lang)}</a>
+        <button type="button" onClick={() => onNavigate('/explore')}>{t('Explore', lang)}</button>
         <span>/</span>
-        <a href={`/programme/${encodeURIComponent(prog.id)}?sem=${subject.sem}`} onClick={(e) => { e.preventDefault(); onNavigate(`/programme/${encodeURIComponent(prog.id)}?sem=${subject.sem}`); }}>
+        <button type="button" onClick={() => onNavigate(`/programme/${encodeURIComponent(prog.id)}?sem=${subject.sem}`)}>
           {prog.s}
-        </a>
+        </button>
         <span>/</span>
         <span>Sem {subject.sem}</span>
       </nav>
 
       <div class="course-grid">
         <div class="stack-md" style={{ minWidth: 0 }}>
-          {/* Clean aligned Course Header — icon-only secondary tools */}
-          <section class="stack-sm">
-            <div class="row-between">
+          {/* Unified Optical-Glass Hero Card */}
+          <section class="course-glass-hero panel-swap">
+            <div class="row-between" style={{ gap: '8px' }}>
               <div class="row-wrap" style={{ gap: '6px' }}>
                 <Stamp variant="code">{subject.code}</Stamp>
                 <Stamp variant="slm">SLM</Stamp>
                 {bookOffline && <Stamp variant="ok">{t('Offline', lang)}</Stamp>}
               </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '4px', flex: 'none' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flex: 'none' }}>
                 <button
                   type="button"
-                  class="icon-btn bordered"
+                  class="circle-btn sm-ic"
                   onClick={() => onShareCourse({
                     title: subject.name,
                     code: subject.code,
@@ -252,7 +256,7 @@ export function CourseScreen({
                 </button>
                 <button
                   type="button"
-                  class={saved ? 'icon-btn accent' : 'icon-btn bordered'}
+                  class={`circle-btn sm-ic${saved ? ' pill-toggle active' : ''}`}
                   aria-pressed={saved}
                   aria-label={saved ? 'Remove bookmark' : 'Save course'}
                   onClick={() => store.toggleSaved(subject.key)}
@@ -263,7 +267,7 @@ export function CourseScreen({
                 </button>
                 <button
                   type="button"
-                  class="icon-btn bordered"
+                  class="circle-btn sm-ic"
                   onClick={() => onReportDoc(bookDoc)}
                   aria-label="Report textbook issue"
                 >
@@ -279,35 +283,36 @@ export function CourseScreen({
               </p>
             </div>
 
-            {/* Single balanced action row */}
             <div class="course-actions">
-              <button type="button" class="btn primary" style={{ flex: '1 1 160px' }} onClick={() => onOpenReader(bookDoc.spec)}>
+              <button type="button" class="btn primary course-read-btn" onClick={() => onOpenReader(bookDoc.spec)}>
                 <Icon name="book" size="sm" filled />
                 <span>{t('Read Textbook', lang)}</span>
               </button>
               <button
                 type="button"
                 class={bookOffline ? 'icon-btn accent' : 'icon-btn bordered'}
-                style={{ width: '44px', height: '44px', borderRadius: 'var(--r-control)' }}
+                style={{ width: '44px', height: '44px', borderRadius: '12px', flex: 'none' }}
                 onClick={() => onDownload(bookDoc)}
                 aria-label={bookOffline ? 'Open offline file' : t('Download', lang)}
                 title={bookOffline ? t('Offline', lang) : t('Download', lang)}
               >
-                <Icon name={bookOffline ? 'ok' : 'dl'} size="sm" />
+                <span key={bookOffline ? 'ok1' : 'dl0'} class="icon-pop" style={{ display: 'inline-flex' }}>
+                  <Icon name={bookOffline ? 'ok' : 'dl'} size="sm" />
+                </span>
               </button>
               <button
                 type="button"
-                class="btn secondary"
-                style={{ padding: '0 14px' }}
+                class="btn secondary course-studio-btn"
                 onClick={() => onCreateAssignment(subject)}
                 aria-label="Open Assignment Studio"
+                title="Assignment Studio"
               >
-                <Stamp variant="asg">ASG</Stamp>
+                <Icon name="studio" size="xs" filled />
+                <span class="course-studio-lbl">Studio</span>
               </button>
             </div>
           </section>
 
-          {/* If 0 Question Papers, promote Contents ABOVE empty papers notice! */}
           {subject.papers.length === 0 ? (
             <>
               {contentsSection}
@@ -318,10 +323,9 @@ export function CourseScreen({
           )}
         </div>
 
-        {/* Secondary Column */}
         <div class="stack-md" style={{ minWidth: 0 }}>
           {summary && summary.tier >= 1 && (
-            <details class="blueprint">
+            <details class="blueprint course-glass-card">
               <summary>
                 <span>
                   <b style={{ display: 'block' }}>
@@ -351,8 +355,8 @@ export function CourseScreen({
           {subject.papers.length > 0 && contentsSection}
 
           {peers.length > 0 && (
-            <section>
-              <div class="sec-head" style={{ marginTop: 0 }}>
+            <section class="course-glass-card">
+              <div class="sec-head" style={{ marginTop: 0, marginBottom: '6px' }}>
                 <h2 class="t-head">More in Sem {subject.sem}</h2>
                 <button
                   type="button"
@@ -362,17 +366,17 @@ export function CourseScreen({
                   All <Icon name="chev" size="xs" />
                 </button>
               </div>
-              <div class="hairline-list">
+              <div class="hairline-list list-stagger">
                 {peers.map((p) => {
                   const href = `/course/${encodeURIComponent(p.code)}?prog=${encodeURIComponent(prog.id)}`;
                   return (
-                    <a key={p.key} href={href} class="list-row" onClick={(e) => { e.preventDefault(); onNavigate(href); }}>
+                    <button key={p.key} type="button" class="list-row" onClick={() => onNavigate(href)}>
                       <span class="list-row-main">
-                        <span class="list-row-title" dir="auto">{p.name}</span>
+                        <span class="list-row-title trunc-1" dir="auto">{p.name}</span>
                         <span class="list-row-meta"><Stamp variant="code">{p.code}</Stamp></span>
                       </span>
                       <span class="row-chev"><Icon name="chev" size="sm" /></span>
-                    </a>
+                    </button>
                   );
                 })}
               </div>

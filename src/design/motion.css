@@ -269,6 +269,11 @@ html.sg-theme-fade .dock-search-orb {
   background: radial-gradient(circle at 28% 14%, rgb(255 255 255 / 0.34) 0%, rgb(255 255 255 / 0.08) 38%, transparent 66%);
   pointer-events: none;
 }
+.qa-circle.tone-studio {
+  background: linear-gradient(155deg, color-mix(in srgb, var(--pyq-ink) 40%, var(--surface-sheet)) 0%, color-mix(in srgb, var(--pyq-ink) 18%, var(--surface-canvas)) 100%);
+  border-color: color-mix(in srgb, var(--pyq-ink) 52%, #FFFFFF 14%);
+  color: var(--pyq-ink);
+}
 .qa-circle.tone-asg {
   background: linear-gradient(155deg, color-mix(in srgb, var(--asg-ink) 36%, var(--surface-sheet)) 0%, color-mix(in srgb, var(--asg-ink) 16%, var(--surface-canvas)) 100%);
   border-color: color-mix(in srgb, var(--asg-ink) 48%, #FFFFFF 12%);
@@ -1353,6 +1358,119 @@ textarea:disabled {
   filter: grayscale(0.2);
 }
 
+/* === Optical-Glass Course Detail & Alive Micro-Interactions === */
+.course-glass-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+  border-radius: 22px;
+  background: var(--og-bg);
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--og-border);
+  box-shadow: var(--og-shadow);
+  transition: border-color 200ms var(--ease-out), box-shadow 220ms var(--ease-out);
+}
+.course-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.course-read-btn {
+  flex: 1 1 0%;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.course-studio-btn {
+  padding: 0 14px;
+  min-height: 44px;
+  flex: none;
+}
+@media (max-width: 375px) {
+  .course-glass-hero { padding: 14px; }
+  .course-studio-btn { width: 44px; padding: 0; }
+  .course-studio-lbl { display: none; }
+}
+.course-glass-card {
+  border-radius: 20px;
+  padding: 14px 16px;
+  background: var(--og-bg);
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--og-border);
+  box-shadow: var(--og-shadow);
+}
+.course-glass-card .hairline-list { border-top: 0; }
+.course-glass-card .list-row:last-child { border-bottom: 0; }
+.course-glass-card .list-row { padding-left: 0; padding-right: 0; }
+.toc-block-btn {
+  width: 100%;
+  transition: background-color 160ms var(--ease-out), transform 180ms var(--spring-elastic);
+}
+.toc-block-btn:active { transform: scale(0.985); }
+.toc-block-btn[aria-expanded="true"] .toc-chev {
+  transform: rotate(90deg);
+  color: var(--accent-text);
+}
+.toc-chev {
+  transition: transform 280ms var(--spring-elastic), color 180ms var(--ease-out);
+}
+.toc-jump {
+  transition: background-color 150ms var(--ease-out), transform 160ms var(--spring-elastic);
+}
+.toc-jump:active { transform: scale(0.985); }
+.icon-btn:active {
+  transform: scale(0.86);
+  transition-duration: 90ms;
+}
+.icon-btn.accent {
+  color: var(--accent-text);
+  border-color: var(--lq-pill-border);
+  background: var(--accent-soft-bg);
+}
+
+/* Dedicated Student Profile Page */
+.profile-page-wrap {
+  max-width: 780px;
+}
+.profile-hero-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border-radius: 20px;
+  background: var(--og-bg);
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--og-border);
+  box-shadow: var(--og-shadow);
+}
+.profile-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--accent-on);
+  background: linear-gradient(145deg, var(--accent-fill), color-mix(in srgb, var(--accent-fill) 72%, #000));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.34), 0 6px 16px color-mix(in srgb, var(--accent-fill) 28%, transparent);
+}
+
+/* Crumb button styling matching link style */
+.crumb button {
+  color: var(--ink-muted);
+  font-size: inherit;
+  font-weight: 600;
+  transition: color 150ms var(--ease-out);
+}
+.crumb button:hover { color: var(--accent-text); }
+
+/* Keep reduced-motion safe */
 @media (prefers-reduced-motion: reduce) {
   .panel-swap, .desk-slide-r, .desk-slide-l, .list-stagger > *, .icon-pop, .theme-spin, .num-pop, .exit-collapse {
     animation: none !important;
