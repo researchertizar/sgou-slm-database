@@ -393,10 +393,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  touch-action: pan-y;
+  touch-action: none;
+  cursor: grab;
 }
 .page-card.is-dragging .page-thumb-btn {
-  touch-action: none;
+  cursor: grabbing;
 }
 .page-thumb-img {
   width: 100%;

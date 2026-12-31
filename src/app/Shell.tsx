@@ -58,11 +58,10 @@ export function Shell({
   const themeKey = store.theme.value;
   const activeIdx = Math.max(0, NAV_ITEMS.findIndex((i) => i.id === activeTab));
 
-  const navClick = (e: MouseEvent, href: string) => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-    e.preventDefault();
-    onNavigate(href);
-  };
+  const navButtonProps = (href: string) => ({
+    type: 'button' as const,
+    onClick: () => onNavigate(href)
+  });
 
   return (
     <div
@@ -81,18 +80,18 @@ export function Shell({
 
       {/* Medium tablet left rail (600–1023px) */}
       <aside class="rail" aria-label="Primary navigation">
-        <a href="/" class="brand-mark" style={{ marginBottom: '8px' }} aria-label="SGOU Scholar Study" onClick={(e) => navClick(e, '/')}>
+        <button {...navButtonProps('/')} class="brand-mark" style={{ marginBottom: '8px' }} aria-label="SGOU Scholar Study">
           <BrandMarkSvg />
-        </a>
+        </button>
         {NAV_ITEMS.map((item) => {
           const active = activeTab === item.id;
           return (
-            <a key={item.id} href={item.href} aria-current={active ? 'page' : undefined} onClick={(e) => navClick(e, item.href)}>
+            <button key={item.id} {...navButtonProps(item.href)} aria-current={active ? 'page' : undefined}>
               <span class={active ? 'icon-pop' : undefined} style={{ display: 'inline-flex' }}>
                 <Icon name={item.icon} filled={active} />
               </span>
               <span>{t(item.label, lang)}</span>
-            </a>
+            </button>
           );
         })}
         <div class="rail-spacer" />
@@ -119,25 +118,25 @@ export function Shell({
         <header class="topbar">
           <div class="topbar-inner">
           {backHref ? (
-            <a href={backHref} class="topbar-back-pill" aria-label={`Back to ${t(backLabel || 'Back', lang)}`} onClick={(e) => navClick(e, backHref)}>
+            <button {...navButtonProps(backHref)} class="topbar-back-pill" aria-label={`Back to ${t(backLabel || 'Back', lang)}`}>
               <Icon name="back" size="sm" />
               <span class="trunc-1">{t(backLabel || 'Back', lang)}</span>
-            </a>
+            </button>
           ) : (
-            <a href="/" class="brand-link" onClick={(e) => navClick(e, '/')}>
+            <button {...navButtonProps('/')} class="brand-link" aria-label="SGOU Scholar Study">
               <span class="brand-mark"><BrandMarkSvg /></span>
               <span class="brand-meta">
                 <span class="brand-name">SGOU Scholar</span>
                 <span class="brand-credit">by Ahayas</span>
               </span>
-            </a>
+            </button>
           )}
 
           <nav class="topbar-nav" aria-label="Primary navigation">
             {NAV_ITEMS.map((item) => {
               const active = activeTab === item.id;
               return (
-                <a key={item.id} href={item.href} aria-current={active ? 'page' : undefined} onClick={(e) => navClick(e, item.href)}>
+                <button key={item.id} {...navButtonProps(item.href)} aria-current={active ? 'page' : undefined}>
                   <span class={active ? 'icon-pop' : undefined} style={{ display: 'inline-flex' }}>
                     <Icon name={item.icon} size="xs" filled={active} />
                   </span>
@@ -145,7 +144,7 @@ export function Shell({
                   {item.id === 'desk' && offlineCount > 0 && (
                     <span key={offlineCount} class="nav-count-dot num-pop">{offlineCount}</span>
                   )}
-                </a>
+                </button>
               );
             })}
           </nav>
@@ -186,10 +185,10 @@ export function Shell({
       <main class="main-area" id="mainContent" tabIndex={-1}>
         {!minimalChrome && backHref && (
           <div class="mobile-detail-bar">
-            <a href={backHref} class="topbar-back-pill" aria-label={`Back to ${t(backLabel || 'Back', lang)}`} onClick={(e) => navClick(e, backHref)}>
+            <button {...navButtonProps(backHref)} class="topbar-back-pill" aria-label={`Back to ${t(backLabel || 'Back', lang)}`}>
               <Icon name="back" size="sm" />
               <span class="trunc-1">{t(backLabel || 'Back', lang)}</span>
-            </a>
+            </button>
             <div class="row-actions">
               <button type="button" class="circle-btn head-heart" onClick={onOpenSupport} aria-label="Support SGOU Scholar">
                 <Icon name="heart" size="xs" filled />
@@ -219,12 +218,11 @@ export function Shell({
             {NAV_ITEMS.map((item) => {
               const active = activeTab === item.id;
               return (
-                <a
+                <button
                   key={item.id}
-                  href={item.href}
+                  {...navButtonProps(item.href)}
                   class="dock-tab"
                   aria-current={active ? 'page' : undefined}
-                  onClick={(e) => navClick(e, item.href)}
                 >
                   <span key={`${item.id}-${active ? '1' : '0'}`} class={active ? 'icon-pop' : undefined} style={{ display: 'inline-flex' }}>
                     <Icon name={item.icon} size="sm" filled={active} />
@@ -235,7 +233,7 @@ export function Shell({
                   {item.id === 'desk' && offlineCount > 0 && (
                     <span class="dock-dot" aria-hidden="true" />
                   )}
-                </a>
+                </button>
               );
             })}
           </nav>

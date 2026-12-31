@@ -138,8 +138,8 @@ export async function preparePageForPdf(
   rotation: PageRotation,
   quality: ExportQuality
 ): Promise<{ bytes: Uint8Array; width: number; height: number }> {
-  const maxEdge = quality === 'small' ? 1600 : quality === 'high' ? 2480 : 2000;
-  const jpegQ = quality === 'small' ? 0.58 : quality === 'high' ? 0.90 : 0.76;
+  const maxEdge = quality === 'small' ? 1600 : quality === 'high' ? 2600 : 2200;
+  const jpegQ = quality === 'small' ? 0.62 : quality === 'high' ? 0.93 : 0.84;
 
   const img = await loadImageFromBlob(blob);
   const rawW = img.naturalWidth || 1000;

@@ -112,17 +112,17 @@ export function CropSheet({
       wide
       onClose={onClose}
       footer={
-        <div class="row-between" style={{ width: '100%', gap: '8px', flexWrap: 'wrap' }}>
-          <div style={{ display: 'flex', gap: '8px' }}>
+        <div class="row-between" style={{ width: '100%', gap: '6px', flexWrap: 'nowrap' }}>
+          <div style={{ display: 'flex', gap: '6px' }}>
             <button type="button" class="btn secondary sm" disabled={detecting || !blob} onClick={() => void runAutoDetect()}>
-              <Icon name="spark" size="xs" /> {detecting ? 'Detecting…' : 'Auto Detect'}
+              <Icon name="spark" size="xs" /> {detecting ? 'Scanning…' : 'Auto Detect'}
             </button>
             <button type="button" class="btn secondary sm" onClick={() => setQuad([...FULL_QUAD] as CropQuad)}>
-              Full Frame
+              Reset
             </button>
           </div>
           <button type="button" class="btn primary sm" disabled={busy || !blob} onClick={() => void apply()}>
-            <Icon name="ok" size="xs" /> {busy ? 'Flattening…' : 'Apply Crop'}
+            <Icon name="ok" size="xs" /> {busy ? 'Flattening…' : 'Apply'}
           </button>
         </div>
       }

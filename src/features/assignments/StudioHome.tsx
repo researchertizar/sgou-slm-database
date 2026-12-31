@@ -636,16 +636,12 @@ export function StudioHome({
 
       if (!ds.active) {
         if (e.pointerType === 'touch') {
-          // Cancel long-press if user is clearly scrolling vertically before timer fires
-          if (dist > 10 && ds.timer) {
-            window.clearTimeout(ds.timer);
-            ds.timer = null;
-            dragStateRef.current = null;
-          }
+          // On touch cards (touch-action: none), moving > 10px smoothly promotes into drag immediately
+          if (dist < 10) return;
+          if (ds.timer) { window.clearTimeout(ds.timer); ds.timer = null; }
+        } else if (dist < 6) {
           return;
         }
-        // Mouse starts dragging immediately once moved > 6px
-        if (dist < 6) return;
         ds.active = true;
         ds.didMove = true;
         if (gridRef.current) {
@@ -655,35 +651,52 @@ export function StudioHome({
         }
         setDragIdx(ds.from);
         setDropIdx(ds.from);
+        navigator.vibrate?.(10);
       }
 
       e.preventDefault();
       ds.didMove = true;
       setDragOffset({ x: dx, y: dy });
 
-      // Detect hovered slot using fixed start-of-drag bounding boxes (zero oscillation!)
+      // Detect hovered slot using fixed start-of-drag rects (exact hit first, then nearest slot center!)
+      // Handles vertical dragging smoothly even across row gaps or slightly past row 1 / last row!
       const rects = dragSlotRectsRef.current;
       if (!rects.length) return;
-      for (let targetIdx = 0; targetIdx < rects.length; targetIdx++) {
-        const r = rects[targetIdx]!;
+      let targetIdx = -1;
+      for (let i = 0; i < rects.length; i++) {
+        const r = rects[i]!;
         if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) {
-          if (targetIdx !== ds.over) {
-            ds.over = targetIdx;
-            setDropIdx(targetIdx);
-            const shifts: Record<number, { x: number; y: number }> = {};
-            if (targetIdx > ds.from) {
-              for (let k = ds.from + 1; k <= targetIdx; k++) {
-                shifts[k] = { x: rects[k - 1]!.left - rects[k]!.left, y: rects[k - 1]!.top - rects[k]!.top };
-              }
-            } else if (targetIdx < ds.from) {
-              for (let k = targetIdx; k < ds.from; k++) {
-                shifts[k] = { x: rects[k + 1]!.left - rects[k]!.left, y: rects[k + 1]!.top - rects[k]!.top };
-              }
-            }
-            setDragSlotShift(shifts);
-          }
+          targetIdx = i;
           break;
         }
+      }
+      if (targetIdx === -1) {
+        let bestDist = Infinity;
+        for (let i = 0; i < rects.length; i++) {
+          const r = rects[i]!;
+          const cx = r.left + r.width * 0.5;
+          const cy = r.top + r.height * 0.5;
+          const d = Math.hypot(e.clientX - cx, e.clientY - cy);
+          if (d < bestDist) {
+            bestDist = d;
+            targetIdx = i;
+          }
+        }
+      }
+      if (targetIdx !== -1 && targetIdx !== ds.over) {
+        ds.over = targetIdx;
+        setDropIdx(targetIdx);
+        const shifts: Record<number, { x: number; y: number }> = {};
+        if (targetIdx > ds.from) {
+          for (let k = ds.from + 1; k <= targetIdx; k++) {
+            shifts[k] = { x: rects[k - 1]!.left - rects[k]!.left, y: rects[k - 1]!.top - rects[k]!.top };
+          }
+        } else if (targetIdx < ds.from) {
+          for (let k = targetIdx; k < ds.from; k++) {
+            shifts[k] = { x: rects[k + 1]!.left - rects[k]!.left, y: rects[k + 1]!.top - rects[k]!.top };
+          }
+        }
+        setDragSlotShift(shifts);
       }
     };
 
@@ -1218,8 +1231,11 @@ export function StudioHome({
                       }
                       onPointerDown={(e) => startCardDrag(e, idx)}
                       onKeyDown={(e) => {
+                        const cols = window.innerWidth >= 1024 ? 4 : window.innerWidth >= 600 ? 3 : 2;
                         if (e.key === 'ArrowLeft') movePage(idx, idx - 1);
                         if (e.key === 'ArrowRight') movePage(idx, idx + 1);
+                        if (e.key === 'ArrowUp') movePage(idx, Math.max(0, idx - cols));
+                        if (e.key === 'ArrowDown') movePage(idx, Math.min(orderedPages.length - 1, idx + cols));
                       }}
                     >
                       <button

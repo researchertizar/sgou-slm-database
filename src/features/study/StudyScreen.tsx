@@ -105,10 +105,10 @@ export function StudyScreen({
             <span class="qa-circle tone-slm"><Icon name="book" size="sm" filled /></span>
             <span class="qa-lbl">SLMs</span>
           </a>
-          <a href="/search/paper" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/search/paper'); }}>
-            <span class="qa-circle tone-pyq"><Icon name="paper" size="sm" filled /></span>
-            <span class="qa-lbl">Papers</span>
-          </a>
+          <button type="button" class="qa-flat" onClick={() => onNavigate('/desk/assignments')}>
+            <span class="qa-circle tone-asg"><Icon name="studio" size="sm" filled /></span>
+            <span class="qa-lbl">Studio</span>
+          </button>
           <a href="/desk?tab=offline" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/desk?tab=offline'); }}>
             <span class="qa-circle tone-ok"><Icon name="dl" size="sm" /></span>
             <span class="qa-lbl">Offline</span>
@@ -282,10 +282,10 @@ export function StudyScreen({
             <span class="qa-circle tone-slm"><Icon name="book" size="sm" filled /></span>
             <span class="qa-lbl">{t('SLMs', lang)}</span>
           </a>
-          <a href="/search/paper" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/search/paper'); }}>
-            <span class="qa-circle tone-pyq"><Icon name="paper" size="sm" filled /></span>
-            <span class="qa-lbl">{t('Papers', lang)}</span>
-          </a>
+          <button type="button" class="qa-flat" onClick={() => onNavigate('/desk/assignments')}>
+            <span class="qa-circle tone-asg"><Icon name="studio" size="sm" filled /></span>
+            <span class="qa-lbl">{t('Studio', lang)}</span>
+          </button>
           <a href="/desk?tab=offline" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/desk?tab=offline'); }}>
             <span class="qa-circle tone-ok">
               <Icon name="dl" size="sm" filled />

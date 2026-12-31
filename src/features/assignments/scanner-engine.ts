@@ -211,8 +211,116 @@ export interface DetectedQuadResult {
   areaRatio: number;
 }
 
-/** Shared lightweight quadrant-hull page detector running on a small canvas (used by BOTH
- *  the live camera viewfinder at ~6fps and CropSheet's Auto Detect button). */
+function medianValue(arr: number[]): number {
+  if (!arr.length) return 0;
+  const s = [...arr].sort((a, b) => a - b);
+  return s[Math.floor(s.length / 2)]!;
+}
+
+function cross2D(o: QuadPoint, a: QuadPoint, b: QuadPoint): number {
+  return (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x);
+}
+
+/** Andrew's monotone chain convex hull (O(n log n)). */
+function convexHull(pts: QuadPoint[]): QuadPoint[] {
+  if (pts.length <= 3) return pts;
+  const sorted = [...pts].sort((a, b) => (a.x !== b.x ? a.x - b.x : a.y - b.y));
+  const lower: QuadPoint[] = [];
+  for (const p of sorted) {
+    while (lower.length >= 2 && cross2D(lower[lower.length - 2]!, lower[lower.length - 1]!, p) <= 0) lower.pop();
+    lower.push(p);
+  }
+  const upper: QuadPoint[] = [];
+  for (let i = sorted.length - 1; i >= 0; i--) {
+    const p = sorted[i]!;
+    while (upper.length >= 2 && cross2D(upper[upper.length - 2]!, upper[upper.length - 1]!, p) <= 0) upper.pop();
+    upper.push(p);
+  }
+  lower.pop();
+  upper.pop();
+  return [...lower, ...upper];
+}
+
+function polyArea(pts: QuadPoint[]): number {
+  let s = 0;
+  for (let i = 0; i < pts.length; i++) {
+    const a = pts[i]!;
+    const b = pts[(i + 1) % pts.length]!;
+    s += a.x * b.y - b.x * a.y;
+  }
+  return Math.abs(s) * 0.5;
+}
+
+/** Orders 4 quadrilateral corners cleanly as [TL, TR, BR, BL]. */
+function orderQuadCorners(pts: QuadPoint[]): CropQuad {
+  const cx = (pts[0]!.x + pts[1]!.x + pts[2]!.x + pts[3]!.x) * 0.25;
+  const cy = (pts[0]!.y + pts[1]!.y + pts[2]!.y + pts[3]!.y) * 0.25;
+  const sorted = [...pts].sort((a, b) => Math.atan2(a.y - cy, a.x - cx) - Math.atan2(b.y - cy, b.x - cx));
+  let start = 0;
+  let minSum = Infinity;
+  for (let i = 0; i < 4; i++) {
+    const sum = sorted[i]!.x + sorted[i]!.y;
+    if (sum < minSum) { minSum = sum; start = i; }
+  }
+  return [
+    sorted[start % 4]!,
+    sorted[(start + 1) % 4]!,
+    sorted[(start + 2) % 4]!,
+    sorted[(start + 3) % 4]!
+  ];
+}
+
+/** Simplifies a convex hull down to the 4 vertices that maximize quadrilateral area. */
+function bestQuadFromHull(hull: QuadPoint[]): CropQuad | null {
+  if (hull.length < 4) return null;
+  if (hull.length === 4) return orderQuadCorners(hull);
+  // Downsample hull evenly to at most 20 candidate vertices for fast exact search
+  const maxC = 18;
+  const step = hull.length > maxC ? hull.length / maxC : 1;
+  const cands: QuadPoint[] = [];
+  for (let i = 0; i < Math.min(hull.length, maxC); i++) {
+    cands.push(hull[Math.floor(i * step)]!);
+  }
+  const m = cands.length;
+  // Find best initial opposite diagonal (A, C)
+  let a = 0, c = Math.floor(m / 2), bestD = -1;
+  for (let i = 0; i < m; i++) {
+    for (let j = i + 1; j < m; j++) {
+      const d = Math.hypot(cands[j]!.x - cands[i]!.x, cands[j]!.y - cands[i]!.y);
+      if (d > bestD) { bestD = d; a = i; c = j; }
+    }
+  }
+  // Pick farthest points on each side of diagonal (A, C)
+  let b = (a + 1) % m, dIdx = (c + 1) % m;
+  let maxPos = -Infinity, maxNeg = Infinity;
+  for (let i = 0; i < m; i++) {
+    const side = cross2D(cands[a]!, cands[c]!, cands[i]!);
+    if (side > maxPos) { maxPos = side; b = i; }
+    if (side < maxNeg) { maxNeg = side; dIdx = i; }
+  }
+  let quad: [number, number, number, number] = [a, b, c, dIdx];
+  // Iterative coordinate ascent (2 passes converges to near-global optimum!)
+  for (let pass = 0; pass < 2; pass++) {
+    for (let k = 0; k < 4; k++) {
+      let bestIdx = quad[k]!;
+      let bestArea = polyArea([cands[quad[0]]!, cands[quad[1]]!, cands[quad[2]]!, cands[quad[3]]!]);
+      for (let i = 0; i < m; i++) {
+        if (i === quad[0] || i === quad[1] || i === quad[2] || i === quad[3]) continue;
+        const test: QuadPoint[] = [cands[quad[0]]!, cands[quad[1]]!, cands[quad[2]]!, cands[quad[3]]!];
+        test[k] = cands[i]!;
+        const ordered = orderQuadCorners(test);
+        const area = polyArea(ordered);
+        if (area > bestArea) { bestArea = area; bestIdx = i; }
+      }
+      quad[k] = bestIdx;
+    }
+  }
+  return orderQuadCorners([cands[quad[0]]!, cands[quad[1]]!, cands[quad[2]]!, cands[quad[3]]!]);
+}
+
+/** Robust dual-metric document detector (RGB color + luminance distance from border median
+ *  -> largest 4-connected foreground component -> convex hull -> max-area 4-corner quad).
+ *  Works reliably across light wood, dark slate, cloth, glare specks, pens & handwritten pages. */
 export function detectQuadFromCanvas(canvas: HTMLCanvasElement): DetectedQuadResult {
   const tw = canvas.width;
   const th = canvas.height;
@@ -223,79 +331,151 @@ export function detectQuadFromCanvas(canvas: HTMLCanvasElement): DetectedQuadRes
     { x: 0.97, y: 0.97 },
     { x: 0.03, y: 0.97 }
   ];
-  if (!ctx || tw < 16 || th < 16) return { quad: safeQuad, confident: false, areaRatio: 0.88 };
+  if (!ctx || tw < 24 || th < 24) return { quad: safeQuad, confident: false, areaRatio: 0.88 };
 
   const d = ctx.getImageData(0, 0, tw, th).data;
-  const lum = new Float32Array(tw * th);
-  for (let i = 0; i < tw * th; i++) {
-    const p = i * 4;
-    lum[i] = 0.299 * d[p]! + 0.587 * d[p + 1]! + 0.114 * d[p + 2]!;
-  }
+  const n = tw * th;
 
-  let borderSum = 0;
-  let borderCnt = 0;
-  for (let x = 0; x < tw; x++) {
-    borderSum += lum[x]! + lum[(th - 1) * tw + x]!;
-    borderCnt += 2;
-  }
-  for (let y = 0; y < th; y += 2) {
-    borderSum += lum[y * tw]! + lum[y * tw + (tw - 1)]!;
-    borderCnt += 2;
-  }
-  const borderAvg = borderSum / Math.max(1, borderCnt);
-
-  // Average center 3x3 region to resist ink strokes landing on the exact center pixel
-  const cx = Math.floor(tw / 2);
-  const cy = Math.floor(th / 2);
-  let cSum = 0;
-  let cCnt = 0;
-  for (let dy = -2; dy <= 2; dy++) {
-    for (let dx = -2; dx <= 2; dx++) {
-      cSum += lum[(cy + dy) * tw + (cx + dx)]!;
-      cCnt++;
+  // 1. Sample outer 2-pixel border median RGB & luminance (immune to stray lamp glare on one side!)
+  const bR: number[] = [], bG: number[] = [], bB: number[] = [], bL: number[] = [];
+  for (let x = 0; x < tw; x += 2) {
+    for (const y of [1, th - 2]) {
+      const p = (y * tw + x) * 4;
+      bR.push(d[p]!); bG.push(d[p + 1]!); bB.push(d[p + 2]!);
+      bL.push(0.299 * d[p]! + 0.587 * d[p + 1]! + 0.114 * d[p + 2]!);
     }
   }
-  const centerAvg = cSum / Math.max(1, cCnt);
-  const contrast = Math.abs(centerAvg - borderAvg);
-  if (contrast < 24) {
+  for (let y = 0; y < th; y += 2) {
+    for (const x of [1, tw - 2]) {
+      const p = (y * tw + x) * 4;
+      bR.push(d[p]!); bG.push(d[p + 1]!); bB.push(d[p + 2]!);
+      bL.push(0.299 * d[p]! + 0.587 * d[p + 1]! + 0.114 * d[p + 2]!);
+    }
+  }
+  const medR = medianValue(bR);
+  const medG = medianValue(bG);
+  const medB = medianValue(bB);
+  const medL = medianValue(bL);
+
+  // 2. Build foreground distance score map (luminance delta + RGB Euclidean color delta)
+  const score = new Float32Array(n);
+  let maxScore = 0;
+  let centerScoreSum = 0;
+  let centerCnt = 0;
+  const x0 = Math.floor(tw * 0.35), x1 = Math.floor(tw * 0.65);
+  const y0 = Math.floor(th * 0.35), y1 = Math.floor(th * 0.65);
+
+  for (let y = 0; y < th; y++) {
+    for (let x = 0; x < tw; x++) {
+      const i = y * tw + x;
+      const p = i * 4;
+      const r = d[p]!, g = d[p + 1]!, b = d[p + 2]!;
+      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      const dr = r - medR, dg = g - medG, db = b - medB;
+      const rgbDist = Math.hypot(dr, dg, db);
+      const lumDiff = Math.abs(lum - medL);
+      // Slight bonus for bright low-chroma neutral paper regions
+      const chroma = Math.max(r, g, b) - Math.min(r, g, b);
+      const paperBonus = lum > medL + 10 && chroma < 48 ? 16 : 0;
+      const sc = lumDiff * 0.62 + rgbDist * 0.58 + paperBonus;
+      score[i] = sc;
+      if (sc > maxScore) maxScore = sc;
+      if (x >= x0 && x <= x1 && y >= y0 && y <= y1) {
+        centerScoreSum += sc;
+        centerCnt++;
+      }
+    }
+  }
+
+  const centerScore = centerScoreSum / Math.max(1, centerCnt);
+  // Require real visual separation between document interior and desk border
+  if (centerScore < 20 || maxScore < 28) {
     return { quad: safeQuad, confident: false, areaRatio: 0.88 };
   }
 
-  const thresh = borderAvg + (centerAvg - borderAvg) * 0.44;
-  const isBright = (v: number) => (centerAvg > borderAvg ? v >= thresh : v <= thresh);
-  let tl: QuadPoint = { x: 0.05, y: 0.05 };
-  let tr: QuadPoint = { x: 0.95, y: 0.05 };
-  let br: QuadPoint = { x: 0.95, y: 0.95 };
-  let bl: QuadPoint = { x: 0.05, y: 0.95 };
-  let sTL = Infinity, sTR = -Infinity, sBR = -Infinity, sBL = Infinity;
-  let hitCount = 0;
+  // 3. Adaptive threshold + 1-pass majority smoothing to reject thin handwriting/noise
+  const thresh = Math.max(16, centerScore * 0.48);
+  const rawMask = new Uint8Array(n);
+  for (let i = 0; i < n; i++) rawMask[i] = score[i]! >= thresh ? 1 : 0;
 
-  for (let y = 2; y < th - 2; y += 2) {
-    for (let x = 2; x < tw - 2; x += 2) {
-      if (!isBright(lum[y * tw + x]!)) continue;
-      hitCount++;
-      const nx = x / tw;
-      const ny = y / th;
-      if (nx + ny < sTL) { sTL = nx + ny; tl = { x: nx, y: ny }; }
-      if (nx - ny > sTR) { sTR = nx - ny; tr = { x: nx, y: ny }; }
-      if (nx + ny > sBR) { sBR = nx + ny; br = { x: nx, y: ny }; }
-      if (nx - ny < sBL) { sBL = nx - ny; bl = { x: nx, y: ny }; }
+  const mask = new Uint8Array(n);
+  for (let y = 1; y < th - 1; y++) {
+    for (let x = 1; x < tw - 1; x++) {
+      let sum = 0;
+      for (let dy = -1; dy <= 1; dy++) {
+        for (let dx = -1; dx <= 1; dx++) sum += rawMask[(y + dy) * tw + (x + dx)]!;
+      }
+      mask[y * tw + x] = sum >= 5 ? 1 : 0;
     }
   }
 
-  const pad = 0.012;
+  // 4. Largest 4-connected foreground component (ignores pens, keys, fingers & desk specks!)
+  const visited = new Uint8Array(n);
+  const queue = new Int32Array(n);
+  let bestPixels: number[] = [];
+
+  for (let start = 0; start < n; start++) {
+    if (!mask[start] || visited[start]) continue;
+    let head = 0, tail = 0;
+    queue[tail++] = start;
+    visited[start] = 1;
+    const comp: number[] = [];
+    while (head < tail) {
+      const cur = queue[head++]!;
+      comp.push(cur);
+      const cx = cur % tw;
+      const cy = (cur - cx) / tw;
+      if (cx > 0) { const nb = cur - 1; if (mask[nb] && !visited[nb]) { visited[nb] = 1; queue[tail++] = nb; } }
+      if (cx < tw - 1) { const nb = cur + 1; if (mask[nb] && !visited[nb]) { visited[nb] = 1; queue[tail++] = nb; } }
+      if (cy > 0) { const nb = cur - tw; if (mask[nb] && !visited[nb]) { visited[nb] = 1; queue[tail++] = nb; } }
+      if (cy < th - 1) { const nb = cur + tw; if (mask[nb] && !visited[nb]) { visited[nb] = 1; queue[tail++] = nb; } }
+    }
+    if (comp.length > bestPixels.length) bestPixels = comp;
+  }
+
+  const areaFrac = bestPixels.length / n;
+  if (areaFrac < 0.14 || areaFrac > 0.94) {
+    return { quad: safeQuad, confident: false, areaRatio: areaFrac };
+  }
+
+  // 5. Extract boundary points -> convex hull -> best 4-corner quadrilateral
+  const compSet = new Uint8Array(n);
+  for (const idx of bestPixels) compSet[idx] = 1;
+  const edgePts: QuadPoint[] = [];
+  for (const idx of bestPixels) {
+    const x = idx % tw;
+    const y = (idx - x) / tw;
+    if (
+      x <= 1 || x >= tw - 2 || y <= 1 || y >= th - 2 ||
+      !compSet[idx - 1] || !compSet[idx + 1] || !compSet[idx - tw] || !compSet[idx + tw]
+    ) {
+      edgePts.push({ x: x / tw, y: y / th });
+    }
+  }
+  if (edgePts.length < 16) return { quad: safeQuad, confident: false, areaRatio: areaFrac };
+
+  const hull = convexHull(edgePts);
+  const quad = bestQuadFromHull(hull);
+  if (!quad) return { quad: safeQuad, confident: false, areaRatio: areaFrac };
+
+  const pad = 0.008;
   const clamp01 = (v: number) => Math.max(0.01, Math.min(0.99, v));
-  const quad: CropQuad = [
-    { x: clamp01(tl.x - pad), y: clamp01(tl.y - pad) },
-    { x: clamp01(tr.x + pad), y: clamp01(tr.y - pad) },
-    { x: clamp01(br.x + pad), y: clamp01(br.y + pad) },
-    { x: clamp01(bl.x - pad), y: clamp01(bl.y + pad) }
+  const padded: CropQuad = [
+    { x: clamp01(quad[0].x - pad), y: clamp01(quad[0].y - pad) },
+    { x: clamp01(quad[1].x + pad), y: clamp01(quad[1].y - pad) },
+    { x: clamp01(quad[2].x + pad), y: clamp01(quad[2].y + pad) },
+    { x: clamp01(quad[3].x - pad), y: clamp01(quad[3].y + pad) }
   ];
-  const areaRatio = quadAreaRatio(quad);
-  const sampleCount = Math.ceil((tw - 4) / 2) * Math.ceil((th - 4) / 2);
-  const fillRatio = hitCount / Math.max(1, sampleCount);
-  const confident = areaRatio >= 0.16 && areaRatio <= 0.94 && fillRatio >= 0.12;
-  return { quad: confident ? quad : safeQuad, confident, areaRatio };
+
+  const qa = quadAreaRatio(padded);
+  const minEdge = Math.min(
+    Math.hypot(padded[1].x - padded[0].x, padded[1].y - padded[0].y),
+    Math.hypot(padded[2].x - padded[1].x, padded[2].y - padded[1].y),
+    Math.hypot(padded[3].x - padded[2].x, padded[3].y - padded[2].y),
+    Math.hypot(padded[0].x - padded[3].x, padded[0].y - padded[3].y)
+  );
+  const confident = qa >= 0.14 && qa <= 0.94 && minEdge >= 0.18;
+  return { quad: confident ? padded : safeQuad, confident, areaRatio: qa };
 }
 
 /** Lightweight page detector returning normalized [TL, TR, BR, BL] from an image Blob. */
@@ -493,7 +673,7 @@ export async function applyScanPipeline(
 ): Promise<Blob> {
   const filterMode = opts.filterMode ?? 'magic';
   const adjustments = opts.adjustments ?? DEFAULT_ADJUSTMENTS;
-  const maxEdge = opts.maxEdge ?? 2000;
+  const maxEdge = opts.maxEdge ?? 2200;
   const img = await loadScanImage(sourceBlob);
 
   let work: HTMLCanvasElement;
@@ -511,7 +691,7 @@ export async function applyScanPipeline(
   }
 
   processCanvasInPlace(work, filterMode, adjustments);
-  return canvasToBlob(work, 'image/jpeg', opts.quality ?? 0.86);
+  return canvasToBlob(work, 'image/jpeg', opts.quality ?? 0.90);
 }
 
 /** Generates live thumbnail data URLs for all 7 filter modes quickly on a tiny canvas. */

@@ -193,6 +193,7 @@ export function ExploreScreen({
         ariaLabel="Degree level"
         role="group"
         neutral
+        fullWidth
         value={level}
         items={tabs}
         onChange={(lv) => onNavigate(lv ? `/explore?level=${lv}` : '/explore', true)}

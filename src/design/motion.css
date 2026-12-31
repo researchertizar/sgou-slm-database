@@ -269,6 +269,11 @@ html.sg-theme-fade .dock-search-orb {
   background: radial-gradient(circle at 28% 14%, rgb(255 255 255 / 0.34) 0%, rgb(255 255 255 / 0.08) 38%, transparent 66%);
   pointer-events: none;
 }
+.qa-circle.tone-asg {
+  background: linear-gradient(155deg, color-mix(in srgb, var(--asg-ink) 36%, var(--surface-sheet)) 0%, color-mix(in srgb, var(--asg-ink) 16%, var(--surface-canvas)) 100%);
+  border-color: color-mix(in srgb, var(--asg-ink) 48%, #FFFFFF 12%);
+  color: var(--asg-ink);
+}
 .qa-circle.tone-slm {
   background: linear-gradient(155deg, color-mix(in srgb, var(--slm-ink) 36%, var(--surface-sheet)) 0%, color-mix(in srgb, var(--slm-ink) 16%, var(--surface-canvas)) 100%);
   border-color: color-mix(in srgb, var(--slm-ink) 48%, #FFFFFF 12%);
@@ -607,7 +612,9 @@ html.sg-theme-fade .dock-search-orb {
   mask-image: linear-gradient(to right, transparent 0, black 22px, black calc(100% - 22px), transparent 100%);
 }
 .sl-tabs::-webkit-scrollbar { display: none; }
-.sl-tabs.is-full { display: grid; overflow: visible; }
+.sl-tabs.is-full { display: flex; overflow-x: auto; scrollbar-width: none; }
+.sl-tabs.is-full > .sl-tab-btn { flex: 1 0 auto; padding: 0 10px; }
+.sl-tabs > .sl-tab-btn { flex: 1 0 auto; }
 .sl-thumb {
   position: absolute;
   top: 4px;
@@ -1045,13 +1052,13 @@ html.sg-theme-fade .dock-search-orb {
     border: 1px solid var(--og-border);
     gap: 2px;
   }
-  .topbar-nav a {
+  .topbar-nav button {
     height: 34px;
     padding: 0 13px;
     border: 1px solid transparent;
     transition: transform 180ms var(--spring-elastic), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out);
   }
-  .topbar-nav a[aria-current="page"] {
+  .topbar-nav button[aria-current="page"] {
     background: var(--lq-pill-bg);
     border-color: var(--lq-pill-border);
     box-shadow: var(--lq-pill-shadow);
@@ -1098,8 +1105,18 @@ html.sg-theme-fade .dock-search-orb {
   to { opacity: 1; transform: translate3d(0, 0, 0); }
 }
 
-/* Mobile-first Study layout wrapper (zero DOM duplication!) */
+/* Mobile-first wrappers with proper vertical rhythm (zero collapsed margins!) */
 .study-desk-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.explore-top-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.settings-desk-grid {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -1233,7 +1250,7 @@ html.sg-theme-fade .dock-search-orb {
     border-color: color-mix(in srgb, var(--heart-ink) 38%, transparent);
     color: var(--heart-ink);
   }
-  .topbar-nav a:hover:not([aria-current="page"]) {
+  .topbar-nav button:hover:not([aria-current="page"]) {
     background: var(--surface-hover);
     color: var(--ink-primary);
   }
@@ -1288,7 +1305,7 @@ html.sg-theme-fade .dock-search-orb {
 .btn:active:not(:disabled),
 .circle-btn:active:not(:disabled),
 .pill-toggle:active:not(:disabled),
-.topbar-nav a:active,
+.topbar-nav button:active,
 .topbar-search-pill:active,
 .dock-tab:active,
 .ov-cell:active,

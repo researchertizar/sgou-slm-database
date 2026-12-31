@@ -80,7 +80,6 @@ export function SlidingTabs<T extends string | number>({
         class={`sl-tabs${fullWidth ? ' is-full' : ''}`}
         role={role}
         aria-label={ariaLabel}
-        style={fullWidth ? { gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` } : undefined}
         onScroll={updateFades}
       >
         <span

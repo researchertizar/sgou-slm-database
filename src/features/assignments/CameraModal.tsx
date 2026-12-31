@@ -1,11 +1,10 @@
 /** OKEN-inspired Live Document Camera Scanner (100% offline, zero WASM, zero uploads).
- *  Features:
- *  - Real-time live document quad detection (~6 fps) mapped accurately to object-fit: cover
- *  - Smooth animated Malabar Spruce polygon outline + corner brackets
- *  - Auto-capture stability lock with SVG progress ring + shutter flash + haptic pulse
- *  - Quick capture filter pills (Orig, Magic, Clean, Gray, B&W) — non-destructive!
- *  - Torch/flash toggle (when hardware supports), 3x3 alignment grid, rear/front flip
- *  - Batch multi-page tray with last-shot thumbnail preview & clean fallback state */
+ *  Fixes portrait viewport matching:
+ *  - Computes exact object-fit: cover crop rectangle (sx, sy, sw, sh) matching user's viewport
+ *  - Runs live dual-metric connected-component document detector directly on that cropped portrait space
+ *  - Draws live glowing Malabar Spruce polygon in the exact same coordinate space (zero distortion!)
+ *  - Captures high-resolution portrait JPEG (0.94) matching what the user sees 1:1
+ *  - Auto-capture stability lock, quick filter bar (Orig/Magic/Clean/Gray/B&W), Grid, Torch, Flip, Batch tray */
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { createPortal } from 'preact/compat';
 import { Icon } from '../../components/Icon';
@@ -25,20 +24,24 @@ const LIVE_FILTERS: Array<{ id: ScanFilterMode; label: string }> = [
   { id: 'bw', label: 'B&W' }
 ];
 
-function mapVideoPointToStage(
-  pt: { x: number; y: number },
+/** Exact source-pixel crop rectangle corresponding to CSS `object-fit: cover` inside (sw, sh). */
+function computeCoverCrop(
   vw: number,
   vh: number,
-  sw: number,
-  sh: number
-): { x: number; y: number } {
-  if (!vw || !vh || !sw || !sh) return { x: pt.x * sw, y: pt.y * sh };
-  const scale = Math.max(sw / vw, sh / vh);
-  const dispW = vw * scale;
-  const dispH = vh * scale;
-  const offX = (sw - dispW) * 0.5;
-  const offY = (sh - dispH) * 0.5;
-  return { x: pt.x * dispW + offX, y: pt.y * dispH + offY };
+  stageW: number,
+  stageH: number
+): { sx: number; sy: number; sw: number; sh: number } {
+  if (!vw || !vh || !stageW || !stageH) return { sx: 0, sy: 0, sw: vw, sh: vh };
+  const videoAR = vw / vh;
+  const stageAR = stageW / stageH;
+  if (videoAR > stageAR) {
+    // Video is wider than portrait stage -> crop left & right symmetrically
+    const sw = vh * stageAR;
+    return { sx: (vw - sw) * 0.5, sy: 0, sw, sh: vh };
+  }
+  // Video is taller than stage -> crop top & bottom symmetrically
+  const sh = vw / stageAR;
+  return { sx: 0, sy: (vh - sh) * 0.5, sw: vw, sh };
 }
 
 function cornerDrift(a: CropQuad, b: CropQuad): number {
@@ -86,7 +89,6 @@ export function CameraModal({
   const [detectedQuad, setDetectedQuad] = useState<CropQuad | null>(null);
   const [confident, setConfident] = useState(false);
   const [holdPct, setHoldPct] = useState(0);
-  const [stageSize, setStageSize] = useState({ w: 360, h: 600, vw: 1080, vh: 1440 });
 
   const stopStream = () => {
     streamRef.current?.getTracks().forEach((t) => t.stop());
@@ -112,11 +114,12 @@ export function CameraModal({
     const start = async () => {
       stopStream();
       try {
+        // Request crisp high-res sensor frame without forcing mismatched landscape/portrait distortion
         const stream = await navigator.mediaDevices.getUserMedia({
           video: {
             facingMode: { ideal: facing },
-            width: { ideal: 1920 },
-            height: { ideal: 2560 }
+            width: { ideal: 1920, min: 640 },
+            height: { ideal: 1080, min: 480 }
           },
           audio: false
         });
@@ -130,10 +133,13 @@ export function CameraModal({
           await videoRef.current.play().catch(() => {});
         }
         const track = stream.getVideoTracks()[0];
-        const caps = track && typeof track.getCapabilities === 'function'
-          ? (track.getCapabilities() as { torch?: boolean })
-          : undefined;
-        setTorchSupported(Boolean(caps?.torch));
+        if (track && typeof track.getCapabilities === 'function') {
+          const caps = track.getCapabilities() as { torch?: boolean; focusMode?: string[] };
+          setTorchSupported(Boolean(caps?.torch));
+          if (caps?.focusMode?.includes('continuous')) {
+            void track.applyConstraints({ advanced: [{ focusMode: 'continuous' } as unknown as MediaTrackConstraintSet] }).catch(() => {});
+          }
+        }
         setReady(true);
 
         if (navigator.mediaDevices.enumerateDevices) {
@@ -176,9 +182,11 @@ export function CameraModal({
     }
   };
 
+  /** Captures the EXACT portrait/viewport region shown in the viewfinder at native sensor density. */
   const snap = async (useLiveQuad = true) => {
     const v = videoRef.current;
-    if (!v || busyRef.current || v.videoWidth < 10 || v.videoHeight < 10) return;
+    const st = stageRef.current;
+    if (!v || !st || busyRef.current || v.videoWidth < 10 || v.videoHeight < 10) return;
     busyRef.current = true;
     setBusy(true);
     setFlash(true);
@@ -189,11 +197,20 @@ export function CameraModal({
     setHoldPct(0);
 
     try {
+      const sr = st.getBoundingClientRect();
+      const { sx, sy, sw, sh } = computeCoverCrop(v.videoWidth, v.videoHeight, sr.width || 360, sr.height || 640);
+      const outW = Math.max(320, Math.round(sw));
+      const outH = Math.max(320, Math.round(sh));
+
       const c = document.createElement('canvas');
-      c.width = v.videoWidth;
-      c.height = v.videoHeight;
-      c.getContext('2d')!.drawImage(v, 0, 0, c.width, c.height);
-      const blob = await new Promise<Blob | null>((res) => c.toBlob((b) => res(b), 'image/jpeg', 0.9));
+      c.width = outW;
+      c.height = outH;
+      const ctx = c.getContext('2d')!;
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = 'high';
+      ctx.drawImage(v, sx, sy, sw, sh, 0, 0, outW, outH);
+
+      const blob = await new Promise<Blob | null>((res) => c.toBlob((b) => res(b), 'image/jpeg', 0.94));
       if (blob) {
         const prevUrl = lastThumbUrlRef.current;
         const nextUrl = URL.createObjectURL(blob);
@@ -201,6 +218,7 @@ export function CameraModal({
         setLastThumb(nextUrl);
         if (prevUrl) URL.revokeObjectURL(prevUrl);
 
+        // detectedQuad is ALREADY normalized (0..1) in the exact cropped viewport coordinate space!
         const q = useLiveQuad && confident && detectedQuad && !isFullQuad(detectedQuad) ? detectedQuad : undefined;
         await onCapture(blob, { filterMode, cropQuad: q });
         setShots((s) => s + 1);
@@ -211,7 +229,7 @@ export function CameraModal({
     }
   };
 
-  // Real-time document edge detection loop (~6 fps)
+  // Real-time document edge detection loop (~6 fps) directly on the cropped viewport space
   useEffect(() => {
     if (!ready || camError) return;
     if (!probeCanvasRef.current) probeCanvasRef.current = document.createElement('canvas');
@@ -225,15 +243,17 @@ export function CameraModal({
       if (!v || !st || v.videoWidth < 16 || v.videoHeight < 16 || busyRef.current) return;
 
       const sr = st.getBoundingClientRect();
-      setStageSize({ w: sr.width || 360, h: sr.height || 600, vw: v.videoWidth, vh: v.videoHeight });
+      const stageW = sr.width || 360;
+      const stageH = sr.height || 640;
+      const { sx, sy, sw, sh } = computeCoverCrop(v.videoWidth, v.videoHeight, stageW, stageH);
 
-      const tw = 160;
-      const th = Math.max(90, Math.round((v.videoHeight / v.videoWidth) * tw));
+      const tw = 140;
+      const th = Math.max(90, Math.min(260, Math.round((stageH / stageW) * tw)));
       if (pc.width !== tw || pc.height !== th) {
         pc.width = tw;
         pc.height = th;
       }
-      pctx.drawImage(v, 0, 0, tw, th);
+      pctx.drawImage(v, sx, sy, sw, sh, 0, 0, tw, th);
       const res = detectQuadFromCanvas(pc);
 
       if (!res.confident) {
@@ -245,12 +265,12 @@ export function CameraModal({
         return;
       }
 
-      // Exponential smoothing so the polygon glides smoothly rather than jittering
+      // Exponential smoothing prevents jitter while keeping corners responsive
       const prev = lastQuadRef.current;
       const smoothed: CropQuad = prev
         ? (res.quad.map((p, i) => ({
-            x: prev[i]!.x * 0.55 + p.x * 0.45,
-            y: prev[i]!.y * 0.55 + p.y * 0.45
+            x: prev[i]!.x * 0.50 + p.x * 0.50,
+            y: prev[i]!.y * 0.50 + p.y * 0.50
           })) as CropQuad)
         : res.quad;
       setDetectedQuad(smoothed);
@@ -258,7 +278,7 @@ export function CameraModal({
 
       if (autoMode && Date.now() > cooldownRef.current && prev) {
         const drift = cornerDrift(prev, res.quad);
-        if (drift < 0.042) {
+        if (drift < 0.045) {
           stableTicksRef.current = Math.min(6, stableTicksRef.current + 1);
           setHoldPct(Math.round((stableTicksRef.current / 6) * 100));
           if (stableTicksRef.current >= 6) {
@@ -275,16 +295,14 @@ export function CameraModal({
         setHoldPct(0);
       }
       lastQuadRef.current = smoothed;
-    }, 165);
+    }, 170);
 
     return () => window.clearInterval(timer);
   }, [ready, camError, autoMode, filterMode]);
 
+  // Normalized 0..100 SVG viewBox matches cropped portrait viewport 1:1!
   const mappedPts = detectedQuad
-    ? detectedQuad
-        .map((p) => mapVideoPointToStage(p, stageSize.vw, stageSize.vh, stageSize.w, stageSize.h))
-        .map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`)
-        .join(' ')
+    ? detectedQuad.map((p) => `${(p.x * 100).toFixed(2)},${(p.y * 100).toFixed(2)}`).join(' ')
     : '';
 
   const ringCirc = 2 * Math.PI * 31;
@@ -292,7 +310,6 @@ export function CameraModal({
 
   return createPortal(
     <div class="cam-overlay" role="dialog" aria-modal="true" aria-label="Live document scanner">
-      {/* Top Toolbar */}
       <div class="cam-top">
         <button type="button" class="cam-icon-btn" onClick={onClose} aria-label="Close scanner">
           <Icon name="x" size="sm" />
@@ -340,7 +357,6 @@ export function CameraModal({
         </div>
       </div>
 
-      {/* Live Viewfinder Stage */}
       <div ref={stageRef} class="cam-stage">
         {camError ? (
           <div class="cam-error-box">
@@ -365,12 +381,12 @@ export function CameraModal({
               </div>
             )}
             {confident && mappedPts ? (
-              <svg class="cam-quad-svg" viewBox={`0 0 ${stageSize.w} ${stageSize.h}`} preserveAspectRatio="none" aria-hidden="true">
+              <svg class="cam-quad-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
                 <polygon
                   points={mappedPts}
-                  fill="rgba(113, 184, 164, 0.14)"
+                  fill="rgba(113, 184, 164, 0.16)"
                   stroke="#71B8A4"
-                  strokeWidth="2.5"
+                  strokeWidth="0.9"
                   strokeLinejoin="round"
                 />
               </svg>
@@ -391,7 +407,6 @@ export function CameraModal({
         )}
       </div>
 
-      {/* Live Quick Filter Strip */}
       {!camError && (
         <div class="cam-filter-bar" role="radiogroup" aria-label="Capture filter">
           {LIVE_FILTERS.map((f) => (
@@ -409,7 +424,6 @@ export function CameraModal({
         </div>
       )}
 
-      {/* Bottom Shutter & Batch Tray */}
       <div class="cam-foot">
         <div class="cam-tray">
           {lastThumb ? (
