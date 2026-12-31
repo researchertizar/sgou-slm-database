@@ -1366,8 +1366,29 @@ dialog.sg-dialog[data-closing="1"] {
 .reader-scroll {
   flex: 1;
   overflow: auto;
+  overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
-  padding: calc(var(--safe-t) + 68px) 12px calc(var(--safe-b) + 84px);
+  padding: calc(var(--safe-t) + 68px) 16px calc(var(--safe-b) + 88px);
+  scrollbar-gutter: stable both-edges;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(255 255 255 / 0.24) transparent;
+}
+.reader-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.reader-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.reader-scroll::-webkit-scrollbar-thumb {
+  background: rgb(255 255 255 / 0.22);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.reader-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgb(255 255 255 / 0.42);
+  background-clip: content-box;
 }
 .reader-pages {
   display: flex;
@@ -1467,17 +1488,21 @@ dialog.sg-dialog[data-closing="1"] {
   max-width: 34ch;
 }
 
-/* === Light, 60fps Overlay Layer Isolation (zero heavy blur recomposite) === */
-.shell[data-overlay-open="1"] {
+/* === Light, 60fps Overlay Layer Isolation (NEVER lock <dialog> sheets themselves!) === */
+.shell[data-overlay-open="1"] > :not(.sg-dialog) {
   pointer-events: none !important;
   user-select: none !important;
 }
 .reader-overlay {
   animation: reader-enter 180ms var(--ease-out);
 }
-.reader-overlay[data-sheet-open="1"] {
+.reader-overlay[data-sheet-open="1"] > :not(.sg-dialog) {
   pointer-events: none !important;
   user-select: none !important;
+}
+.sg-dialog {
+  pointer-events: auto !important;
+  user-select: auto;
 }
 @keyframes reader-enter {
   from { opacity: 0; transform: scale(0.985); }

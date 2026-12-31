@@ -40,7 +40,7 @@ import { navTabForRoute, parseRoute, routeToPath } from './router';
 import { Shell } from './Shell';
 
 declare const __APP_VERSION__: string;
-const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v3.0.0';
+const APP_VERSION = typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : 'v3.1.0';
 
 function applyTheme(mode: ThemeMode, animate = false): void {
   applyThemeMode(mode, animate);
@@ -677,7 +677,7 @@ function App() {
         }
         isStudioActive={route.name === 'assignments' || route.name === 'assignmentEditor'}
         overlayOpen={Boolean(reader || sheet)}
-        routeKey={(route.name === 'assignments' || route.name === 'assignmentEditor') ? 'studio' : route.name + ('progId' in route ? `:${route.progId}` : '') + ('code' in route ? `:${route.code ?? ''}` : '') + ('tab' in route ? `:${route.tab}` : '') + ('kind' in route ? `:${route.kind}` : '')}
+        routeKey={(route.name === 'assignments' || route.name === 'assignmentEditor') ? 'studio' : route.name === 'desk' ? 'desk' : route.name + ('progId' in route ? `:${route.progId}` : '') + ('code' in route ? `:${route.code ?? ''}` : '') + ('kind' in route ? `:${route.kind}` : '')}
         onNavigate={navigate}
         onOpenSearch={() => navigate('/search')}
         onOpenStudio={() => navigate('/desk/assignments')}

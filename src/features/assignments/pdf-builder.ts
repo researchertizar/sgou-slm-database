@@ -328,7 +328,7 @@ export async function buildAssignmentPdf(
         y: A4_HEIGHT - 260,
         size: 11.5,
         font: helvBold,
-        color: rgb(0.65, 0.23, 0.12)
+        color: rgb(0.11, 0.35, 0.29)
       });
     }
 
@@ -353,7 +353,7 @@ export async function buildAssignmentPdf(
       start: { x: (A4_WIDTH - 90) / 2, y: A4_HEIGHT - 352 },
       end: { x: (A4_WIDTH + 90) / 2, y: A4_HEIGHT - 352 },
       thickness: 1,
-      color: rgb(0.65, 0.23, 0.12)
+      color: rgb(0.11, 0.35, 0.29)
     });
 
     const promptLines = wrapTextLines(draft.topicPrompt || 'Topic / question prompt', timesBold, 12.5, 445);
@@ -383,19 +383,27 @@ export async function buildAssignmentPdf(
 
     const prepared = await preparePageForPdf(blob, pMeta.rotation, draft.exportQuality);
     const img = await pdf.embedJpg(prepared.bytes);
-    const page = pdf.addPage([A4_WIDTH, A4_HEIGHT]);
-    const margin = 12;
-    const availW = A4_WIDTH - margin * 2;
-    const availH = A4_HEIGHT - margin * 2;
-    const scale = Math.min(availW / prepared.width, availH / prepared.height);
-    const dw = prepared.width * scale;
-    const dh = prepared.height * scale;
-    page.drawImage(img, {
-      x: (A4_WIDTH - dw) / 2,
-      y: (A4_HEIGHT - dh) / 2,
-      width: dw,
-      height: dh
-    });
+    const fitMode = draft.pageFit ?? 'fit';
+    if (fitMode === 'original') {
+      const pageW = A4_WIDTH;
+      const pageH = Math.max(200, Math.round((prepared.height / Math.max(1, prepared.width)) * A4_WIDTH));
+      const page = pdf.addPage([pageW, pageH]);
+      page.drawImage(img, { x: 0, y: 0, width: pageW, height: pageH });
+    } else {
+      const page = pdf.addPage([A4_WIDTH, A4_HEIGHT]);
+      const margin = fitMode === 'fill' ? 0 : 12;
+      const availW = A4_WIDTH - margin * 2;
+      const availH = A4_HEIGHT - margin * 2;
+      const scale = Math.min(availW / prepared.width, availH / prepared.height);
+      const dw = prepared.width * scale;
+      const dh = prepared.height * scale;
+      page.drawImage(img, {
+        x: (A4_WIDTH - dw) / 2,
+        y: (A4_HEIGHT - dh) / 2,
+        width: dw,
+        height: dh
+      });
+    }
   }
 
   onProgress?.('Finalizing PDF…');

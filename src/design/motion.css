@@ -162,7 +162,7 @@ html.sg-theme-fade .dock-search-orb {
 @media (max-width: 1023px) {
   .topbar { display: none !important; }
   .main-area {
-    padding-top: calc(var(--safe-t) + 14px) !important;
+    padding-top: calc(var(--safe-t) + 8px) !important;
     padding-bottom: calc(98px + var(--safe-b)) !important;
   }
 }
@@ -247,35 +247,46 @@ html.sg-theme-fade .dock-search-orb {
 }
 .qa-circle {
   position: relative;
+  overflow: hidden;
   width: 56px;
   height: 56px;
   border-radius: 18px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--og-border);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14), 0 4px 12px rgb(0 0 0 / 0.12);
-  transition: transform 320ms var(--spring-elastic), border-color 180ms var(--ease-out), background-color 180ms var(--ease-out);
+  border: 1px solid color-mix(in srgb, #FFFFFF 18%, var(--og-border));
+  box-shadow:
+    inset 0 1.5px 0 rgb(255 255 255 / 0.34),
+    inset 0 -1.5px 0 rgb(0 0 0 / 0.16),
+    0 6px 16px rgb(0 0 0 / 0.22);
+  transition: transform 320ms var(--spring-elastic), border-color 180ms var(--ease-out), box-shadow 220ms var(--ease-out);
+}
+.qa-circle::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle at 28% 14%, rgb(255 255 255 / 0.34) 0%, rgb(255 255 255 / 0.08) 38%, transparent 66%);
+  pointer-events: none;
 }
 .qa-circle.tone-slm {
-  background: color-mix(in srgb, var(--slm-ink) 14%, var(--surface-sheet));
-  border-color: color-mix(in srgb, var(--slm-ink) 26%, var(--og-border));
+  background: linear-gradient(155deg, color-mix(in srgb, var(--slm-ink) 36%, var(--surface-sheet)) 0%, color-mix(in srgb, var(--slm-ink) 16%, var(--surface-canvas)) 100%);
+  border-color: color-mix(in srgb, var(--slm-ink) 48%, #FFFFFF 12%);
   color: var(--slm-ink);
 }
 .qa-circle.tone-pyq {
-  background: color-mix(in srgb, var(--pyq-ink) 12%, var(--surface-sheet));
-  border-color: color-mix(in srgb, var(--pyq-ink) 22%, var(--og-border));
+  background: linear-gradient(155deg, color-mix(in srgb, var(--pyq-ink) 36%, var(--surface-sheet)) 0%, color-mix(in srgb, var(--pyq-ink) 16%, var(--surface-canvas)) 100%);
+  border-color: color-mix(in srgb, var(--pyq-ink) 48%, #FFFFFF 12%);
   color: var(--pyq-ink);
 }
 .qa-circle.tone-ok {
-  background: color-mix(in srgb, var(--ok-ink) 12%, var(--surface-sheet));
-  border-color: color-mix(in srgb, var(--ok-ink) 22%, var(--og-border));
+  background: linear-gradient(155deg, color-mix(in srgb, var(--ok-ink) 34%, var(--surface-sheet)) 0%, color-mix(in srgb, var(--ok-ink) 16%, var(--surface-canvas)) 100%);
+  border-color: color-mix(in srgb, var(--ok-ink) 48%, #FFFFFF 12%);
   color: var(--ok-ink);
 }
 .qa-circle.tone-neutral {
-  background: var(--og-bg);
-  background-color: var(--surface-sheet);
-  border-color: var(--og-border);
+  background: linear-gradient(155deg, color-mix(in srgb, var(--ink-primary) 16%, var(--surface-sheet)) 0%, color-mix(in srgb, var(--ink-primary) 6%, var(--surface-canvas)) 100%);
+  border-color: color-mix(in srgb, var(--ink-primary) 26%, var(--og-border));
   color: var(--ink-primary);
 }
 .qa-circle .ic {
@@ -951,8 +962,382 @@ html.sg-theme-fade .dock-search-orb {
   .toast-host { bottom: calc(var(--safe-b) + 86px); }
 }
 
+/* =========================================================================
+   Pass 6 — Mobile Brand Micro-Badge, True Desktop Workstation Redesign,
+   Directional Desk Slide Transitions & Complete Interactive State Matrix
+   ========================================================================= */
+
+/* Mobile Brand Bar — bare typographic mark across from utility buttons (zero lonely pill, zero blank void!) */
+.page-head-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.page-head-wrap.has-mobile-brand .page-head {
+  margin-top: 2px;
+}
+.mobile-brand-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 36px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border-subtle) 55%, transparent);
+  margin-bottom: 6px;
+}
+.mobile-brand-id {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.mobile-brand-mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  overflow: hidden;
+  display: block;
+  flex: none;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.22);
+}
+.mobile-brand-mark svg { width: 100%; height: 100%; display: block; }
+.mobile-brand-name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--ink-primary);
+  letter-spacing: -0.015em;
+  line-height: 1;
+}
+
+/* Single-line kicker guard — "GOOD MORNING" never wraps on narrow screens */
+.page-head-text {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.page-head-kicker {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Desktop Header: full-bleed glass shell with centered inner alignment rail */
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+@media (min-width: 1024px) {
+  .topbar {
+    height: 64px;
+    padding: 0 var(--gutter);
+    border-bottom: 1px solid var(--border-subtle);
+    background: var(--glass-surface);
+  }
+  .topbar-nav {
+    margin-left: 16px;
+    padding: 3px;
+    border-radius: var(--r-pill);
+    background: var(--og-track);
+    border: 1px solid var(--og-border);
+    gap: 2px;
+  }
+  .topbar-nav a {
+    height: 34px;
+    padding: 0 13px;
+    border: 1px solid transparent;
+    transition: transform 180ms var(--spring-elastic), background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out);
+  }
+  .topbar-nav a[aria-current="page"] {
+    background: var(--lq-pill-bg);
+    border-color: var(--lq-pill-border);
+    box-shadow: var(--lq-pill-shadow);
+    color: var(--accent-text);
+    font-weight: 700;
+  }
+  .topbar-search-pill {
+    min-width: 210px;
+    max-width: 280px;
+    flex: 0 1 260px;
+    background: var(--surface-sheet);
+    border: 1px solid var(--og-border);
+    box-shadow: var(--og-shadow);
+  }
+  .support-pill {
+    background: var(--heart-bg);
+    color: var(--heart-ink);
+    border: 1px solid color-mix(in srgb, var(--heart-ink) 24%, transparent);
+  }
+  .support-pill:hover {
+    background: color-mix(in srgb, var(--heart-ink) 16%, var(--heart-bg));
+    color: var(--heart-ink);
+    transform: translateY(-1px);
+  }
+  .support-pill:active {
+    transform: scale(0.95);
+  }
+}
+.support-pill-heart { color: var(--heart-ink); }
+
+/* Directional Desk Tab Slide Transitions (smooth left/right motion matching tab index!) */
+.desk-slide-r {
+  animation: desk-enter-r 280ms var(--spring-soft) backwards;
+}
+.desk-slide-l {
+  animation: desk-enter-l 280ms var(--spring-soft) backwards;
+}
+@keyframes desk-enter-r {
+  from { opacity: 0; transform: translate3d(26px, 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes desk-enter-l {
+  from { opacity: 0; transform: translate3d(-26px, 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Mobile-first Study layout wrapper (zero DOM duplication!) */
+.study-desk-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* === TRUE DESKTOP WORKSTATION LAYOUTS (>= 1024px) === */
+@media (min-width: 1024px) {
+  .main-area {
+    padding-top: 26px !important;
+    padding-bottom: 56px !important;
+  }
+
+  /* Study 2-column balanced bento workstation */
+  .study-desk-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(320px, 0.92fr);
+    grid-template-areas:
+      "hero quick"
+      "courses stats"
+      "courses side";
+    grid-template-rows: auto auto 1fr;
+    column-gap: 24px;
+    row-gap: 18px;
+    align-items: start;
+  }
+  .study-hero-slot { grid-area: hero; min-width: 0; }
+  .study-quick-slot {
+    grid-area: quick;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    padding: 14px 12px;
+    border-radius: 20px;
+    background: var(--og-bg);
+    background-color: var(--surface-sheet);
+    border: 1px solid var(--og-border);
+    box-shadow: var(--og-shadow);
+    align-self: stretch;
+    align-items: center;
+  }
+  .study-stats-slot { grid-area: stats; }
+  .study-courses-slot { grid-area: courses; }
+  .study-side-slot { grid-area: side; }
+
+  /* Explore top bar: Search + compact KPI capsule side-by-side */
+  .explore-top-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.75fr);
+    gap: 16px;
+    align-items: stretch;
+  }
+  .explore-top-row .search-pill {
+    height: 100%;
+    min-height: 58px;
+  }
+
+  /* Desk: crisp capped 3-tab selector + horizontal desktop Studio card */
+  .desk-tabs-holder {
+    max-width: 560px;
+  }
+  .studio-card-desk {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.55fr) minmax(220px, 0.65fr);
+    gap: 24px;
+    align-items: center;
+    padding: 24px 26px !important;
+  }
+  .studio-card-main {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+  }
+  .studio-card-cta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-left: 1px solid var(--border-subtle);
+    padding-left: 24px;
+  }
+
+  /* Settings: balanced 2-column desktop workstation grid */
+  .settings-page-wrap {
+    max-width: 1080px;
+  }
+  .settings-desk-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  /* Programme / Course desktop polish */
+  .course-grid {
+    gap: 24px;
+  }
+}
+
+/* === Complete Interactive State Matrix (Desktop Hover, Focus-Visible, Pressed, Selected, Disabled) === */
+@media (hover: hover) and (pointer: fine) {
+  .btn.primary:hover:not(:disabled) {
+    background: var(--accent-fill-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px color-mix(in srgb, var(--accent-fill) 32%, transparent);
+  }
+  .btn.secondary:hover:not(:disabled) {
+    background: var(--surface-hover);
+    border-color: var(--lq-pill-border);
+    color: var(--accent-text);
+    transform: translateY(-1px);
+  }
+  .btn.danger:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--err-ink) 14%, var(--err-bg));
+    border-color: color-mix(in srgb, var(--err-ink) 40%, transparent);
+    transform: translateY(-1px);
+  }
+  .circle-btn:hover:not(:disabled),
+  .header-act-btn:hover:not(:disabled),
+  .pill-toggle:hover:not(:disabled) {
+    border-color: var(--lq-pill-border);
+    background: var(--surface-hover);
+    color: var(--ink-primary);
+    transform: translateY(-1px);
+  }
+  .pill-toggle.active:hover:not(:disabled) {
+    background: var(--accent-fill-hover);
+    color: var(--accent-on);
+  }
+  .head-heart:hover:not(:disabled),
+  .header-heart-btn:hover:not(:disabled) {
+    background: var(--heart-bg);
+    border-color: color-mix(in srgb, var(--heart-ink) 38%, transparent);
+    color: var(--heart-ink);
+  }
+  .topbar-nav a:hover:not([aria-current="page"]) {
+    background: var(--surface-hover);
+    color: var(--ink-primary);
+  }
+  .topbar-search-pill:hover {
+    border-color: var(--lq-pill-border);
+    color: var(--ink-primary);
+  }
+  .list-row:hover,
+  a.list-row:hover,
+  button.list-row:hover {
+    background: var(--surface-hover);
+    border-radius: 10px;
+  }
+  .desk-item:hover,
+  .prog-card:hover,
+  .pinned-row:hover,
+  .focus-strip:hover,
+  .asg-row:hover,
+  .studio-draft-card:hover,
+  .tpl-card:hover {
+    border-color: var(--lq-pill-border);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lift);
+  }
+  .qa-flat:hover .qa-circle {
+    border-color: var(--lq-pill-border);
+    box-shadow: var(--shadow-2);
+  }
+  .ov-cell:hover:not([aria-selected="true"]) {
+    background: var(--surface-hover);
+  }
+  .sl-tab-btn:hover:not([aria-selected="true"]):not([aria-pressed="true"]),
+  .sg-seg-btn:hover:not([aria-checked="true"]) {
+    color: var(--ink-primary);
+  }
+  .sg-switch:hover {
+    border-color: var(--lq-pill-border);
+  }
+  .studio-input:hover:not(:focus),
+  .studio-textarea:hover:not(:focus),
+  .search-pill:hover {
+    border-color: var(--border-strong);
+  }
+  .reader-bottom-pill .icon-btn:hover,
+  .reader-top-pill .icon-btn:hover {
+    background: rgb(255 255 255 / 0.14);
+    color: #FFFFFF;
+  }
+}
+
+/* Pressed (:active) state across all interactive controls */
+.btn:active:not(:disabled),
+.circle-btn:active:not(:disabled),
+.pill-toggle:active:not(:disabled),
+.topbar-nav a:active,
+.topbar-search-pill:active,
+.dock-tab:active,
+.ov-cell:active,
+.desk-item:active,
+.prog-card:active,
+.studio-draft-card:active,
+.tpl-card:active {
+  transform: scale(0.96);
+  transition-duration: 85ms;
+}
+
+/* Accessible keyboard focus-visible rings on custom containers */
+.focus-strip:focus-visible,
+.asg-row:focus-visible,
+.desk-item:focus-visible,
+.prog-card-link:focus-visible,
+.qa-flat:focus-visible .qa-circle,
+.ov-cell:focus-visible,
+.sl-tab-btn:focus-visible,
+.sg-seg-btn:focus-visible,
+.sg-switch:focus-visible,
+.studio-input:focus-visible,
+.studio-textarea:focus-visible,
+.tpl-card:focus-visible {
+  outline: 2.5px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Selected / Checked subtle tint consistency */
+.tpl-card[aria-checked="true"] {
+  border-color: var(--accent-fill);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-fill) 22%, transparent), var(--og-shadow);
+}
+.prog-card.is-starred {
+  border-color: color-mix(in srgb, var(--asg-ink) 34%, var(--og-border));
+}
+
+/* Disabled clarity */
+button:disabled,
+a[aria-disabled="true"],
+input:disabled,
+textarea:disabled {
+  opacity: 0.46;
+  cursor: not-allowed;
+  filter: grayscale(0.2);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .panel-swap, .list-stagger > *, .icon-pop, .theme-spin, .num-pop, .exit-collapse {
+  .panel-swap, .desk-slide-r, .desk-slide-l, .list-stagger > *, .icon-pop, .theme-spin, .num-pop, .exit-collapse {
     animation: none !important;
   }
   .dock-liquid-pill, .dock-search-orb, .sl-thumb, .sg-seg-thumb, .sg-switch-thumb, .ov-slide-thumb, .acc-panel, .progress-track i, .qa-circle {

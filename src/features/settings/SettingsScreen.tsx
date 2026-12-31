@@ -97,7 +97,7 @@ export function SettingsScreen({
   };
 
   return (
-    <div class="stack-md" style={{ maxWidth: '680px' }}>
+    <div class="stack-md settings-page-wrap">
       <PageHead
         kicker={t('Account', lang)}
         title={t('Settings', lang)}
@@ -107,11 +107,12 @@ export function SettingsScreen({
         onToggleTheme={() => (onToggleTheme ? onToggleTheme() : changeTheme(dark ? 'light' : 'dark'))}
       />
 
-      {/* Grouped optical-glass Preferences panel */}
-      <section>
-        <p class="t-kicker" style={{ marginBottom: '6px' }}>{t('Preferences', lang)}</p>
-        <div class="group-glass">
-          <div class="hairline-list">
+      <div class="settings-desk-grid">
+        {/* Column 1: Preferences */}
+        <section>
+          <p class="t-kicker" style={{ marginBottom: '6px' }}>{t('Preferences', lang)}</p>
+          <div class="group-glass">
+            <div class="hairline-list">
             <Row
               icon="user"
               tone="asg"
@@ -205,7 +206,8 @@ export function SettingsScreen({
         </div>
       </section>
 
-      {/* Weekly Goal */}
+      {/* Column 2: Weekly Goal, App & Privacy, Community */}
+      <div class="stack-md">
       <section class="soft-card stack-sm">
         <div class="row-between">
           <div>
@@ -283,6 +285,8 @@ export function SettingsScreen({
           </div>
         </div>
       </section>
+      </div>
+      </div>
 
       <p class="t-sub" style={{ textAlign: 'center', fontSize: '0.72rem' }}>
         SGOU Scholar by Ahayas · {version}

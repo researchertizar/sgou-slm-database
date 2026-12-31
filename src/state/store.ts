@@ -76,6 +76,7 @@ export function createReactiveStore() {
   const supportSnoozeUntil = signal<number>(readJson<number>('supportSnoozeUntil', 0));
   const assignmentDraftCount = signal<number>(readJson<number>('asgDraftCount', 0));
   const studentName = signal<string>(readJson<string>('studentName', ''));
+  const dimWatermark = signal<boolean>(Boolean(readJson<boolean>('dimWatermark', false)));
   const installInviteEligible = signal<boolean>(Boolean(readJson<boolean>('installInviteEligible', false)));
   const installHide = signal<boolean>(Boolean(readJson<boolean>('installHide', false)));
   const supportNudgeLast = signal<number>(readJson<number>('nudge', 0));
@@ -155,6 +156,7 @@ export function createReactiveStore() {
     supportSnoozeUntil,
     assignmentDraftCount,
     studentName,
+    dimWatermark,
     installInviteEligible,
     installHide,
     supportNudgeLast,
@@ -386,6 +388,10 @@ export function createReactiveStore() {
       const clean = name.trim().slice(0, 64);
       studentName.value = clean;
       writeJson('studentName', clean);
+    },
+    setDimWatermark(on: boolean) {
+      dimWatermark.value = Boolean(on);
+      writeJson('dimWatermark', dimWatermark.value);
     },
     setInstallInviteEligible(on: boolean) {
       installInviteEligible.value = on;

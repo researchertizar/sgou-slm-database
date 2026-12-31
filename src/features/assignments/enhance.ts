@@ -1,6 +1,7 @@
 /** Pure TypeScript canvas helpers: non-destructive scan enhancement, signature background removal,
  *  thumbnails, rotation baking, PDF page splitting via bundled PDF.js, and sample notebook pages. */
 import { loadPdfJsRuntime } from '../reader/pdf-engine';
+import { applyScanPipeline } from './scanner-engine';
 import type { ExportQuality, PageRotation } from './types';
 
 function clampByte(v: number): number {
@@ -50,111 +51,9 @@ export async function readImageSize(blob: Blob): Promise<{ width: number; height
   return { width, height, thumb };
 }
 
-/** Opt-in illumination normalization + contrast stretch (CamScanner-style, zero WASM). */
+/** Opt-in Magic Color illumination normalization + contrast stretch (delegates to scanner-engine). */
 export async function enhanceDocumentBlob(sourceBlob: Blob): Promise<Blob> {
-  const img = await loadImageFromBlob(sourceBlob);
-  const srcW = img.naturalWidth || 1000;
-  const srcH = img.naturalHeight || 1400;
-  const maxEdge = 2000;
-  const s = Math.min(1, maxEdge / Math.max(srcW, srcH));
-  const w = Math.max(1, Math.round(srcW * s));
-  const h = Math.max(1, Math.round(srcH * s));
-
-  const work = document.createElement('canvas');
-  work.width = w;
-  work.height = h;
-  const ctx = work.getContext('2d', { willReadFrequently: true })!;
-  ctx.fillStyle = '#FFFFFF';
-  ctx.fillRect(0, 0, w, h);
-  ctx.drawImage(img, 0, 0, w, h);
-
-  // 1) Low-res background estimation via box-blurred downscale (approximates paper illumination).
-  const bgScale = Math.max(0.06, Math.min(0.16, 160 / Math.max(w, h)));
-  const bw = Math.max(12, Math.round(w * bgScale));
-  const bh = Math.max(12, Math.round(h * bgScale));
-  const bgCanvas = document.createElement('canvas');
-  bgCanvas.width = bw;
-  bgCanvas.height = bh;
-  const bctx = bgCanvas.getContext('2d', { willReadFrequently: true })!;
-  bctx.drawImage(work, 0, 0, bw, bh);
-  const bgRaw = bctx.getImageData(0, 0, bw, bh).data;
-  const bgLum = new Float32Array(bw * bh);
-  for (let i = 0; i < bw * bh; i++) {
-    const p = i * 4;
-    bgLum[i] = 0.299 * bgRaw[p]! + 0.587 * bgRaw[p + 1]! + 0.114 * bgRaw[p + 2]!;
-  }
-  // 2-pass morphological max (dilates paper past dark handwriting strokes) + gentle smooth.
-  const dil = new Float32Array(bw * bh);
-  for (let y = 0; y < bh; y++) {
-    for (let x = 0; x < bw; x++) {
-      let mx = 0;
-      for (let dy = -2; dy <= 2; dy++) {
-        const ny = y + dy;
-        if (ny < 0 || ny >= bh) continue;
-        for (let dx = -2; dx <= 2; dx++) {
-          const nx = x + dx;
-          if (nx < 0 || nx >= bw) continue;
-          const v = bgLum[ny * bw + nx]!;
-          if (v > mx) mx = v;
-        }
-      }
-      dil[y * bw + x] = Math.max(110, mx);
-    }
-  }
-  const smooth = new Float32Array(bw * bh);
-  for (let y = 0; y < bh; y++) {
-    for (let x = 0; x < bw; x++) {
-      let sum = 0;
-      let cnt = 0;
-      for (let dy = -2; dy <= 2; dy++) {
-        const ny = y + dy;
-        if (ny < 0 || ny >= bh) continue;
-        for (let dx = -2; dx <= 2; dx++) {
-          const nx = x + dx;
-          if (nx < 0 || nx >= bw) continue;
-          sum += dil[ny * bw + nx]!;
-          cnt++;
-        }
-      }
-      smooth[y * bw + x] = cnt ? sum / cnt : 230;
-    }
-  }
-
-  // 2) Divide pixels by local paper illumination & stretch ink contrast cleanly.
-  const imgData = ctx.getImageData(0, 0, w, h);
-  const d = imgData.data;
-  for (let y = 0; y < h; y++) {
-    const by = Math.min(bh - 1, Math.floor((y / h) * bh));
-    const rowOff = by * bw;
-    for (let x = 0; x < w; x++) {
-      const bx = Math.min(bw - 1, Math.floor((x / w) * bw));
-      const localBg = smooth[rowOff + bx]! || 230;
-      const p = (y * w + x) * 4;
-      const r = d[p]!;
-      const g = d[p + 1]!;
-      const b = d[p + 2]!;
-      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
-      const norm = Math.min(1.2, lum / localBg);
-      const blackPt = 0.42;
-      const whitePt = 0.90;
-      const t = Math.max(0, Math.min(1, (norm - blackPt) / (whitePt - blackPt)));
-      const lifted = Math.pow(t, 1.38) * 255;
-      if (lifted >= 234) {
-        d[p] = 255;
-        d[p + 1] = 255;
-        d[p + 2] = 255;
-      } else {
-        // Preserve subtle blue/black ink hue while flattening paper shadows
-        const ratio = lum > 1 ? Math.min(1.6, lifted / lum) : 0;
-        const mix = 0.42; // blend crisp grayscale contrast with gentle ink hue
-        d[p] = clampByte(lifted * (1 - mix) + r * ratio * mix);
-        d[p + 1] = clampByte(lifted * (1 - mix) + g * ratio * mix);
-        d[p + 2] = clampByte(lifted * (1 - mix) + b * ratio * mix);
-      }
-    }
-  }
-  ctx.putImageData(imgData, 0, 0);
-  return canvasToBlob(work, 'image/jpeg', 0.86);
+  return applyScanPipeline(sourceBlob, { filterMode: 'magic' });
 }
 
 /** Signature photo background removal + alpha matting + tight auto-crop. */

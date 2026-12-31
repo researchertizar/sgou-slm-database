@@ -1,5 +1,6 @@
 /** Floating Dual-Pill PDF Reader with legacy copy safety gate, file switcher, contents drawer & ephemeral preview. */
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { ToggleSwitch } from '../../components/Controls';
 import { Icon } from '../../components/Icon';
 import { Sheet } from '../../components/Sheet';
 import { Stamp } from '../../components/Stamp';
@@ -102,6 +103,7 @@ export function ReaderView({
       container: scrollEl,
       pagesEl,
       initialPage: startPage,
+      dimWatermark: store.dimWatermark.value,
       onStatus: (m) => { if (alive) setStatus(m); },
       onPageChange: (p, tot) => {
         if (!alive) return;
@@ -153,6 +155,11 @@ export function ReaderView({
       ctrlRef.current = null;
     };
   }, [doc.spec, docIdx]);
+
+  // Keep client-side watermark dimmer in sync without remounting the PDF
+  useEffect(() => {
+    ctrlRef.current?.setDimWatermark(store.dimWatermark.value);
+  }, [store.dimWatermark.value]);
 
   // Selection watcher + Copy safety interceptor (never copy broken mojibake!)
   useEffect(() => {
@@ -521,19 +528,32 @@ export function ReaderView({
 
       {toneOpen && (
         <Sheet title="Page Tone" subtitle="Comfortable colours for long reading" onClose={() => setToneOpen(false)}>
-          <div class="grid-2">
-            {TONES.map(([id, label]) => (
-              <button
-                key={id}
-                type="button"
-                class="surface-card"
-                aria-pressed={tone === id}
-                style={{ borderColor: tone === id ? 'var(--accent-fill)' : undefined, textAlign: 'left', fontWeight: 600 }}
-                onClick={() => { store.setComfort(id); setToneOpen(false); }}
-              >
-                {label}
-              </button>
-            ))}
+          <div class="stack-md">
+            <div class="grid-2">
+              {TONES.map(([id, label]) => (
+                <button
+                  key={id}
+                  type="button"
+                  class="surface-card"
+                  aria-pressed={tone === id}
+                  style={{ borderColor: tone === id ? 'var(--accent-fill)' : undefined, textAlign: 'left', fontWeight: 600 }}
+                  onClick={() => { store.setComfort(id); setToneOpen(false); }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            <div class="surface-card row-between" style={{ gap: '12px' }}>
+              <div style={{ minWidth: 0 }}>
+                <b style={{ fontSize: '0.9rem', display: 'block' }}>Reduce SGOU watermark</b>
+                <span class="t-sub">Dims diagonal gray watermark visually; copy already skips it.</span>
+              </div>
+              <ToggleSwitch
+                checked={store.dimWatermark.value}
+                label="Reduce SGOU watermark"
+                onChange={(on) => store.setDimWatermark(on)}
+              />
+            </div>
           </div>
         </Sheet>
       )}
@@ -584,6 +604,18 @@ export function ReaderView({
             <button type="button" class="list-row" onClick={() => { setMoreOpen(false); setFullscreen((v) => !v); }}>
               <Icon name="full" size="sm" /><span class="list-row-main"><span class="list-row-title">{fullscreen ? 'Exit Full Screen' : 'Full Screen'}</span></span>
             </button>
+            <div class="list-row" style={{ cursor: 'default' }}>
+              <Icon name="spark" size="sm" />
+              <span class="list-row-main">
+                <span class="list-row-title">Reduce Watermark</span>
+                <span class="list-row-meta">Visual only · copy already skips SGOU</span>
+              </span>
+              <ToggleSwitch
+                checked={store.dimWatermark.value}
+                label="Reduce SGOU watermark"
+                onChange={(on) => store.setDimWatermark(on)}
+              />
+            </div>
             {!ephemeral && (
               <>
                 <button type="button" class="list-row" onClick={() => { setMoreOpen(false); onDownload(doc); }}>

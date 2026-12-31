@@ -117,6 +117,7 @@ export function Shell({
         </div>
       ) : (
         <header class="topbar">
+          <div class="topbar-inner">
           {backHref ? (
             <a href={backHref} class="topbar-back-pill" aria-label={`Back to ${t(backLabel || 'Back', lang)}`} onClick={(e) => navClick(e, backHref)}>
               <Icon name="back" size="sm" />
@@ -160,7 +161,9 @@ export function Shell({
               </button>
             )}
             <button type="button" class="support-pill" onClick={onOpenSupport}>
-              <Icon name="heart" size="xs" filled />
+              <span class="support-pill-heart" style={{ display: 'inline-flex' }}>
+                <Icon name="heart" size="xs" filled />
+              </span>
               <span>{t('Support', lang)}</span>
             </button>
             <button type="button" class="icon-btn header-act-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
@@ -168,6 +171,7 @@ export function Shell({
                 <Icon name="moon" size="sm" />
               </span>
             </button>
+          </div>
           </div>
         </header>
       )}

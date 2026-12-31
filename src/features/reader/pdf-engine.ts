@@ -44,8 +44,57 @@ export function buildSourceCandidates(rawUrl: string): string[] {
 interface PdfPageLike {
   getViewport(opts: { scale: number }): { width: number; height: number; scale: number };
   render(opts: { canvasContext: CanvasRenderingContext2D; viewport: unknown }): { promise: Promise<void>; cancel?: () => void };
-  getTextContent(): Promise<{ items: Array<{ str?: string; fontName?: string }> }>;
+  getTextContent(): Promise<{ items: Array<{ str?: string; fontName?: string; transform?: number[] }> }>;
   commonObjs?: { has?: (id: string) => boolean; get?: (id: string) => { name?: string } | undefined };
+}
+
+const WATERMARK_RE = /^(?:sgou|sngou|sree\s*narayana.*|open\s*university|blended\s*format)$/i;
+
+/** Removes diagonal/oversized watermark spans (e.g. centered rotated "SGOU") from selectable text & search
+ *  without touching the underlying PDF bytes, so students copy body paragraphs cleanly. */
+function stripWatermarkItems<T extends { str?: string; transform?: number[] }>(items: T[]): T[] {
+  return items.filter((it) => {
+    const s = (it.str || '').trim();
+    const tr = it.transform;
+    if (!s || !tr || tr.length < 4) return true;
+    const a = tr[0] ?? 1;
+    const b = tr[1] ?? 0;
+    const size = Math.hypot(a, b);
+    const angle = Math.abs(Math.atan2(b, a));
+    const isRotated = angle > 0.18 && angle < Math.PI - 0.18;
+    if (isRotated && size >= 28) return false;
+    if (isRotated && WATERMARK_RE.test(s.replace(/\s+/g, ' '))) return false;
+    if (size >= 44 && WATERMARK_RE.test(s.replace(/\s+/g, ' '))) return false;
+    return true;
+  });
+}
+
+/** Optional client-side visual watermark dimmer: gently lifts mid/light neutral-gray low-chroma
+ *  watermark pixels toward paper white while preserving dark body ink and colored diagrams. */
+function applySoftWatermarkDim(ctx: CanvasRenderingContext2D, w: number, h: number): void {
+  try {
+    const img = ctx.getImageData(0, 0, w, h);
+    const d = img.data;
+    for (let i = 0; i < d.length; i += 4) {
+      const r = d[i]!;
+      const g = d[i + 1]!;
+      const b = d[i + 2]!;
+      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      const chroma = Math.max(r, g, b) - Math.min(r, g, b);
+      // Only target neutral low-saturation gray watermarks (never touch dark text or colorful figures!)
+      if (chroma <= 24 && lum >= 134 && lum < 252) {
+        const t = Math.min(1, (lum - 134) / 72);
+        const lift = t * t * (3 - 2 * t);
+        const target = Math.min(255, lum + (255 - lum) * (0.62 + 0.38 * lift));
+        d[i] = target;
+        d[i + 1] = target;
+        d[i + 2] = target;
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+  } catch {
+    // ignore tainted canvas edge case
+  }
 }
 
 interface PdfDocLike {
@@ -110,6 +159,7 @@ export interface PdfController {
   setScale: (next: number) => void;
   getFitWidthScale: () => number;
   gotoPage: (pageNum: number) => void;
+  setDimWatermark: (on: boolean) => void;
   searchInDocument: (query: string, signal: AbortSignal, onProgress: (hits: PdfSearchMatch[], done: boolean) => void) => Promise<PdfSearchMatch[]>;
   clearHighlights: () => void;
   destroy: () => void;
@@ -134,12 +184,14 @@ export async function mountPdfDocument(params: {
   container: HTMLElement;
   pagesEl: HTMLElement;
   initialPage: number;
+  dimWatermark?: boolean;
   onStatus: (msg: string) => void;
   onPageChange: (page: number, total: number) => void;
   onScaleChange: (scale: number) => void;
   onLegacyDetected?: (stats: TextContentNormalizationStats) => void;
 }): Promise<PdfController> {
   const { url, sourceBytes, container, pagesEl, initialPage, onStatus, onPageChange, onScaleChange, onLegacyDetected } = params;
+  let dimWm = Boolean(params.dimWatermark);
   const pdfjs = await loadPdfJsRuntime();
 
   let pdfDoc: PdfDocLike | null = null;
@@ -295,6 +347,7 @@ export async function mountPdfDocument(params: {
       await task.promise;
       activeTasks.delete(pg);
       if (destroyed) return;
+      if (dimWm) applySoftWatermarkDim(ctx, canvas.width, canvas.height);
 
       const textLayer = document.createElement('div');
       textLayer.className = 'textLayer';
@@ -305,7 +358,8 @@ export async function mountPdfDocument(params: {
       renderedScale.set(pg, currentScale);
 
       const rawText = await page.getTextContent();
-      const normalized = normalizeLegacyTextContent(rawText, makeFontResolver(page));
+      const cleanedRaw = { ...rawText, items: stripWatermarkItems(rawText.items ?? []) };
+      const normalized = normalizeLegacyTextContent(cleanedRaw, makeFontResolver(page));
       if (!reportedLegacy && normalized.__legacyStats && normalized.__legacyStats.legacySpans > 0) {
         reportedLegacy = true;
         onLegacyDetected?.(normalized.__legacyStats);
@@ -396,7 +450,7 @@ export async function mountPdfDocument(params: {
       if (signal.aborted || destroyed) return hits;
       const page = await pdfDoc.getPage(p);
       const raw = await page.getTextContent();
-      const norm = normalizeLegacyTextContent(raw, makeFontResolver(page));
+      const norm = normalizeLegacyTextContent({ ...raw, items: stripWatermarkItems(raw.items ?? []) }, makeFontResolver(page));
       const fullText = (norm.items ?? []).map((it) => it.str || '').join(' ');
       const lower = fullText.toLowerCase();
       let idx = 0;
@@ -421,6 +475,12 @@ export async function mountPdfDocument(params: {
     setScale,
     getFitWidthScale,
     gotoPage,
+    setDimWatermark: (on: boolean) => {
+      if (dimWm === on) return;
+      dimWm = on;
+      renderedScale.clear();
+      refreshAround(centerPage);
+    },
     searchInDocument,
     clearHighlights,
     destroy: () => {

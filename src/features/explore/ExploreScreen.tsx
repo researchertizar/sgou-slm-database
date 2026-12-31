@@ -84,40 +84,42 @@ export function ExploreScreen({
         onToggleTheme={() => onToggleTheme?.()}
       />
 
-      <label class="search-pill">
-        <Icon name="search" size="sm" />
-        <input
-          type="search"
-          placeholder={t('Search degrees, courses or codes…', lang)}
-          aria-label={t('Search degrees, courses or codes…', lang)}
-          value={filter}
-          onInput={(e) => setFilter((e.currentTarget as HTMLInputElement).value)}
-        />
-        {filter && (
-          <button type="button" class="icon-btn sm-ic icon-pop" onClick={() => setFilter('')} aria-label="Clear search">
-            <Icon name="x" size="xs" />
-          </button>
-        )}
-      </label>
+      <div class="explore-top-row">
+        <label class="search-pill">
+          <Icon name="search" size="sm" />
+          <input
+            type="search"
+            placeholder={t('Search degrees, courses or codes…', lang)}
+            aria-label={t('Search degrees, courses or codes…', lang)}
+            value={filter}
+            onInput={(e) => setFilter((e.currentTarget as HTMLInputElement).value)}
+          />
+          {filter && (
+            <button type="button" class="icon-btn sm-ic icon-pop" onClick={() => setFilter('')} aria-label="Clear search">
+              <Icon name="x" size="xs" />
+            </button>
+          )}
+        </label>
 
-      {!q && (
-        <div class="overview-row panel-swap" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
-          <button type="button" class="ov-cell ov-inline" style={{ justifyContent: 'center', borderRight: '1px solid var(--og-border)' }} onClick={() => onNavigate('/search/book')}>
-            <span class="stat-ic tone-slm"><Icon name="book" size="xs" filled /></span>
-            <div style={{ textAlign: 'left', minWidth: 0 }}>
-              <b class="ov-num">{index.counts.books.toLocaleString()}</b>
-              <span class="ov-lbl">{t('SLMs', lang)}</span>
-            </div>
-          </button>
-          <button type="button" class="ov-cell ov-inline" style={{ justifyContent: 'center', borderRight: 0 }} onClick={() => onNavigate('/search/paper')}>
-            <span class="stat-ic tone-pyq"><Icon name="paper" size="xs" filled /></span>
-            <div style={{ textAlign: 'left', minWidth: 0 }}>
-              <b class="ov-num">{index.counts.papers.toLocaleString()}</b>
-              <span class="ov-lbl">{t('Papers', lang)}</span>
-            </div>
-          </button>
-        </div>
-      )}
+        {!q && (
+          <div class="overview-row panel-swap" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
+            <button type="button" class="ov-cell ov-inline" style={{ justifyContent: 'center', borderRight: '1px solid var(--og-border)' }} onClick={() => onNavigate('/search/book')}>
+              <span class="stat-ic tone-slm"><Icon name="book" size="xs" filled /></span>
+              <div style={{ textAlign: 'left', minWidth: 0 }}>
+                <b class="ov-num">{index.counts.books.toLocaleString()}</b>
+                <span class="ov-lbl">{t('SLMs', lang)}</span>
+              </div>
+            </button>
+            <button type="button" class="ov-cell ov-inline" style={{ justifyContent: 'center', borderRight: 0 }} onClick={() => onNavigate('/search/paper')}>
+              <span class="stat-ic tone-pyq"><Icon name="paper" size="xs" filled /></span>
+              <div style={{ textAlign: 'left', minWidth: 0 }}>
+                <b class="ov-num">{index.counts.papers.toLocaleString()}</b>
+                <span class="ov-lbl">{t('Papers', lang)}</span>
+              </div>
+            </button>
+          </div>
+        )}
+      </div>
 
       {showPinnedHero && pinnedProg && (
         <div class="pinned-row interactive-card panel-swap">

@@ -12,6 +12,38 @@ export type ExportQuality = 'small' | 'balanced' | 'high';
 
 export type StudioStep = 'details' | 'pages' | 'export';
 
+export type ScanFilterMode =
+  | 'original'
+  | 'magic'
+  | 'lighten'
+  | 'noshadow'
+  | 'gray'
+  | 'bw'
+  | 'eco';
+
+export interface QuadPoint {
+  x: number; // normalized 0..1
+  y: number; // normalized 0..1
+}
+
+export type CropQuad = [QuadPoint, QuadPoint, QuadPoint, QuadPoint]; // TL, TR, BR, BL
+
+export interface ScanAdjustments {
+  brightness: number; // -50..50
+  contrast: number;   // -50..50
+  sharpness: number;  // 0..50
+}
+
+export type PdfFitMode = 'fit' | 'fill' | 'original';
+
+export const DEFAULT_ADJUSTMENTS: ScanAdjustments = { brightness: 0, contrast: 0, sharpness: 0 };
+export const FULL_QUAD: CropQuad = [
+  { x: 0, y: 0 },
+  { x: 1, y: 0 },
+  { x: 1, y: 1 },
+  { x: 0, y: 1 }
+];
+
 export interface StudentAssignmentProfile {
   name: string;
   enrollmentNo: string;
@@ -33,6 +65,9 @@ export interface AssignmentPage {
   height: number;
   useEnhanced: boolean; // ALWAYS defaults to false (opt-in, non-destructive)
   hasEnhancedBlob: boolean;
+  filterMode?: ScanFilterMode;
+  adjustments?: ScanAdjustments;
+  cropQuad?: CropQuad;
   createdAt: number;
 }
 
@@ -48,6 +83,7 @@ export interface AssignmentDraft {
   extraFields?: Record<string, string>;
   profileOverride?: Partial<StudentAssignmentProfile>;
   exportQuality: ExportQuality;
+  pageFit?: PdfFitMode;
   pageOrder: string[];
   updatedAt: number;
 }

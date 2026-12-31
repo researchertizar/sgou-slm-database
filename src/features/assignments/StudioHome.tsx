@@ -13,7 +13,8 @@ import { showToast } from '../../components/Toast';
 import type { CatalogueIndex } from '../../core/types';
 import { t } from '../../platform/i18n';
 import type { V3Store } from '../../state/store';
-import { CameraModal } from './CameraModal';
+import { CameraModal, type CameraCaptureMeta } from './CameraModal';
+import { CropSheet } from './CropSheet';
 import {
   deleteDraftWithPages,
   deletePageAndBlobs,
@@ -31,7 +32,6 @@ import {
 } from './drafts-db';
 import {
   createSampleNotebookPage,
-  enhanceDocumentBlob,
   readImageSize,
   splitPdfIntoPageBlobs
 } from './enhance';
@@ -45,16 +45,22 @@ import {
   triggerPdfDownload
 } from './pdf-builder';
 import { ProfileSheet } from './ProfileSheet';
+import { applyScanPipeline, isFullQuad, SCAN_FILTERS } from './scanner-engine';
 import {
   createEmptyProfile,
+  DEFAULT_ADJUSTMENTS,
   formatRelativeTime,
   isProfileComplete,
   todayDisplayDate,
   type AssignmentDraft,
   type AssignmentPage,
+  type CropQuad,
   type ExportQuality,
   type FacingTemplateId,
   type PageRotation,
+  type PdfFitMode,
+  type ScanAdjustments,
+  type ScanFilterMode,
   type StudentAssignmentProfile,
   type StudioPrefill,
   type StudioStep
@@ -68,6 +74,7 @@ function ThumbImage({
   alt: string;
 }) {
   const [url, setUrl] = useState('');
+  const pipelineKey = `${page.filterMode || 'original'}|${page.adjustments?.brightness || 0},${page.adjustments?.contrast || 0},${page.adjustments?.sharpness || 0}|${page.cropQuad ? page.cropQuad.map((p) => `${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(';') : ''}`;
   useEffect(() => {
     let alive = true;
     let objUrl = '';
@@ -82,7 +89,7 @@ function ThumbImage({
       alive = false;
       if (objUrl) URL.revokeObjectURL(objUrl);
     };
-  }, [page.id, page.useEnhanced, page.hasEnhancedBlob]);
+  }, [page.id, page.useEnhanced, page.hasEnhancedBlob, pipelineKey]);
 
   if (!url) return <span class="t-sub" style={{ fontSize: '0.7rem' }}>…</span>;
   return (
@@ -131,6 +138,7 @@ export function StudioHome({
   const [showProfile, setShowProfile] = useState(false);
   const [showCamera, setShowCamera] = useState(false);
   const [comparePageId, setComparePageId] = useState<string | null>(null);
+  const [cropPageId, setCropPageId] = useState<string | null>(null);
   const [enhancingMap, setEnhancingMap] = useState<Record<string, boolean>>({});
   const [bulkProgress, setBulkProgress] = useState<string>('');
   const [building, setBuilding] = useState(false);
@@ -391,9 +399,10 @@ export function StudioHome({
     showToast('Draft duplicated');
   };
 
-  // Add image blob(s) to active draft
-  const addImageBlobs = async (items: Array<{ blob: Blob; name: string }>) => {
-    if (!activeDraft || !items.length) return;
+  // Add image blob(s) to active draft (uses latestDraftRef so rapid batch camera snaps never drop pages!)
+  const addImageBlobs = async (items: Array<{ blob: Blob; name: string; meta?: CameraCaptureMeta }>) => {
+    const baseDraft = latestDraftRef.current ?? activeDraft;
+    if (!baseDraft || !items.length) return;
     const addedPages: AssignmentPage[] = [];
     for (const it of items) {
       try {
@@ -407,6 +416,8 @@ export function StudioHome({
           height,
           useEnhanced: false,
           hasEnhancedBlob: false,
+          filterMode: it.meta?.filterMode ?? 'original',
+          cropQuad: it.meta?.cropQuad,
           createdAt: Date.now()
         };
         await savePageWithBlobs(pg, it.blob, thumb);
@@ -421,7 +432,17 @@ export function StudioHome({
       for (const p of addedPages) next[p.id] = p;
       return next;
     });
-    patchActive({ pageOrder: [...activeDraft.pageOrder, ...addedPages.map((p) => p.id)] });
+    const cur = latestDraftRef.current ?? baseDraft;
+    const nextOrder = [...cur.pageOrder, ...addedPages.map((p) => p.id)];
+    patchActive({ pageOrder: nextOrder });
+    // Non-destructively apply live camera quad / selected filter while keeping raw photo untouched
+    for (let i = 0; i < addedPages.length; i++) {
+      const meta = items[i]?.meta;
+      const pg = addedPages[i]!;
+      if (meta && (meta.filterMode !== 'original' || (meta.cropQuad && meta.cropQuad.length === 4))) {
+        void applyPagePipeline(pg.id, { filterMode: meta.filterMode, cropQuad: meta.cropQuad }, pg);
+      }
+    }
     showToast(`Added ${addedPages.length} page${addedPages.length > 1 ? 's' : ''}`);
   };
 
@@ -471,35 +492,81 @@ export function StudioHome({
     await savePage(updated);
   };
 
-  const setPageEnhanced = async (pageId: string, wantEnhanced: boolean) => {
-    const pg = pagesById[pageId];
+  const applyPagePipeline = async (
+    pageId: string,
+    opts: { filterMode: ScanFilterMode; adjustments?: ScanAdjustments; cropQuad?: CropQuad },
+    pageRecord?: AssignmentPage
+  ) => {
+    const pg = pageRecord ?? pagesById[pageId];
     if (!pg) return;
-    if (!wantEnhanced) {
-      const reverted: AssignmentPage = { ...pg, useEnhanced: false };
+    const adj = opts.adjustments ?? pg.adjustments ?? { ...DEFAULT_ADJUSTMENTS };
+    const quad = opts.cropQuad ?? pg.cropQuad;
+    const isPlain =
+      opts.filterMode === 'original' &&
+      isFullQuad(quad) &&
+      adj.brightness === 0 &&
+      adj.contrast === 0 &&
+      adj.sharpness === 0;
+
+    if (isPlain) {
+      const reverted: AssignmentPage = {
+        ...pg,
+        useEnhanced: false,
+        filterMode: 'original',
+        adjustments: { ...DEFAULT_ADJUSTMENTS },
+        cropQuad: quad
+      };
       setPagesById((prev) => ({ ...prev, [pageId]: reverted }));
       await savePage(reverted);
       return;
     }
-    if (pg.hasEnhancedBlob) {
-      const switched: AssignmentPage = { ...pg, useEnhanced: true };
-      setPagesById((prev) => ({ ...prev, [pageId]: switched }));
-      await savePage(switched);
-      return;
-    }
+
     setEnhancingMap((prev) => ({ ...prev, [pageId]: true }));
     try {
       const orig = await getPageBlob(pageId, 'original');
       if (!orig) return;
-      const enhancedBlob = await enhanceDocumentBlob(orig);
-      await savePageBlob(pageId, 'enhanced', enhancedBlob);
-      const updated: AssignmentPage = { ...pg, hasEnhancedBlob: true, useEnhanced: true };
+      const outBlob = await applyScanPipeline(orig, {
+        filterMode: opts.filterMode,
+        adjustments: adj,
+        cropQuad: quad
+      });
+      await savePageBlob(pageId, 'enhanced', outBlob);
+      const updated: AssignmentPage = {
+        ...pg,
+        hasEnhancedBlob: true,
+        useEnhanced: true,
+        filterMode: opts.filterMode,
+        adjustments: adj,
+        cropQuad: quad
+      };
       setPagesById((prev) => ({ ...prev, [pageId]: updated }));
       await savePage(updated);
     } catch {
-      showToast('Enhancement failed for this page');
+      showToast('Scan processing failed for this page');
     } finally {
       setEnhancingMap((prev) => ({ ...prev, [pageId]: false }));
     }
+  };
+
+  const setPageEnhanced = async (pageId: string, wantEnhanced: boolean) => {
+    const pg = pagesById[pageId];
+    if (!pg) return;
+    if (!wantEnhanced) {
+      await applyPagePipeline(pageId, { filterMode: 'original', adjustments: { ...DEFAULT_ADJUSTMENTS } });
+      return;
+    }
+    await applyPagePipeline(pageId, { filterMode: pg.filterMode && pg.filterMode !== 'original' ? pg.filterMode : 'magic' });
+  };
+
+  const applyFilterToAll = async (filterMode: ScanFilterMode, adjustments: ScanAdjustments) => {
+    if (!activeDraft) return;
+    const ids = activeDraft.pageOrder.filter((id) => Boolean(pagesById[id]));
+    for (let i = 0; i < ids.length; i++) {
+      setBulkProgress(`Applying ${filterMode} ${i + 1}/${ids.length}…`);
+      await applyPagePipeline(ids[i]!, { filterMode, adjustments });
+    }
+    setBulkProgress('');
+    showToast(`Applied ${SCAN_FILTERS.find((f) => f.id === filterMode)?.label ?? filterMode} to all ${ids.length} pages`);
   };
 
   const toggleAllEnhanced = async () => {
@@ -507,16 +574,11 @@ export function StudioHome({
     const ids = activeDraft.pageOrder.filter((id) => Boolean(pagesById[id]));
     const allEnh = ids.length > 0 && ids.every((id) => pagesById[id]?.useEnhanced);
     if (allEnh) {
-      for (const id of ids) await setPageEnhanced(id, false);
+      for (const id of ids) await applyPagePipeline(id, { filterMode: 'original', adjustments: { ...DEFAULT_ADJUSTMENTS } });
       showToast('Reverted all pages to original');
       return;
     }
-    for (let i = 0; i < ids.length; i++) {
-      setBulkProgress(`Enhancing ${i + 1} of ${ids.length}…`);
-      await setPageEnhanced(ids[i]!, true);
-    }
-    setBulkProgress('');
-    showToast('All pages enhanced');
+    await applyFilterToAll('magic', { ...DEFAULT_ADJUSTMENTS });
   };
 
   const captureFlipRects = () => {
@@ -1172,7 +1234,7 @@ export function StudioHome({
                         <ThumbImage page={pg} alt={`Assignment page ${pdfPg}`} />
                         <span class="page-badge-tl">p.{pdfPg}</span>
                         <span class={`page-badge-tr${pg.useEnhanced ? ' enh' : ''}`}>
-                          {busy ? '…' : pg.useEnhanced ? 'Enh' : 'Orig'}
+                          {busy ? '…' : pg.useEnhanced ? (SCAN_FILTERS.find((f) => f.id === (pg.filterMode || 'magic'))?.short || 'Enh') : 'Orig'}
                         </span>
                       </button>
                       <div class="page-card-acts">
@@ -1210,7 +1272,10 @@ export function StudioHome({
                       {menuOpen && (
                         <div class="studio-menu" role="menu" onClick={(e) => e.stopPropagation()}>
                           <button type="button" class="studio-menu-item" onClick={() => { setOpenMenuId(null); setComparePageId(pg.id); }}>
-                            <Icon name="full" size="xs" /> {t('Compare', lang)}
+                            <Icon name="spark" size="xs" /> Edit &amp; Filter
+                          </button>
+                          <button type="button" class="studio-menu-item" onClick={() => { setOpenMenuId(null); setCropPageId(pg.id); }}>
+                            <Icon name="full" size="xs" /> Crop &amp; Perspective
                           </button>
                           <button type="button" class="studio-menu-item" disabled={idx === 0} onClick={() => { setOpenMenuId(null); movePage(idx, idx - 1); }}>
                             <Icon name="back" size="xs" /> {t('Move earlier', lang)}
@@ -1349,6 +1414,20 @@ export function StudioHome({
                 />
               </div>
 
+              <div class="studio-field">
+                <span class="studio-label">Page Fit</span>
+                <SegmentedControl<PdfFitMode>
+                  ariaLabel="PDF page fit mode"
+                  value={activeDraft.pageFit ?? 'fit'}
+                  options={[
+                    { value: 'fit', label: 'A4 Fit' },
+                    { value: 'fill', label: 'A4 Full' },
+                    { value: 'original', label: 'Ratio' }
+                  ]}
+                  onChange={(m) => patchActive({ pageFit: m })}
+                />
+              </div>
+
               <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginTop: '4px' }}>
                 <button
                   type="button"
@@ -1401,7 +1480,7 @@ export function StudioHome({
         )}
         {showCamera && (
           <CameraModal
-            onCapture={(blob) => addImageBlobs([{ blob, name: `scan-${Date.now()}.jpg` }])}
+            onCapture={(blob, meta) => addImageBlobs([{ blob, name: `scan-${Date.now()}.jpg`, meta }])}
             onFallbackFile={() => cameraFallbackRef.current?.click()}
             onClose={() => setShowCamera(false)}
           />
@@ -1411,10 +1490,34 @@ export function StudioHome({
             page={comparePage}
             pdfPageNum={pageOffset + compareIdx + 1}
             totalPages={totalPdfPages}
-            onToggleEnhance={(want) => setPageEnhanced(comparePage.id, want)}
+            pageCount={orderedPages.length}
+            onProcessPage={(opts) => applyPagePipeline(comparePage.id, opts)}
+            onApplyToAll={(fm, adj) => applyFilterToAll(fm, adj)}
+            onOpenCrop={() => {
+              const id = comparePage.id;
+              setComparePageId(null);
+              setCropPageId(id);
+            }}
             onRotate={(d) => rotatePage(comparePage.id, d)}
             onDelete={() => removePage(comparePage.id)}
             onClose={() => setComparePageId(null)}
+          />
+        )}
+        {cropPageId && pagesById[cropPageId] && (
+          <CropSheet
+            page={pagesById[cropPageId]!}
+            onApply={(quad) =>
+              applyPagePipeline(cropPageId, {
+                filterMode: pagesById[cropPageId]?.filterMode ?? 'magic',
+                adjustments: pagesById[cropPageId]?.adjustments ?? { ...DEFAULT_ADJUSTMENTS },
+                cropQuad: quad
+              })
+            }
+            onClose={() => {
+              const id = cropPageId;
+              setCropPageId(null);
+              setComparePageId(id);
+            }}
           />
         )}
       </div>

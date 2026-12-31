@@ -196,6 +196,7 @@ export function StudyScreen({
   return (
     <div class="stack-md">
       <PageHead
+        showBrandOnMobile
         kicker={t(greetingForHour(), lang)}
         title={heroTitle}
         themeKey={store.theme.value}
@@ -229,89 +230,91 @@ export function StudyScreen({
         }
       />
 
-      {showCr && cr ? (
-        <section class={`continue-strip panel-swap${crExiting ? ' exit-collapse' : ''}`} aria-label="Continue reading">
-          <div class={`mini-cover ${cr.sub?.toLowerCase().includes('question') ? 'is-pyq' : 'is-slm'}`} aria-hidden="true">
-            <span>{cr.sub?.toLowerCase().includes('question') ? 'PYQ' : 'SLM'}</span>
-          </div>
-          <button type="button" class="continue-main" onClick={() => onOpenReader(cr.spec, cr.page)}>
-            <span class="continue-kicker">Resume · p.{cr.page}/{cr.total}</span>
-            <b class="continue-title trunc-1" dir="auto">{cr.title}</b>
-            <div class="continue-prog-row">
-              <div class="progress-track" aria-hidden="true">
-                <i style={{ width: `${Math.max(4, progressPct)}%` }} />
+      <div class="study-desk-layout">
+        <div class="study-hero-slot">
+          {showCr && cr ? (
+            <section class={`continue-strip panel-swap${crExiting ? ' exit-collapse' : ''}`} aria-label="Continue reading">
+              <div class={`mini-cover ${cr.sub?.toLowerCase().includes('question') ? 'is-pyq' : 'is-slm'}`} aria-hidden="true">
+                <span>{cr.sub?.toLowerCase().includes('question') ? 'PYQ' : 'SLM'}</span>
               </div>
-              <span class="continue-pct">{progressPct}%</span>
-            </div>
-          </button>
-          <button type="button" class="resume-arrow-btn" onClick={() => onOpenReader(cr.spec, cr.page)} aria-label={t('Resume', lang)}>
-            <Icon name="arrow" size="sm" />
-          </button>
-          <button type="button" class="continue-dismiss" onClick={dismissCr} aria-label="Dismiss resume card">
-            <Icon name="x" size="xs" />
-          </button>
-        </section>
-      ) : prog ? (
-        <button
-          type="button"
-          class="focus-strip interactive-card panel-swap"
-          onClick={() => onNavigate(`/programme/${encodeURIComponent(prog.id)}?sem=${activeSem}`)}
-        >
-          <span class="stamp code" style={{ minWidth: '48px', height: '40px', fontSize: '0.8rem', fontWeight: 700 }}>
-            {prog.s}
-          </span>
-          <span class="focus-strip-body">
-            <span class="focus-strip-kicker">{prog.s} · {t('Active Semester', lang)}</span>
-            <b class="focus-strip-title trunc-1">{t('Semester', lang)} {activeSem} · {semCourses.length} {t('Subjects', lang)}</b>
-            <span class="focus-strip-meta">{prog.courses.length} {t('courses', lang)} · {prog.papers.length} PYQs</span>
-          </span>
-          <span class="circle-arrow" aria-hidden="true"><Icon name="arrow" size="xs" /></span>
-        </button>
-      ) : null}
+              <button type="button" class="continue-main" onClick={() => onOpenReader(cr.spec, cr.page)}>
+                <span class="continue-kicker">Resume · p.{cr.page}/{cr.total}</span>
+                <b class="continue-title trunc-1" dir="auto">{cr.title}</b>
+                <div class="continue-prog-row">
+                  <div class="progress-track" aria-hidden="true">
+                    <i style={{ width: `${Math.max(4, progressPct)}%` }} />
+                  </div>
+                  <span class="continue-pct">{progressPct}%</span>
+                </div>
+              </button>
+              <button type="button" class="resume-arrow-btn" onClick={() => onOpenReader(cr.spec, cr.page)} aria-label={t('Resume', lang)}>
+                <Icon name="arrow" size="sm" />
+              </button>
+              <button type="button" class="continue-dismiss" onClick={dismissCr} aria-label="Dismiss resume card">
+                <Icon name="x" size="xs" />
+              </button>
+            </section>
+          ) : prog ? (
+            <button
+              type="button"
+              class="focus-strip interactive-card panel-swap"
+              onClick={() => onNavigate(`/programme/${encodeURIComponent(prog.id)}?sem=${activeSem}`)}
+            >
+              <span class="stamp code" style={{ minWidth: '48px', height: '40px', fontSize: '0.8rem', fontWeight: 700 }}>
+                {prog.s}
+              </span>
+              <span class="focus-strip-body">
+                <span class="focus-strip-kicker">{prog.s} · {t('Active Semester', lang)}</span>
+                <b class="focus-strip-title trunc-1">{t('Semester', lang)} {activeSem} · {semCourses.length} {t('Subjects', lang)}</b>
+                <span class="focus-strip-meta">{prog.courses.length} {t('courses', lang)} · {prog.papers.length} PYQs</span>
+              </span>
+              <span class="circle-arrow" aria-hidden="true"><Icon name="arrow" size="xs" /></span>
+            </button>
+          ) : null}
+        </div>
 
-      <nav class="quick-strip" aria-label="Quick access">
-        <a href="/search" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/search'); }}>
-          <span class="qa-circle tone-neutral"><Icon name="search" size="sm" filled /></span>
-          <span class="qa-lbl">{t('Search', lang)}</span>
-        </a>
-        <a href="/search/book" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/search/book'); }}>
-          <span class="qa-circle tone-slm"><Icon name="book" size="sm" filled /></span>
-          <span class="qa-lbl">{t('SLMs', lang)}</span>
-        </a>
-        <a href="/search/paper" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/search/paper'); }}>
-          <span class="qa-circle tone-pyq"><Icon name="paper" size="sm" filled /></span>
-          <span class="qa-lbl">{t('Papers', lang)}</span>
-        </a>
-        <a href="/desk?tab=offline" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/desk?tab=offline'); }}>
-          <span class="qa-circle tone-ok">
-            <Icon name="dl" size="sm" filled />
-            {offlineCount > 0 && <b key={offlineCount} class="qa-count num-pop">{offlineCount}</b>}
-          </span>
-          <span class="qa-lbl">{t('Offline', lang)}</span>
-        </a>
-      </nav>
+        <nav class="quick-strip study-quick-slot" aria-label="Quick access">
+          <a href="/search" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/search'); }}>
+            <span class="qa-circle tone-neutral"><Icon name="search" size="sm" filled /></span>
+            <span class="qa-lbl">{t('Search', lang)}</span>
+          </a>
+          <a href="/search/book" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/search/book'); }}>
+            <span class="qa-circle tone-slm"><Icon name="book" size="sm" filled /></span>
+            <span class="qa-lbl">{t('SLMs', lang)}</span>
+          </a>
+          <a href="/search/paper" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/search/paper'); }}>
+            <span class="qa-circle tone-pyq"><Icon name="paper" size="sm" filled /></span>
+            <span class="qa-lbl">{t('Papers', lang)}</span>
+          </a>
+          <a href="/desk?tab=offline" class="qa-flat" onClick={(e) => { e.preventDefault(); onNavigate('/desk?tab=offline'); }}>
+            <span class="qa-circle tone-ok">
+              <Icon name="dl" size="sm" filled />
+              {offlineCount > 0 && <b key={offlineCount} class="qa-count num-pop">{offlineCount}</b>}
+            </span>
+            <span class="qa-lbl">{t('Offline', lang)}</span>
+          </a>
+        </nav>
 
-      <div class="overview-row" role="region" aria-label="Overview">
-        <button type="button" class="ov-cell" onClick={() => onNavigate('/desk?tab=offline')}>
-          <b key={offlineCount} class="ov-num num-pop">{offlineCount}</b>
-          <span class="ov-lbl">{t('Offline', lang)}</span>
-        </button>
-        <button type="button" class="ov-cell" onClick={() => onNavigate('/desk?tab=notes')}>
-          <b key={totalSavedItems} class="ov-num num-pop">{totalSavedItems}</b>
-          <span class="ov-lbl">{t('Saved', lang)}</span>
-        </button>
-        <button
-          type="button"
-          class="ov-cell"
-          onClick={() => prog && onNavigate(`/programme/${encodeURIComponent(prog.id)}?sem=${activeSem}`)}
-        >
-          <b key={semPyqCount} class="ov-num num-pop">{semPyqCount}</b>
-          <span class="ov-lbl">{t('Sem', lang)} {activeSem} PYQs</span>
-        </button>
-      </div>
+        <div class="overview-row study-stats-slot" role="region" aria-label="Overview">
+          <button type="button" class="ov-cell" onClick={() => onNavigate('/desk?tab=offline')}>
+            <b key={offlineCount} class="ov-num num-pop">{offlineCount}</b>
+            <span class="ov-lbl">{t('Offline', lang)}</span>
+          </button>
+          <button type="button" class="ov-cell" onClick={() => onNavigate('/desk?tab=notes')}>
+            <b key={totalSavedItems} class="ov-num num-pop">{totalSavedItems}</b>
+            <span class="ov-lbl">{t('Saved', lang)}</span>
+          </button>
+          <button
+            type="button"
+            class="ov-cell"
+            onClick={() => prog && onNavigate(`/programme/${encodeURIComponent(prog.id)}?sem=${activeSem}`)}
+          >
+            <b key={semPyqCount} class="ov-num num-pop">{semPyqCount}</b>
+            <span class="ov-lbl">{t('Sem', lang)} {activeSem} PYQs</span>
+          </button>
+        </div>
 
-      <div class="study-grid">
-        <div class="stack-sm" style={{ minWidth: 0 }}>
+        <div class="study-courses-slot stack-sm" style={{ minWidth: 0 }}>
           {prog && (
             <section>
               <div class="sec-head" style={{ marginTop: 0, marginBottom: '10px' }}>
@@ -359,7 +362,7 @@ export function StudyScreen({
           )}
         </div>
 
-        <div class="stack-md" style={{ minWidth: 0 }}>
+        <div class="study-side-slot stack-md" style={{ minWidth: 0 }}>
           <a
             href="/desk?tab=assignments"
             class="asg-row interactive-card"

@@ -1,5 +1,5 @@
 /** Desk workspace (/desk): liquid-glass overview pill, compact empty strip, horizontal History grid, zero redundant boxes. */
-import { useState } from 'preact/hooks';
+import { useRef, useState } from 'preact/hooks';
 import { Icon } from '../../components/Icon';
 import { PageHead } from '../../components/PageHead';
 import { Stamp } from '../../components/Stamp';
@@ -67,6 +67,12 @@ export function DeskScreen({
   const draftCount = store.assignmentDraftCount.value;
   const quotaPct = quota && quota.quota > 0 ? Math.min(100, Math.max(1, Math.round((quota.usage / quota.quota) * 100))) : 0;
   const activeIdx = Math.max(0, DESK_TABS.indexOf(tab));
+  const prevIdxRef = useRef(activeIdx);
+  const slideClassRef = useRef<'desk-slide-r' | 'desk-slide-l' | 'panel-swap'>('panel-swap');
+  if (prevIdxRef.current !== activeIdx) {
+    slideClassRef.current = activeIdx > prevIdxRef.current ? 'desk-slide-r' : 'desk-slide-l';
+    prevIdxRef.current = activeIdx;
+  }
 
   const animatedDeleteOffline = (url: string, fname: string) => {
     setExitingIds((prev) => ({ ...prev, [url]: true }));
@@ -107,30 +113,32 @@ export function DeskScreen({
       />
 
       {/* Unified 3-column horizontal Overview with liquid-glass sliding pill */}
-      <div class="overview-row" role="tablist" aria-label="Desk sections">
-        <span
-          class="ov-slide-thumb"
-          aria-hidden="true"
-          style={{
-            width: 'calc((100% - 8px) / 3)',
-            transform: `translateX(calc(${activeIdx * 100}% + ${activeIdx * 4}px))`
-          }}
-        />
-        <button type="button" role="tab" aria-selected={tab === 'offline'} class="ov-cell" style={{ zIndex: 1, borderRight: 0 }} onClick={() => onTabChange('offline')}>
-          <b key={downloads.length} class="ov-num num-pop">{downloads.length}</b>
-          <span class="ov-lbl">{downloads.length ? `${totalMb} MB` : t('Offline', lang)}</span>
-        </button>
-        <button type="button" role="tab" aria-selected={tab === 'notes'} class="ov-cell" style={{ zIndex: 1, borderRight: 0 }} onClick={() => onTabChange('notes')}>
-          <b key={totalSaved} class="ov-num num-pop">{totalSaved}</b>
-          <span class="ov-lbl">{t('Saved', lang)}</span>
-        </button>
-        <button type="button" role="tab" aria-selected={tab === 'assignments'} class="ov-cell" style={{ zIndex: 1, borderRight: 0 }} onClick={() => onTabChange('assignments')}>
-          <b key={draftCount} class="ov-num num-pop">{draftCount}</b>
-          <span class="ov-lbl">{t('Studio', lang)}</span>
-        </button>
+      <div class="desk-tabs-holder">
+        <div class="overview-row" role="tablist" aria-label="Desk sections">
+          <span
+            class="ov-slide-thumb"
+            aria-hidden="true"
+            style={{
+              width: 'calc((100% - 8px) / 3)',
+              transform: `translateX(calc(${activeIdx * 100}% + ${activeIdx * 4}px))`
+            }}
+          />
+          <button type="button" role="tab" aria-selected={tab === 'offline'} class="ov-cell" style={{ zIndex: 1, borderRight: 0 }} onClick={() => onTabChange('offline')}>
+            <b key={downloads.length} class="ov-num num-pop">{downloads.length}</b>
+            <span class="ov-lbl">{downloads.length ? `${totalMb} MB` : t('Offline', lang)}</span>
+          </button>
+          <button type="button" role="tab" aria-selected={tab === 'notes'} class="ov-cell" style={{ zIndex: 1, borderRight: 0 }} onClick={() => onTabChange('notes')}>
+            <b key={totalSaved} class="ov-num num-pop">{totalSaved}</b>
+            <span class="ov-lbl">{t('Saved', lang)}</span>
+          </button>
+          <button type="button" role="tab" aria-selected={tab === 'assignments'} class="ov-cell" style={{ zIndex: 1, borderRight: 0 }} onClick={() => onTabChange('assignments')}>
+            <b key={draftCount} class="ov-num num-pop">{draftCount}</b>
+            <span class="ov-lbl">{t('Studio', lang)}</span>
+          </button>
+        </div>
       </div>
 
-      <div key={`desk-panel-${tab}`} class="stack-md panel-swap">
+      <div key={`desk-panel-${tab}`} class={`stack-md ${slideClassRef.current}`}>
         {tab === 'offline' && (
           <>
             {quota && quota.quota > 0 && downloads.length > 0 && (
@@ -297,42 +305,46 @@ export function DeskScreen({
         )}
 
         {tab === 'assignments' && (
-          <section class="studio-card">
-            <div class="row-between" style={{ gap: '12px' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minWidth: 0 }}>
-                <span class="stat-ic tone-asg" style={{ width: '44px', height: '44px', borderRadius: '12px' }}>
-                  <Icon name="studio" size="lg" filled />
-                </span>
-                <div style={{ minWidth: 0 }}>
-                  <b style={{ display: 'block', fontSize: '1.05rem', color: 'var(--ink-primary)' }}>{t('Assignment Studio', lang)}</b>
-                  <span class="t-sub trunc-1">{t('Offline A4 PDFs · No uploads', lang)}</span>
+          <section class="studio-card studio-card-desk">
+            <div class="studio-card-main">
+              <div class="row-between" style={{ gap: '12px' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minWidth: 0 }}>
+                  <span class="stat-ic tone-asg" style={{ width: '44px', height: '44px', borderRadius: '12px' }}>
+                    <Icon name="studio" size="lg" filled />
+                  </span>
+                  <div style={{ minWidth: 0 }}>
+                    <b style={{ display: 'block', fontSize: '1.05rem', color: 'var(--ink-primary)' }}>{t('Assignment Studio', lang)}</b>
+                    <span class="t-sub trunc-1">{t('Offline A4 PDFs · No uploads', lang)}</span>
+                  </div>
+                </div>
+                <Stamp variant="asg">A4</Stamp>
+              </div>
+
+              <div class="studio-stepper" aria-label="3-step PDF workflow">
+                <div class="studio-step-node">
+                  <span class="studio-step-circle">1</span>
+                  <span class="studio-step-lbl">{t('Cover', lang)}</span>
+                  <span class="studio-step-sub">{t('Form & info', lang)}</span>
+                </div>
+                <div class="studio-step-node">
+                  <span class="studio-step-circle">2</span>
+                  <span class="studio-step-lbl">{t('Scan', lang)}</span>
+                  <span class="studio-step-sub">{t('Add & clean', lang)}</span>
+                </div>
+                <div class="studio-step-node">
+                  <span class="studio-step-circle">3</span>
+                  <span class="studio-step-lbl">{t('PDF', lang)}</span>
+                  <span class="studio-step-sub">{t('Export A4', lang)}</span>
                 </div>
               </div>
-              <Stamp variant="asg">A4</Stamp>
             </div>
 
-            <div class="studio-stepper" aria-label="3-step PDF workflow">
-              <div class="studio-step-node">
-                <span class="studio-step-circle">1</span>
-                <span class="studio-step-lbl">{t('Cover', lang)}</span>
-                <span class="studio-step-sub">{t('Form & info', lang)}</span>
-              </div>
-              <div class="studio-step-node">
-                <span class="studio-step-circle">2</span>
-                <span class="studio-step-lbl">{t('Scan', lang)}</span>
-                <span class="studio-step-sub">{t('Add & clean', lang)}</span>
-              </div>
-              <div class="studio-step-node">
-                <span class="studio-step-circle">3</span>
-                <span class="studio-step-lbl">{t('PDF', lang)}</span>
-                <span class="studio-step-sub">{t('Export A4', lang)}</span>
-              </div>
+            <div class="studio-card-cta">
+              <button type="button" class="btn primary block" onClick={() => onNavigate('/desk/assignments')}>
+                <span>{t('Open Studio', lang)}</span>
+                <Icon name="arrow" size="sm" />
+              </button>
             </div>
-
-            <button type="button" class="btn primary block" onClick={() => onNavigate('/desk/assignments')}>
-              <span>{t('Open Studio', lang)}</span>
-              <Icon name="arrow" size="sm" />
-            </button>
           </section>
         )}
       </div>
