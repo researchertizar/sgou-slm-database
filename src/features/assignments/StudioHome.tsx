@@ -394,20 +394,28 @@ export function StudioHome({
     };
   }, []);
 
-  const createDraftRecord = (pf?: StudioPrefill | null): AssignmentDraft => ({
-    id: makeId('asg'),
-    templateId: 'form-1-15m',
-    courseCode: (pf?.courseCode ?? '').toUpperCase(),
-    courseTitle: pf?.courseTitle ?? '',
-    setLabel: 'Set - 1 Descriptive (15m · 6 Credit)',
-    submissionDate: profile.defaultSubmissionDate || todayDisplayDate(),
-    includeTopicCover: true,
-    topicPrompt: '',
-    extraFields: {},
-    exportQuality: 'balanced',
-    pageOrder: [],
-    updatedAt: Date.now()
-  });
+  const createDraftRecord = (pf?: StudioPrefill | null): AssignmentDraft => {
+    let defaultWm = true;
+    try {
+      const saved = window.localStorage.getItem('sgou.studio.watermark');
+      if (saved === '0') defaultWm = false;
+    } catch {}
+    return {
+      id: makeId('asg'),
+      templateId: 'form-1-15m',
+      courseCode: (pf?.courseCode ?? '').toUpperCase(),
+      courseTitle: pf?.courseTitle ?? '',
+      setLabel: 'Set - 1 Descriptive (15m · 6 Credit)',
+      submissionDate: profile.defaultSubmissionDate || todayDisplayDate(),
+      includeTopicCover: true,
+      topicPrompt: '',
+      extraFields: {},
+      exportQuality: 'balanced',
+      includeWatermark: defaultWm,
+      pageOrder: [],
+      updatedAt: Date.now()
+    };
+  };
 
   const persistDraftUpdate = (next: AssignmentDraft) => {
     latestDraftRef.current = next;
@@ -1596,6 +1604,21 @@ export function StudioHome({
                     { value: 'original', label: 'Ratio' }
                   ]}
                   onChange={(m) => patchActive({ pageFit: m })}
+                />
+              </div>
+
+              <div class="row-between" style={{ paddingTop: '6px', borderTop: '1px solid var(--border-subtle, rgba(128,128,128,0.14))' }}>
+                <div style={{ minWidth: 0 }}>
+                  <b style={{ fontSize: '0.88rem' }}>{t('Footer mark', lang)}</b>
+                  <p class="t-sub" style={{ fontSize: '0.74rem' }}>{t('Tiny SGOU Scholar mark · never on facing sheet', lang)}</p>
+                </div>
+                <ToggleSwitch
+                  checked={activeDraft.includeWatermark !== false}
+                  label="Include subtle footer mark"
+                  onChange={(on) => {
+                    patchActive({ includeWatermark: on });
+                    try { window.localStorage.setItem('sgou.studio.watermark', on ? '1' : '0'); } catch {}
+                  }}
                 />
               </div>
 

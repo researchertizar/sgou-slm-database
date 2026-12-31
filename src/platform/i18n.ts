@@ -179,6 +179,8 @@ const ML_DICT: Record<string, string> = {
   'Name, enrollment & signature (saved once)': 'പേര്, എൻറോൾമെന്റ്, ഒപ്പ് (ഒരിക്കൽ മാത്രം)',
   'Signature saved': 'ഒപ്പ് സൂക്ഷിച്ചു',
   'Offline & private — stays on your device.': 'ഓഫ്‌ലൈനും സുരക്ഷിതവും — ഫോണിൽ തന്നെ സൂക്ഷിക്കും.',
+  'Footer mark': 'ഫൂട്ടർ മാർക്ക്',
+  'Tiny SGOU Scholar mark · never on facing sheet': 'താഴെ ചെറിയ SGOU Scholar ചിഹ്നം · ഫേസിംഗ് ഷീറ്റിൽ ഉണ്ടാവില്ല',
   Ready: 'തയ്യാർ',
   'No pages': 'പേജുകളില്ല',
   'Needs details': 'വിവരങ്ങൾ വേണം'

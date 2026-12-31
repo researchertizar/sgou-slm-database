@@ -94,6 +94,7 @@ export interface AssignmentDraft {
   profileOverride?: Partial<StudentAssignmentProfile>;
   exportQuality: ExportQuality;
   pageFit?: PdfFitMode;
+  includeWatermark?: boolean;
   pageOrder: string[];
   updatedAt: number;
 }

@@ -2265,6 +2265,7 @@ Generate the comprehensive study breakdown now in clean GitHub-flavored Markdown
     reqUrl.pathname === '/assignments' || reqUrl.pathname.startsWith('/assignments/') ||
     reqUrl.pathname === '/me' || reqUrl.pathname.startsWith('/me/') ||
     reqUrl.pathname === '/settings' || reqUrl.pathname.startsWith('/settings/') ||
+    reqUrl.pathname === '/profile' || reqUrl.pathname.startsWith('/profile/') ||
     reqUrl.pathname === '/setup'
   ) {
     filePath = path.join(serveBase, 'index.html');

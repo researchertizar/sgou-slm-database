@@ -10,6 +10,45 @@ import type { AssignmentDraft, AssignmentPage, StudentAssignmentProfile } from '
 export const A4_WIDTH = 595.276;
 export const A4_HEIGHT = 841.890;
 
+/** Whisper-light bottom-right attribution mark for non-official pages (never stamped on official Facing Sheet p.1). */
+function drawSubtleFooterMark(page: PDFPage, helv: PDFFont, helvBold: PDFFont, y = 9): void {
+  const { width } = page.getSize();
+  const label = 'SGOU Scholar';
+  const labelSize = 6.4;
+  const labelW = helv.widthOfTextAtSize(label, labelSize);
+  const badgeSize = 8.4;
+  const gap = 3.2;
+  const rightPad = 14;
+  const startX = width - rightPad - labelW - gap - badgeSize;
+  const opacity = 0.34;
+
+  // Tiny subtle spruce SG emblem
+  page.drawRectangle({
+    x: startX,
+    y: y - 1.4,
+    width: badgeSize,
+    height: badgeSize,
+    color: rgb(0.08, 0.27, 0.22),
+    opacity: opacity * 0.85
+  });
+  page.drawText('SG', {
+    x: startX + 1.1,
+    y: y + 0.8,
+    size: 4.5,
+    font: helvBold,
+    color: rgb(1, 1, 1),
+    opacity: opacity + 0.12
+  });
+  page.drawText(label, {
+    x: startX + badgeSize + gap,
+    y: y + 0.4,
+    size: labelSize,
+    font: helv,
+    color: rgb(0.32, 0.37, 0.35),
+    opacity
+  });
+}
+
 function sanitizeAscii(input: string): string {
   // Standard PDF WinAnsi fonts (Helvetica/Times) only cover Latin-1 safely.
   return input
@@ -389,9 +428,13 @@ export async function buildAssignmentPdf(
       }
       cy -= 20;
     }
+    if (draft.includeWatermark !== false) {
+      drawSubtleFooterMark(p2, helv, helvBold, 14);
+    }
   }
 
   // Pages 3..N: Handwritten / Imported Content Pages
+  const includeWatermark = draft.includeWatermark !== false;
   const orderedIds = draft.pageOrder.filter((id) => Boolean(pagesById[id]));
   for (let i = 0; i < orderedIds.length; i++) {
     const pMeta = pagesById[orderedIds[i]!]!;
@@ -403,25 +446,29 @@ export async function buildAssignmentPdf(
     const prepared = await preparePageForPdf(blob, pMeta.rotation, draft.exportQuality);
     const img = await pdf.embedJpg(prepared.bytes);
     const fitMode = draft.pageFit ?? 'fit';
+    let contentPage: PDFPage;
     if (fitMode === 'original') {
       const pageW = A4_WIDTH;
       const pageH = Math.max(200, Math.round((prepared.height / Math.max(1, prepared.width)) * A4_WIDTH));
-      const page = pdf.addPage([pageW, pageH]);
-      page.drawImage(img, { x: 0, y: 0, width: pageW, height: pageH });
+      contentPage = pdf.addPage([pageW, pageH]);
+      contentPage.drawImage(img, { x: 0, y: 0, width: pageW, height: pageH });
     } else {
-      const page = pdf.addPage([A4_WIDTH, A4_HEIGHT]);
+      contentPage = pdf.addPage([A4_WIDTH, A4_HEIGHT]);
       const margin = fitMode === 'fill' ? 0 : 12;
       const availW = A4_WIDTH - margin * 2;
       const availH = A4_HEIGHT - margin * 2;
       const scale = Math.min(availW / prepared.width, availH / prepared.height);
       const dw = prepared.width * scale;
       const dh = prepared.height * scale;
-      page.drawImage(img, {
+      contentPage.drawImage(img, {
         x: (A4_WIDTH - dw) / 2,
         y: (A4_HEIGHT - dh) / 2,
         width: dw,
         height: dh
       });
+    }
+    if (includeWatermark) {
+      drawSubtleFooterMark(contentPage, helv, helvBold, fitMode === 'fit' ? 4.5 : 8);
     }
   }
 
