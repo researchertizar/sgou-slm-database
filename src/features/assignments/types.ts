@@ -1,6 +1,16 @@
 /** Data models for the offline-first SGOU Scholar Assignment Studio. */
 
+export type FacingMarks = 15 | 10 | 5;
+export type FacingFormNo = 'I' | 'II';
+
 export type FacingTemplateId =
+  | 'form-1-15m'
+  | 'form-2-15m'
+  | 'form-1-10m'
+  | 'form-2-10m'
+  | 'form-1-5m'
+  | 'form-2-5m'
+  // Legacy aliases retained so existing IndexedDB drafts load seamlessly
   | 'theory-form-1'
   | 'theory-form-2'
   | 'theory-form-3'

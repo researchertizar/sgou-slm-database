@@ -1,5 +1,6 @@
 /** Desk workspace (/desk): liquid-glass overview pill, compact empty strip, horizontal History grid, zero redundant boxes. */
 import { useRef, useState } from 'preact/hooks';
+import { FacingSheetsCard } from '../../components/FacingSheetsCard';
 import { Icon } from '../../components/Icon';
 import { PageHead } from '../../components/PageHead';
 import { Stamp } from '../../components/Stamp';
@@ -305,47 +306,51 @@ export function DeskScreen({
         )}
 
         {tab === 'assignments' && (
-          <section class="studio-card studio-card-desk">
-            <div class="studio-card-main">
-              <div class="row-between" style={{ gap: '12px' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minWidth: 0 }}>
-                  <span class="stat-ic tone-asg" style={{ width: '44px', height: '44px', borderRadius: '12px' }}>
-                    <Icon name="studio" size="lg" filled />
-                  </span>
-                  <div style={{ minWidth: 0 }}>
-                    <b style={{ display: 'block', fontSize: '1.05rem', color: 'var(--ink-primary)' }}>{t('Assignment Studio', lang)}</b>
-                    <span class="t-sub trunc-1">{t('Offline A4 PDFs · No uploads', lang)}</span>
+          <div class="stack-md">
+            <section class="studio-card studio-card-desk">
+              <div class="studio-card-main">
+                <div class="row-between" style={{ gap: '12px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px', minWidth: 0 }}>
+                    <span class="stat-ic tone-asg" style={{ width: '44px', height: '44px', borderRadius: '12px' }}>
+                      <Icon name="studio" size="lg" filled />
+                    </span>
+                    <div style={{ minWidth: 0 }}>
+                      <b style={{ display: 'block', fontSize: '1.05rem', color: 'var(--ink-primary)' }}>{t('Assignment Studio', lang)}</b>
+                      <span class="t-sub trunc-1">{t('Offline A4 PDFs · No uploads', lang)}</span>
+                    </div>
+                  </div>
+                  <Stamp variant="asg">A4</Stamp>
+                </div>
+
+                <div class="studio-stepper" aria-label="3-step PDF workflow">
+                  <div class="studio-step-node">
+                    <span class="studio-step-circle">1</span>
+                    <span class="studio-step-lbl">{t('Cover', lang)}</span>
+                    <span class="studio-step-sub">{t('Form & info', lang)}</span>
+                  </div>
+                  <div class="studio-step-node">
+                    <span class="studio-step-circle">2</span>
+                    <span class="studio-step-lbl">{t('Scan', lang)}</span>
+                    <span class="studio-step-sub">{t('Add & clean', lang)}</span>
+                  </div>
+                  <div class="studio-step-node">
+                    <span class="studio-step-circle">3</span>
+                    <span class="studio-step-lbl">{t('PDF', lang)}</span>
+                    <span class="studio-step-sub">{t('Export A4', lang)}</span>
                   </div>
                 </div>
-                <Stamp variant="asg">A4</Stamp>
               </div>
 
-              <div class="studio-stepper" aria-label="3-step PDF workflow">
-                <div class="studio-step-node">
-                  <span class="studio-step-circle">1</span>
-                  <span class="studio-step-lbl">{t('Cover', lang)}</span>
-                  <span class="studio-step-sub">{t('Form & info', lang)}</span>
-                </div>
-                <div class="studio-step-node">
-                  <span class="studio-step-circle">2</span>
-                  <span class="studio-step-lbl">{t('Scan', lang)}</span>
-                  <span class="studio-step-sub">{t('Add & clean', lang)}</span>
-                </div>
-                <div class="studio-step-node">
-                  <span class="studio-step-circle">3</span>
-                  <span class="studio-step-lbl">{t('PDF', lang)}</span>
-                  <span class="studio-step-sub">{t('Export A4', lang)}</span>
-                </div>
+              <div class="studio-card-cta">
+                <button type="button" class="btn primary block" onClick={() => onNavigate('/desk/assignments')}>
+                  <span>{t('Open Studio', lang)}</span>
+                  <Icon name="arrow" size="sm" />
+                </button>
               </div>
-            </div>
+            </section>
 
-            <div class="studio-card-cta">
-              <button type="button" class="btn primary block" onClick={() => onNavigate('/desk/assignments')}>
-                <span>{t('Open Studio', lang)}</span>
-                <Icon name="arrow" size="sm" />
-              </button>
-            </div>
-          </section>
+            <FacingSheetsCard />
+          </div>
         )}
       </div>
     </div>

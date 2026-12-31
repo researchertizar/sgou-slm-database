@@ -5,6 +5,7 @@ import '../../design/studio.css';
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { SegmentedControl, ToggleSwitch } from '../../components/Controls';
+import { FacingSheetsCard } from '../../components/FacingSheetsCard';
 import { ExpandableSection } from '../../components/GlassUI';
 import { Icon } from '../../components/Icon';
 import { SlidingTabs } from '../../components/SlidingTabs';
@@ -35,7 +36,7 @@ import {
   readImageSize,
   splitPdfIntoPageBlobs
 } from './enhance';
-import { FACING_TEMPLATES, getFacingTemplate } from './facing-templates';
+import { findTemplateByMarksForm, getFacingTemplate } from './facing-templates';
 import { PageCompareSheet } from './PageCompareSheet';
 import {
   buildAssignmentPdf,
@@ -56,7 +57,8 @@ import {
   type AssignmentPage,
   type CropQuad,
   type ExportQuality,
-  type FacingTemplateId,
+  type FacingFormNo,
+  type FacingMarks,
   type PageRotation,
   type PdfFitMode,
   type ScanAdjustments,
@@ -390,10 +392,10 @@ export function StudioHome({
 
   const createDraftRecord = (pf?: StudioPrefill | null): AssignmentDraft => ({
     id: makeId('asg'),
-    templateId: 'theory-form-1',
+    templateId: 'form-1-15m',
     courseCode: (pf?.courseCode ?? '').toUpperCase(),
     courseTitle: pf?.courseTitle ?? '',
-    setLabel: 'SET 1 – Descriptive',
+    setLabel: 'Form I – 15 Marks',
     submissionDate: profile.defaultSubmissionDate || todayDisplayDate(),
     includeTopicCover: true,
     topicPrompt: '',
@@ -466,10 +468,10 @@ export function StudioHome({
 
     const sample: AssignmentDraft = {
       id,
-      templateId: 'theory-form-1',
+      templateId: 'form-1-15m',
       courseCode: 'B21CA22DE',
       courseTitle: 'DIGITAL MARKETING',
-      setLabel: 'SET 1 – Descriptive',
+      setLabel: 'Form I – 15 Marks',
       submissionDate: todayDisplayDate(),
       includeTopicCover: true,
       topicPrompt: '1. Define Digital Marketing and explain its core channels with examples.\n2. Discuss key performance metrics used to evaluate an online campaign.',
@@ -1050,39 +1052,52 @@ export function StudioHome({
         {/* STEP 1: DETAILS */}
         {step === 'details' && (
           <div class="stack-md panel-swap">
-            <section class="stack-sm">
+            <section class="soft-card stack-sm">
               <div class="row-between">
-                <p class="t-kicker">{t('1 · Facing Sheet', lang)}</p>
-                <Stamp variant="warn">{t('Preview template', lang)}</Stamp>
+                <p class="t-kicker" style={{ margin: 0 }}>{t('1 · Facing Sheet', lang)}</p>
+                <Stamp variant="ok">Official SGOU</Stamp>
               </div>
-              <div class="tpl-grid" role="radiogroup" aria-label="Facing sheet type">
-                {FACING_TEMPLATES.map((tItem) => {
-                  const selected = activeDraft.templateId === tItem.id;
-                  return (
-                    <button
-                      key={tItem.id}
-                      type="button"
-                      role="radio"
-                      aria-checked={selected}
-                      class="tpl-card"
-                      onClick={() =>
-                        patchActive({
-                          templateId: tItem.id as FacingTemplateId,
-                          setLabel: tItem.defaultSetLabel
-                        })
-                      }
-                    >
-                      {selected && (
-                        <span class="tpl-check" aria-hidden="true">
-                          <Icon name="check-badge" size="xs" />
-                        </span>
-                      )}
-                      <Stamp variant={tItem.id === 'practical' ? 'pyq' : 'asg'}>{tItem.accentTag}</Stamp>
-                      <span class="tpl-card-title">{tItem.label}</span>
-                      <span class="tpl-card-sub">{tItem.subtitle}</span>
-                    </button>
-                  );
-                })}
+              <div class="studio-field">
+                <span class="studio-label">Marks</span>
+                <SegmentedControl<'15' | '10' | '5'>
+                  ariaLabel="Assignment marks variation"
+                  value={String(tpl.marks) as '15' | '10' | '5'}
+                  options={[
+                    { value: '15', label: '15 Marks' },
+                    { value: '10', label: '10 Marks' },
+                    { value: '5', label: '5 Marks' }
+                  ]}
+                  onChange={(m) => {
+                    const nextTpl = findTemplateByMarksForm(Number(m) as FacingMarks, tpl.form);
+                    patchActive({ templateId: nextTpl.id, setLabel: nextTpl.defaultSetLabel });
+                  }}
+                />
+              </div>
+              <div class="studio-field">
+                <span class="studio-label">Form</span>
+                <SegmentedControl<FacingFormNo>
+                  ariaLabel="Submission form"
+                  value={tpl.form}
+                  options={[
+                    { value: 'I', label: 'Form I' },
+                    { value: 'II', label: 'Form II' }
+                  ]}
+                  onChange={(f) => {
+                    const nextTpl = findTemplateByMarksForm(tpl.marks, f);
+                    patchActive({ templateId: nextTpl.id, setLabel: nextTpl.defaultSetLabel });
+                  }}
+                />
+              </div>
+              <div class="row-between" style={{ paddingTop: '2px' }}>
+                <span class="t-sub" style={{ fontSize: '0.78rem' }}>{tpl.subtitle}</span>
+                <a
+                  href={tpl.pdfAssetPath}
+                  download
+                  class="text-link"
+                  style={{ fontSize: '0.76rem' }}
+                >
+                  Blank PDF <Icon name="dl" size="xs" />
+                </a>
               </div>
             </section>
 
@@ -1463,7 +1478,7 @@ export function StudioHome({
                   <span class="stat-ic tone-ok"><Icon name="ok" size="xs" /></span>
                   <div class="list-row-main">
                     <span class="list-row-title">{tpl.label}</span>
-                    <span class="list-row-meta">{activeDraft.courseCode || 'Missing code'} · {t('Preview template', lang)}</span>
+                    <span class="list-row-meta">{activeDraft.courseCode || 'Missing code'} · Official SGOU PDF</span>
                   </div>
                 </div>
                 <div class="list-row">
@@ -1694,7 +1709,7 @@ export function StudioHome({
       <section class="stack-sm">
         <div class="row-between">
           <p class="t-kicker">{t('Your assignments', lang)} ({drafts.length})</p>
-          <Stamp variant="warn">{t('Preview templates', lang)}</Stamp>
+          <Stamp variant="ok">Official SGOU</Stamp>
         </div>
 
         {drafts.length === 0 ? (
@@ -1743,6 +1758,8 @@ export function StudioHome({
           </div>
         )}
       </section>
+
+      <FacingSheetsCard />
 
       <p class="t-sub" style={{ textAlign: 'center', fontSize: '0.74rem' }}>
         {t('Offline & private — stays on your device.', lang)}

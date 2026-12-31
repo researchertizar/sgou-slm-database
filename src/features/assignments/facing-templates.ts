@@ -1,8 +1,7 @@
-/** Declarative facing-sheet registry for all 4 SGOU variants (3 Theory + 1 Practical).
- *  When official PDFs are added under /assets/assignments/*.pdf, pdf-builder automatically
- *  composites onto those exact vector PDFs using the placements below. Until then, it draws
- *  a clean, clearly labeled A4 vector preview template so students can test the full workflow. */
-import type { FacingTemplateId } from './types';
+/** Declarative official SGOU Facing Sheet registry (6 real forms across 3 downloadable PDFs).
+ *  Files live in /assets/Facing_Sheets/ and are synced to GitHub & dist/ verbatim.
+ *  Coordinates were measured directly from each PDF's ':' column & signature baseline. */
+import type { FacingFormNo, FacingMarks, FacingTemplateId } from './types';
 
 export interface FieldPlacement {
   x: number; // pdf-lib points from left edge
@@ -10,6 +9,7 @@ export interface FieldPlacement {
   maxWidth: number;
   fontSize: number;
   bold?: boolean;
+  wrap2?: boolean; // allow clean 2-line wrap for long programme/title/LSC names
 }
 
 export interface FacingExtraField {
@@ -19,8 +19,54 @@ export interface FacingExtraField {
   placement: FieldPlacement;
 }
 
+export interface FacingSheetPack {
+  id: string;
+  marks: FacingMarks;
+  title: string;
+  formsLabel: string;
+  sizeLabel: string;
+  formatLabel: string;
+  filename: string;
+  url: string;
+}
+
+export const FACING_SHEET_PACKS: FacingSheetPack[] = [
+  {
+    id: 'pack-15m',
+    marks: 15,
+    title: '15 Marks Facing Sheet',
+    formsLabel: 'Form I & Form II',
+    sizeLabel: '139 KB',
+    formatLabel: 'Vector PDF',
+    filename: 'SGOU-Facing-Sheet-15-Marks.pdf',
+    url: '/assets/Facing_Sheets/SGOU-Facing-Sheet-15-Marks.pdf'
+  },
+  {
+    id: 'pack-10m',
+    marks: 10,
+    title: '10 Marks Facing Sheet',
+    formsLabel: 'Form I & Form II',
+    sizeLabel: '1.6 MB',
+    formatLabel: 'Official PDF',
+    filename: 'SGOU-Facing-Sheet-10-Marks.pdf',
+    url: '/assets/Facing_Sheets/SGOU-Facing-Sheet-10-Marks.pdf'
+  },
+  {
+    id: 'pack-5m',
+    marks: 5,
+    title: '5 Marks Facing Sheet',
+    formsLabel: 'Form I & Form II',
+    sizeLabel: '1.6 MB',
+    formatLabel: 'Official PDF',
+    filename: 'SGOU-Facing-Sheet-5-Marks.pdf',
+    url: '/assets/Facing_Sheets/SGOU-Facing-Sheet-5-Marks.pdf'
+  }
+];
+
 export interface FacingTemplateConfig {
   id: FacingTemplateId;
+  marks: FacingMarks;
+  form: FacingFormNo;
   label: string;
   shortLabel: string;
   subtitle: string;
@@ -30,7 +76,7 @@ export interface FacingTemplateConfig {
   setLabelPresets: string[];
   accentTag: string;
   formHeader: string;
-  hasOfficialPdf?: boolean;
+  hasOfficialPdf: boolean;
   fields: {
     name: FieldPlacement;
     enrollmentNo: FieldPlacement;
@@ -45,95 +91,147 @@ export interface FacingTemplateConfig {
   dateOrigin: { x: number; y: number; fontSize: number };
 }
 
-// Standard A4 portrait in PDF points (595.276 x 841.890 pt).
-// Text value column aligned cleanly right of labels (x = 228 pt).
-const COMMON_FIELDS = {
-  name: { x: 228, y: 586, maxWidth: 300, fontSize: 10.5, bold: true },
-  enrollmentNo: { x: 228, y: 550, maxWidth: 300, fontSize: 10.5, bold: true },
-  programme: { x: 228, y: 514, maxWidth: 300, fontSize: 10 },
-  semester: { x: 228, y: 478, maxWidth: 300, fontSize: 10 },
-  courseCode: { x: 228, y: 442, maxWidth: 300, fontSize: 10.5, bold: true },
-  courseTitle: { x: 228, y: 406, maxWidth: 300, fontSize: 10 },
-  centre: { x: 228, y: 370, maxWidth: 300, fontSize: 10 }
-};
+function makeFields(
+  x: number,
+  ys: [number, number, number, number, number, number, number]
+): FacingTemplateConfig['fields'] {
+  return {
+    name: { x, y: ys[0], maxWidth: 222, fontSize: 10.5, bold: true },
+    enrollmentNo: { x, y: ys[1], maxWidth: 222, fontSize: 10.5, bold: true },
+    programme: { x, y: ys[2], maxWidth: 222, fontSize: 9.8, wrap2: true },
+    semester: { x, y: ys[3], maxWidth: 222, fontSize: 10 },
+    courseCode: { x, y: ys[4], maxWidth: 222, fontSize: 10.5, bold: true },
+    courseTitle: { x, y: ys[5], maxWidth: 222, fontSize: 9.8, wrap2: true },
+    centre: { x, y: ys[6], maxWidth: 222, fontSize: 9.5, wrap2: true }
+  };
+}
+
+function makeSig(x: number, sigLabelTopY: number) {
+  return {
+    signatureRect: { x, y: sigLabelTopY + 5, width: 128, height: 32 },
+    dateOrigin: { x: x + 134, y: sigLabelTopY + 12, fontSize: 9 }
+  };
+}
 
 export const FACING_TEMPLATES: FacingTemplateConfig[] = [
   {
-    id: 'theory-form-1',
-    label: 'Theory Form I',
-    shortLabel: 'Form I',
-    subtitle: 'Descriptive',
-    accentTag: 'Set 1',
-    formHeader: 'ASSIGNMENT FACING SHEET — THEORY (FORM I)',
-    pdfAssetPath: '/assets/assignments/theory-form-1.pdf',
+    id: 'form-1-15m',
+    marks: 15,
+    form: 'I',
+    label: 'Form I · 15 Marks',
+    shortLabel: 'Form I · 15m',
+    subtitle: 'Explanation of theory or idea',
+    accentTag: '15m',
+    formHeader: 'ASSIGNMENT SUBMISSION FORM - I',
+    pdfAssetPath: '/assets/Facing_Sheets/SGOU-Facing-Sheet-15-Marks.pdf',
     sourcePageIndex: 0,
-    defaultSetLabel: 'SET 1 – Descriptive',
-    setLabelPresets: ['SET 1 – Descriptive', 'SET 1', 'Assignment 1'],
-    fields: COMMON_FIELDS,
-    signatureRect: { x: 372, y: 158, width: 156, height: 48 },
-    dateOrigin: { x: 112, y: 162, fontSize: 10.5 }
+    defaultSetLabel: 'Form I – 15 Marks',
+    setLabelPresets: ['Form I – 15 Marks', 'SET 1', 'Assignment 1'],
+    hasOfficialPdf: true,
+    fields: makeFields(328, [654.3, 627.5, 600.7, 573.9, 547.1, 520.3, 493.5]),
+    ...makeSig(322, 443.6)
   },
   {
-    id: 'theory-form-2',
-    label: 'Theory Form II',
-    shortLabel: 'Form II',
-    subtitle: 'Analytical',
-    accentTag: 'Set 2',
-    formHeader: 'ASSIGNMENT FACING SHEET — THEORY (FORM II)',
-    pdfAssetPath: '/assets/assignments/theory-form-2.pdf',
-    sourcePageIndex: 0,
-    defaultSetLabel: 'SET 2 – Analytical',
-    setLabelPresets: ['SET 2 – Analytical', 'SET 2', 'Assignment 2'],
-    fields: COMMON_FIELDS,
-    signatureRect: { x: 372, y: 158, width: 156, height: 48 },
-    dateOrigin: { x: 112, y: 162, fontSize: 10.5 }
+    id: 'form-2-15m',
+    marks: 15,
+    form: 'II',
+    label: 'Form II · 15 Marks',
+    shortLabel: 'Form II · 15m',
+    subtitle: 'Critical inquiry & analysis',
+    accentTag: '15m',
+    formHeader: 'ASSIGNMENT SUBMISSION FORM - II',
+    pdfAssetPath: '/assets/Facing_Sheets/SGOU-Facing-Sheet-15-Marks.pdf',
+    sourcePageIndex: 1,
+    defaultSetLabel: 'Form II – 15 Marks',
+    setLabelPresets: ['Form II – 15 Marks', 'SET 2', 'Assignment 2'],
+    hasOfficialPdf: true,
+    fields: makeFields(325, [655.8, 629.0, 602.2, 575.4, 548.6, 521.8, 495.0]),
+    ...makeSig(319, 441.0)
   },
   {
-    id: 'theory-form-3',
-    label: 'Theory Form III',
-    shortLabel: 'Form III',
-    subtitle: 'Applied / Case',
-    accentTag: 'Set 3',
-    formHeader: 'ASSIGNMENT FACING SHEET — THEORY (FORM III)',
-    pdfAssetPath: '/assets/assignments/theory-form-3.pdf',
+    id: 'form-1-10m',
+    marks: 10,
+    form: 'I',
+    label: 'Form I · 10 Marks',
+    shortLabel: 'Form I · 10m',
+    subtitle: 'Explanation of theory or idea',
+    accentTag: '10m',
+    formHeader: 'ASSIGNMENT SUBMISSION FORM - I',
+    pdfAssetPath: '/assets/Facing_Sheets/SGOU-Facing-Sheet-10-Marks.pdf',
     sourcePageIndex: 0,
-    defaultSetLabel: 'SET 3 – Applied',
-    setLabelPresets: ['SET 3 – Applied', 'SET 3', 'Assignment 3'],
-    fields: COMMON_FIELDS,
-    signatureRect: { x: 372, y: 158, width: 156, height: 48 },
-    dateOrigin: { x: 112, y: 162, fontSize: 10.5 }
+    defaultSetLabel: 'Form I – 10 Marks',
+    setLabelPresets: ['Form I – 10 Marks', 'SET 1', 'Assignment 1'],
+    hasOfficialPdf: true,
+    fields: makeFields(326, [646.3, 620.2, 594.9, 568.9, 542.9, 516.9, 490.9]),
+    ...makeSig(320, 442.2)
   },
   {
-    id: 'practical',
-    label: 'Practical Paper',
-    shortLabel: 'Practical',
-    subtitle: 'Lab / Record',
-    accentTag: 'Lab',
-    formHeader: 'PRACTICAL ASSIGNMENT / LAB RECORD SHEET',
-    pdfAssetPath: '/assets/assignments/practical-paper.pdf',
+    id: 'form-2-10m',
+    marks: 10,
+    form: 'II',
+    label: 'Form II · 10 Marks',
+    shortLabel: 'Form II · 10m',
+    subtitle: 'Critical inquiry & analysis',
+    accentTag: '10m',
+    formHeader: 'ASSIGNMENT SUBMISSION FORM - II',
+    pdfAssetPath: '/assets/Facing_Sheets/SGOU-Facing-Sheet-10-Marks.pdf',
+    sourcePageIndex: 1,
+    defaultSetLabel: 'Form II – 10 Marks',
+    setLabelPresets: ['Form II – 10 Marks', 'SET 2', 'Assignment 2'],
+    hasOfficialPdf: true,
+    fields: makeFields(326, [647.6, 621.6, 595.6, 569.6, 543.5, 518.2, 492.2]),
+    ...makeSig(320, 439.5)
+  },
+  {
+    id: 'form-1-5m',
+    marks: 5,
+    form: 'I',
+    label: 'Form I · 5 Marks',
+    shortLabel: 'Form I · 5m',
+    subtitle: 'Explanation of theory or idea',
+    accentTag: '5m',
+    formHeader: 'ASSIGNMENT SUBMISSION FORM - I',
+    pdfAssetPath: '/assets/Facing_Sheets/SGOU-Facing-Sheet-5-Marks.pdf',
+    // NOTE: In the official 5-mark PDF, Form II is page 1 (index 0) and Form I is page 2 (index 1).
+    sourcePageIndex: 1,
+    defaultSetLabel: 'Form I – 5 Marks',
+    setLabelPresets: ['Form I – 5 Marks', 'SET 1', 'Assignment 1'],
+    hasOfficialPdf: true,
+    fields: makeFields(326, [652.9, 626.9, 600.9, 574.9, 548.2, 522.2, 496.2]),
+    ...makeSig(320, 446.8)
+  },
+  {
+    id: 'form-2-5m',
+    marks: 5,
+    form: 'II',
+    label: 'Form II · 5 Marks',
+    shortLabel: 'Form II · 5m',
+    subtitle: 'Critical inquiry & analysis',
+    accentTag: '5m',
+    formHeader: 'ASSIGNMENT SUBMISSION FORM - II',
+    pdfAssetPath: '/assets/Facing_Sheets/SGOU-Facing-Sheet-5-Marks.pdf',
     sourcePageIndex: 0,
-    defaultSetLabel: 'Part A – Practical',
-    setLabelPresets: ['Part A – Practical', 'Part B – Practical', 'Lab Record'],
-    fields: COMMON_FIELDS,
-    extraFields: [
-      {
-        key: 'batch',
-        label: 'Batch / Cycle',
-        placeholder: 'e.g. 2024 July Admission',
-        placement: { x: 228, y: 334, maxWidth: 300, fontSize: 10 }
-      },
-      {
-        key: 'recordTitle',
-        label: 'Record / Lab Title',
-        placeholder: 'e.g. Data Structures Lab Record',
-        placement: { x: 228, y: 298, maxWidth: 300, fontSize: 10 }
-      }
-    ],
-    signatureRect: { x: 372, y: 158, width: 156, height: 48 },
-    dateOrigin: { x: 112, y: 162, fontSize: 10.5 }
+    defaultSetLabel: 'Form II – 5 Marks',
+    setLabelPresets: ['Form II – 5 Marks', 'SET 2', 'Assignment 2'],
+    hasOfficialPdf: true,
+    fields: makeFields(326, [647.6, 621.6, 595.6, 569.6, 543.5, 518.2, 492.2]),
+    ...makeSig(320, 439.5)
   }
 ];
 
+export function normalizeTemplateId(id: FacingTemplateId): FacingTemplateId {
+  if (id === 'theory-form-1' || id === 'theory-form-3' || id === 'practical') return 'form-1-15m';
+  if (id === 'theory-form-2') return 'form-2-15m';
+  return id;
+}
+
 export function getFacingTemplate(id: FacingTemplateId): FacingTemplateConfig {
-  return FACING_TEMPLATES.find((t) => t.id === id) ?? FACING_TEMPLATES[0]!;
+  const norm = normalizeTemplateId(id);
+  return FACING_TEMPLATES.find((t) => t.id === norm) ?? FACING_TEMPLATES[0]!;
+}
+
+export function findTemplateByMarksForm(marks: FacingMarks, form: FacingFormNo): FacingTemplateConfig {
+  return (
+    FACING_TEMPLATES.find((t) => t.marks === marks && t.form === form) ?? FACING_TEMPLATES[0]!
+  );
 }

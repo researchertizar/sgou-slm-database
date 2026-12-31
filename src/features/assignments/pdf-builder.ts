@@ -48,8 +48,21 @@ function drawFittedText(
   const text = sanitizeAscii(rawText);
   if (!text) return;
   let size = placement.fontSize;
-  while (size > 6.5 && font.widthOfTextAtSize(text, size) > placement.maxWidth) {
+  const minSingle = placement.wrap2 ? 8.2 : 6.5;
+  while (size > minSingle && font.widthOfTextAtSize(text, size) > placement.maxWidth) {
     size -= 0.4;
+  }
+  if (placement.wrap2 && font.widthOfTextAtSize(text, size) > placement.maxWidth) {
+    const lines = wrapTextLines(text, font, 8.2, placement.maxWidth).slice(0, 2);
+    if (lines.length === 2) {
+      let l2 = lines[1]!;
+      while (l2.length > 3 && font.widthOfTextAtSize(l2, 8.2) > placement.maxWidth) {
+        l2 = l2.slice(0, -1);
+      }
+      page.drawText(lines[0]!, { x: placement.x, y: placement.y + 4.4, size: 8.2, font, color: rgb(0.08, 0.08, 0.08) });
+      page.drawText(l2, { x: placement.x, y: placement.y - 4.6, size: 8.2, font, color: rgb(0.08, 0.08, 0.08) });
+      return;
+    }
   }
   let out = text;
   if (font.widthOfTextAtSize(out, size) > placement.maxWidth) {
@@ -96,9 +109,12 @@ async function tryFetchOfficialTemplate(path: string): Promise<ArrayBuffer | nul
   try {
     const res = await fetch(path, { cache: 'force-cache' });
     if (!res.ok) return null;
-    const ct = (res.headers.get('content-type') || '').toLowerCase();
-    if (!ct.includes('pdf')) return null;
-    return await res.arrayBuffer();
+    const buf = await res.arrayBuffer();
+    if (buf.byteLength < 8) return null;
+    const h = new Uint8Array(buf, 0, 5);
+    // Validate real PDF header (%PDF-) regardless of CDN content-type header
+    if (h[0] !== 0x25 || h[1] !== 0x50 || h[2] !== 0x44 || h[3] !== 0x46 || h[4] !== 0x2d) return null;
+    return buf;
   } catch {
     return null;
   }
