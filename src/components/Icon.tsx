@@ -53,22 +53,55 @@ export type IconName =
 
 // Custom SGOU domain glyphs authored on the exact same 24x24 rounded line grid
 // so they morph seamlessly alongside @aricons/react built-ins.
+const cHomeHover: AriconPaths = [
+  'M2.8 10.6L12 2.8l9.2 7.8',
+  'M5.2 9.4V19.6a1.4 1.4 0 0 0 1.4 1.4h10.8a1.4 1.4 0 0 0 1.4-1.4V9.4',
+  'M9.8 21v-5.2a1.2 1.2 0 0 1 1.2-1.2h2a1.2 1.2 0 0 1 1.2 1.2V21'
+];
+const cGridHover: AriconPaths = [
+  'M3 4.2a1.8 1.8 0 0 1 1.8-1.8h4.4A1.8 1.8 0 0 1 11 4.2v4.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 8.6z',
+  'M13 4.2a1.8 1.8 0 0 1 1.8-1.8h4.4A1.8 1.8 0 0 1 21 4.2v4.4a1.8 1.8 0 0 1-1.8 1.8h-4.4A1.8 1.8 0 0 1 13 8.6z',
+  'M3 15.4a1.8 1.8 0 0 1 1.8-1.8h4.4a1.8 1.8 0 0 1 1.8 1.8v4.4a1.8 1.8 0 0 1-1.8 1.8H4.8A1.8 1.8 0 0 1 3 19.8z',
+  'M13 15.4a1.8 1.8 0 0 1 1.8-1.8h4.4a1.8 1.8 0 0 1 1.8 1.8v4.4a1.8 1.8 0 0 1-1.8 1.8h-4.4a1.8 1.8 0 0 1-1.8-1.8z'
+];
 const cUser: AriconPaths = [
   'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z',
   'M4.5 20.5c1-3.7 3.8-5.8 7.5-5.8s6.5 2.1 7.5 5.8'
 ];
+const cUserHover: AriconPaths = [
+  'M12 11.4a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4z',
+  'M3.8 20.8c1.2-4.2 4.2-6.4 8.2-6.4s7 2.2 8.2 6.4'
+];
 const cFolder: AriconPaths = [
   'M3.5 7.5a2 2 0 0 1 2-2h3.6l1.8 2h7.6a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z'
+];
+const cFolderHover: AriconPaths = [
+  'M3.5 9.2V6.8a2 2 0 0 1 2-2h3.4l1.9 2.2h7.2a2 2 0 0 1 2 2v1.2',
+  'M2.6 10.6h18.8l-1.4 7.7a2 2 0 0 1-2 1.7H6a2 2 0 0 1-2-1.7z'
+];
+const cSearchHover: AriconPaths = [
+  'M10.8 18.2a7.4 7.4 0 1 0 0-14.8 7.4 7.4 0 0 0 0 14.8z',
+  'M21.2 21.2l-5-5'
 ];
 const cBook: AriconPaths = [
   'M4.5 18.5V5.5a2.5 2.5 0 0 1 2.5-2.5h12.5v15H7a2.5 2.5 0 0 0-2.5 2.5',
   'M4.5 18.5A2.5 2.5 0 0 0 7 21h12.5',
   'M9 7.8h6.5M9 11.4h4.2'
 ];
+const cBookHover: AriconPaths = [
+  'M4.5 18.2V4.8a2.2 2.2 0 0 1 2.2-2.2h12.8v14.8H6.7a2.2 2.2 0 0 0-2.2 2.2',
+  'M4.5 19.2A2.2 2.2 0 0 0 6.7 21.4h12.8',
+  'M9 6.9h7M9 10.8h5.4'
+];
 const cPaper: AriconPaths = [
   'M7 3h7.2l4.3 4.3V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z',
   'M14 3v4.5h4.5',
   'M9 12.2h6M9 16h4.2'
+];
+const cPaperHover: AriconPaths = [
+  'M6.5 2.8h7.4l4.6 4.6V19a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2V4.8a2 2 0 0 1 2-2z',
+  'M13.6 2.8v4.8h4.8',
+  'M8.5 11.6h7M8.5 15.6h5.5'
 ];
 const cStudio: AriconPaths = [
   'M3.5 7.2V5.3a1.8 1.8 0 0 1 1.8-1.8h1.9',
@@ -231,12 +264,29 @@ const FILLED_SET = new Set<IconName>([
 ]);
 
 const DEFAULT_MORPHS: Partial<Record<IconName, MorphOptions>> = {
+  // Primary Navigation & Core Surfaces
+  home: { states: { hover: cHomeHover, press: cHomeHover }, duration: 220, easing: 'spring' },
+  grid: { states: { hover: cGridHover, press: cGridHover }, duration: 220, easing: 'spring' },
+  folder: { states: { hover: cFolderHover, press: cFolderHover }, duration: 240, easing: 'spring' },
+  user: { states: { hover: cUserHover, press: cUserHover }, duration: 220, easing: 'spring' },
+  search: { states: { hover: cSearchHover, press: cSearchHover }, duration: 220, easing: 'spring' },
+  book: { states: { hover: cBookHover, press: cBookHover }, duration: 240, easing: 'spring' },
+  paper: { states: { hover: cPaperHover, press: cPaperHover }, duration: 240, easing: 'spring' },
+  studio: { states: { hover: cStudioHover, press: iconSparkle }, duration: 260, easing: 'spring' },
+  // Action & Feedback Morphs
   chev: { states: { hover: iconArrowRight }, duration: 220, easing: 'spring' },
+  ok: { states: { hover: iconBadgeCheck }, duration: 220, easing: 'spring' },
   dl: { states: { press: { icon: iconCheck, revertAfter: 1000 } }, duration: 260, easing: 'spring' },
   copy: { states: { press: { icon: iconCheck, revertAfter: 1100 } }, duration: 260, easing: 'spring' },
-  spark: { states: { hover: iconWand }, duration: 260, easing: 'spring' },
-  sync: { states: { press: { icon: iconRefresh, type: 'spin', revertAfter: 650 } }, duration: 500, easing: 'ease-out' },
-  studio: { states: { hover: cStudioHover, press: iconSparkle }, duration: 260, easing: 'spring' }
+  save: { states: { press: { icon: iconCheck, revertAfter: 1000 } }, duration: 260, easing: 'spring' },
+  spark: { states: { hover: iconWand, press: iconSparkle }, duration: 260, easing: 'spring' },
+  sync: { states: { press: { icon: iconRefresh, type: 'spin', revertAfter: 650 } }, duration: 520, easing: 'ease-out' },
+  'rotate-cw': { states: { press: { icon: iconRotateRight, type: 'spin', revertAfter: 460 } }, duration: 420, easing: 'spring' },
+  'rotate-ccw': { states: { press: { icon: iconRotateLeft, type: 'spin', revertAfter: 460 } }, duration: 420, easing: 'spring' },
+  swap: { states: { press: { icon: iconRefresh, type: 'spin', revertAfter: 420 } }, duration: 360, easing: 'spring' },
+  star: { states: { press: iconSparkle }, duration: 240, easing: 'spring' },
+  bolt: { states: { hover: iconSparkle }, duration: 220, easing: 'spring' },
+  layers: { states: { hover: iconGrid }, duration: 260, easing: 'spring' }
 };
 
 export function IconSprite() {
@@ -261,6 +311,7 @@ export function Icon({
   const useSolid = Boolean(filled && SOLID_FILL_SET.has(name));
   const cls = [
     'ic',
+    `ic-${name}`,
     size || '',
     useFilled ? 'filled' : '',
     useSolid ? 'solid-fill' : ''

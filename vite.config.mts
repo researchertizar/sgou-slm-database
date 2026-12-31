@@ -29,7 +29,7 @@ function readBuildVersion(rootDir: string): string {
   } catch {
     // fallback below
   }
-  return 'v3.2.6';
+  return 'v3.2.7';
 }
 
 function copyDirRecursive(src: string, dest: string): void {

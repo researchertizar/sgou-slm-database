@@ -56,6 +56,11 @@ export function Shell({
   const lang = store.lang.value;
   const offlineCount = store.downloads.value.length;
   const themeKey = store.theme.value;
+  const isLightTheme =
+    themeKey === 'light' ||
+    (themeKey === 'system' &&
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-color-scheme: light)').matches);
   const activeIdx = Math.max(0, NAV_ITEMS.findIndex((i) => i.id === activeTab));
 
   const navButtonProps = (href: string) => ({
@@ -87,7 +92,7 @@ export function Shell({
           const active = activeTab === item.id;
           return (
             <button key={item.id} {...navButtonProps(item.href)} aria-current={active ? 'page' : undefined}>
-              <span class={active ? 'icon-pop' : undefined} style={{ display: 'inline-flex' }}>
+              <span key={`${item.id}-${active ? '1' : '0'}`} class={active ? 'icon-pop' : undefined} style={{ display: 'inline-flex' }}>
                 <Icon name={item.icon} filled={active} />
               </span>
               <span>{t(item.label, lang)}</span>
@@ -99,7 +104,9 @@ export function Shell({
           <Icon name="heart" size="sm" filled />
         </button>
         <button type="button" class="icon-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
-          <Icon name="moon" morphTo="sun" morphState={themeKey === 'light' ? 'active' : null} size="sm" />
+          <span key={isLightTheme ? 'l' : 'd'} class="theme-spin" style={{ display: 'inline-flex' }}>
+            <Icon name="moon" morphTo="sun" morphState={isLightTheme ? 'active' : null} size="sm" />
+          </span>
         </button>
       </aside>
 
@@ -107,7 +114,9 @@ export function Shell({
       {minimalChrome ? (
         <div class="onb-theme-float">
           <button type="button" class="circle-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
-            <Icon name="moon" morphTo="sun" morphState={themeKey === 'light' ? 'active' : null} size="sm" />
+            <span key={isLightTheme ? 'l' : 'd'} class="theme-spin" style={{ display: 'inline-flex' }}>
+              <Icon name="moon" morphTo="sun" morphState={isLightTheme ? 'active' : null} size="sm" />
+            </span>
           </button>
         </div>
       ) : (
@@ -133,7 +142,7 @@ export function Shell({
               const active = activeTab === item.id;
               return (
                 <button key={item.id} {...navButtonProps(item.href)} aria-current={active ? 'page' : undefined}>
-                  <span class={active ? 'icon-pop' : undefined} style={{ display: 'inline-flex' }}>
+                  <span key={`${item.id}-${active ? '1' : '0'}`} class={active ? 'icon-pop' : undefined} style={{ display: 'inline-flex' }}>
                     <Icon name={item.icon} size="xs" filled={active} />
                   </span>
                   <span>{t(item.label, lang)}</span>
@@ -162,7 +171,9 @@ export function Shell({
               <span>{t('Support', lang)}</span>
             </button>
             <button type="button" class="icon-btn header-act-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
-              <Icon name="moon" morphTo="sun" morphState={themeKey === 'light' ? 'active' : null} size="sm" />
+              <span key={isLightTheme ? 'l' : 'd'} class="theme-spin" style={{ display: 'inline-flex' }}>
+                <Icon name="moon" morphTo="sun" morphState={isLightTheme ? 'active' : null} size="sm" />
+              </span>
             </button>
           </div>
           </div>
@@ -188,7 +199,9 @@ export function Shell({
                 <Icon name="heart" size="xs" filled />
               </button>
               <button type="button" class="circle-btn" onClick={onToggleTheme} aria-label={t('Appearance', lang)}>
-                <Icon name="moon" morphTo="sun" morphState={themeKey === 'light' ? 'active' : null} size="xs" />
+                <span key={isLightTheme ? 'l' : 'd'} class="theme-spin" style={{ display: 'inline-flex' }}>
+                  <Icon name="moon" morphTo="sun" morphState={isLightTheme ? 'active' : null} size="xs" />
+                </span>
               </button>
             </div>
           </div>

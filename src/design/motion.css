@@ -1322,6 +1322,120 @@ html.sg-theme-fade .dock-search-orb {
   transition-duration: 85ms;
 }
 
+/* Tactile per-icon micro-interactions across navbar, rail, dock, quick tiles & action buttons */
+@media (hover: hover) and (pointer: fine) {
+  .topbar-nav button:hover .ic,
+  .rail button:not(.brand-mark):hover .ic,
+  .dock-tab:hover .ic {
+    transform: translateY(-1.5px) scale(1.1);
+  }
+  .topbar-nav button:hover .ic-grid,
+  .rail button:hover .ic-grid,
+  .dock-tab:hover .ic-grid {
+    transform: translateY(-1.5px) rotate(8deg) scale(1.1);
+  }
+  .topbar-search-pill:hover .ic-search,
+  .qa-flat:hover .ic-search {
+    transform: scale(1.14) rotate(-10deg);
+  }
+  .qa-flat:hover .ic-book,
+  .qa-flat:hover .ic-studio,
+  .qa-flat:hover .ic-dl {
+    transform: scale(1.12);
+  }
+  .dock-studio-orb:hover .ic-studio {
+    transform: scale(1.14) rotate(-4deg);
+  }
+  .support-pill:hover .ic-heart,
+  .head-heart:hover .ic-heart,
+  .header-heart-btn:hover .ic-heart {
+    animation: heart-elastic-beat 520ms var(--spring-elastic);
+  }
+  button:hover .ic-back,
+  a:hover .ic-back {
+    transform: translateX(-2.5px);
+  }
+  button:hover .ic-arrow,
+  a:hover .ic-arrow,
+  button:hover .ic-chev,
+  .list-row:hover .ic-chev,
+  .focus-strip:hover .ic-arrow,
+  .pinned-row:hover .ic-arrow {
+    transform: translateX(3px);
+  }
+  button:hover .ic-dl {
+    transform: translateY(2px) scale(1.06);
+  }
+  button:hover .ic-plus,
+  button:hover .ic-x {
+    transform: rotate(90deg) scale(1.08);
+  }
+  button:hover .ic-sync {
+    transform: rotate(55deg) scale(1.08);
+  }
+  button:hover .ic-rotate-cw {
+    transform: rotate(28deg) scale(1.08);
+  }
+  button:hover .ic-rotate-ccw {
+    transform: rotate(-28deg) scale(1.08);
+  }
+  button:hover .ic-swap {
+    transform: scale(1.14);
+  }
+  button:hover .ic-star {
+    transform: rotate(16deg) scale(1.14);
+  }
+  button:hover .ic-trash {
+    animation: trash-wiggle 380ms var(--spring-elastic);
+  }
+  button:hover .ic-flag {
+    transform: rotate(-10deg) translateY(-1px);
+  }
+  button:hover .ic-share,
+  button:hover .ic-copy,
+  button:hover .ic-edit {
+    transform: translateY(-1.5px) scale(1.1);
+  }
+  button:hover .ic-spark,
+  button:hover .ic-bolt {
+    transform: scale(1.14) rotate(-8deg);
+  }
+  button:hover .ic-moon,
+  button:hover .ic-sun {
+    transform: rotate(-18deg) scale(1.1);
+  }
+  button:hover .ic-full {
+    transform: scale(1.12);
+  }
+  button:hover .ic-undo {
+    transform: translateX(-2px) rotate(-10deg);
+  }
+}
+button:active .ic,
+a:active .ic {
+  transform: scale(0.86);
+  transition-duration: 75ms;
+}
+.topbar-nav button[aria-current="page"] .ic,
+.rail button[aria-current="page"] .ic,
+.dock-tab[aria-current="page"] .ic {
+  color: var(--accent-text);
+}
+@keyframes heart-elastic-beat {
+  0% { transform: scale(1); }
+  28% { transform: scale(1.26); }
+  52% { transform: scale(0.96); }
+  74% { transform: scale(1.16); }
+  100% { transform: scale(1); }
+}
+@keyframes trash-wiggle {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(-12deg) translateY(-1px); }
+  55% { transform: rotate(10deg) translateY(-1px); }
+  80% { transform: rotate(-4deg); }
+  100% { transform: rotate(0deg); }
+}
+
 /* Accessible keyboard focus-visible rings on custom containers */
 .focus-strip:focus-visible,
 .asg-row:focus-visible,
@@ -1489,10 +1603,10 @@ textarea:disabled {
 
 /* Keep reduced-motion safe */
 @media (prefers-reduced-motion: reduce) {
-  .panel-swap, .desk-slide-r, .desk-slide-l, .list-stagger > *, .icon-pop, .theme-spin, .num-pop, .exit-collapse {
+  .panel-swap, .desk-slide-r, .desk-slide-l, .list-stagger > *, .icon-pop, .theme-spin, .num-pop, .exit-collapse, .ic-heart, .ic-trash {
     animation: none !important;
   }
-  .dock-liquid-pill, .dock-search-orb, .sl-thumb, .sg-seg-thumb, .sg-switch-thumb, .ov-slide-thumb, .acc-panel, .progress-track i, .qa-circle {
+  .dock-liquid-pill, .dock-search-orb, .sl-thumb, .sg-seg-thumb, .sg-switch-thumb, .ov-slide-thumb, .acc-panel, .progress-track i, .qa-circle, .ic {
     transition: none !important;
   }
 }
