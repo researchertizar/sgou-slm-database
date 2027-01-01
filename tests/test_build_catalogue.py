@@ -15,12 +15,12 @@ class TestBuildCatalogue(unittest.TestCase):
         manifest = result["manifest"]
         programmes = result["data"]
 
-        self.assertEqual(manifest["version"], "v3.2.7")
+        self.assertEqual(manifest["version"], "v3.2.8")
         self.assertEqual(manifest["counts"]["programmes"], 37)
-        self.assertEqual(manifest["counts"]["books"], 1308)
-        self.assertEqual(manifest["counts"]["papers"], 1044)
-        self.assertEqual(manifest["counts"]["joinedPapers"], 1030)
-        self.assertEqual(manifest["counts"]["unmatchedPapers"], 14)
+        self.assertEqual(manifest["counts"]["books"], 1312)
+        self.assertEqual(manifest["counts"]["papers"], 1078)
+        self.assertEqual(manifest["counts"]["joinedPapers"], 1062)
+        self.assertEqual(manifest["counts"]["unmatchedPapers"], 16)
         self.assertEqual(manifest["counts"]["flaggedPapers"], 3)
         self.assertEqual(manifest["counts"]["undatedPapers"], 0)
         self.assertNotIn("assignments", manifest["counts"])

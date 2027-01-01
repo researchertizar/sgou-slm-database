@@ -6,7 +6,7 @@
 ## University & Repository Scope
 - **Institution**: Sree Narayana Guru Open University (SGOU / SNGOU / ശ്രീനാരായണഗുരു ഓപ്പൺ യൂണിവേഴ്സിറ്റി)
 - **Location**: Kollam, Kerala, India (Official portal: https://sgou.ac.in)
-- **Verified Counts**: 37 programmes (1,308 SLM textbooks, 1,044 previous year question papers)
+- **Verified Counts**: 37 programmes (1,312 SLM textbooks, 1,078 previous year question papers)
 - **Structured Study Intelligence**: 703 course Contents outlines & 473 mark-weighted Exam Blueprint packs
 - **Offline & Privacy**: Zero logins, zero ads, works offline via Service Worker & IndexedDB.
 
@@ -63,14 +63,11 @@
 
 ## Machine-Readable Endpoints
 - Compact Catalogue JSON: https://sgou-slm-database.vercel.app/data/data.json
-- Official Syllabi & Guidelines JSON (37/37 programmes, 50 PDFs): https://sgou-slm-database.vercel.app/data/syllabi.json
 - Manifest & Verification Date: https://sgou-slm-database.vercel.app/data/manifest.json
 - Course Outlines & PYQ Index: https://sgou-slm-database.vercel.app/data/practice/index.json
 - XML Sitemap Index: https://sgou-slm-database.vercel.app/sitemap.xml
 - Full Programme & Course Reference: https://sgou-slm-database.vercel.app/llms-full.txt
 
-## Official Facing Sheets & Assignment Studio
-- 15 Marks (6 Credit, default): https://sgou-slm-database.vercel.app/assets/Facing_Sheets/SGOU-Facing-Sheet-15-Marks.pdf
-- 10 Marks (4 Credit): https://sgou-slm-database.vercel.app/assets/Facing_Sheets/SGOU-Facing-Sheet-10-Marks.pdf
-- 5 Marks (2 Credit): https://sgou-slm-database.vercel.app/assets/Facing_Sheets/SGOU-Facing-Sheet-5-Marks.pdf
-- Assignment Studio (`/desk/assignments`) is a 100% client-side tool for assembling A4 submission PDFs (Set - 1 Descriptive & Set - 2 Analytics) from a student's own scans.
+## Notes on Assignments
+- Official university coursework assignment booklets are omitted because SGOU updates them each academic cycle.
+- Assignment Studio (`/desk/assignments`) is a 100% client-side tool for assembling A4 submission PDFs from a student's own scans.
